@@ -18,7 +18,7 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
   const [lane, setLane] = useState(ui.lane);
   const [hidden, setHidden] = useState(new Set<string>());
   const [today, setToday] = useState<string | null>(null);
-  const scroller = useRef<HTMLDivElement>(null);
+  const scroller = useRef<HTMLDivElement>(null), pick = useRef<HTMLDetailsElement>(null);
   // Read the saved choice and today's date after mount, so the static HTML matches during hydration
   useEffect(() => { setSort(store.get('sort', 'story') as Sort); setToday(new Date().toLocaleDateString('sv')); }, []);
   useEffect(() => { ui.lane = lane; setHidden(new Set(JSON.parse(store.get(`an:${lane}`, '[]')) as string[])); }, [lane]);
@@ -99,6 +99,16 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
     };
   }, [key, nowX, v.H]);
 
+  // Close the branch panel on an outside click or Escape
+  useEffect(() => {
+    const close = (e: Event) => {
+      const d = pick.current;
+      if (d?.open && (e.type === 'keydown' ? (e as KeyboardEvent).key === 'Escape' : !d.contains(e.target as Node))) d.open = false;
+    };
+    document.addEventListener('click', close); document.addEventListener('keydown', close);
+    return () => { document.removeEventListener('click', close); document.removeEventListener('keydown', close); };
+  }, []);
+
   const toggle = (k: string) => {
     const next = new Set(hidden);
     next.has(k) ? next.delete(k) : next.add(k);
@@ -114,11 +124,17 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
         <select aria-label={s.universeLabel} value={lane} onChange={(e) => setLane(e.target.value)}>
           {['MCU', 'all', ...groups.slice(1)].map((g) => <option key={g} value={g}>{g === 'all' ? s.allUniverses : groupName(lang, g)}</option>)}
         </select>
-        <Link href={href(lang, 'list')}>{s.asList}</Link>
-      </div>
-      <div className="chips" role="group" aria-label={s.toggleBranches}>
-        <span style={{ '--c': v.tint(v.MAIN) } as CSSProperties}>{v.nameOf(v.MAIN)}: {s.mainLine}</span>
-        {v.keys.map((k) => <button type="button" key={k} aria-pressed={!hidden.has(k)} onClick={() => toggle(k)} style={{ '--c': v.tint(k) } as CSSProperties}>{v.nameOf(k)} <small>{v.size(k)}</small></button>)}
+        {v.keys.length ? (
+          // One compact button; the branch toggles open in a panel instead of rows of chips
+          <details className="pick" ref={pick}>
+            <summary>{s.branches(v.keys.filter((k) => !hidden.has(k)).length, v.keys.length)}</summary>
+            <div className="chips" role="group" aria-label={s.toggleBranches}>
+              <span style={{ '--c': v.tint(v.MAIN) } as CSSProperties}>{v.nameOf(v.MAIN)}: {s.mainLine}</span>
+              {v.keys.map((k) => <button type="button" key={k} aria-pressed={!hidden.has(k)} onClick={() => toggle(k)} style={{ '--c': v.tint(k) } as CSSProperties}>{v.nameOf(k)} <small>{v.size(k)}</small></button>)}
+            </div>
+          </details>
+        ) : null}
+        <Link className="aslist" href={href(lang, 'list')}>{s.asList}</Link>
       </div>
       <div className={`stage ${v.all ? 'all' : ''}`} style={{ '--ph': `${v.PH}px` } as CSSProperties}>
         {v.rows.map((g) => <div key={g.k} className="lane" style={{ '--c': v.tint(g.k), top: v.yOf(g) - 11 } as CSSProperties}>{v.nameOf(g.k)}{g.k === v.MAIN ? ` · ${s.mainLine}` : ''}</div>)}

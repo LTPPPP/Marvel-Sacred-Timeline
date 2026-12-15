@@ -44,7 +44,7 @@ for (const lang of LANGS) {
 
 // "/" goes to /vi/ (or /en/ for English browsers). Links from the old single-page site (#phim-x, #nv-x, #vt-x) still land on the right page.
 const OLD = { phim: 'film/', nv: 'character/', vt: 'multiverse/#u-' }, TABS = { 'nhan-vat': 'characters/', 'da-vu-tru': 'multiverse/', 'danh-sach': 'list/' };
-writeFileSync('public/index.html', `<!DOCTYPE html><meta charset="utf-8"><title>Marvel Timeline</title><script>
+writeFileSync('public/index.html', `<!DOCTYPE html><meta charset="utf-8"><link rel="icon" href="${BASE}/icon.svg"><title>Marvel Timeline</title><script>
 var h=location.hash.slice(1),m=h.match(/^(phim|nv|vt)-(.+)$/),l=/^en\\b/.test(navigator.language)?'en':'vi',o=${JSON.stringify(OLD)},t=${JSON.stringify(TABS)};
 location.replace('${BASE}/'+l+'/'+(m?o[m[1]]+m[2]+(m[1]==='vt'?'':'/'):t[h]||''));
 </script><noscript><a href="${BASE}/vi/">Tiếng Việt</a> · <a href="${BASE}/en/">English</a></noscript>`);
