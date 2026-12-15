@@ -29,7 +29,7 @@ nav{display:flex}nav a{display:grid;place-items:center;min-height:44px;padding:0
 .stage>canvas{position:absolute;inset:0;width:100%;height:100%}
 /* stars are a CSS background: nothing to redraw while scrolling */
 .stage:not(.focus){background:radial-gradient(1.4px 1.4px at 23px 41px,#dfe9ff 98%,#0000),radial-gradient(1px 1px at 131px 97px,#dfe9ffcc 98%,#0000),radial-gradient(1px 1px at 197px 13px,#dfe9ff99 98%,#0000),radial-gradient(1.6px 1.6px at 71px 181px,#dfe9ff 98%,#0000),radial-gradient(1px 1px at 163px 151px,#dfe9ffaa 98%,#0000);background-size:220px 210px}
-.scroller{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-color:var(--glow) transparent;cursor:grab;overscroll-behavior-x:contain}
+.scroller{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-color:var(--glow) transparent;cursor:grab;overscroll-behavior-x:contain}.scroller.dragging{cursor:grabbing;user-select:none}
 .scroller:active{cursor:grabbing}
 .track{position:relative}
 .track svg{position:absolute;inset:0;fill:none;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}

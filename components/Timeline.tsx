@@ -79,11 +79,16 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
     else if (nowX) el.scrollLeft = nowX - el.clientWidth * 0.7; // open right where we are now
     const onScroll = () => { ui.scroll = { key, x: el.scrollLeft }; };
     el.addEventListener('scroll', onScroll);
-    // Drag with the mouse to scroll sideways; a drag does not count as a click on a title
-    let drag: { x: number; left: number; moved: boolean } | null = null;
-    const down = (e: PointerEvent) => { if (e.pointerType === 'mouse' && e.button === 0) drag = { x: e.clientX, left: el.scrollLeft, moved: false }; };
-    const move = (e: PointerEvent) => { if (!drag) return; const dx = e.clientX - drag.x; if (Math.abs(dx) > 6) drag.moved = true; if (drag.moved) el.scrollLeft = drag.left - dx; };
-    const up = () => { if (drag?.moved) el.addEventListener('click', (e: Event) => e.preventDefault(), { capture: true, once: true }); drag = null; };
+    // Drag with the mouse to pan: sideways scrolls the strip, up and down scrolls the page; a drag is not a click
+    let drag: { x: number; y: number; left: number; top: number; moved: boolean } | null = null;
+    const down = (e: PointerEvent) => { if (e.pointerType === 'mouse' && e.button === 0) drag = { x: e.clientX, y: e.clientY, left: el.scrollLeft, top: scrollY, moved: false }; };
+    const move = (e: PointerEvent) => {
+      if (!drag) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (!drag.moved && Math.hypot(dx, dy) > 6) { drag.moved = true; el.classList.add('dragging'); }
+      if (drag.moved) { el.scrollLeft = drag.left - dx; scrollTo(scrollX, drag.top - dy); }
+    };
+    const up = () => { el.classList.remove('dragging'); if (drag?.moved) el.addEventListener('click', (e: Event) => e.preventDefault(), { capture: true, once: true }); drag = null; };
     const nodrag = (e: Event) => e.preventDefault();
     // The vertical wheel scrolls the strip while it fits on screen; at either end the page scrolls again
     const wheel = (e: WheelEvent) => {
