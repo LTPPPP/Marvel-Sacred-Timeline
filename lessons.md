@@ -1,34 +1,36 @@
 # Lessons
 
-## Dữ liệu
-- **Chốt schema và id trước khi chia agent.** Ba agent viết ba file cùng lúc, gộp lại không trùng id nào nhờ `docs/data-brief.md`.
-- **Chiều của link rất dễ ngược.** Quy ước: phim hiện tại trỏ về phim nên biết trước. `build.mjs` cảnh báo khi link trỏ tới phim ra sau; nhờ đó phát hiện X-Men '97 trỏ ngược tới What If mùa 3. Ba cảnh báo của Agents of S.H.I.E.L.D. là đúng thực tế (series nhiều mùa).
-- **Bối cảnh chính của phim không phải nơi nhân vật có mặt.** Trang từng ghi Blade "tới Earth-10005" trong khi họ ở The Void. Chỉ viết ra điều dữ liệu thật sự biết.
-- **Phim 2026 phải tra web,** không viết theo trí nhớ. Tin trước ngày chiếu không chứng minh được nội dung phim.
-- Số hiệu vũ trụ: Raimi (96283) và Webb (120703) không được nói trong phim. MCU là Earth-616 trên màn ảnh, 199999 là số từ sách.
+## Data
+- **Fix the schema and ids before splitting work across agents.** Three agents wrote three files at once and merged with no id clashes thanks to `docs/data-brief.md`.
+- **Link direction is easy to flip.** Convention: the current title points back to the title to watch first. The build warns when a link points to a later title; that caught X-Men '97 pointing ahead to What If season 3. The three warnings for Agents of S.H.I.E.L.D. are real (a multi-season series).
+- **A title's main setting is not where every character is.** The site once said Blade "went to Earth-10005" when they were in The Void. Only write what the data actually knows.
+- **2026 titles must be looked up on the web,** not written from memory. Pre-release news does not prove what a film contains.
+- Universe designations: Raimi (96283) and Webb (120703) are never said on screen. The MCU is Earth-616 on screen; 199999 comes from the books.
+- **One link sentence shows on two pages** (the earlier and the later title), so it must not say "this film" or "here". The build warns about those phrases; 115 sentences had them the first time.
+- **When an agent says it wrote something from memory, check it before merging.** Of 5 actor names checked, 4 were right and 1 had no source, so it was left blank.
+- **Same-name people:** "Graham Greene" on Wikipedia is the novelist; the actor is "Graham Greene (actor)". The image lookup prefers pages described as actors.
+- MCU character pages on Wikipedia can redirect to someone else or to the comics version; compare the page title before taking an image.
 
-- **Một câu liên kết hiện ở hai trang** (phim trước và phim sau) nên không được viết "phim này", "ở đây". `build.mjs` cảnh báo các cụm đó; lần đầu có 115 câu mắc.
-- **Agent tự khai chỗ nào viết theo trí nhớ thì phải tra lại trước khi gộp.** Kiểm 5 tên diễn viên: 4 đúng, 1 không có nguồn nên để trống.
-- **Trùng tên người:** "Graham Greene" trên Wikipedia là nhà văn, diễn viên nằm ở "Graham Greene (actor)". `images.mjs` ưu tiên trang có mô tả là diễn viên.
-- Trang nhân vật MCU trên Wikipedia có thể chuyển hướng sang người khác hoặc truyện tranh; phải so tên trang trước khi lấy ảnh.
+## Technical
+- Node's `fetch` ignores the proxy unless run with `NODE_USE_ENV_PROXY=1`. Wikipedia returns 429 on bursts: pause between calls, honour `Retry-After`, and always time-limit each request.
+- Pages on claude.ai block images from the outside web. Noting that was not enough: the user viewed it there and saw "no images". Ship images with the site. Do not hand over a version where the user cannot see what they asked for.
+- A canvas redrawn at 30 fps while titles scroll natively lags behind the titles and stutters. Drawing the line in SVG inside the scrolling area keeps both together.
+- A branch with few titles spread across the whole story (What If) takes a full row. Split branches into segments when two titles are more than 5 places apart.
+- `sips` is blocked by the sandbox because it writes to the system temp folder. Ask Wikimedia for a standard thumbnail size (250px) instead of resizing.
+- claude.ai artifacts: at most 512 files per version and 256 paths per publish (adds plus removes), and the server counts a few hidden files. Work out the limit before bulk image uploads.
+- Do not regex `debut =` on list pages: it catches another character's infobox (Christine Everhart). Only read the infobox on the character's own page.
+- Unicode NFD does not split `đ`; map `đ → d` separately.
+- People type words together ("ironman"): `indexDoc` also indexes adjacent word pairs.
+- The glow is many faint stacked strokes; 3 layers show bands, 9 are smooth, no blur needed.
+- `<` in inline JSON must be escaped as `<` so it cannot close the script tag early.
+- The sandbox blocks shell writes to `.claude/` and opening local ports; write `.claude/launch.json` with the file tool and use the preview server.
+- Git needs the sandbox off (`.git/index.lock` is not writable inside it). Never chain file writes after a git command with `&&`: a failed `git mv` once skipped a write and a file was lost.
+- Node 24+ runs `.ts` files directly (type stripping), so scripts need no build step. That requires `.ts` import extensions, `erasableSyntaxOnly` and `verbatimModuleSyntax` (`import type`).
+- `Object.values()` on a typed record of maps gives `unknown`; list the maps explicitly (`imageMaps()`).
 
-## Kỹ thuật
-- `fetch` của Node không tự dùng proxy: chạy với `NODE_USE_ENV_PROXY=1`. Wikipedia trả 429 khi gọi dồn: nghỉ giữa các lượt, chờ theo `Retry-After`, và luôn đặt giới hạn thời gian cho mỗi lần gọi.
-- Trang đăng trên claude.ai chặn ảnh từ web ngoài. Lần trước tôi chỉ ghi chú điều đó, nhưng người dùng xem trên claude.ai nên thấy "không có hình". Phải đưa ảnh vào chung trang đăng: `photos.mjs` tải về, `build.mjs` chép sang `dist/img`. Đừng giao bản mà người dùng mở ra lại không thấy thứ họ yêu cầu.
-- Canvas vẽ lại 30 khung/giây trong khi các phim cuộn theo trình duyệt thì dải sáng chạy trễ sau phim, nhìn giật. Vẽ đường bằng SVG đặt trong vùng cuộn thì cả hai đi cùng nhau, mượt.
-- Nhánh có ít phim nhưng rải khắp mạch truyện (What If) chiếm cả một tầng. Chia nhánh thành từng đoạn khi hai phim cách nhau quá 5 vị trí.
-- `sips` bị sandbox chặn vì ghi vào thư mục tạm của hệ thống. Xin Wikimedia cỡ thumbnail chuẩn (250px) thay vì tự thu nhỏ.
-- Artifact trên claude.ai: mỗi bản tối đa 512 tệp, mỗi lần đăng tối đa 256 đường dẫn (thêm và xoá cộng lại), và server đếm thêm vài tệp không hiện trong danh sách. Tính giới hạn trước khi tải ảnh hàng loạt.
-- Đừng lấy dòng `debut =` bằng regex trên trang danh sách: nó bắt nhầm infobox của nhân vật khác (Christine Everhart). Chỉ đọc infobox trên trang riêng của nhân vật.
-- Unicode NFD không tách `đ`, phải đổi riêng `đ → d`.
-- Người dùng hay gõ liền ("ironman"): `indexDoc` ghép cặp từ cạnh nhau.
-- Vầng sáng vẽ bằng nhiều nét mờ chồng nhau; 3 lớp thì thấy sọc, 9 lớp thì mượt, không cần blur.
-- `<` trong JSON nhúng phải đổi thành `<` để không đóng sớm thẻ script.
-- Sandbox chặn ghi `.claude/` bằng shell và chặn mở cổng cục bộ; tạo `.claude/launch.json` bằng công cụ ghi file rồi chạy preview.
-
-## Cách làm việc
-- Yêu cầu của người dùng thắng khuyến nghị research: research nghiêng về timeline dọc, người dùng chọn ngang. Ghi rõ chỗ khác trong báo cáo.
-- CORE xếp NSDI là "National: USA", không phải A*. Tra portal, đừng nhớ.
-- Tìm ảnh nhân vật trên Wikipedia theo tên dễ lấy nhầm người. Ví dụ "Spider-Man (film character)" có thể là bản của Raimi hoặc của Holland. Cách lọc là bắt phần mở đầu của trang phải nhắc tên diễn viên. Ngoài ra, biến thể hoạt hình trong What If...? trùng trang với bản người đóng, nên mỗi trang chỉ được gán cho một nhân vật.
-- Nhận diện chữ tiếng Việt bằng các chữ chỉ tiếng Việt có (ă, ơ, ư, ạ...) thì sót những câu chỉ dùng dấu sắc, huyền ("Nhánh 2012", "93 phút"). Phải tính thêm các dấu chung với tiếng Tây Ban Nha và tiếng Pháp, rồi để bản dịch giữ nguyên tên riêng.
-- Thành phần client của Next.js chỉ nhận được props tuần tự hóa được. Truyền bảng chữ có hàm như `s.moreBranches(n)` sẽ lỗi, nên cho thành phần tự gọi `t(lang)`.
+## Ways of working
+- The user's request beats research advice: research leaned towards a vertical timeline, the user chose horizontal. Say where they differ in the report.
+- CORE ranks NSDI as "National: USA", not A*. Look it up on the portal; do not rely on memory.
+- Searching Wikipedia for a character's image by name picks the wrong person easily. "Spider-Man (film character)" could be Raimi's or Holland's. Require the page opening to name the actor. Animated What If...? variants share the live-action page, so each page is assigned to one character only.
+- Detecting Vietnamese text by letters only Vietnamese uses (ă, ơ, ư, ạ...) misses strings with only acute or grave accents ("Nhánh 2012", "93 phút"). Also count the accents shared with Spanish and French, and keep proper names unchanged in translations.
+- Next.js client components only accept serializable props. Passing a strings table with functions such as `s.moreBranches(n)` fails, so components call `t(lang)` themselves.

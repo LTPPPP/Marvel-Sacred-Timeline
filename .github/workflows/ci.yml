@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  test:
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -23,13 +23,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - name: Kiểm tra logic
+      - name: Logic tests
         run: npm test
-      - name: Bản dịch đủ chưa
-        run: node i18n.mjs check en
-      - name: Kiểm dữ liệu và build
+      - name: Translations complete
+        run: npm run check:translations
+      - name: Type check, data check and build
         run: npm run build
-      - name: Lưu bản build
+      - name: Keep the build
         uses: actions/upload-artifact@v7
         with:
           name: out

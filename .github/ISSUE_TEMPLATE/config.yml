@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Báo lỗ hổng bảo mật
+  - name: Report a security vulnerability
     url: https://github.com/LTPPPP/Marvel-Sacred-Timeline/security/advisories/new
-    about: Báo riêng, đừng mở issue công khai.
+    about: Report privately; do not open a public issue.

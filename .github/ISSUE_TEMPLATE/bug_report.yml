@@ -1,27 +1,27 @@
-name: Báo lỗi
-description: Trang hiển thị sai, bị vỡ hoặc không bấm được
+name: Bug report
+description: A page shows something wrong, looks broken, or does not respond
 labels: [bug]
 body:
   - type: textarea
     id: what
     attributes:
-      label: Chuyện gì xảy ra?
-      description: Bạn thấy gì, và lẽ ra phải thấy gì.
+      label: What happened?
+      description: What you saw, and what you expected to see.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Các bước tái hiện
-      placeholder: "1. Mở #dong-thoi-gian\n2. Chọn ...\n3. Thấy ..."
+      label: Steps to reproduce
+      placeholder: "1. Open /en/\n2. Choose ...\n3. See ..."
     validations:
       required: true
   - type: input
     id: browser
     attributes:
-      label: Trình duyệt và thiết bị
-      placeholder: Chrome 140 trên Android
+      label: Browser and device
+      placeholder: Chrome 140 on Android
   - type: textarea
     id: screenshot
     attributes:
-      label: Ảnh chụp màn hình
+      label: Screenshot

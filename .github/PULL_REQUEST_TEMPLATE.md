@@ -1,13 +1,14 @@
-## Thay đổi gì
+## What changed
 
-<!-- Một hai câu: sửa gì, vì sao. Liên quan issue nào thì ghi "Closes #số". -->
+<!-- One or two sentences: what you changed and why. Add "Closes #number" if it fixes an issue. -->
 
-## Kiểm tra
+## Checks
 
-- [ ] `node --test test.mjs` qua
-- [ ] `node build.mjs` không lỗi, không thêm cảnh báo mới
-- [ ] Đã mở `dist/index.html` xem trang mình sửa
-- [ ] Dữ liệu mới có nguồn trong `sources`, câu `why` gọi thẳng tên hai phim
-- [ ] Không chép nguyên văn từ nguồn khác
+- [ ] `npm test` and `npm run typecheck` pass
+- [ ] `npm run build` passes with no new warnings
+- [ ] `npm run check:translations` passes (English updated in `locales/en/` if content changed)
+- [ ] Looked at the changed pages in `npm run dev`
+- [ ] New data has `sources`, and every `why` sentence names both titles
+- [ ] Nothing copied word for word from another source
 
-## Ảnh chụp (nếu đổi giao diện)
+## Screenshots (for UI changes)

@@ -933,6 +933,46 @@
   "morgan-le-fay": {
    "src": "https://upload.wikimedia.org/wikipedia/en/1/16/Morgan_le_Fay.jpg",
    "page": "https://en.wikipedia.org/wiki/Morgan_le_Fay_(Marvel_Comics)"
+  },
+  "havok": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/9/9f/Havok_%28Alex_Summers%29.png",
+   "page": "https://en.wikipedia.org/wiki/Havok_(character)"
+  },
+  "abomination": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/8/83/Abomination_%28Emil_Blonsky%29.png",
+   "page": "https://en.wikipedia.org/wiki/Abomination_(character)"
+  },
+  "frigga": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/7/7a/Frigga.jpg",
+   "page": "https://en.wikipedia.org/wiki/Frigga_(character)"
+  },
+  "heimdall": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/e/ed/Heimdall_%28Marvel_Comics%29.jpg",
+   "page": "https://en.wikipedia.org/wiki/Heimdall_(character)"
+  },
+  "sif": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sif_%28Marvel_comics%29_cover.jpg",
+   "page": "https://en.wikipedia.org/wiki/Sif_(character)"
+  },
+  "korg": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/8/87/WRBND_002.jpg",
+   "page": "https://en.wikipedia.org/wiki/Korg_(character)"
+  },
+  "crossbones": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/1/17/Crossbones_%28Marvel_Comics%29.jpeg",
+   "page": "https://en.wikipedia.org/wiki/Crossbones_(character)"
+  },
+  "the-collector": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_119.jpg",
+   "page": "https://en.wikipedia.org/wiki/Collector_(character)"
+  },
+  "j-jonah-jameson": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/c/c4/J._K._Simmons_as_J._Jonah_Jameson_in_Spider-Man_3.png",
+   "page": "https://en.wikipedia.org/wiki/J._Jonah_Jameson_(2002_film_series_character)"
+  },
+  "sylvie": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/5/50/Sophia_Di_Martino_as_Sylvie.jpeg",
+   "page": "https://en.wikipedia.org/wiki/Sylvie_(Marvel_Cinematic_Universe)"
   }
  },
  "people": {

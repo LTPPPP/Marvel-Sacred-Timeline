@@ -1,8 +1,8 @@
-name: Deploy GitHub Pages
+name: Deploy to GitHub Pages
 
-# Chỉ chạy tay (tab Actions > Deploy GitHub Pages > Run workflow).
-# Trang Pages ai cũng xem được, kể cả khi repo riêng tư, mà poster phim là ảnh có bản quyền:
-# xem lại quyền dùng ảnh trước khi bấm chạy.
+# Manual only (Actions tab > Deploy to GitHub Pages > Run workflow).
+# A Pages site is public even when the repo is private, and film posters are copyrighted:
+# check the image rights before running this.
 on:
   workflow_dispatch:
 
@@ -27,7 +27,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      - name: Build (trang nằm trong thư mục con /<tên repo>)
+      - name: Build (Pages serves the site from /<repo name>)
         run: npm run build
         env:
           BASE_PATH: /${{ github.event.repository.name }}

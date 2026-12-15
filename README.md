@@ -1,27 +1,48 @@
 # Marvel Sacred Timeline
 
-Trang tĩnh (Next.js, xuất tĩnh) về dòng thời gian Marvel, có tiếng Việt và tiếng Anh: 202 phim/series, nhánh đa vũ trụ bật/tắt được, chia theo Phase, hồ sơ nhân vật và lý do các phim nối với nhau.
+An interactive timeline of Marvel films and series, in Vietnamese and English. It covers 202 titles, 1,506 characters and 86 universes. Branches split off the main line the way the Ancient One showed Hulk the timelines in *Avengers: Endgame*, and you can turn each branch on or off. MCU titles are grouped by Phase, and every link between titles says why it matters.
+
+Built with Next.js 16 (App Router, static export) and TypeScript. There is no backend: `npm run build` writes plain HTML to `out/`, one page per title and character in each language.
+
+## Quick start
+
+Requires Node 24 or later (scripts run as TypeScript directly).
 
 ```bash
 npm install
-npm test               # kiểm tra logic
-npm run dev            # xem thử ở http://localhost:3000/vi/
-npm run build          # kiểm dữ liệu, xuất trang tĩnh ra out/ (vi và en)
-node i18n.mjs check en # bản dịch tiếng Anh còn thiếu chỗ nào
+npm run dev                 # http://localhost:3000/vi/ or /en/
+npm test                    # logic tests
+npm run typecheck           # TypeScript, no emit
+npm run check:translations  # anything not yet translated to English
+npm run build               # checks the data, then exports the site to out/
 ```
 
-`out/` chạy được trên mọi host tĩnh; mở qua một server, không mở thẳng file. Cách sửa dữ liệu, tải ảnh và các việc còn dở: xem [HANDOFF.md](HANDOFF.md). Mục tiêu: [GOAL.md](GOAL.md). Bài học: [lessons.md](lessons.md).
+Serve `out/` with any static server; opening the files directly does not work.
 
-## CI/CD
+## Project layout
 
-- **CI** (`.github/workflows/ci.yml`): mỗi lần push lên `main` hoặc mở pull request, chạy test và build, lưu bản build 7 ngày.
-- **Vercel**: nhận Next.js tự động (`vercel.json` ghi rõ `framework: nextjs`), kèm đủ ảnh.
-- **Deploy** (`.github/workflows/deploy.yml`): chạy tay để đưa lên GitHub Pages (build với `BASE_PATH=/<tên repo>`). Cần bật Settings > Pages > Source: GitHub Actions. Trang Pages ai cũng xem được.
+| Path | What it is |
+|---|---|
+| `data/*.json` | The content, in Vietnamese: titles, characters, universes, events. Field rules: [docs/data-brief.md](docs/data-brief.md) |
+| `locales/en/*.json` | English translations of the content, as sparse overlays with the same shape as `data/` |
+| `assets/images.json`, `assets/img/` | Image addresses and credits, and the downloaded images |
+| `app/[lang]/` | Pages: timeline, `film/[id]`, `character/[id]`, `characters`, `multiverse`, `list` |
+| `components/` | Interactive parts: timeline, film branches with the canvas glow, search, filters |
+| `lib/` | Types, data loading and validation, search logic, UI strings |
+| `scripts/` | `prepare.ts` (runs before every build), image lookup and download, translation tooling |
 
-## Đóng góp
+## Deployment
 
-Xem [CONTRIBUTING.md](CONTRIBUTING.md), [Quy tắc ứng xử](CODE_OF_CONDUCT.md) và [chính sách bảo mật](SECURITY.md). Mã nguồn theo giấy phép [MIT](LICENSE); ảnh và poster không thuộc giấy phép này.
+- **Vercel** picks up Next.js automatically (`vercel.json` pins `framework: nextjs`).
+- **GitHub Pages**: run the *Deploy to GitHub Pages* workflow by hand. It builds with `BASE_PATH=/<repo name>`. Turn on Settings > Pages > Source: GitHub Actions first.
+- **CI** runs the tests, the translation check and the build on every push to `main` and on every pull request.
 
-## Ảnh
+Anything on Vercel or Pages is public. Check the poster rights note below first.
 
-Ảnh lấy từ Wikipedia/Wikimedia Commons, tác giả và giấy phép ghi trong `assets/images.json`. Poster phim là ảnh có bản quyền: repo này để riêng tư, đừng công khai khi chưa xem lại quyền dùng.
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md) and the [security policy](SECURITY.md). Project notes for maintainers are in [HANDOFF.md](HANDOFF.md), [GOAL.md](GOAL.md) and [lessons.md](lessons.md).
+
+## Images and rights
+
+Posters and film stills belong to their owners and are taken from Wikipedia. Actor photos come from Wikimedia Commons under the licence shown on each page. The code is [MIT](LICENSE); the images are not covered by that licence. This is a fan project, not affiliated with Marvel or Disney.

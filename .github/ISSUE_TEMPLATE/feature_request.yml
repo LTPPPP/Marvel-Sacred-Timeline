@@ -1,16 +1,16 @@
-name: Đề xuất tính năng
-description: Ý tưởng làm trang dễ dùng hơn
+name: Feature request
+description: An idea to make the site easier to use
 labels: [enhancement]
 body:
   - type: textarea
     id: problem
     attributes:
-      label: Bạn đang gặp khó ở đâu?
+      label: What is getting in your way?
     validations:
       required: true
   - type: textarea
     id: idea
     attributes:
-      label: Bạn muốn nó hoạt động thế nào?
+      label: How would you like it to work?
     validations:
       required: true

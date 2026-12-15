@@ -1,57 +1,59 @@
 # HANDOFF
 
-Cập nhật: 15/12/2026
+Updated: 2026-12-15
 
-## Đang có gì
-Trang chạy được, dữ liệu từ 1967 tới các phim công bố cho 2028: 202 phim/series, 1.506 nhân vật, 86 vũ trụ, 507 liên kết. Phim MCU chia theo Phase (dải Phase hiện khi xếp theo ngày chiếu). 341 nhân vật có mặt từ 2 phim trở lên có thêm `origin`, `powers`, `family`, `comics` (nguồn gốc, sức mạnh và vì sao có, gia đình và quá khứ, bản truyện tranh).
+## What exists
+The site works. The data runs from 1967 to the titles announced for 2028: 202 films and series, 1,506 characters, 86 universes and 507 links. MCU titles are grouped by Phase (the Phase bands show when sorted by release date). The 341 characters who appear in two or more titles also have `origin`, `powers`, `family` and `comics` (where they come from, their powers and why they have them, family and past, the comics version).
 
-Trang viết bằng Next.js 16 (App Router, `output: 'export'`): mỗi phim, nhân vật là một trang tĩnh riêng ở `/vi/...` và `/en/...` (3.426 trang, `out/` khoảng 190 MB, trong đó 45 MB ảnh).
+The site is Next.js 16 (App Router, `output: 'export'`) in TypeScript. Each title and character is its own static page under `/vi/...` and `/en/...` (3,426 pages; `out/` is about 190 MB, 45 MB of it images).
 
 ```bash
-npm run build           # scripts/prepare.mjs (kiểm dữ liệu, chép ảnh, chỉ mục tìm kiếm) rồi next build → out/
-npm run dev             # xem thử
-npm test                # test logic
-node i18n.mjs check en  # chỗ chưa dịch; node i18n.mjs missing <tệp> tách riêng chỗ thiếu để dịch
-node images.mjs         # tra lại địa chỉ ảnh sau khi thêm phim hoặc diễn viên
-NODE_USE_ENV_PROXY=1 node photos.mjs   # tải ảnh còn thiếu về assets/img/ (chậm, Wikimedia giới hạn tốc độ), rồi build lại
+npm run build               # scripts/prepare.ts (data check, image copy, search index), then next build (with tsc) → out/
+npm run dev                 # local preview
+npm test                    # logic tests
+npm run typecheck           # tsc only
+npm run check:translations  # anything not translated; node scripts/translations.ts missing <file> writes the gaps to translate
+npm run images              # look up image addresses, in-film character stills, then download (slow, Wikimedia rate-limits)
 ```
-Gốc `/` là `public/index.html` do prepare sinh ra: chuyển sang `/vi/` (hoặc `/en/` nếu trình duyệt dùng tiếng Anh) và đổi link cũ dạng `#phim-x` sang trang mới.
+The root `/` is `public/index.html`, written by prepare. It redirects to `/vi/` (or `/en/` for English browsers) and maps old links such as `#phim-x` to the new pages.
 
-| File | Việc |
+| File | Purpose |
 |---|---|
-| `data/infinity.json`, `multiverse-saga.json`, `other-universes.json`, `extra.json` (One-Shot, phim cũ, hoạt hình) | Nội dung. Quy ước ở `docs/data-brief.md` và `docs/enrich-brief.md` |
-| `images.mjs`, `assets/images.json` | Địa chỉ ảnh trên Wikipedia/Commons kèm tác giả, giấy phép |
-| `photos.mjs`, `assets/img/` | Ảnh đã tải về. Build chỉ dùng ảnh có trong thư mục này, chép đủ 1.223 ảnh sang `public/img/` |
-| `lib/db.mjs` | Gộp dữ liệu, kiểm ràng buộc, phủ bản dịch |
-| `lib/logic.js` | Tìm kiếm, phim cần xem trước, bắt vòng |
-| `lib/i18n.js` | Chữ giao diện vi/en |
-| `i18n.mjs`, `i18n/en/*.json` | Bản dịch nội dung: lớp phủ thưa cùng hình dạng với `data/`, chỗ thiếu thì hiện tiếng Việt |
-| `app/[lang]/...`, `components/`, `app/globals.css` | Các trang và hiệu ứng (dải sáng SVG, canvas trang phim) |
-| `docs/RESEARCH.md`, `docs/research/` | Báo cáo kỹ thuật và hồ sơ paper |
+| `data/infinity.json`, `multiverse-saga.json`, `other-universes.json`, `extra.json` (One-Shots, older films, animation) | Content, in Vietnamese. Rules in `docs/data-brief.md` and `docs/enrich-brief.md` |
+| `locales/en/*.json` | English overlays with the same shape as `data/`; missing entries fall back to Vietnamese |
+| `scripts/images.ts`, `scripts/faces.ts`, `assets/images.json` | Image addresses on Wikipedia/Commons with author and licence |
+| `scripts/photos.ts`, `assets/img/` | Downloaded images. The build only uses images in this folder and copies all 1,223 to `public/img/` |
+| `lib/types.ts`, `lib/db.ts`, `lib/overlay.ts` | Data types, merging and validation, translation overlay |
+| `lib/logic.ts` | Search, watch-first order, cycle detection |
+| `lib/strings.ts` | UI strings in vi/en |
+| `lib/site.ts`, `lib/view.ts` | Derived data shared by pages; colours, Phases, sorting, links |
+| `app/[lang]/...`, `components/`, `app/globals.css` | Pages and effects (SVG glow lines, film page canvas) |
+| `docs/RESEARCH.md`, `docs/research/` | Technical report and paper notes |
 
-## Đã kiểm
-Build sạch, 7/7 test. Xem trên trình duyệt ở 1280px và 390px: không lỗi console, không tràn ngang. Đã đọc mẫu khoảng 40 câu liên kết mới (chưa đọc hết 498); tra chéo VisionQuest, Brand New Day bản mở rộng và Endgame Encore.
+## Checked
+Clean build with TypeScript, 7/7 tests, translation check complete. In the browser: old hash redirect, film page canvas and branch links, the timeline's "now" markers, the language switch, no console errors. Earlier checks at 1280px and 375px: no horizontal overflow.
 
-## Chưa kiểm hoặc còn yếu
-- Phần lớn nội dung chỉ đối chiếu Wikipedia. Một số chi tiết phụ trong `plot` và `facts` viết theo hiểu biết về phim, chưa có nguồn riêng.
-- Poster là ảnh có bản quyền, đang đi kèm trang riêng tư của bạn. Đừng chia sẻ công khai khi chưa xem lại quyền dùng.
-- `order` (số để xếp mạch truyện) là ước lượng; yếu nhất ở Multiverse of Madness, Love and Thunder, Wakanda Forever, Secret Invasion.
-- Chưa đo tốc độ trên điện thoại thật, chưa deploy công khai, chưa có CI. Thư mục chưa phải git repo.
+## Not checked or weak
+- Most content is only checked against Wikipedia. Some minor details in `plot` and `facts` come from knowledge of the films, without their own source.
+- Posters are copyrighted. Do not make the site public without checking the image rights.
+- `order` (story order) is an estimate; weakest for Multiverse of Madness, Love and Thunder, Wakanda Forever, Secret Invasion.
+- No measurements on a real phone yet.
+- The English content was translated by agents. Its shape is checked and no Vietnamese is left, but the meaning has not been proofread sentence by sentence.
+- The Vercel build after the TypeScript move has not been watched yet.
 
-## Việc tiếp theo
-1. **Sau 18/12/2026:** cập nhật `avengers-doomsday` (đổi `status` sang `released`, thêm `ending`, sửa `cast`, `links`). Build sẽ tự cảnh báo khi ngày đã qua.
-2. Thêm `source` cho các link `must`.
-3. Bản tiếng Anh do agent dịch, mới kiểm hình dạng và không còn chữ Việt; chưa đọc soát nghĩa từng câu.
+## Next
+1. **After 2026-12-18:** update `avengers-doomsday` (set `status` to `released`, add `ending`, fix `cast` and `links`). The build warns once the date has passed.
+2. Add `source` to the `must` links.
 
 ## CI/CD
+- `.github/workflows/ci.yml` runs the tests, the translation check and the build on every push to `main` and every pull request.
+- `.github/workflows/deploy.yml` is manual only and publishes to GitHub Pages (built with `BASE_PATH=/<repo name>`). Pages is public: check the poster rights first.
+- Vercel: `vercel.json` sets `framework: nextjs`; Vercel runs `npm run build` and serves `out/`.
+- A claude.ai artifact can no longer host the site: 3,000+ pages are over the 512-file limit per version.
+- Dependabot updates GitHub Actions and npm monthly (Next and React grouped).
 
-- `.github/workflows/ci.yml` chạy test và build cho mọi push lên `main` và mọi pull request.
-- `.github/workflows/deploy.yml` chỉ chạy tay, đưa lên GitHub Pages (build với `BASE_PATH=/<tên repo>`). Pages là công khai: xem lại quyền dùng poster trước khi chạy.
-- Vercel: `vercel.json` đặt `framework: nextjs`; Vercel tự chạy `npm run build` và phục vụ `out/`.
-- Không đăng lên claude.ai artifact được nữa: hơn 3.000 trang vượt giới hạn 512 tệp mỗi bản.
-
-## Ảnh nhân vật trong phim và mốc hiện tại
-- `faces.mjs` (chạy sau `images.mjs`, trước `photos.mjs`): tìm trang Wikipedia của bản điện ảnh của nhân vật (tên kết thúc bằng "(film character)", "(Marvel Cinematic Universe)"...). Chỉ nhận trang khi phần mở đầu nhắc tới diễn viên đóng nhân vật nhiều nhất, và ảnh nằm trên en.wikipedia (ảnh tĩnh từ phim). Trang đã thuộc nhân vật khác thì bỏ qua (biến thể hoạt hình không lấy ảnh người đóng).
-- Trang nhân vật không còn dùng ảnh đời thường của diễn viên. Thứ tự là ảnh trong phim, rồi tới poster phim đầu tiên đã chiếu có nhân vật đó.
-- Dòng thời gian (xếp theo ngày chiếu) có mốc "Hôm nay". Phase đang diễn ra (Phase của phim MCU đã chiếu gần nhất) và phim mới nhất được làm sáng. Tất cả tính theo ngày trên máy người xem.
-- Tab Đa vũ trụ có ô tìm kiếm (tên, số hiệu, mô tả, phim, nhân vật, không cần gõ dấu), lọc theo nhóm phim và theo loại vũ trụ.
+## In-film character images and "now"
+- `scripts/faces.ts` (after `images.ts`, before `photos.ts`) finds the Wikipedia page for a character's screen version (titles ending in "(film character)", "(Marvel Cinematic Universe)" and similar). It only accepts a page when its opening names the actor who played the character most, and the image is hosted on en.wikipedia (a film still). A page already used by another character is skipped, so animated variants do not get the live-action still.
+- Character pages no longer use off-screen actor photos. The order is: the in-film image, then the poster of the first released title with that character.
+- The timeline (sorted by release) has a "Today" marker. The current Phase (that of the latest released MCU title) and the newest title are highlighted. All of it uses the visitor's date.
+- The Multiverse tab has a search box (name, designation, description, titles, characters; no need to type Vietnamese marks) and filters by franchise and kind of universe.

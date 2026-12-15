@@ -1,25 +1,25 @@
-# Chính sách bảo mật
+# Security Policy
 
-## Phiên bản được hỗ trợ
+## Supported versions
 
-Chỉ nhánh `main` và bản đang triển khai từ nó.
+Only the `main` branch and the site deployed from it.
 
-## Báo lỗ hổng
+## Reporting a vulnerability
 
-**Đừng mở issue công khai.** Dùng tính năng báo cáo riêng của GitHub: tab **Security** > **Report a vulnerability**.
+**Do not open a public issue.** Use GitHub's private reporting: the **Security** tab > **Report a vulnerability**.
 
-Nên ghi:
+Please include:
 
-- Lỗ hổng là gì, nằm ở tệp nào.
-- Các bước tái hiện.
-- Ảnh hưởng có thể xảy ra.
+- What the vulnerability is and which file it is in.
+- Steps to reproduce it.
+- What could happen as a result.
 
-Bạn sẽ nhận phản hồi trong vòng 7 ngày. Sau khi sửa, bạn sẽ được ghi công nếu muốn.
+You will get a reply within 7 days. Once it is fixed, you will be credited if you want.
 
-## Phạm vi
+## Scope
 
-Trang là HTML tĩnh, không có backend, không lưu dữ liệu người dùng (chỉ `localStorage` để nhớ nhánh đang bật). Những điểm đáng báo nhất:
+The site is static HTML with no backend and stores no user data (only `localStorage`, to remember which branches are on). The most useful reports are:
 
-- Dữ liệu trong `data/*.json` chèn được mã vào trang (XSS).
-- Workflow trong `.github/workflows/` có thể bị lợi dụng.
-- Script `images.mjs`, `photos.mjs` tải nội dung không an toàn.
+- Data in `data/*.json` or `locales/` that can inject script into a page (XSS).
+- Workflows in `.github/workflows/` that could be abused.
+- The scripts in `scripts/` fetching unsafe content.

@@ -20,7 +20,7 @@ nav{display:flex}nav a{display:grid;place-items:center;min-height:44px;padding:0
 
 .stage{position:relative;overflow:hidden}
 .stage>canvas{position:absolute;inset:0;width:100%;height:100%}
-/* sao vẽ bằng nền CSS: không tốn công vẽ lại khi cuộn */
+/* stars are a CSS background: nothing to redraw while scrolling */
 .stage:not(.focus){background:radial-gradient(1.4px 1.4px at 23px 41px,#dfe9ff 98%,#0000),radial-gradient(1px 1px at 131px 97px,#dfe9ffcc 98%,#0000),radial-gradient(1px 1px at 197px 13px,#dfe9ff99 98%,#0000),radial-gradient(1.6px 1.6px at 71px 181px,#dfe9ff 98%,#0000),radial-gradient(1px 1px at 163px 151px,#dfe9ffaa 98%,#0000);background-size:220px 210px}
 .scroller{position:relative;overflow-x:auto;overflow-y:hidden;scrollbar-color:var(--glow) transparent;cursor:grab;overscroll-behavior-x:contain}
 .scroller:active{cursor:grabbing}
@@ -77,7 +77,7 @@ footer{padding:24px max(16px,3vw);border-top:1px solid var(--line);color:var(--d
 .phase{position:absolute;top:0;bottom:0;border-left:1px dashed #ffffff26;background:#ffffff05;pointer-events:none}.phase.alt{background:#ffffff0c}
 .phase b{display:block;margin:4px 0 0 8px;font:800 18px 'Big Shoulders Display',sans-serif;color:var(--tva);letter-spacing:.04em;white-space:nowrap}
 .phase small{position:absolute;top:8px;left:84px;font-size:12px;white-space:nowrap}
-/* Thời điểm hiện tại */
+/* Where we are now */
 .phase.now{background:#ffb45a14;border-left:2px solid var(--tva);box-shadow:inset 0 0 60px #ffb45a1a}
 .phase.now b{text-shadow:0 0 12px var(--tva)}
 .today{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--tva);pointer-events:none;z-index:1}
@@ -87,5 +87,5 @@ footer{padding:24px max(16px,3vw);border-top:1px solid var(--line);color:var(--d
 .bar.filters{padding:4px 0 0}.filters input{flex:1 1 260px;min-width:0}.filters .more{margin:0}
 #un{color:var(--dim);font-size:14px}
 .phase.now small{left:auto;right:10px}
-/* Nút đổi ngôn ngữ */
+/* Language switch */
 .lang{padding:4px 10px;border:1px solid #ffffff33;border-radius:99px;color:var(--ink);font-size:13px;text-decoration:none;white-space:nowrap}.lang:hover{border-color:var(--tva)}

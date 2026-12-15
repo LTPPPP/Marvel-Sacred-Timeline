@@ -1,37 +1,38 @@
 # GOAL
 
-## Mục tiêu
-Trang web tiếng Việt giúp người xem hiểu các phim và series Marvel liên kết với nhau thế nào: dòng thời gian, vũ trụ song song, năm chiếu, nội dung, nhân vật và vai trò của họ trong từng phim.
+## Goal
+A Vietnamese (and English) website that shows how Marvel films and series connect: the timeline, parallel universes, release years, plots, characters and their role in each title.
 
-## Việc phải xong
-- [x] Dữ liệu: MCU (Infinity Saga, Multiverse Saga) và các vũ trụ Fox, Sony, Netflix/ABC; mỗi mục có nguồn
-- [x] Dòng thời gian: theo thời gian trong truyện và theo ngày chiếu, lọc theo vũ trụ
-- [x] Trang phim: năm chiếu, mô tả, nhân vật + vai trò, phim cần xem trước, phim nối tiếp, lý do liên kết
-- [x] Trang nhân vật: tiểu sử, các lần xuất hiện, biến thể ở vũ trụ khác
-- [x] Trang đa vũ trụ: từng vũ trụ, số hiệu chính thức hay quy ước, ai đi từ đâu sang đâu
-- [x] Tìm kiếm không dấu, chịu được gõ sai
-- [x] Spoiler: diễn biến, kết phim và cảnh after-credit luôn gập lại, có ghi "lộ nội dung"
-- [x] Câu liên kết dễ hiểu: gọi thẳng tên phim, nói chuyện gì ở phim trước dẫn tới chuyện gì ở phim sau
-- [x] Dữ liệu dày hơn: diễn biến, after-credit, chi tiết thú vị, đồ vật và tổ chức, phim cũ, hoạt hình, One-Shot
-- [x] Ảnh: poster phim, ảnh nhân vật hoặc diễn viên, có ghi nguồn
-- [x] Báo cáo research kỹ thuật theo 17 mục yêu cầu: `docs/RESEARCH.md`
-- [x] GOAL.md, lessons.md, HANDOFF.md luôn được cập nhật
+## Must be done
+- [x] Data: MCU (Infinity Saga, Multiverse Saga) and the Fox, Sony and Netflix/ABC universes; every entry has sources
+- [x] Timeline: by story order and by release date, filtered by universe
+- [x] Title page: release year, synopsis, characters and roles, what to watch first, what follows, why they link
+- [x] Character page: biography, appearances, variants in other universes
+- [x] Multiverse page: each universe, official or conventional designation, who travelled where
+- [x] Search without Vietnamese marks, tolerant of typos
+- [x] Spoilers: plot, ending and post-credit scenes are always folded and marked
+- [x] Clear link sentences: name both titles and say what in the earlier one leads to what in the later one
+- [x] Richer data: plots, post-credit scenes, trivia, objects and organisations, older films, animation, One-Shots
+- [x] Images: posters and character or actor images, with credits
+- [x] Technical research report covering the 17 required sections: `docs/RESEARCH.md`
+- [x] GOAL.md, lessons.md and HANDOFF.md kept up to date
 
-## Yêu cầu giao diện (người dùng chốt 15/12/2026)
-Theo hình mẫu dòng thời gian trong series Loki: nền không gian nhiều sao, một dải sáng trắng xanh chạy ngang, phim nằm trên dải đó. Bấm vào một phim thì mở ra các nhánh sang những phim liên quan; bấm tiếp vào nhánh thì đi tiếp. Yêu cầu tiếp theo cùng ngày: đơn giản hơn, có hình. Vì vậy poster thay cho chữ trên dải sáng, bỏ ba nhân vật nền và nút ẩn spoiler.
-Lần ba: dòng thời gian tách nhánh như cảnh Ancient One chỉ cho Hulk trong Endgame. Có một dòng chính, các vũ trụ khác tách ra thành đường riêng, mỗi nhánh có nút bật/tắt. Ảnh phải hiện được cả trên trang đăng, và cuộn phải mượt.
-- [x] Dòng thời gian tách nhánh, bật/tắt từng nhánh, nhớ lựa chọn
-- [x] Ảnh đi kèm trang (`dist/img/`), không cần web ngoài
-- [x] Chia phim MCU theo Phase trên dòng thời gian
-- [x] Hồ sơ nhân vật: nguồn gốc, vì sao có sức mạnh, gia đình và quá khứ, bản truyện tranh
-- [x] Kèm đủ 1.223 ảnh (bản Next.js trên Vercel; claude.ai artifact không còn dùng)
-- [x] Trang nhân vật dùng ảnh trong phim (hoặc poster phim đầu tiên), không dùng ảnh đời thường của diễn viên
-- [x] Làm sáng Phase đang diễn ra, phim mới nhất và mốc Hôm nay
-- [x] Tìm kiếm và lọc ở tab Đa vũ trụ
+## UI requirements (set by the user on 2026-12-15)
+Modelled on the timeline in the Loki series: a starry space background, one glowing white-blue line running across, titles sitting on it. Clicking a title opens branches to related titles; clicking a branch moves on. A later request the same day: simpler, with pictures. So posters replace text on the line, and the three background characters and the spoiler toggle were dropped.
+Third round: a branching timeline like the Ancient One showing Hulk the timelines in Endgame. One main line, other universes split off on their own lines, each branch with an on/off toggle. Images must show on the published page, and scrolling must be smooth.
+- [x] Branching timeline, toggle each branch, remember the choice
+- [x] Images shipped with the site, no outside web needed
+- [x] MCU titles grouped by Phase on the timeline
+- [x] Character profiles: origin, why they have powers, family and past, comics version
+- [x] All 1,223 images shipped (the Next.js build on Vercel; the claude.ai artifact is no longer used)
+- [x] Character pages use in-film images (or the first title's poster), never off-screen actor photos
+- [x] Highlight the current Phase, the newest title and a "Today" marker
+- [x] Search and filters on the Multiverse tab
+- [x] Moved to Next.js, keeping the glowing line and effects
+- [x] English: UI strings and all content, with a language switch
+- [x] Latest Next.js, TypeScript, old code removed, English file names and English GitHub docs
 
-## Nguyên tắc
-- Không bịa: chỗ chưa chắc ghi ở trường `note` và hiện ra trên trang.
-- Phim sắp chiếu chỉ dùng thông tin chính thức, không đưa tin rò rỉ.
-- Đơn giản và đo được trước; không thêm backend, DB, AI khi quy mô chưa cần.
-- [x] Chuyển sang Next.js, giữ dải sáng và hiệu ứng
-- [x] Tiếng Anh: chữ giao diện và toàn bộ nội dung, nút đổi ngôn ngữ
+## Principles
+- Make nothing up: anything uncertain goes in the `note` field and shows on the page.
+- Upcoming titles use official information only, no leaks.
+- Simple and measured first; no backend, database or AI until the scale needs it.

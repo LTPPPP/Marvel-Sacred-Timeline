@@ -3,16 +3,27 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "prebuild": "node scripts/prepare.mjs",
-    "predev": "node scripts/prepare.mjs",
+    "prebuild": "node scripts/prepare.ts",
+    "predev": "node scripts/prepare.ts",
     "dev": "next dev",
     "build": "next build",
-    "test": "node --test test.mjs"
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test lib/*.test.ts",
+    "check:translations": "node scripts/translations.ts check en",
+    "images": "export NODE_USE_ENV_PROXY=1; node scripts/images.ts && node scripts/faces.ts && node scripts/photos.ts"
   },
   "dependencies": {
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
-  "engines": { "node": ">=20.9.0" }
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
 }
