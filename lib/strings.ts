@@ -38,7 +38,7 @@ const vi = {
   uniNone: 'Không có vũ trụ nào khớp. Thử bỏ bớt bộ lọc hoặc gõ ít chữ hơn.', visits: 'Các nhánh và cõi chỉ ghé qua',
   noDesignation: 'Không có số hiệu', official: ', số hiệu chính thức', conventional: ', số hiệu quy ước', source: 'Nguồn',
   came: (n: number) => `${n} nhân vật từ vũ trụ khác góp mặt`, went: (n: number) => `${n} lần nhân vật ở đây sang phim vũ trụ khác`, homeOf: 'gốc', inTitle: 'trong',
-  listTitle: (n: number) => `${n} phim và series`, listMeta: (type: string, d: string, s: string) => `${type} · chiếu ${d} · diễn ra: ${s}`, unclear: 'chưa rõ',
+  listTitle: (n: number) => `${n} phim và series`, listSearch: 'Lọc theo tên phim', allTypes: 'Mọi loại', listCount: (n: number, all: number) => n === all ? `${all} tựa` : `${n}/${all} tựa`,
   character: 'Nhân vật', notFound: 'Không có trang này.',
 };
 
@@ -79,7 +79,7 @@ const en: typeof vi = {
   uniNone: 'No universe matches. Try removing a filter or typing less.', visits: 'Branches and realms only visited',
   noDesignation: 'No designation', official: ', official designation', conventional: ', conventional designation', source: 'Source',
   came: (n: number) => `${n} characters from other universes appear here`, went: (n: number) => `${n} times characters from here appear in other universes`, homeOf: 'from', inTitle: 'in',
-  listTitle: (n: number) => `${n} films and series`, listMeta: (type: string, d: string, s: string) => `${type} · released ${d} · set in: ${s}`, unclear: 'unclear',
+  listTitle: (n: number) => `${n} films and series`, listSearch: 'Filter by title', allTypes: 'All types', listCount: (n: number, all: number) => n === all ? `${all} titles` : `${n} of ${all} titles`,
   character: 'Character', notFound: 'Page not found.',
 };
 
