@@ -1,52 +1,114 @@
+<div align="center">
+
 # Marvel Sacred Timeline
 
-An interactive timeline of Marvel films and series, in Vietnamese and English. It covers 202 titles, 1,506 characters and 86 universes. Branches split off the main line the way the Ancient One showed Hulk the timelines in *Avengers: Endgame*, and you can turn each branch on or off. MCU titles are grouped by Phase, and every link between titles says why it matters.
+**An interactive, bilingual guide to how every Marvel film and series connects.**
 
-Built with Next.js 16 (App Router, static export) and TypeScript. There is no backend: `npm run build` writes plain HTML to `out/`, one page per title and character in each language.
+[![Next.js](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7-3178c6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org)
+[![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=fff)](https://react.dev)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## Quick start
+[Live site](https://marveltimeline-mcu.vercel.app) · [Report a bug](.github/ISSUE_TEMPLATE/bug_report.yml) · [Fix data](.github/ISSUE_TEMPLATE/data_fix.yml)
 
-Requires Node 24 or later (scripts run as TypeScript directly).
+</div>
+
+---
+
+## Overview
+
+Marvel Sacred Timeline maps **202 films and series**, **1,506 characters** and **86 universes** across the MCU, Fox's X-Men, Sony's Spider-Man films, the Netflix series and decades of animation. Each title page explains what to watch first, what it leads to, and *why* the two titles connect, with sources.
+
+The site is fully static. It is a Next.js static export with no backend, database or tracking, and it is available in **Vietnamese** and **English**.
+
+## Features
+
+| | |
+|---|---|
+| **Branching timeline** | The main line plus one branch per universe or franchise. Branches can be toggled, and titles can be sorted by story order or by release date with MCU Phase bands. A *Today* marker highlights the current Phase and the latest release. |
+| **Title pages** | Synopsis, cast and roles, required viewing order, and collapsible spoiler sections (plot, ending, post-credit scenes). An animated canvas links each title to related titles. |
+| **Character pages** | Profile (origin, powers, family, comics debut), every appearance, and variants in other universes. |
+| **Multiverse explorer** | Every universe with its official or conventional designation and who crossed between universes. Includes search and filters. |
+| **Search** | Instant search across titles and characters. It tolerates typos and missing Vietnamese diacritics. |
+| **Background music** | Plays each title's theme as Apple's official 30-second preview, with a crossfade between pages. It can be turned off and the choice is remembered. |
+| **Accessible by default** | Keyboard navigation, `prefers-reduced-motion` support and a responsive layout down to 360 px. |
+
+## Tech stack
+
+- **Framework:** Next.js 16 (App Router, `output: 'export'`) and React 19
+- **Language:** TypeScript 7 in strict mode. Build scripts run directly on Node 24 through type stripping.
+- **Styling:** a single hand-written CSS file with no UI framework
+- **Data:** versioned JSON in `data/`, validated at build time. English content is stored as sparse overlays in `locales/en/`.
+- **CI/CD:** GitHub Actions runs tests, the translation check and the type-checked build. Deployment targets are Vercel and, optionally, GitHub Pages.
+
+## Getting started
+
+**Prerequisites:** Node.js 24 or later and npm.
 
 ```bash
+git clone https://github.com/LTPPPP/Marvel-Sacred-Timeline.git
+cd Marvel-Sacred-Timeline
 npm install
-npm run dev                 # http://localhost:3000/vi/ or /en/
-npm test                    # logic tests
-npm run typecheck           # TypeScript, no emit
-npm run check:translations  # anything not yet translated to English
-npm run build               # checks the data, then exports the site to out/
+npm run dev        # http://localhost:3000
 ```
 
-Serve `out/` with any static server; opening the files directly does not work.
+### Scripts
 
-## Project layout
-
-| Path | What it is |
+| Command | Description |
 |---|---|
-| `data/*.json` | The content, in Vietnamese: titles, characters, universes, events. Field rules: [docs/data-brief.md](docs/data-brief.md) |
-| `locales/en/*.json` | English translations of the content, as sparse overlays with the same shape as `data/` |
-| `assets/images.json`, `assets/img/` | Image addresses and credits, and the downloaded images |
-| `app/[lang]/` | Pages: timeline, `film/[id]`, `character/[id]`, `characters`, `multiverse`, `list` |
-| `components/` | Interactive parts: timeline, film branches with the canvas glow, search, filters |
-| `lib/` | Types, data loading and validation, search logic, UI strings |
-| `scripts/` | `prepare.ts` (runs before every build), image lookup and download, translation tooling |
+| `npm run dev` | Start the development server |
+| `npm run build` | Validate data, then export the static site to `out/` |
+| `npm test` | Run unit tests (Node test runner) |
+| `npm run typecheck` | Generate route types and run `tsc --noEmit` |
+| `npm run check:translations` | Report content not yet translated to English |
+| `npm run images` | Refresh poster, still and photo metadata from Wikipedia / Wikimedia Commons, then download |
+| `npm run music` | Refresh theme previews from the iTunes Search API |
 
-## Background music
+`out/` must be served over HTTP, for example with `npx serve out`. Opening the files directly will not work.
 
-A small player in the bottom-left corner plays each title's main theme on its page, and the Avengers theme elsewhere. You can turn it off, and the site remembers the choice. The audio is Apple's official 30-second iTunes preview, streamed from Apple and linked to Apple Music. Only the links are stored, in `assets/music.json`. Refresh it with `npm run music`. A title with no matching soundtrack album stays silent.
+## Project structure
+
+```
+app/[lang]/          Routes: timeline, list, film/[id], character/[id], characters, multiverse
+components/          Client components (timeline, film stage, search, music player, menus)
+lib/                 Types, data loading and validation, search, UI strings, shared view logic
+scripts/             Build-time tooling: prepare, images, music, translations
+data/                Source content (Vietnamese)
+locales/en/          English overlays, same shape as data/
+assets/              Image and music metadata; downloaded images
+docs/                Data model, contribution briefs, research notes
+```
+
+## Data model
+
+Content lives in `data/*.json`, and every field is documented in [docs/data-brief.md](docs/data-brief.md). The build enforces these rules:
+
+- every title cites its sources;
+- links only point back to earlier releases, and cycles fail the build;
+- link explanations (`why`) name both titles explicitly;
+- unreleased titles use official information only.
+
+Anything that cannot be verified is marked as such instead of guessed.
 
 ## Deployment
 
-- **Vercel** picks up Next.js automatically (`vercel.json` pins `framework: nextjs`).
-- **GitHub Pages**: run the *Deploy to GitHub Pages* workflow by hand. It builds with `BASE_PATH=/<repo name>`. Turn on Settings > Pages > Source: GitHub Actions first.
-- **CI** runs the tests, the translation check and the build on every push to `main` and on every pull request.
-
-Anything on Vercel or Pages is public. Check the poster rights note below first.
+- **Vercel:** import the repository. `vercel.json` pins the Next.js framework preset.
+- **GitHub Pages:** enable *Settings → Pages → GitHub Actions*, then run the **Deploy to GitHub Pages** workflow manually. It builds with `BASE_PATH=/<repository>`.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), the [Code of Conduct](CODE_OF_CONDUCT.md) and the [security policy](SECURITY.md). Project notes for maintainers are in [HANDOFF.md](HANDOFF.md), [GOAL.md](GOAL.md) and [lessons.md](lessons.md).
+Contributions are welcome, especially data corrections with sources. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) before opening a pull request. Report security issues privately as described in [SECURITY.md](SECURITY.md).
 
-## Images and rights
+## License and credits
 
-Posters and film stills belong to their owners and are taken from Wikipedia. Actor photos come from Wikimedia Commons under the licence shown on each page. The code is [MIT](LICENSE); the images are not covered by that licence. This is a fan project, not affiliated with Marvel or Disney.
+The source code is released under the [MIT License](LICENSE).
+
+This is an unofficial fan project and is not affiliated with or endorsed by Marvel Studios or The Walt Disney Company. Marvel names, characters and imagery are © Marvel / Disney.
+
+| Content | Source and rights |
+|---|---|
+| Posters and film stills | Displayed from Wikipedia. They remain the property of their owners. |
+| Actor photos | Wikimedia Commons, under the licence shown on each file's page |
+| Theme previews | Streamed from Apple and linked to Apple Music |
+
+The MIT License does not cover these materials.
