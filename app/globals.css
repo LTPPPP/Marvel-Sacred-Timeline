@@ -77,3 +77,15 @@ footer{padding:24px max(16px,3vw);border-top:1px solid var(--line);color:var(--d
 .phase{position:absolute;top:0;bottom:0;border-left:1px dashed #ffffff26;background:#ffffff05;pointer-events:none}.phase.alt{background:#ffffff0c}
 .phase b{display:block;margin:4px 0 0 8px;font:800 18px 'Big Shoulders Display',sans-serif;color:var(--tva);letter-spacing:.04em;white-space:nowrap}
 .phase small{position:absolute;top:8px;left:84px;font-size:12px;white-space:nowrap}
+/* Thời điểm hiện tại */
+.phase.now{background:#ffb45a14;border-left:2px solid var(--tva);box-shadow:inset 0 0 60px #ffb45a1a}
+.phase.now b{text-shadow:0 0 12px var(--tva)}
+.today{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--tva);pointer-events:none;z-index:1}
+.today b{position:absolute;top:56px;left:6px;padding:1px 7px;border-radius:4px;background:var(--tva);color:#111;font-size:12px;white-space:nowrap}
+.node.latest img{outline:3px solid var(--tva);box-shadow:0 0 22px var(--tva)}
+.node strong{position:absolute;top:-9px;left:2px;z-index:1;padding:0 5px;border-radius:4px;background:#fff;color:#111;font:700 11px/16px system-ui,sans-serif}
+.bar.filters{padding:4px 0 0}.filters input{flex:1 1 260px;min-width:0}.filters .more{margin:0}
+#un{color:var(--dim);font-size:14px}
+.phase.now small{left:auto;right:10px}
+/* Nút đổi ngôn ngữ */
+.lang{padding:4px 10px;border:1px solid #ffffff33;border-radius:99px;color:var(--ink);font-size:13px;text-decoration:none;white-space:nowrap}.lang:hover{border-color:var(--tva)}

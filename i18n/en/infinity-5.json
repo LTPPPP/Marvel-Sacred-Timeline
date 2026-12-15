@@ -1,0 +1,176 @@
+{
+ "characters": {
+  "ancient-one": {
+   "bio": "Sorcerer Supreme before Strange; the 2012 version gives the Time Stone to Banner.",
+   "origin": "The Ancient One is a Celtic sorcerer who served as Sorcerer Supreme for hundreds of years and led Kamar-Taj. She took Stephen Strange as her student. She died after the fight with Kaecilius.",
+   "powers": "A master of the mystic arts who controls the Mirror Dimension and spatial portals. She extended her life with forbidden energy from the Dark Dimension.",
+   "family": "Her students include Stephen Strange, Karl Mordo, Wong and Kaecilius.",
+   "comics": "The Ancient One debuted in Strange Tales #110 (1963) by Stan Lee and Steve Ditko; in the comics this character is a Tibetan man."
+  },
+  "mordo": {
+   "bio": "A sorcerer who once taught Strange, then hunted people who use magic."
+  },
+  "kaecilius": {
+   "bio": "A student who betrayed the Ancient One to follow Dormammu."
+  },
+  "christine-palmer": {
+   "bio": "A doctor, Stephen Strange's ex-girlfriend and his support.",
+   "origin": "Christine Palmer is an emergency doctor at Metro-General Hospital and Stephen Strange's ex-girlfriend. She cared for him after his accident and helped save him when he was hurt in a magic duel. In Multiverse of Madness, she marries someone else.",
+   "powers": "An ordinary person, a surgeon.",
+   "family": "Stephen Strange is her ex-boyfriend. Her husband is named Charlie.",
+   "comics": "Christine Palmer debuted in Night Nurse #1 (1972) by Jean Thomas and Win Mortimer; in the comics she is a nurse and is not Strange's girlfriend."
+  },
+  "captain-marvel": {
+   "bio": "An American pilot who absorbed energy from the Tesseract, the strongest person Fury can call on.",
+   "origin": "Carol Danvers is a US Air Force test pilot who worked with Wendy Lawson (really Mar-Vell). In 1989, she absorbed energy when she destroyed an engine powered by the Tesseract. The Kree wiped her memory and made her the warrior Vers, until she found her past again.",
+   "powers": "Energy from the Space Stone, released by the engine explosion, gave her cosmic powers: energy projection, flight, and great strength and durability.",
+   "family": "Maria Rambeau is her best friend, and Monica Rambeau is Maria's daughter. Mar-Vell is her mentor.",
+   "comics": "Carol Danvers debuted in Marvel Super-Heroes #13 (1968) by Roy Thomas and Gene Colan; she became the superhero Ms. Marvel in 1977."
+  },
+  "talos": {
+   "bio": "A Skrull refugee leader, Fury's friend, who once impersonated him.",
+   "origin": "Talos is a Skrull who was first seen as a terrorist and clashed with Carol Danvers and Nick Fury. When he revealed that the Kree had destroyed the Skrull homeland, Carol promised to help him find a new home, and Fury let his people live on Earth. In 2024, he posed as Fury in Far From Home. In 2026, Gravik removed him from the Skrull council. He fought Gravik alongside Fury and was killed by Gravik while Gravik was in disguise.",
+   "powers": "As a Skrull, he can shapeshift.",
+   "family": "His wife is Soren and his daughter is G'iah. A friend of Nick Fury.",
+   "comics": "Based on Talos the Untamed, who debuted in The Incredible Hulk #418 (1994) by Peter David and Gary Frank."
+  },
+  "yon-rogg": {
+   "bio": "The commander of the Kree Starforce who deceived Carol Danvers."
+  },
+  "mar-vell": {
+   "bio": "A rebel Kree scientist who used the Tesseract to build a light-speed engine to help the Skrulls."
+  },
+  "maria-rambeau": {
+   "bio": "A pilot, Carol Danvers' best friend.",
+   "origin": "Maria Rambeau is a former US Air Force pilot, Monica's single mother and Carol Danvers' best friend. After Carol was thought dead for six years because of a plane crash, the two met again during the Kree-Skrull war, and Maria helped Carol remember her past. Later she helped found S.W.O.R.D. and served as its director until she died of cancer in 2020.",
+   "powers": "She has no superpowers. She is a pilot.",
+   "family": "Monica Rambeau's single mother. Carol Danvers' best friend."
+  },
+  "monica-rambeau": {
+   "bio": "Maria's daughter, a girl who admires Carol.",
+   "origin": "Monica Rambeau is Maria Rambeau's daughter. In 1995, she was inspired by Carol Danvers as a girl and grew up to become a S.W.O.R.D. agent. While investigating the Westview incident, she was pulled into Wanda Maximoff's Hex reality. When she returned to the Hex, her cells were rewritten and she gained superpowers. In The Marvels, she flew through a rift into another universe to close it and woke up in the X-Mansion.",
+   "powers": "Passing through the Hex changed her cells, letting her absorb bullets and energy streams.",
+   "family": "Maria Rambeau's daughter. She has admired Carol Danvers since childhood.",
+   "comics": "Debuted in The Amazing Spider-Man Annual #16 (1982) by Roger Stern and John Romita Jr., with the title Captain Marvel."
+  },
+  "goose": {
+   "bio": "A Flerken that looks like a cat, who cost Fury his left eye and once swallowed the Tesseract.",
+   "origin": "Goose is a Flerken, a cat-like creature, who lived with Mar-Vell at Project Pegasus. In 1995, it scratched out Nick Fury's left eye and swallowed the Tesseract. In The Marvels, it lays a brood of baby Flerkens.",
+   "powers": "A Flerken has giant tentacles in its mouth that can swallow anything, and carries its own pocket space inside its body.",
+   "family": "Mar-Vell and Carol Danvers are its owners."
+  },
+  "dormammu": {
+   "bio": "An entity that rules the Dark Dimension, where there is no time; Strange forced it to leave Earth with a time loop."
+  },
+  "thanos-2014": {
+   "bio": "The 2014 Thanos, who had no Stones yet, traveled through time to 2023 and was wiped out by Tony Stark."
+  },
+  "gamora-2014": {
+   "bio": "The 2014 Gamora, who had never met the Guardians. She stayed in the main timeline after Endgame, with no memory of Peter Quill.",
+   "origin": "This is the 2014 Gamora, who followed Thanos through time to the Battle of Endgame. She sided with the Avengers and stayed in the present, but has no memory of Peter Quill. She joined the Ravagers and only returned to help the Guardians when needed.",
+   "powers": "She is an assassin trained by Thanos, skilled with swords and in close combat. Thanos upgraded her body.",
+   "family": "She is Thanos's adopted daughter and Nebula's sister.",
+   "comics": "Gamora debuted in Strange Tales #180 (1975) by Jim Starlin."
+  },
+  "loki-tva": {
+   "name": "Loki (2012 variant)",
+   "bio": "Loki had just lost the Battle of New York and took the Tesseract when the Avengers returned to 2012. His story continues in the Loki series.",
+   "origin": "This is the 2012 Loki, who had just lost the Battle of New York and picked up the Tesseract when the Avengers went back in time. The TVA arrested him for creating a timeline branch and forced him to work for Mobius. He slowly changed, sided with the multiverse, and finally sat on the throne at the end of time to protect the Tree of Time.",
+   "powers": "He has the strength of a Jotun raised in Asgard, and is skilled in illusion magic, shapeshifting and daggers. Later he learned to control timelines.",
+   "family": "He is Thor's adopted brother, the son of Laufey, raised by Odin and Frigga. Mobius is a close friend, and Sylvie is a variant of himself.",
+   "comics": "Loki debuted in Journey into Mystery #85 (1962) by Stan Lee, Larry Lieber and Jack Kirby."
+  }
+ },
+ "universes": {
+  "earth-616": {
+   "name": "MCU main universe",
+   "desc": "The setting of the whole Infinity Saga, also called the Sacred Timeline. On screen, the number 616 was confirmed in Doctor Strange in the Multiverse of Madness (2022); earlier, Mysterio had mentioned this number in Far From Home, but it was a made-up claim. Note that the comics also call their main universe Earth-616, which is a different universe."
+  },
+  "endgame-branch-1970": {
+   "desc": "Split off when Tony and Steve took the Tesseract and Pym particles at Camp Lehigh in 1970. Steve later returned the Tesseract. The films give this branch no name or number; the name here is only for convenience."
+  },
+  "endgame-branch-2012": {
+   "desc": "Split off when the Avengers returned to the Battle of New York: Loki escaped with the Tesseract, the Hydra team believed Steve was one of theirs, and the 2012 Steve heard that Bucky was alive. The films give this branch no name or number; the name here is only for convenience."
+  },
+  "endgame-branch-2013": {
+   "desc": "Split off when Rocket took the Aether from Jane Foster and Thor took Mjolnir away. Steve later returned both. The films give this branch no name or number; the name here is only for convenience."
+  },
+  "endgame-branch-2014": {
+   "desc": "Split off when Rhodes and Nebula took the Power Stone on Morag, while Clint and Natasha went to Vormir. Thanos, Nebula, Gamora and the army of this timeline went to 2023 and did not return, so this is the most changed branch even though the Stones were returned. The films give this branch no name or number; the name here is only for convenience."
+  }
+ },
+ "events": {
+  "battle-of-new-york": {
+   "name": "Battle of New York",
+   "desc": "Loki opened a portal for the Chitauri army to pour into New York, and the six Avengers fought side by side for the first time. The battle left trauma for Tony, alien scrap for the Vulture, the scepter for Hydra, and is the point the Avengers return to in Endgame."
+  },
+  "fall-of-shield": {
+   "name": "Fall of S.H.I.E.L.D.",
+   "desc": "Steve and Natasha exposed Hydra inside S.H.I.E.L.D. From here the Avengers operated with no agency backing them, and Bucky became a hunted man."
+  },
+  "battle-of-sokovia": {
+   "name": "Battle of Sokovia",
+   "desc": "Ultron lifted the capital Novi Grad into the sky to drop it like a meteor. The Avengers stopped it, but the city was wiped out and many civilians died, including the Zemo family."
+  },
+  "sokovia-accords": {
+   "name": "Sokovia Accords",
+   "desc": "A document that placed the Avengers under a United Nations council after the Sokovia and Lagos incidents. It split the team in two, forcing Steve, Sam, Wanda and Natasha to go on the run and putting Scott under house arrest, so Earth had no united Avengers when Thanos arrived."
+  },
+  "ragnarok": {
+   "name": "Ragnarok - Asgard destroyed",
+   "desc": "Thor let Surtur destroy Asgard to defeat Hela. The survivors boarded a ship, Loki brought the Tesseract, and that is why Thanos found them."
+  },
+  "the-snap": {
+   "name": "Thanos's Snap (The Snap)",
+   "desc": "Thanos used all six Infinity Stones to erase half of all life in the universe at random. In the comics, this whole five-year period is also often called the Blip."
+  },
+  "time-heist": {
+   "name": "Time Heist",
+   "when": "2023 (to 1970, 2012, 2013, 2014)",
+   "desc": "The Avengers went through the Quantum Realm to take the Stones from the past: Mind and Time in New York 2012, Space in 1970, Reality in Asgard 2013, Power and Soul in 2014. According to Banner, changing the past does not change the present but creates a new branch."
+  },
+  "the-blip": {
+   "name": "The Blip - half the universe returns",
+   "desc": "Hulk snapped his fingers and brought those who had vanished back at their original ages, into a world that had lived five more years. Kevin Feige uses 'Snap' for Thanos's snap and 'Blip' for the return, though many films call both the Blip."
+  },
+  "battle-of-earth": {
+   "name": "The final battle at the Avengers compound",
+   "desc": "The 2014 Thanos attacked to take the Stones. The newly returned heroes joined forces, and Tony Stark sacrificed himself by snapping his fingers to erase Thanos and his army."
+  },
+  "branch-1970": {
+   "name": "1970 branch: taking the Tesseract at Camp Lehigh",
+   "desc": "After missing the Space Stone in 2012, Tony and Steve went back to 1970 to take the Tesseract and more Pym particles. Tony met his father, and Steve saw Peggy again."
+  },
+  "loki-escapes-2012": {
+   "name": "2012 branch: Loki escapes with the Tesseract",
+   "desc": "The mission to get the Space Stone failed when the 2012 Hulk knocked Tony down; Loki picked up the Tesseract and vanished. This is the starting point of the Loki series."
+  },
+  "branch-2013": {
+   "name": "2013 branch: taking the Aether in Asgard",
+   "desc": "Thor and Rocket took the Reality Stone from Jane; Thor met Frigga for the last time and took Mjolnir away."
+  },
+  "branch-2014": {
+   "name": "2014 branch: Thanos knows the future",
+   "desc": "The neural links of the two Nebulas connected, so the 2014 Thanos learned that he would win and then be reversed. He brought his army to 2023 and died there; this branch's Gamora stayed in the main timeline."
+  },
+  "stone-space": {
+   "desc": "Odin hid it in Norway → Red Skull took it → Howard Stark pulled it from the sea → Mar-Vell used it as an engine and gave power to Carol → S.H.I.E.L.D. → Loki used it to open the New York portal → Thor brought it back to Asgard → Loki took it before Ragnarok → Thanos."
+  },
+  "stone-mind": {
+   "name": "Journey of the Mind Stone (Loki's scepter)",
+   "desc": "Thanos gave it to Loki inside the scepter → it fell into Hydra's hands through a S.H.I.E.L.D. infiltrator → Strucker used it on the Maximoff twins → Tony and Banner took the intelligence inside to create Ultron → it was set into Vision's forehead → Thanos tore it out."
+  },
+  "stone-reality": {
+   "desc": "Bor hid it after defeating Malekith → it entered Jane Foster → Malekith seized it and lost → Sif and Volstagg sent it to the Collector on Knowhere → Thanos took it."
+  },
+  "stone-power": {
+   "desc": "It lay in an Orb on Morag → Peter Quill stole it → Ronan took it and set it in his hammer → the Guardians used it to destroy Ronan → it was sent to the Nova Corps on Xandar → Thanos ravaged Xandar to get it before Infinity War began."
+  },
+  "stone-time": {
+   "desc": "Kept by the Kamar-Taj sorcerers in the Eye of Agamotto → Strange used it to trap Dormammu in a loop → Strange gave it to Thanos himself on Titan so Tony could live."
+  },
+  "stone-soul": {
+   "desc": "The last Stone to be revealed, guarded by Red Skull on Vormir, and given only to someone who sacrifices a loved one. Thanos traded Gamora for it; in the Time Heist, Natasha sacrificed herself so Clint could bring it back."
+  }
+ }
+}

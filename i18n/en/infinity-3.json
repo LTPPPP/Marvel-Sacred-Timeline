@@ -1,0 +1,790 @@
+{
+ "titles": {
+  "avengers-infinity-war": {
+   "synopsis": "Thanos sets out to gather all six Infinity Stones to erase half of all life in the universe. He intercepts the Asgardian refugee ship to take the Space Stone, then goes after Strange's Time Stone and the Mind Stone on Vision's forehead. The Avengers, now fallen apart, split into several groups and fight him together with the Guardians and Wakanda.",
+   "ending": "Strange hands over the Time Stone so Tony can live, after seeing that only one in over 14 million possibilities is a victory; Thanos gathers all the Stones and snaps his fingers. Half of all life turns to dust, including Spider-Man, Black Panther, Strange and most of the Guardians. After-credit: Fury manages to send a pager signal to Captain Marvel before he vanishes.",
+   "cast": [
+    {
+     "role": "Gathers all six Stones, sacrifices Gamora and performs the snap."
+    },
+    {
+     "role": "Boards Ebony Maw's ship, fights Thanos on Titan and nearly dies."
+    },
+    {
+     "role": "Loses half his people and Loki, forges the axe Stormbreaker and stabs Thanos, but cannot stop the snap in time."
+    },
+    {
+     "role": "Comes out of the shadows to protect Vision and commands the Battle of Wakanda."
+    },
+    {
+     "role": "Knows where the Soul Stone is hidden and is sacrificed by Thanos on Vormir."
+    },
+    {
+     "role": "Guards the Time Stone, views the possible futures, then hands over the Stone willingly."
+    },
+    {
+     "role": "Must destroy the Mind Stone and kill Vision with her own hands, in vain because Thanos reverses time."
+    },
+    {
+     "role": "Carries the Mind Stone on his forehead and has it torn out by Thanos."
+    },
+    {
+     "role": "Is made an Avenger by Tony and vanishes in his arms."
+    },
+    {
+     "role": "Loses control when he learns Gamora is dead, ruining the plan to remove the gauntlet."
+    },
+    {
+     "role": "Hands over the Tesseract to save Thor, then is killed by Thanos at the start of the film."
+    },
+    {
+     "role": "The guardian of the Soul Stone on Vormir, exiled here by the Tesseract since 1945."
+    },
+    {
+     "role": "Lost to Thanos at the start of the film, so he refuses to come out; Banner has to fight in the Hulkbuster armor."
+    },
+    {
+     "role": "Rescues Vision with Steve and protects Wanda in Wakanda."
+    },
+    {
+     "role": "Provides air support in Scotland and Wakanda, and vanishes after the snap."
+    },
+    {
+     "role": "Returns to fight in Wakanda with a new arm, and is the first to vanish."
+    },
+    {
+     "role": "Defies Ross's order to shelter Steve's group, and fights in Wakanda."
+    },
+    {
+     "role": "Opens Wakanda's gates and commands the defenders, vanishing in front of Okoye."
+    },
+    {
+     "role": "Takes Thor to Nidavellir and gives him a prosthetic eye (voice)."
+    },
+    {
+     "role": "Uses his own arm as the handle for Stormbreaker (voice)."
+    },
+    {
+     "role": "Fights on Knowhere and Titan, then vanishes."
+    },
+    {
+     "role": "Lulls Thanos to sleep on Titan, nearly helping the team win."
+    },
+    {
+     "role": "Escapes from where she was tortured, reaches Titan and survives with Tony."
+    },
+    {
+     "role": "Looks for a way to separate the Mind Stone from Vision."
+    },
+    {
+     "role": "Leads the Dora Milaje in the Battle of Wakanda."
+    },
+    {
+     "role": "Leads the Jabari tribe into battle."
+    },
+    {
+     "role": "Helps stop Cull Obsidian, then stays behind to guard the sanctum."
+    },
+    {
+     "role": "Sends Hulk back to Earth with his last strength and is killed."
+    },
+    {
+     "role": "King of the dwarves of Nidavellir, who forges Stormbreaker for Thor."
+    },
+    {
+     "role": "A henchman who controls objects with his mind, captures Strange and is blown out into space."
+    },
+    {
+     "role": "A henchman of Thanos who hunts Vision and dies in Wakanda."
+    },
+    {
+     "role": "A henchman of Thanos who stabs Vision and is killed by him."
+    },
+    {
+     "role": "Thanos's giant henchman, taken down by Banner in Wakanda."
+    },
+    {
+     "role": "Loses the Reality Stone to Thanos on Knowhere."
+    },
+    {
+     "role": "Tony's fiancee, who begs him to come back as he clings to the ship."
+    },
+    {
+     "role": "Orders the arrest of Steve's group."
+    },
+    {
+     "role": "Sends a signal to Captain Marvel, then vanishes in the after-credit."
+    },
+    {
+     "role": "Vanishes beside Fury in the after-credit."
+    },
+    {
+     "role": "Distracts a whole bus so Peter can slip away."
+    }
+   ],
+   "links": [
+    {
+     "why": "The Ragnarok mid-credit ends as Thanos's ship blocks the Asgardians' path. Infinity War opens right after, with the ship in ruins; Loki also admits he took the Tesseract before Asgard blew up."
+    },
+    {
+     "why": "In Civil War, Tony and Steve fought and then cut off contact, and Steve's side became wanted. So when Thanos arrived in Infinity War, the Avengers were no longer one team and had to fight in many places."
+    },
+    {
+     "why": "Guardians of the Galaxy reveals that Gamora and Nebula were taken in by Thanos, and the Power Stone was sent to Xandar. In Infinity War, Thanos takes that Stone first, then turns to look for Gamora."
+    },
+    {
+     "why": "Age of Ultron put the Mind Stone on Vision's forehead and ended with Thanos putting on the golden gauntlet. In Infinity War, he comes for that Stone, forcing Wanda to choose between the one she loves and the universe."
+    },
+    {
+     "why": "Doctor Strange shows that Strange guards the Time Stone in the Eye of Agamotto. In Infinity War, he swears to protect it with his life, then hands it to Thanos himself."
+    },
+    {
+     "why": "At the end of Black Panther, Wakanda opens up to the world and Shuri has cured Bucky. In Infinity War, Wakanda is where the Avengers bring Vision and the site of the final battlefield."
+    },
+    {
+     "why": "The Avengers shows that Thanos is the one who gave Loki the Chitauri army to attack New York. Six years later, in Infinity War, he comes in person, exactly the fear that has haunted Tony since then."
+    },
+    {
+     "why": "In Guardians Vol. 2, Mantis joins the team, while Nebula makes peace with Gamora and goes to kill Thanos. Infinity War reveals that Nebula failed and was tortured to force Gamora to reveal where the Soul Stone is."
+    },
+    {
+     "why": "At the end of Homecoming, Peter Parker refuses to become an Avenger so he can stay in his neighborhood. In Infinity War, he follows Tony into space and is made an Avenger by him on the ship."
+    },
+    {
+     "why": "The Dark World mid-credit shows the Aether being sent to the Collector. The Aether is the Reality Stone, and in Infinity War Thanos goes to Knowhere and steals it."
+    },
+    {
+     "why": "Red Skull was swept away by the Tesseract at the end of The First Avenger. Infinity War reveals he was exiled to Vormir to guard the Soul Stone."
+    }
+   ],
+   "note": "An Official Timeline and Endgame place the film in spring 2018; The First 10 Years (2018) lists 2017, which is considered an error.",
+   "plot": [
+    "Thanos has already taken the Power Stone on Xandar and stops the Asgardian refugee ship. He defeats Hulk, takes the Space Stone from the Tesseract and strangles Loki to death. Before he is killed, Heimdall uses the Bifrost to send Hulk to Earth.",
+    "Banner falls into Doctor Strange's home and delivers the news. Tony, Strange, Wong and Spider-Man stop Thanos's henchmen in New York, but Ebony Maw captures Strange. Tony and Peter sneak onto the ship, kill Maw and decide to fly on to Titan.",
+    "The Guardians pick up Thor. He goes with Rocket and Groot to Nidavellir to ask the smith Eitri to make the axe Stormbreaker. The rest reach Knowhere too late: Thanos already has the Reality Stone and takes Gamora away.",
+    "To spare Nebula from torture, Gamora reveals where the Soul Stone is. On Vormir, Red Skull says that whoever wants the Stone must sacrifice someone they love. Thanos weeps as he throws Gamora off the cliff.",
+    "Vision and Wanda are attacked in Scotland and rescued by Steve, Natasha and Sam. The group takes Vision to Wakanda, hoping Shuri can remove the Mind Stone without killing him.",
+    "On Titan, Strange views over 14 million futures and sees only one victory. The group nearly pulls off Thanos's gauntlet, but Quill is enraged when he learns Gamora is dead and ruins the plan. Thanos stabs Tony; Strange hands over the Time Stone in exchange for his life.",
+    "In Wakanda, Thanos's army pours in. Thor arrives with Stormbreaker and turns the battle. Thanos appears; Wanda must destroy the Mind Stone and kill Vision with her own hands, but he turns back time and then tears the Stone out.",
+    "Thor drives the axe into Thanos's chest. He still manages to snap his fingers. Half of all life in the universe turns to dust, including Bucky, T'Challa, Wanda, Sam, Strange, Peter and most of the Guardians. Thanos sits and watches the sunrise."
+   ],
+   "credits": [
+    "After-credit: Nick Fury and Maria Hill see everyone around them vanish. Before turning to dust, Fury sends a signal through a pager; the screen shows the Captain Marvel symbol, the character whose own film will introduce her."
+   ],
+   "facts": [
+    "Red Skull, who disappeared in 1945, turns out to have been thrown by the Tesseract to Vormir to guard the Soul Stone.",
+    "Eitri says he was forced to forge the Infinity Gauntlet, after which Thanos killed all the dwarves except him. The handle of Stormbreaker is Groot's arm.",
+    "When Strange hands over the Time Stone, he says it is the only way. Endgame shows that the winning future needs Tony to stay alive.",
+    "Tony's Mark 50 armor is made of nanoparticles stored in the reactor on his chest.",
+    "The main timeline's Loki dies in the opening scene. The Loki in his own series is the 2012 version who escaped in Endgame."
+   ]
+  },
+  "ant-man-and-the-wasp": {
+   "synopsis": "Scott Lang is about to finish his house arrest for helping Steve in Germany. Hank and Hope open a tunnel into the Quantum Realm and believe Janet is still alive in there because of her link with Scott. They must protect the pocket lab from Ghost, a woman who is falling apart because of quantum effects, and from a smuggler.",
+   "ending": "Janet is rescued and willingly gives Ghost temporary relief; Scott's house arrest ends. Mid-credit: Scott is collecting quantum particles when Hank, Hope and Janet turn to dust from Thanos's snap, leaving him stuck in the Quantum Realm.",
+   "cast": [
+    {
+     "role": "Sneaks out of house arrest to help save Janet, and is trapped in the Quantum Realm at the end."
+    },
+    {
+     "role": "Hope, in the Wasp suit, takes back the lab and saves her mother."
+    },
+    {
+     "role": "Pilots the ship into the Quantum Realm to find his wife."
+    },
+    {
+     "role": "The original Wasp, who survived 30 years in the Quantum Realm."
+    },
+    {
+     "role": "Ava Starr, whose body is quantum-unstable, plans to drain Janet's energy to survive."
+    },
+    {
+     "role": "Hank's former colleague, who raised and hid Ava."
+    },
+    {
+     "role": "Scott's security company partner, who helps stop Burch."
+    },
+    {
+     "role": "His daughter, who encourages Scott to be a hero."
+    },
+    {
+     "role": "The FBI agent monitoring Scott."
+    },
+    {
+     "role": "A black-market dealer who wants to seize Pym's technology."
+    },
+    {
+     "role": "Cassie's stepfather, now close to Scott."
+    },
+    {
+     "role": "Scott's ex-wife, who covers for him in front of the FBI."
+    },
+    {
+     "role": "Scott's security company partner, scared of the ghost story of Baba Yaga."
+    },
+    {
+     "role": "A security company partner, who drives in the chase."
+    },
+    {
+     "role": "Ava's father, who died when the quantum tunnel experiment exploded."
+    }
+   ],
+   "links": [
+    {
+     "why": "In Ant-Man, Scott fell into the Quantum Realm and got out again, making Hank believe his wife is still alive. Ant-Man and the Wasp is the trip to find her, thanks to the link between Janet and Scott from that time."
+    },
+    {
+     "why": "In Civil War, Scott borrowed Hank's suit to help Captain America and violated the Sokovia Accords. So in Ant-Man and the Wasp, he is under house arrest, while Hank and Hope are hunted by the FBI."
+    },
+    {
+     "why": "At the end of Infinity War, Thanos snaps away half of all life. The Ant-Man and the Wasp mid-credit takes place at that exact moment: Hank, Hope and Janet vanish, and Scott is stuck beneath in the Quantum Realm."
+    },
+    {
+     "why": "S.H.I.E.L.D. once used Ava Starr as a spy with a promise to cure her. The organization collapsed in The Winter Soldier, and by Ant-Man and the Wasp, Ava has only Bill Foster to help her find a way to survive."
+    }
+   ],
+   "note": "The main part takes place right before and alongside Infinity War, so Disney+ lists it first; but it is better watched after, because the mid-credit reveals the snap. That is why there is a link to Infinity War.",
+   "plot": [
+    "Scott Lang has been under house arrest for nearly two years for helping Steve Rogers in Germany. Hank Pym and Hope also have to hide because the suit is theirs. The two secretly open a tunnel down to the Quantum Realm to find Janet.",
+    "Scott dreams of Janet's memories and calls Hank. Hope kidnaps him and leaves a giant ant wearing a monitoring bracelet in his place. They believe Janet planted a message in Scott's head when he fell into the Quantum Realm before.",
+    "Hope goes to buy parts from the black-market dealer Sonny Burch and is double-crossed. In the middle of the fight, a person who can pass through solid objects, Ghost, bursts in to steal the lab that has been shrunk into a suitcase.",
+    "Hank looks for his old friend Bill Foster and finally finds out he is the one protecting Ghost. Her name is Ava Starr, an orphan after her father's lab accident, and her body is falling apart. Foster wants to take Janet's quantum energy to save her, even though Janet might die.",
+    "Hank's group escapes and contacts Janet through Scott's mouth: they have only two hours before losing track of her for a hundred years. Burch tips off the FBI, Hank and Hope are arrested, and Scott has to run home before Jimmy Woo comes to check.",
+    "Scott helps father and daughter get out, and they take the lab back. Hank pilots the ship down into the Quantum Realm and finds Janet alive. On the streets of San Francisco, Scott, Hope, Burch and Ghost chase each other for the suitcase.",
+    "Janet returns and willingly shares her energy to ease Ava's pain. Ava escapes with Foster, and Burch is arrested. Scott gets home just as his house arrest ends."
+   ],
+   "credits": [
+    "Mid-credit: Scott goes down into the Quantum Realm to collect energy to help Ava. On the surface, Hank, Hope and Janet turn to dust from Thanos's snap, leaving Scott trapped. Endgame begins the time travel plan from here.",
+    "After-credit: Scott's house is empty, the TV plays an emergency warning, and the giant ant is still sitting playing the drums."
+   ],
+   "facts": [
+    "Janet warns Scott not to fall into the 'time vortex' in the Quantum Realm. That is the clue that leads Endgame to come up with time travel.",
+    "Ghost returns in Thunderbolts* (2025).",
+    "Janet never told her family who she met down there. Quantumania (2023) reveals it was Kang.",
+    "Hayley Lovitt plays the young Janet in Ant-Man; Michelle Pfeiffer took over the role from the second film."
+   ]
+  },
+  "captain-marvel": {
+   "synopsis": "In 1995, a Kree warrior named Vers falls to Earth while chasing shapeshifting Skrulls. With the young agent Nick Fury, she finds out she is Carol Danvers, a pilot believed dead. Her power came from the explosion of an engine powered by the Tesseract, and the Kree are the ones who lied.",
+   "ending": "Carol breaks the implant that restrains her power, drives off the Kree forces and takes the Skrulls to look for a home, leaving Fury a pager. Fury names the Avengers plan after her nickname. Mid-credit: in 2018, Carol appears before the Avengers and asks where Fury is. After-credit: the cat Goose spits the Tesseract onto Fury's desk.",
+   "cast": [
+    {
+     "role": "Regains her memories and sides with the Skrull refugees."
+    },
+    {
+     "role": "A young S.H.I.E.L.D. agent who loses his left eye to the cat Goose and comes up with the Avengers Initiative."
+    },
+    {
+     "role": "A Skrull commander, thought to be a villain, who is really trying to save his family and people."
+    },
+    {
+     "role": "The Starforce commander, who killed Mar-Vell and deceived Carol for six years."
+    },
+    {
+     "role": "A Kree scientist posing as Wendy Lawson, who used the Tesseract to build an engine to save the Skrulls."
+    },
+    {
+     "role": "A best friend who flew with Carol and helped her remember who she is."
+    },
+    {
+     "role": "Maria's daughter, who suggests the color of Carol's new suit."
+    },
+    {
+     "role": "A new S.H.I.E.L.D. recruit who trusts Fury and lets him go."
+    },
+    {
+     "role": "Brings the Kree fleet to bomb Earth and is driven off by Carol."
+    },
+    {
+     "role": "A Starforce member on Carol's team."
+    },
+    {
+     "role": "A Flerken creature disguised as a cat, which swallowed the Tesseract."
+    },
+    {
+     "role": "Talos's wife, who hid with their daughter in Mar-Vell's lab."
+    },
+    {
+     "role": "A Starforce gunner who hates Carol and is shot down by Maria."
+    },
+    {
+     "role": "The artificial intelligence that rules the Kree, appearing in the form of Mar-Vell to control Carol."
+    },
+    {
+     "role": "In the mid-credit, guards the pager with the team."
+    },
+    {
+     "role": "Meets Carol for the first time in the mid-credit."
+    },
+    {
+     "role": "Bruce Banner studies the pager in the mid-credit."
+    },
+    {
+     "role": "Is present with the Avengers in the mid-credit."
+    }
+   ],
+   "links": [
+    {
+     "why": "After the Infinity War credits, Nick Fury manages to send a signal with a pager before turning to dust. Captain Marvel tells who gave him that pager, and the mid-credit shows Carol Danvers answering the call."
+    },
+    {
+     "why": "In The Avengers, S.H.I.E.L.D. holds the Tesseract and Fury already has a plan called the Avengers. Captain Marvel goes back to 1995 to tell how both of these began."
+    },
+    {
+     "why": "At the end of The First Avenger, Howard Stark pulls the Tesseract from the seabed. Captain Marvel reveals that decades later, the scientist Mar-Vell used that very cube as an engine, and its explosion gave Carol her power."
+    },
+    {
+     "why": "Ronan and Korath are enemies of the Guardians in Guardians of the Galaxy. Captain Marvel shows them nearly twenty years earlier, while still serving the Kree Empire."
+    },
+    {
+     "why": "In The Winter Soldier, Nick Fury says the last time he trusted someone, he lost an eye. Captain Marvel reveals the funny truth: the culprit was the cat Goose."
+    },
+    {
+     "why": "After the Iron Man credits, Nick Fury tells Tony about the Avengers Initiative. Captain Marvel shows that Fury came up with the idea in 1995, after meeting Carol Danvers."
+    }
+   ],
+   "note": "The main part is set in 1995 and the mid-credit in 2018. It can be watched before or after Infinity War, but the mid-credit reveals the aftermath of the snap.",
+   "plot": [
+    "In 1995 on the planet Hala, Vers is a warrior in the Kree Starforce team. She has lost her memory and often dreams of an older woman. Commander Yon-Rogg always tells her to hold back her emotions.",
+    "On a mission, Vers is captured by Talos, commander of the shapeshifting Skrulls, who searches her memories. She escapes and falls into a video rental store in Los Angeles, where agents Nick Fury and Coulson come to investigate.",
+    "Vers and Fury follow her memories to the Pegasus base. The records show she is an Earth pilot, believed dead in 1989 while test-flying an engine for Dr. Wendy Lawson. Fury's superior turns out to be Talos in disguise, so the two steal a plane and flee with the cat Goose.",
+    "In Louisiana, Maria Rambeau and her daughter Monica recognize an old friend: her name is Carol Danvers. Talos arrives unarmed and plays the black box recording. Lawson is Mar-Vell, a Kree who turned against her people to help the Skrull refugees; Yon-Rogg killed her.",
+    "On that day, Carol shot the engine apart so it would not fall into Kree hands. She absorbed the energy, lost her memory and was taken by Yon-Rogg to be used as a weapon.",
+    "The group flies up to a hidden lab in orbit, finds Talos's family and the Tesseract cube. Starforce attacks. In her mind, Carol faces the Kree Supreme Intelligence, remembers that she always got back up after every fall, and then breaks the inhibitor.",
+    "Goose reveals itself as a Flerken, swallows the Tesseract and scratches out Fury's left eye. Carol blows up the missiles and Ronan's warship, making him retreat. She knocks down Yon-Rogg without needing to prove anything to him.",
+    "Carol takes the Skrulls to look for a homeland, leaving Fury a pager for emergencies. Fury renames his project of gathering heroes to 'Avengers', after her pilot call sign."
+   ],
+   "credits": [
+    "Mid-credit: in 2018, the surviving Avengers are studying the pager when Carol appears and asks where Fury is. This scene links Infinity War to Endgame.",
+    "After-credit: Goose jumps onto Fury's desk and spits out the Tesseract. This is how the cube returns to S.H.I.E.L.D. before Thor and The Avengers."
+   ],
+   "facts": [
+    "The mid-credit was shot by the Russo brothers, who directed Endgame.",
+    "The cat Goose was played by four cats taking turns.",
+    "The girl Monica grows up to become a superhero in WandaVision and The Marvels.",
+    "The promise to find the Skrulls a home was not kept; its consequences are the subject of Secret Invasion (2023).",
+    "Samuel L. Jackson and Clark Gregg were de-aged with visual effects throughout the film."
+   ]
+  },
+  "avengers-endgame": {
+   "setIn": "2018, then 2023",
+   "synopsis": "The Avengers find Thanos, but he has destroyed all six Stones, so the snap cannot be reversed. Five years later, Scott Lang escapes the Quantum Realm and brings the idea of time travel. The team splits up to go to 1970, 2012, 2013 and 2014 to take the Stones from the past, then uses them to bring everyone back.",
+   "ending": "Hulk snaps his fingers to bring everyone back; Natasha sacrifices herself on Vormir and Tony sacrifices himself using the Stones to wipe out the 2014 Thanos. Steve returns the Stones to their places, lives with Peggy, grows old and passes the shield to Sam. The 2012 Loki escapes with the Tesseract; the 2014 Gamora stays in the present.",
+   "cast": [
+    {
+     "role": "Solves the time travel problem and sacrifices himself by snapping Thanos away."
+    },
+    {
+     "role": "Lifts Mjolnir, returns the Stones to the past and retires with Peggy."
+    },
+    {
+     "role": "Falls apart after the defeat, meets his mother again in 2013 and hands New Asgard to Valkyrie."
+    },
+    {
+     "role": "Banner merges with Hulk, negotiates for the Time Stone and snaps everyone back."
+    },
+    {
+     "role": "Kept the team running for five years and sacrificed herself to get the Soul Stone."
+    },
+    {
+     "role": "Lost his family, became the assassin Ronin, then brought back the Soul Stone."
+    },
+    {
+     "role": "Escapes the Quantum Realm, suggesting the time travel plan."
+    },
+    {
+     "role": "Takes the Power Stone in 2014; her neural link lets the past Thanos learn the plan."
+    },
+    {
+     "role": "Rescues Tony in space and destroys Thanos's warship."
+    },
+    {
+     "role": "The Thanos from the 2014 timeline travels through time to 2023 to take the Stones and remake the universe."
+    },
+    {
+     "role": "The 2012 Loki picks up the Tesseract and vanishes."
+    },
+    {
+     "role": "The Gamora from the 2014 timeline, who opposes Thanos and stays in the present."
+    },
+    {
+     "role": "Takes the Power Stone in 2014 together with Nebula."
+    },
+    {
+     "role": "Builds the time machine with Tony and pulls the Aether out of Jane (voice)."
+    },
+    {
+     "role": "Tony's wife, who goes into battle in the Rescue armor and is with him at the end."
+    },
+    {
+     "role": "Kept in touch with the team for five years and returns with the Wakandan army."
+    },
+    {
+     "role": "Looks after New Asgard, then is given rule by Thor."
+    },
+    {
+     "role": "Sits and comforts Tony's daughter after the funeral."
+    },
+    {
+     "role": "Thanos has already snapped: he destroyed the Stones and was beheaded by Thor."
+    },
+    {
+     "role": "The 2014 Nebula, who disguised herself as herself to bring Thanos to 2023, and was shot dead by the present Nebula."
+    },
+    {
+     "role": "Lends Banner the Time Stone in 2012 with a promise that it will be returned."
+    },
+    {
+     "role": "Recognizes that her son has come from the future and advises him to be himself."
+    },
+    {
+     "role": "Talks with Tony in 1970 without knowing he is his son."
+    },
+    {
+     "role": "Calls Steve on the radio when the portals open; receives the shield at the end."
+    },
+    {
+     "role": "Returns to fight and knows in advance that Steve will not come back."
+    },
+    {
+     "role": "Opens the portal to bring in the troops and signals Tony that this is the only future."
+    },
+    {
+     "role": "Returns, hugs Tony and holds the gauntlet in the middle of the battle."
+    },
+    {
+     "role": "The first to step through the portal with Shuri and Okoye."
+    },
+    {
+     "role": "Nearly kills Thanos alone to avenge Vision."
+    },
+    {
+     "role": "Returns and meets a Gamora who does not know who he is."
+    },
+    {
+     "role": "Returns with Scott and helps start the quantum machine in the final battle."
+    },
+    {
+     "role": "Gathers the sorcerers and opens portals for the whole army."
+    },
+    {
+     "role": "Tony and Pepper's daughter."
+    },
+    {
+     "role": "Steve sees her in 1970 and finally returns to her."
+    },
+    {
+     "role": "Is tricked into leaving the lab in 1970 so Steve can take the Pym particles."
+    },
+    {
+     "role": "Has grown five years older when Scott returns."
+    },
+    {
+     "role": "Still guarding the Soul Stone on Vormir in 2014."
+    },
+    {
+     "role": "Attends Tony's funeral."
+    },
+    {
+     "role": "The butler who greets Howard Stark in 1970."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Infinity War, Thanos snaps away half of all life and the Avengers fail. Endgame tells how the survivors try to reverse it."
+    },
+    {
+     "why": "The Ant-Man and the Wasp mid-credit leaves Scott Lang stuck in the Quantum Realm. In Endgame, he escapes after five years but has experienced only five hours, and from there the whole team comes up with time travel."
+    },
+    {
+     "why": "The Avengers tells of the 2012 Battle of New York, when three Infinity Stones were in the city at once. In Endgame, the team goes back to that very day to take them and accidentally lets Loki escape."
+    },
+    {
+     "why": "Guardians of the Galaxy opens with Peter Quill dancing and taking the orb that holds the Power Stone. In Endgame, Rhodes and Nebula wait to take it before him, and this alerts the 2014 Thanos."
+    },
+    {
+     "why": "The Captain Marvel mid-credit shows Carol Danvers finding the Avengers after the snap. At the start of Endgame, she rescues Tony and Nebula, who are adrift in space."
+    },
+    {
+     "why": "In The Dark World, the Aether enters Jane and Thor's mother, Frigga, is killed. In Endgame, Thor and Rocket return to that very day to take the Aether; Thor gets to talk to his mother one last time."
+    },
+    {
+     "why": "Civil War ends with Steve leaving his shield behind after the fight with Tony. In Endgame, the two make peace and Tony returns the shield to him."
+    },
+    {
+     "why": "At the end of The First Avenger, Steve promises Peggy Carter a dance and then sinks into the ice. At the end of Endgame, he chooses to stay in the past to keep that promise."
+    },
+    {
+     "why": "In Ragnarok, Asgard is destroyed and Thor loses both his homeland and the hammer Mjolnir. Endgame shows the Asgardians building a new village in Norway, and Thor takes Mjolnir back from the past and then gives up the throne to Valkyrie."
+    },
+    {
+     "why": "The Winter Soldier reveals that Sitwell and Rumlow are Hydra. Knowing that, in Endgame Steve only needs to whisper 'Hail Hydra' to take the scepter from their hands in 2012."
+    },
+    {
+     "why": "Doctor Strange shows that the Ancient One guards the Time Stone and trains Strange. In Endgame, she lends the Stone to Banner only after learning that Strange once willingly handed it to Thanos."
+    },
+    {
+     "why": "Iron Man ends with Tony saying 'I am Iron Man' to the press. It is also the last thing he says before the snap in Endgame; the old reactor that Pepper kept from Iron Man is set afloat at the funeral."
+    },
+    {
+     "why": "In Guardians Vol. 2, Nebula stops being Thanos's henchwoman and makes peace with Gamora. Endgame has her face her 2014 self, who is still blind with loyalty to her father."
+    },
+    {
+     "why": "Harley Keener is the boy who helped Tony repair his armor in Iron Man 3. In Endgame, he has grown up and stands in the line of people at Tony's funeral."
+    },
+    {
+     "why": "In Age of Ultron, Steve only makes Mjolnir budge at the party. By Endgame, he lifts the hammer to fight Thanos, and Thor cheers that he knew it."
+    },
+    {
+     "why": "Hank Pym's Pym particles, which debuted in Ant-Man, are what allow shrinking into the Quantum Realm. In Endgame, each time travel trip costs one vial of these particles, so Steve has to steal more from Hank in 1970."
+    },
+    {
+     "why": "T'Challa, Okoye and Shuri protect Wakanda in Black Panther. In the final battle of Endgame, they are the first to step through the portal to save Captain America."
+    }
+   ],
+   "note": "Where Steve lived with Peggy is debated: the Russo brothers, the directors, say he created a different branch of reality, while the writers Markus and McFeely say he lived in the main timeline. The film does not give a definite answer.",
+   "plot": [
+    "Three weeks after the snap, Carol Danvers brings Tony and Nebula, adrift in space, back to Earth. The Avengers find Thanos, but he has destroyed all six Stones so no one can reverse it. Thor beheads him in despair.",
+    "Five years later, a rat accidentally switches on the machine and Scott Lang escapes the Quantum Realm. For him, only five hours have passed. He proposes using that place to go back to the past and borrow the Stones.",
+    "Tony, who now has a daughter, Morgan, first refuses and then finds how to do the math. Banner has merged with Hulk. They go to New Asgard to pull Thor out of his drunkenness and to Tokyo to find Clint, who became an assassin after losing his family. Banner explains: changing the past only creates another branch of reality and does not fix the present.",
+    "New York 2012: Banner persuades the Ancient One to lend the Time Stone, and Steve takes the scepter from Hydra. But the Tesseract gets thrown out and Loki picks it up and vanishes. Tony and Steve have to go further back to 1970 to take the Tesseract; Tony talks with his father, and Steve sees Peggy.",
+    "Asgard 2013: Rocket takes the Aether from Jane, while Thor is comforted by his mother and manages to call Mjolnir. In 2014, Rhodes and Nebula take the Power Stone on Morag. On Vormir, Natasha competes with Clint to die in his place and sacrifices herself to take the Soul Stone.",
+    "Nebula's cybernetic brain links to her 2014 self, so the Thanos of that year learns all the plans. He captures her and plants the 2014 Nebula in her place.",
+    "Banner puts on the gauntlet and snaps, bringing everyone back. Right then, the 2014 Nebula opens a portal for Thanos's warship to come and flatten the compound. Thor, Tony and Steve fight him; Steve lifts Mjolnir but his shield is cut and shattered.",
+    "The sorcerers' portals open and everyone who has just come back arrives to fight. Carol destroys the warship. Thanos seizes the gauntlet, but Tony has already moved the Stones to his own hand, says 'I am Iron Man' and snaps. Thanos's army turns to dust, and Tony dies from that power.",
+    "After the funeral, Thor gives New Asgard to Valkyrie and goes with the Guardians. Steve returns the Stones to their proper times, stays to live with Peggy, then appears as an old man and gives the shield to Sam Wilson."
+   ],
+   "credits": [
+    "The 2019 release has no mid or after-credit scene, only the sound of a hammer striking metal when the credits end.",
+    "The re-release Avengers Endgame: Encore (September 25, 2026), with a long linking scene: Steve is living with Peggy when a Loki arrives and says he can help them both. This leads into Avengers: Doomsday.",
+    "Encore version, mid-credit 1: Bruce Banner locks himself in a military bunker after the events of Spider-Man: Brand New Day, then is taken away by Doctor Doom.",
+    "Encore version, mid-credit 2: O.B., Casey and Mobius at the TVA discover that Earth-10005 and Earth-1127 are about to collide, and the multiverse is collapsing.",
+    "Encore version, end of credits: the hammer sound in the original turns out to be Doom forging his mask."
+   ],
+   "facts": [
+    "Loki, who picked up the Tesseract in 2012, becomes the lead of the Loki series.",
+    "The butler Jarvis appears briefly in 1970, played by James D'Arcy, taken from the Agent Carter series. This is the first time a character who debuted in an MCU series steps onto the big screen.",
+    "The village of New Asgard is set in Tønsberg, Norway, the exact place where Red Skull once took the Tesseract in The First Avenger.",
+    "The Gamora who stays in the present is the 2014 version, who has never loved Peter Quill. Guardians of the Galaxy Vol. 3 continues this story.",
+    "Thanks to the Encore version, the film again passed Avatar as the highest-grossing film in history, about 2.94 billion USD according to Wikipedia in December 2026."
+   ]
+  },
+  "spider-man-far-from-home": {
+   "synopsis": "Eight months after everyone returned, Peter Parker still hurts from losing Tony and just wants to go on a trip to Europe with his class. Nick Fury pulls him into the fight against the elemental monsters, alongside Quentin Beck, who says he comes from another universe. Peter gives Beck the E.D.I.T.H. glasses that Tony left behind.",
+   "ending": "Beck is a fraud who uses illusions and drones; he dies in London. Mid-credit: J. Jonah Jameson airs edited footage, blaming Spider-Man and exposing the name Peter Parker, leading straight into No Way Home. After-credit: 'Fury' and 'Hill' turn out to be two Skrulls, Talos and Soren, while the real Fury is out in space.",
+   "cast": [
+    {
+     "role": "Under pressure to replace Iron Man, he trusts Beck by mistake and then fixes the mistake himself."
+    },
+    {
+     "role": "Quentin Beck, a former Stark employee, builds fake monsters to become a hero."
+    },
+    {
+     "role": "Guesses that Peter is Spider-Man and picks up a projector that exposes Beck."
+    },
+    {
+     "role": "Picks Peter up in the Netherlands and takes him to London with Tony's suit-making workshop."
+    },
+    {
+     "role": "A close friend who protects Peter's secret on the trip."
+    },
+    {
+     "role": "His aunt knows the secret and supports Peter being a hero."
+    },
+    {
+     "role": "A Skrull disguised as Nick Fury throughout the film, at the real Fury's request."
+    },
+    {
+     "role": "The person running the operation in the film is Talos in disguise; the real Fury only appears in the after-credit on a Skrull ship."
+    },
+    {
+     "role": "In the film, it is Soren, Talos's wife, in disguise."
+    },
+    {
+     "role": "Owner of TheDailyBugle.net, who releases Peter's identity to the public."
+    },
+    {
+     "role": "Appears only through archive footage; his legacy is the center of the story."
+    },
+    {
+     "role": "A former Stark engineer who flies drones for Beck and carries the footage away to spread it."
+    },
+    {
+     "role": "The AI in the glasses Tony left behind, which controls the drone arsenal in orbit (voice)."
+    },
+    {
+     "role": "A classmate who livestreams the trip, accidentally helping Fury track the class."
+    },
+    {
+     "role": "Falls in love with Ned in a flash during the trip."
+    },
+    {
+     "role": "The teacher leading the group, clumsy."
+    },
+    {
+     "role": "A classmate who competes with Peter to win MJ's heart."
+    },
+    {
+     "role": "Talos's wife, posing as Maria Hill until the after-credit."
+    },
+    {
+     "role": "Appears in old footage when Beck talks about Riva."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Endgame, Tony Stark sacrifices himself and those who vanished return after five years. Far From Home shows Peter grieving over losing his mentor and struggling with the glasses that control the weapons Tony left behind."
+    },
+    {
+     "why": "Homecoming ends with Aunt May discovering that Peter is Spider-Man, while Ned already knew. Far From Home continues with Aunt May supporting him, Ned helping cover for him and MJ guessing the secret on her own."
+    },
+    {
+     "why": "Captain Marvel tells how Nick Fury befriended Talos and Soren, two shapeshifting Skrulls, in 1995. The Far From Home after-credit reveals that they are the ones who posed as Fury and Maria Hill."
+    },
+    {
+     "why": "At the start of Civil War, Tony demonstrates a memory projection technology and gives it the funny name B.A.R.F. Far From Home reveals the person who made it is Quentin Beck, who was fired and became Mysterio to take revenge."
+    },
+    {
+     "why": "In Iron Man, Obadiah Stane scolds the engineer William Riva for being unable to make a miniature reactor like Tony's. In Far From Home, Riva is one of the former employees who help Mysterio build the deception."
+    }
+   ],
+   "note": "Beck claims to come from Earth-833 and calls this world Earth-616, but it is all made up in the film; the number 616 is only used seriously later in Multiverse of Madness.",
+   "plot": [
+    "Nick Fury and Maria Hill go to a Mexican village ravaged by an earth monster. Quentin Beck, a stranger who can fly and shoot energy, takes it down.",
+    "Eight months after half the world returned, Peter's school organizes a trip to Europe. Peter is tired of everyone asking whether he is the next Iron Man, and just wants to confess to MJ. He ignores Fury's phone calls.",
+    "In Venice, a water monster attacks. Beck, called Mysterio by the press, defeats it. Fury meets Peter and gives him Tony's E.D.I.T.H. glasses, which control a whole arsenal of drones in orbit. Beck says he comes from another Earth that was destroyed by the monsters.",
+    "Fury secretly changes the schedule to take the whole class to Prague, where Peter and Beck take down a fire monster together. Seeing that Beck is steady, Peter gives him the glasses. Beck celebrates with his accomplices: they are all disgruntled former Stark employees, and the monsters are only projections and drones.",
+    "MJ says she knows Peter is Spider-Man and hands over a piece of a projector she picked up. The two understand the truth. Peter goes to Berlin to tell Fury but falls into Beck's illusion, accidentally gives away his friends' names and is hit by a train.",
+    "Peter wakes up in the Netherlands and calls Happy to pick him up. On Stark's plane, he makes a new suit himself, and Happy smiles when he sees Tony's shadow in him.",
+    "In London, Beck creates a giant monster to silence MJ, Ned and the other classmates. Peter dives into the swarm of drones, closing his eyes and using his spider sense to get through the illusion. Beck is hit by a stray bullet and dies; his henchmen carry the footage away.",
+    "Back in New York, Peter and MJ become a couple and swing through the city."
+   ],
+   "credits": [
+    "Mid-credit: J. Jonah Jameson of TheDailyBugle.net airs edited footage, blaming Spider-Man for killing Mysterio and revealing the name Peter Parker. No Way Home begins the very next second.",
+    "After-credit: Fury and Hill throughout the film are the Skrull couple Talos and Soren in disguise. The real Fury is commanding a Skrull ship in space, paving the way for Secret Invasion and The Marvels."
+   ],
+   "facts": [
+    "J. K. Simmons plays Jameson again after three Sam Raimi films. This is the first time an actor repeats a role from outside the MCU in an MCU film, but it is a different Jameson, not the one from the Raimi universe.",
+    "Beck makes up that he is from Earth-833 and calls Peter's world Earth-616. The multiverse only truly opens up for Peter in No Way Home.",
+    "William Ginter Riva, Beck's henchman, was the engineer scolded by Stane in Iron Man (2008).",
+    "Beck's illusion technology is an upgrade of the memory projector Tony showed off at the start of Civil War."
+   ]
+  }
+ },
+ "characters": {
+  "iron-man": {
+   "bio": "An arms-manufacturing billionaire who became a hero and a pillar of the Avengers. He sacrificed himself in 2023 by using all six Infinity Stones to wipe out Thanos.",
+   "origin": "Tony Stark is an industrialist, genius inventor and CEO of Stark Industries, who was once the main weapons supplier to the US military. After being kidnapped by the terrorist group the Ten Rings, he changed and used his talent to build armor suits to protect Earth as Iron Man. He was a founding member and then a leader of the Avengers. After the snap, he built a time travel device and finally sacrificed himself to defeat Thanos and his army.",
+   "powers": "He has no superpowers. He is a genius inventor who fights with armor suits he built himself.",
+   "family": "Son of Howard Stark. His wife is Pepper Potts and his daughter is Morgan. He chose Peter Parker as his successor.",
+   "comics": "Debuted in Tales of Suspense #39 (1962) by Stan Lee, Larry Lieber, Don Heck and Jack Kirby."
+  },
+  "captain-america": {
+   "bio": "A World War II super soldier, the moral leader of the Avengers. At the end of Endgame he hands the shield to Sam Wilson.",
+   "origin": "Steve Rogers is a frail Brooklyn boy who was determined to enlist. In 1943, he was chosen by Abraham Erskine to receive the super soldier serum. After crashing Red Skull's plane into the ice, he was frozen for nearly 70 years and woke up to lead the Avengers.",
+   "powers": "The super soldier serum raises his strength, speed and endurance to the peak of human ability. He uses a vibranium shield and has lifted Mjolnir.",
+   "family": "His parents died when he was young. Peggy Carter is the woman he loved and finally lived with. Bucky Barnes is his best friend.",
+   "comics": "Captain America debuted in Captain America Comics #1 (1941) by Joe Simon and Jack Kirby."
+  },
+  "thor": {
+   "bio": "Prince and then king of Asgard, the God of Thunder and a founding member of the Avengers. He lost his parents, brother and homeland before leaving Earth with the Guardians.",
+   "origin": "Thor Odinson is the God of Thunder, son of Odin and Frigga, born about 1,500 years ago. He was originally the arrogant heir to the Asgard throne, who caused trouble in the Nine Realms and clashed with his adopted brother Loki. He became a founding member of the Avengers and took the Asgard throne after Odin died, but Asgard was destroyed in the fight with Hela. He killed Thanos with the axe Stormbreaker, then gave the crown of New Asgard to Valkyrie and went with the Guardians for a time.",
+   "powers": "The strongest Asgardian, he is the God of Thunder and uses the hammer Mjolnir, later the axe Stormbreaker.",
+   "family": "His father is Odin and his mother is Frigga. His adopted brother is Loki and his sister is Hela. His ex-girlfriend is Jane Foster. His adopted child is Love.",
+   "comics": "Debuted in Journey into Mystery #83 (1962) by Stan Lee, Larry Lieber and Jack Kirby."
+  },
+  "hulk": {
+   "bio": "A gamma-infected scientist who turns into Hulk when angry. Later he merged his two selves and was the one who snapped half the universe back.",
+   "origin": "Bruce Banner is a genius physicist. He was exposed to a large dose of gamma radiation in a failed experiment to recreate the super soldier program that created Captain America, and since then turns into the giant green Hulk. He gradually gained control over the transformation and is a founding member of the Avengers. After the snap, he kept the Hulk form with Banner's mind and used the Nano Gauntlet to bring trillions of lives back.",
+   "powers": "Gamma radiation gives Hulk superhuman strength and durability. He transforms when his heart rate passes 200 beats per minute, when angry or when in mortal danger. Banner himself is a genius physicist.",
+   "family": "His cousin is Jennifer Walters, who was infected with his blood. His son is Skaar, whom he met on Sakaar.",
+   "comics": "Debuted in The Incredible Hulk #1 (1962) by Stan Lee and Jack Kirby."
+  },
+  "black-widow": {
+   "bio": "A former Russian spy who worked for S.H.I.E.L.D. and became a founding Avenger. She sacrificed herself on Vormir so the team could take the Soul Stone.",
+   "origin": "Natasha Romanoff was trained from childhood in the Soviet Red Room program to be an assassin. Clint Barton was ordered to kill her but brought her to S.H.I.E.L.D. instead. She became a founding Avenger and sacrificed herself on Vormir so the team could take the Soul Stone.",
+   "powers": "An ordinary person, a top spy and fighter. She uses the electric weapon 'Widow's Bite' and guns.",
+   "family": "Her fake childhood family included Alexei Shostakov, Melina Vostokoff and her sister Yelena Belova. Clint Barton is her best friend.",
+   "comics": "Black Widow debuted in Tales of Suspense #52 (1964) by Stan Lee, Don Rico and Don Heck; in the comics she first appeared as a Soviet spy facing Iron Man."
+  },
+  "hawkeye": {
+   "bio": "A S.H.I.E.L.D. marksman and founding Avenger, who lives in secret with his family. He lost them in the snap and once became the assassin Ronin.",
+   "origin": "Clint Barton is a S.H.I.E.L.D. marksman who was once ordered to kill Natasha but brought her to S.H.I.E.L.D. He became a founding Avenger. After losing his family in the snap, he became the assassin Ronin.",
+   "powers": "An ordinary person, a perfectly accurate archer with many kinds of trick arrows. He is skilled in close combat and has lost most of his hearing.",
+   "family": "His wife is Laura and his children are Cooper, Lila and Nathaniel. Natasha Romanoff is his best friend and Kate Bishop is his student.",
+   "comics": "Hawkeye debuted in Tales of Suspense #57 (1964) by Stan Lee and Don Heck; in the comics he was originally a villain."
+  },
+  "nick-fury": {
+   "bio": "Director of S.H.I.E.L.D., who founded the Avengers Initiative and tied together the separate Phase 1 films.",
+   "origin": "Nick Fury is the Director of S.H.I.E.L.D., who started the Avengers Initiative after meeting Carol Danvers and the Skrulls. He helped Captain America bring down S.H.I.E.L.D. when the organization was infiltrated by Hydra, then faked his death and handed the director role to Phil Coulson. After returning from the snap, he took charge of building the S.A.B.E.R. space station. He returned to Earth to stop the invasion by a group of rebel Skrulls.",
+   "powers": "He has no superpowers. He is a spy and an intelligence commander.",
+   "family": "His wife is Varra, a Skrull who took the name Priscilla Davis.",
+   "comics": "Debuted in Sgt. Fury and his Howling Commandos #1 (1963) by Stan Lee and Jack Kirby; the look based on Samuel L. Jackson was used in The Ultimates (2002), before the MCU existed."
+  },
+  "phil-coulson": {
+   "bio": "A S.H.I.E.L.D. agent present in most of the early films. His death pushes the Avengers to unite.",
+   "origin": "Phil Coulson is a S.H.I.E.L.D. agent, the MCU's first S.H.I.E.L.D. character, appearing from Iron Man. He died in The Avengers but was revived by Fury through the T.A.H.I.T.I. project. He formed his own team of agents and was made director by Fury to rebuild S.H.I.E.L.D. after Hydra was exposed. After the fight with Glenn Talbot, he retired to Tahiti with May to live out his last days.",
+   "powers": "He has no superpowers. Later, a Life Model Decoy version of him was built with Chronicom technology.",
+   "family": "Close to Melinda May.",
+   "comics": "Debuted in the comics in Battle Scars #6 (2012), created by Christopher Yost, Matt Fraction and Cullen Bunn; the character was originally created for the Iron Man film."
+  },
+  "maria-hill": {
+   "bio": "Nick Fury's deputy, who supports the Avengers even after S.H.I.E.L.D. has fallen.",
+   "origin": "Maria Hill is a former commander and Deputy Director of S.H.I.E.L.D., Nick Fury's right hand. She oversaw the Avengers Initiative, helped Fury fake his death and exposed Hydra. After S.H.I.E.L.D. collapsed, she worked for Stark Industries and then returned to Fury's team. She vanished in the snap, returned five years later and was finally killed by Gravik in disguise.",
+   "powers": "She has no superpowers. She is a spy and a commander.",
+   "family": "Nick Fury's trusted partner.",
+   "comics": "Debuted in New Avengers #4 (2005) by Brian Michael Bendis and David Finch."
+  },
+  "pepper-potts": {
+   "bio": "Assistant, then CEO of Stark Industries and Tony Stark's wife; they have a daughter, Morgan.",
+   "origin": "Virginia \"Pepper\" Potts is Tony Stark's personal assistant, who later became his girlfriend and then his wife. She took over running Stark Industries when Tony focused on being Iron Man. Later, she supported Tony and the Avengers with her own armor called Rescue.",
+   "powers": "She has no superpowers. She is skilled at business management and fights in the Rescue armor.",
+   "family": "Tony Stark's wife, Morgan Stark's mother.",
+   "comics": "Debuted in Tales of Suspense #45 (1963) by Stan Lee, Robert Bernstein and Don Heck."
+  },
+  "war-machine": {
+   "bio": "An Air Force officer, Tony's close friend, who wears the War Machine armor and is an Avengers member.",
+   "origin": "James Rhodes is a US Air Force officer and Tony Stark's close friend. He took one of Tony's armor suits, which the government upgraded into War Machine, and later joined the Avengers. He was paralyzed in the legs after the Leipzig airport fight, walks with Tony's support devices, and fought up to the Battle of Endgame.",
+   "powers": "He has no superpowers; his strength comes from the heavily armed War Machine armor. He is a pilot and a well-trained military officer.",
+   "family": "He is Tony Stark's best friend, and was once the link between Tony and the military.",
+   "comics": "James Rhodes debuted in Iron Man #118 (1979) by David Michelinie, John Byrne and Bob Layton; the title War Machine dates from Iron Man #291 (1993)."
+  },
+  "happy-hogan": {
+   "bio": "Tony's loyal bodyguard and friend, who later becomes Peter Parker's minder.",
+   "origin": "Happy Hogan is Tony Stark's longtime driver, bodyguard and close friend, who later became head of security at Stark Industries. He was assigned to look after Peter Parker and gradually started dating May Parker.",
+   "powers": "An ordinary person, skilled at boxing, driving and bodyguard work.",
+   "family": "Tony Stark is a close friend. May Parker is his girlfriend.",
+   "comics": "Happy Hogan debuted in Tales of Suspense #45 (1963) by Stan Lee, Robert Bernstein and Don Heck."
+  },
+  "jarvis": {
+   "bio": "Tony Stark's artificial intelligence; destroyed by Ultron and became part of Vision.",
+   "origin": "J.A.R.V.I.S. (Just a Rather Very Intelligent System) is an artificial intelligence created by Tony Stark, who controls the Iron Man and Hulkbuster armor for him. In Age of Ultron, after being partly destroyed by Ultron, J.A.R.V.I.S.'s code was used to create Vision. VisionQuest confirms that J.A.R.V.I.S. remains a separate AI, existing inside Vision's quantum processor.",
+   "powers": "As an artificial intelligence, it controls Tony Stark's armor suits and systems.",
+   "family": "Created by Tony Stark. Vision treats it as a brother.",
+   "comics": "An MCU character, based on the butler Edwin Jarvis and the artificial intelligence H.O.M.E.R. in the comics."
+  },
+  "howard-stark": {
+   "bio": "Tony's father, an inventor who worked alongside Captain America and co-founded S.H.I.E.L.D. Killed by the Winter Soldier in 1991.",
+   "origin": "Howard Stark is the founder of Stark Industries and one of the founding members of S.H.I.E.L.D. In World War II, he took part in turning Steve Rogers into Captain America and built the vibranium shield. With Peggy Carter and his assistant Edwin Jarvis, he took down the Russian terrorist group Leviathan. In 1991, he and his wife were assassinated by the Winter Soldier under Vasily Karpov's control.",
+   "powers": "He has no superpowers. He is an inventor and businessman who helped create the arc reactor.",
+   "family": "His wife is Maria Stark and his son is Tony Stark. Close to Peggy Carter and his assistant Edwin Jarvis.",
+   "comics": "Debuted in Iron Man #28 (1970) by Archie Goodwin and Don Heck."
+  },
+  "obadiah-stane": {
+   "bio": "A longtime partner of the Stark family, the MCU's first villain.",
+   "origin": "Obadiah Stane was Tony Stark's mentor after Howard Stark died. He secretly wanted to take over Stark Industries and hired terrorists to assassinate Tony. When that failed, he took Tony's first prototype armor and its blueprint to build his own armor. He died in the confrontation with Tony.",
+   "powers": "He has no superpowers. He fights in the Iron Monger armor powered by an arc reactor.",
+   "family": "Like a mentor to Tony Stark after Howard died.",
+   "comics": "Debuted in Iron Man #163 (1982) by Dennis O'Neil and Luke McDonnell; the Iron Monger armor appeared from Iron Man #200 (1985)."
+  },
+  "yinsen": {
+   "bio": "The doctor who saved Tony's life in the cave; his last words made Tony change.",
+   "origin": "Ho Yinsen is a doctor captured by the Ten Rings along with Tony Stark in Afghanistan. He saved Tony with an electromagnet fitted to his chest, then helped him build the Mark I armor. He sacrificed himself so Tony would have time to escape.",
+   "powers": "An ordinary person, with enough medical and engineering knowledge to build the electromagnet that kept shrapnel away from Tony's heart.",
+   "family": "He says his family was killed, and hopes to see them again when he dies."
+  },
+  "whiplash": {
+   "bio": "Son of Anton Vanko, who once co-invented the arc reactor with Howard Stark and was banished."
+  }
+ }
+}

@@ -29,3 +29,6 @@
 ## Cách làm việc
 - Yêu cầu của người dùng thắng khuyến nghị research: research nghiêng về timeline dọc, người dùng chọn ngang. Ghi rõ chỗ khác trong báo cáo.
 - CORE xếp NSDI là "National: USA", không phải A*. Tra portal, đừng nhớ.
+- Tìm ảnh nhân vật trên Wikipedia theo tên dễ lấy nhầm người. Ví dụ "Spider-Man (film character)" có thể là bản của Raimi hoặc của Holland. Cách lọc là bắt phần mở đầu của trang phải nhắc tên diễn viên. Ngoài ra, biến thể hoạt hình trong What If...? trùng trang với bản người đóng, nên mỗi trang chỉ được gán cho một nhân vật.
+- Nhận diện chữ tiếng Việt bằng các chữ chỉ tiếng Việt có (ă, ơ, ư, ạ...) thì sót những câu chỉ dùng dấu sắc, huyền ("Nhánh 2012", "93 phút"). Phải tính thêm các dấu chung với tiếng Tây Ban Nha và tiếng Pháp, rồi để bản dịch giữ nguyên tên riêng.
+- Thành phần client của Next.js chỉ nhận được props tuần tự hóa được. Truyền bảng chữ có hàm như `s.moreBranches(n)` sẽ lỗi, nên cho thành phần tự gọi `t(lang)`.

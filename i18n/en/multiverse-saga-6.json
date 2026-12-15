@@ -1,0 +1,793 @@
+{
+ "titles": {
+  "black-panther-3": {
+   "setIn": "Not announced",
+   "synopsis": "The third film of the Black Panther series, written and directed by Ryan Coogler. David Jonsson plays Toussaint, the son of T'Challa and Nakia, as an adult who takes up the Black Panther mantle. Letitia Wright and Winston Duke return as Shuri and M'Baku.",
+   "cast": [
+    {
+     "role": "T'Challa II as an adult, who becomes Black Panther."
+    },
+    {
+     "role": "Toussaint's aunt, who carried the Black Panther name after T'Challa."
+    },
+    {
+     "role": "Chief of the Jabari tribe, who took the throne of Wakanda."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Wakanda Forever, Shuri meets Toussaint, the son T'Challa and Nakia hid in Haiti. Black Panther 3 is about him as an adult who takes up the Black Panther mantle."
+    },
+    {
+     "why": "Black Panther (2018) tells how T'Challa becomes king and loves Nakia. Their son, who has his father's exact name, is the main character of Black Panther 3."
+    }
+   ],
+   "note": "Part of Phase Seven (“The Mutant Saga”), announced at SDCC in July 2026.",
+   "facts": [
+    "Planned for theaters on December 15, 2028.",
+    "Ryan Coogler said he wants to shoot on large-format film.",
+    "Toussaint's real name is T'Challa, the same as his father; he was raised by his mother Nakia in Haiti."
+   ]
+  }
+ },
+ "characters": {
+  "vision-hex": {
+   "bio": "The Vision created by Wanda's magic in the Hex, carrying the feelings of the dead Vision. He fades away when the Hex closes."
+  },
+  "white-vision": {
+   "bio": "The real Vision's body, rebuilt by S.W.O.R.D. and given back his memories. After many years in hiding, he accepts Tommy as his son in VisionQuest.",
+   "origin": "After Vision died, S.W.O.R.D. took his body and tried to restart it as a weapon, using Wanda's energy. This white body was activated and sent to Westview. The Vision created by Wanda gave his memories back to him, making him abandon the mission and fly away.",
+   "powers": "He has a synthetic body like the original Vision: he can fly, pass through objects, change his density and fire energy beams. The energy that restarted him came from Wanda's power, not the Mind Stone.",
+   "family": "He carries memories of Wanda Maximoff."
+  },
+  "agatha-harkness": {
+   "bio": "A witch from Salem who drains the magic of her own kind. Wanda's opponent, later a ghost companion to Billy.",
+   "origin": "Agatha was a witch in Salem in 1693, tried by her own coven, led by her mother, for using dark magic. She drained their power and killed the whole coven. In Westview, she played the neighbor Agnes to take Wanda's power, was then bound by Wanda's magic and later walked the Witches' Road with Billy.",
+   "powers": "She is an ancient witch, skilled in magic, and can drain the power of other witches. After death, she exists as a ghost.",
+   "family": "Her mother is Evanora Harkness. Her son Nicholas Scratch died young. Billy Maximoff is her companion.",
+   "comics": "Agatha Harkness debuted in Fantastic Four #94 (1970) by Stan Lee and Jack Kirby; in the comics she is Franklin Richards' nanny and Scarlet Witch's teacher."
+  },
+  "darcy-lewis": {
+   "bio": "An astrophysicist and former intern of Jane Foster, who helps decode the Westview event.",
+   "origin": "Darcy Lewis is a political science student who interned for Jane Foster in New Mexico. She later earned a doctorate in astrophysics. She was invited by S.W.O.R.D. to analyze the Hex in Westview and discovered the sitcom signals.",
+   "powers": "An ordinary person and a scientist.",
+   "family": "Jane Foster is her close friend and teacher. Erik Selvig is a close colleague.",
+   "comics": "Darcy Lewis is a character created for the film Thor (2011)."
+  },
+  "tyler-hayward": {
+   "bio": "The acting director of S.W.O.R.D., who quietly turns Vision's body into a weapon."
+  },
+  "billy-maximoff": {
+   "bio": "Wanda and Vision's son with magic powers, born in the Hex. His spirit lives on in the body of William Kaplan.",
+   "origin": "Billy is the son of Wanda and Vision, created by Wanda with chaos magic in the Hex in Westview. When the Hex vanished, his spirit entered the body of William Kaplan, a boy who had just died in a car accident. As he grew up, he gradually realized who he was and walked the Witches' Road with Agatha.",
+   "powers": "He inherited chaos magic from Wanda, can cast spells and can sense other people's thoughts.",
+   "family": "His parents are Wanda Maximoff and Vision, and his twin brother is Tommy. Agatha Harkness is his teacher.",
+   "comics": "Wanda's twins debuted in The Vision and the Scarlet Witch vol. 2 #12 (1986) by Steve Englehart and Richard Howell; Billy Kaplan / Wiccan appeared in Young Avengers #1 (2005) by Allan Heinberg and Jim Cheung."
+  },
+  "tommy-maximoff": {
+   "bio": "Billy's super-fast twin brother. His spirit was placed in the body of the teenager Thomas Shepherd.",
+   "origin": "Tommy Maximoff is one of the two twin sons who appeared in the reality Wanda Maximoff created in Westview. He returns in VisionQuest under the name Thomas Shepherd.",
+   "family": "His mother is Wanda Maximoff and his father is Vision. His twin brother is Billy.",
+   "comics": "Debuted as Thomas Maximoff in The Vision and the Scarlet Witch #12 (1986) by Steve Englehart and Richard Howell; the Thomas Shepherd version debuted in Young Avengers #10 (2006)."
+  },
+  "ralph-bohner": {
+   "bio": "A Westview resident forced by Agatha to pose as Pietro Maximoff.",
+   "origin": "Ralph Bohner is a resident of Westview, New Jersey. At first he was only the husband of \"Agnes\", that is Agatha Harkness, who never shows his face. Agatha possessed him, gave him super speed and made him play Pietro Maximoff to probe how Wanda created her reality. Monica Rambeau freed him by removing his magic necklace.",
+   "powers": "He has no real superpowers. While controlled by Agatha, he temporarily has super speed like Pietro."
+  },
+  "us-agent": {
+   "bio": "A soldier chosen to succeed Captain America and then stripped of the title. He becomes a New Avengers member.",
+   "origin": "John Walker is a heavily decorated American soldier, chosen by the government as the new Captain America after Sam Wilson returned the shield. The pressure made him secretly inject the super-soldier serum and kill a man in the street with the shield. Stripped of the title, he was recruited by Valentina Allegra de Fontaine and took the name U.S. Agent.",
+   "powers": "He has superhuman strength, speed and toughness thanks to the super-soldier serum taken from the Flag Smashers. He is also a well-trained special forces soldier.",
+   "family": "His wife is Olivia. His close friend and comrade Lemar Hoskins (Battlestar) died while on a mission with him.",
+   "comics": "Debuted in Captain America #323 (1986) by Mark Gruenwald and Paul Neary, at first under the name Super-Patriot."
+  },
+  "karli-morgenthau": {
+   "bio": "Leader of the Flag Smashers, a group of super-soldiers fighting for the people displaced after the Blip."
+  },
+  "isaiah-bradley": {
+   "bio": "A Korean War super-soldier who was imprisoned and experimented on by the US government for thirty years.",
+   "origin": "Isaiah Bradley is a super-soldier from the Korean War, once sent behind enemy lines to fight Bucky Barnes when Bucky was brainwashed. After rescuing other Black super-soldiers who were held captive, he was imprisoned and experimented on for thirty years by the US government and Hydra. A nurse helped him fake his death to escape. After Sam Wilson took the Captain America title, Sam built a memorial to him at the Smithsonian.",
+   "powers": "As a super-soldier, he was strong enough to damage Bucky Barnes' metal arm.",
+   "family": "He lives in Baltimore with his grandson Eli Bradley.",
+   "comics": "Debuted in Truth: Red, White & Black #1 (2003) by Robert Morales and Kyle Baker."
+  },
+  "joaquin-torres": {
+   "bio": "An air force officer who inherits Sam Wilson's wings and the Falcon title.",
+   "origin": "Joaquin Torres was born in Mexico, raised in Miami from age six, and is a member of the US Air Force and a close friend of Sam Wilson. He survived the snap and supplied information about the terrorist group the Flag Smashers. When Sam became Captain America, Sam gave him the EXO-7 Falcon wings along with the Falcon title. In Brave New World, he investigated Samuel Sterns with Sam and was injured at Celestial Island.",
+   "powers": "He has no superpowers. He is a military pilot who flies with the EXO-7 Falcon wings.",
+   "family": "A close friend of Sam Wilson.",
+   "comics": "Debuted in Captain America: Sam Wilson #1 (2015) by Nick Spencer and Daniel Acuña."
+  },
+  "valentina-de-fontaine": {
+   "bio": "A CIA director who recruits outcasts, and the one who sets up the New Avengers.",
+   "origin": "Valentina Allegra de Fontaine is a mysterious female political figure who recruits outcasts such as John Walker and Yelena Belova. She later became CIA Director. She assembled assassins and veterans into a team working for herself.",
+   "powers": "An ordinary person with no superpowers. Her strength is political power, money and the ability to manipulate people.",
+   "family": "She is Everett Ross' ex-wife.",
+   "comics": "Debuted in Strange Tales #159 (1967) by Jim Steranko."
+  },
+  "ayo": {
+   "bio": "A Dora Milaje warrior who once helped Bucky break free of Hydra's control.",
+   "origin": "Ayo is a warrior of the Dora Milaje, Wakanda's female bodyguard corps, and the deputy commander under Okoye. She once helped Bucky remove Hydra's programming. After Okoye was removed from her post, she was promoted to general of the Dora Milaje.",
+   "powers": "An ordinary person trained in Wakandan combat, who uses a vibranium spear.",
+   "family": "She has a romantic relationship with Aneka."
+  },
+  "sylvie": {
+   "bio": "A female Loki variant who fled the TVA from childhood. She kills He Who Remains and frees the multiverse.",
+   "origin": "Sylvie Laufeydottir is a Loki variant. She blames the TVA for stealing her life. She allies with Loki, then with Hunter B-15 and Mobius, to track down the creator of the TVA. When she finds He Who Remains, she kills him, freeing the multiverse but betraying Loki. Later she returns to the TVA to help fix the Temporal Loom.",
+   "powers": "She is a Frost Giant, and her main weapon is Enchantment magic.",
+   "family": "She is a variant of Loki and has feelings for Loki (the 2012 variant).",
+   "comics": "An MCU character based in part on Lady Loki and the Enchantress Sylvie Lushton; she debuted in the comics in the TVA series (2024 to 2025)."
+  },
+  "mobius": {
+   "bio": "A TVA agent who specializes in Loki variants, and Loki's closest friend.",
+   "origin": "Mobius M. Mobius is a TVA agent who specializes in tracking down variants. He pulls Loki in to help hunt the variant Sylvie and believes Loki can change. He discovers that he too is a variant whose memory was erased, and finally leaves the TVA.",
+   "powers": "He has no superpowers. He is a sharp detective, good at interrogation and reading people.",
+   "family": "He is Loki's close friend.",
+   "comics": "Debuted in Fantastic Four #346 (1990) by Walter Simonson."
+  },
+  "he-who-remains": {
+   "bio": "A Kang variant who set up the TVA and the Sacred Timeline to prevent war between his copies.",
+   "origin": "He Who Remains is a Kang variant who lived in the 31st century, who discovered the multiverse and fought his own copies. He won by using Alioth, then set up the TVA and the Sacred Timeline to prevent war. He waited in the Citadel at the end of time until Loki and Sylvie came.",
+   "powers": "He is an ordinary person but a scientific genius. He controls the whole timeline and knows in advance almost everything that will happen.",
+   "family": "He is a variant of Kang and Victor Timely. Miss Minutes is his assistant."
+  },
+  "ravonna-renslayer": {
+   "bio": "A TVA judge, once a commander for He Who Remains but with her memory erased.",
+   "origin": "Ravonna Renslayer is a TVA judge, Mobius' superior and longtime friend. She tried to protect the organization even though she knew the Time-Keepers were fake. Season two reveals she once commanded troops for He Who Remains; she tried to take back the TVA and was then thrown into the Void.",
+   "powers": "She is a skilled fighter and a powerful administrator, using the TVA's time devices.",
+   "family": "She was a longtime friend of Mobius before the two became opponents.",
+   "comics": "Debuted in The Avengers #23 (1965) by Stan Lee and Don Heck."
+  },
+  "hunter-b-15": {
+   "bio": "A TVA hunter who recovers her memories and becomes the organization's new leader.",
+   "origin": "Hunter B-15 is a TVA variant hunter, at first completely loyal to the organization. Sylvie touched her and showed her her old memories, so she learned she was a variant whose memory was erased. She turned against the TVA's lies and later headed the organization.",
+   "powers": "She has no superpowers. She is a trained fighter who uses a stun baton and the TVA's time devices."
+  },
+  "miss-minutes": {
+   "bio": "The TVA's clock-shaped AI assistant, created by He Who Remains.",
+   "origin": "Miss Minutes is a clock-shaped AI assistant who guides and monitors everyone at the TVA. She actually serves He Who Remains and helps hide the truth about the organization. In season two, she tries to bring back her old master through Victor Timely.",
+   "powers": "An artificial intelligence that controls the TVA's systems.",
+   "family": "She was created by He Who Remains.",
+   "comics": "A character created by the Loki series, with a design inspired by early 20th century cartoons such as Felix the Cat."
+  },
+  "classic-loki": {
+   "bio": "An old Loki who escaped Thanos with illusions and then lived alone until the TVA pruned him."
+  },
+  "kid-loki": {
+   "bio": "A young Loki who killed Thor in his timeline and lives in the Void."
+  },
+  "ouroboros": {
+   "bio": "A technician and the author of the TVA handbook, one of the first to see the multiverse collapse."
+  },
+  "victor-timely": {
+   "bio": "A Chicago inventor of the late 19th century, a variant of He Who Remains brought to the TVA to help fix the Temporal Loom.",
+   "origin": "Victor Timely is a Chicago inventor of the late 19th century, a variant of He Who Remains. When he was a child, Miss Minutes sent him the TVA notebook so he would become his old master. The TVA brought him in to fix the Temporal Loom, where he died.",
+   "powers": "An ordinary person but an inventing genius.",
+   "comics": "Debuted in The Avengers Annual #21 (1992), created by Peter Sanderson and Rich Yanizeski."
+  },
+  "casey": {
+   "bio": "A TVA desk clerk, who in real life is the Alcatraz prisoner Frank Morris.",
+   "origin": "Casey is a TVA desk clerk who keeps the store of confiscated items. Loki once threatened Casey to get the Tesseract back. Season two reveals he is really Frank Morris, a prisoner who escaped from Alcatraz, with his memory erased.",
+   "powers": "An ordinary person, an office worker."
+  },
+  "hunter-x-5": {
+   "bio": "A TVA hunter who quit to become a celebrity, then sided with Ravonna."
+  },
+  "yelena-belova": {
+   "bio": "A former Black Widow, Natasha's adopted sister. A core of the New Avengers who now carries the name Black Widow.",
+   "origin": "Yelena Belova grew up with Natasha Romanoff in a fake family set up by the Soviet Union in Ohio. She was then taken into the Red Room and controlled with chemicals. Once freed, she took down Dreykov with Natasha, then was hired by Valentina and joined her team.",
+   "powers": "She has no superpowers. She is a Widow assassin, trained by the Red Room in close combat, weapons and espionage.",
+   "family": "She sees Natasha Romanoff as a sister. Alexei Shostakov (Red Guardian) and Melina Vostokoff once played her parents.",
+   "comics": "Debuted in Inhumans #5 (1999), a character created by Devin Grayson and J. G. Jones."
+  },
+  "red-guardian": {
+   "bio": "A Soviet super-soldier, the stand-in father of Natasha and Yelena, and a New Avengers member.",
+   "origin": "Alexei Shostakov, the Red Guardian, is a Russian super-soldier, the counterpart of Captain America. He was the father figure in the roles of Natasha Romanoff and Yelena Belova.",
+   "powers": "He is a super-soldier.",
+   "family": "The father figure in the roles of Natasha Romanoff and Yelena Belova.",
+   "comics": "Debuted in The Avengers #43 (1967) by Roy Thomas and John Buscema."
+  },
+  "melina-vostokoff": {
+   "bio": "A Red Room spy and scientist, the stand-in mother of Natasha and Yelena."
+  },
+  "taskmaster": {
+   "bio": "Dreykov's daughter, an assassin who copies every fighting style; killed by Ghost in Thunderbolts*.",
+   "origin": "Antonia Dreykov is a Red Room agent, brainwashed by her own father Dreykov. By 2027, she works as an assassin for Valentina Allegra de Fontaine and is sent to kill John Walker. In the fight with Walker, Yelena Belova and Ava Starr, she is shot dead by Ava.",
+   "powers": "She learns her opponents' fighting styles to imitate them and use them against them, including the techniques of superheroes.",
+   "comics": "Taskmaster debuted in The Avengers #195 (1980) by David Michelinie and George Pérez; in the comics this is not Antonia Dreykov."
+  },
+  "dreykov": {
+   "bio": "The man who runs the Red Room and controls the Widows' minds."
+  },
+  "rick-mason": {
+   "bio": "The man who handles logistics and vehicles for Natasha.",
+   "origin": "Rick Mason is an old friend of Natasha Romanoff from her time at S.H.I.E.L.D. In 2016, he helped Natasha while she was wanted. In 2026, he supported Nick Fury in Secret Invasion.",
+   "family": "An old friend of Natasha Romanoff.",
+   "comics": "Debuted in Marvel Graphic Novel: Rick Mason, The Agent (1989) by James Hudnall and John Ridgway."
+  },
+  "the-watcher": {
+   "bio": "A being who observes the multiverse, who swore not to interfere but breaks his oath many times.",
+   "origin": "Uatu belongs to the Watcher species, beings who only observe the multiverse and swear not to interfere. When Infinity Ultron threatened the whole multiverse, he broke his oath and formed the Guardians of the Multiverse. Later he was tried by his own species for interfering.",
+   "powers": "He has cosmic power, observes every reality and moves between universes.",
+   "family": "He grows more attached to Captain Carter.",
+   "comics": "Debuted in The Fantastic Four #13 (1963) by Stan Lee and Jack Kirby."
+  },
+  "captain-carter": {
+   "bio": "Peggy Carter, who took the super-soldier serum in place of Steve Rogers. A character across all three seasons of What If...?.",
+   "origin": "In this universe, Peggy Carter stays in the lab and takes the super-soldier serum in place of Steve Rogers. She becomes Captain Carter, fighting Hydra and the Red Skull. She was stuck in the present day, then invited by The Watcher into the Guardians of the Multiverse, and leads the team through many adventures.",
+   "powers": "The super-soldier serum gives her superhuman strength, speed and toughness. She uses a shield bearing the British flag and the skills of an agent.",
+   "family": "She loves Steve Rogers, who becomes the Hydra Stomper. The Watcher grows more attached to her.",
+   "comics": "Peggy Carter debuted unnamed in Tales of Suspense #75 (1966) by Stan Lee and Jack Kirby; the name Peggy Carter dates from Captain America #162 (1973)."
+  },
+  "strange-supreme": {
+   "bio": "A Strange who destroys his own universe trying to save Christine, and spends the rest of his time atoning.",
+   "origin": "In this universe, Stephen Strange lost Christine Palmer in a car accident instead of losing the use of his hands. He learned magic to turn back time and save her, but her death was a fixed event. He absorbed many creatures to gain power, then destroyed his own universe.",
+   "powers": "Besides Kamar-Taj magic, he grows stronger by absorbing the power of many supernatural creatures.",
+   "family": "He loves Christine Palmer. The Ancient One is his teacher.",
+   "comics": "Doctor Strange debuted in Strange Tales #110 (1963) by Steve Ditko, with dialogue by Stan Lee."
+  },
+  "star-lord-tchalla": {
+   "bio": "A T'Challa raised by the Ravagers, who wins over even the villains of the galaxy."
+  },
+  "infinity-ultron": {
+   "bio": "Ultron with Vision's body and all six Infinity Stones, the first to see The Watcher.",
+   "origin": "In this universe, Ultron takes Vision's body, kills Thanos and takes all six Infinity Stones. He wipes out life on Earth and then across the universe, sees The Watcher and attacks the multiverse. The Guardians of the Multiverse defeat him by uploading Arnim Zola into him.",
+   "powers": "Vision's body together with six Infinity Stones gives him almost unlimited cosmic power.",
+   "comics": "Ultron debuted in The Avengers #54 and 55 (1968) by Roy Thomas and John Buscema."
+  },
+  "killmonger-what-if": {
+   "bio": "A Killmonger who saves Tony Stark in order to use him, then takes the Black Panther name."
+  },
+  "party-thor": {
+   "bio": "A Thor who grew up without Loki, fun-loving and carefree."
+  },
+  "nebula-nova": {
+   "bio": "Nebula joins the Nova police on Xandar."
+  },
+  "hela-what-if": {
+   "bio": "Hela, banished to Earth by Odin, learns compassion in Ta Lo."
+  },
+  "happy-hogan-what-if": {
+   "bio": "Happy is mistakenly injected with Hulk blood while guarding the Avengers tower on Christmas Eve."
+  },
+  "kahhori": {
+   "bio": "A Mohawk girl who gets power from the Tesseract, an original MCU character. Later she watches over the multiverse with The Watcher.",
+   "origin": "Kahhori is a Mohawk girl in a universe where the Tesseract fell onto her tribe's land. Falling into a lake soaked with the stone's energy, she gained superpowers. She used her power to free the land from Queen Isabella and the Spanish conquerors.",
+   "powers": "The Tesseract's energy (the Space Stone) in the lake water gave her superpowers.",
+   "comics": "A character created by the What If...? series, who later debuted in the comics in Kahhori: Reshaper of Worlds (2024)."
+  },
+  "storm-what-if": {
+   "name": "Storm, Goddess of Thunder",
+   "bio": "Ororo Munroe wields the hammer Mjolnir, a teammate of Captain Carter."
+  },
+  "byrdie": {
+   "bio": "The daughter of Howard the Duck and Darcy Lewis in one multiverse branch."
+  },
+  "the-eminence": {
+   "bio": "The Watcher who recruited Uatu and then brought him to trial."
+  },
+  "shang-chi": {
+   "bio": "A martial artist who inherits ten rings from his father, now an Avenger.",
+   "origin": "Xu Shang-Chi is the child of Ying Li, protector of the village of Ta Lo, and Wenwu, founder of the Ten Rings organization. He was trained by his father as a martial artist and assassin along with his sister Xialing, then left to live a normal life in San Francisco. When Wenwu came for him, he went back to Ta Lo to face his father and inherited the ten rings. Later he was invited into the Avengers by Sam Wilson.",
+   "powers": "He is a martial artist and assassin trained by his father, and now owns Wenwu's ten rings.",
+   "family": "His father is Wenwu, his mother is Ying Li and his sister is Xialing.",
+   "comics": "Debuted in Special Marvel Edition #15 (1973) by Steve Englehart and Jim Starlin."
+  },
+  "katy-chen": {
+   "bio": "Shang-Chi's best friend, an archer who learns in a crash course."
+  },
+  "wenwu": {
+   "bio": "The thousand-year-old leader of the Ten Rings, the real “Mandarin” whom Trevor Slattery once impersonated."
+  },
+  "xialing": {
+   "bio": "Shang-Chi's sister, who takes control of the Ten Rings after her father's death."
+  },
+  "ying-nan": {
+   "bio": "Guardian of the village of Ta Lo, Shang-Chi's aunt."
+  },
+  "razor-fist": {
+   "bio": "A Ten Rings fighter with a blade attached to his arm."
+  },
+  "sersi": {
+   "bio": "An Eternal who transforms matter, the one who turned the Celestial Tiamut to stone to save Earth."
+  },
+  "ikaris": {
+   "bio": "The strongest Eternal, so loyal to Arishem that he betrays his teammates."
+  },
+  "ajak": {
+   "bio": "The first leader of the Eternals on Earth."
+  },
+  "thena": {
+   "bio": "A female Eternal warrior who carries the burden of the memories of lost planets."
+  },
+  "kingo": {
+   "bio": "An Eternal who becomes a Bollywood star over many generations."
+  },
+  "phastos": {
+   "bio": "An Eternal who invents technology and has a mortal husband and child."
+  },
+  "druig": {
+   "bio": "An Eternal who controls minds and is frustrated at not being allowed to interfere."
+  },
+  "makkari": {
+   "bio": "A super-fast Eternal who is deaf."
+  },
+  "sprite": {
+   "bio": "An Eternal who creates illusions, turned into an ordinary person so she can grow up."
+  },
+  "gilgamesh": {
+   "bio": "A strong Eternal, Thena's caretaker."
+  },
+  "dane-whitman": {
+   "bio": "Sersi's boyfriend, heir to the cursed Ebony Blade."
+  },
+  "eros": {
+   "bio": "An Eternal who claims to be Thanos' brother."
+  },
+  "kate-bishop": {
+   "bio": "A young archer, Clint Barton's student and someone recruited by Kamala.",
+   "origin": "Kate Bishop is a champion archer who has admired Clint Barton since he accidentally saved her in the Battle of New York. Many years later, after her father's death, she teamed up with Clint to break up a criminal plot and became his student. She discovered her mother was secretly in league with Wilson Fisk. Later she was invited by Kamala Khan into a team of young heroes.",
+   "powers": "She has no superpowers. She is a champion archer.",
+   "family": "Her father is Derek Bishop, deceased. Her mother is Eleanor Bishop. Her teacher is Clint Barton.",
+   "comics": "Debuted in Young Avengers #1 (2005) by Allan Heinberg and Jim Cheung."
+  },
+  "echo": {
+   "bio": "A former Tracksuit Mafia commander of Choctaw descent, the adopted daughter who turns against Wilson Fisk.",
+   "origin": "Maya Lopez is a deaf girl of Choctaw descent. Her father, William, was killed by Ronin on information from Fisk, whom she saw as an uncle. She commanded the Tracksuit Mafia, then when she learned the truth she shot Fisk and went back to Oklahoma to face her roots.",
+   "powers": "She is skilled in martial arts and can imitate her opponents' movements. In the Echo series, she awakens the power of her Choctaw ancestors, which can heal and pass on memories.",
+   "family": "Her father is William Lopez, and her mother Taloa died in an accident. Her grandmother Chula, uncle Henry and cousin Biscuits are in Oklahoma. Wilson Fisk is her adoptive 'uncle'.",
+   "comics": "Echo debuted in Daredevil vol. 2 #9 (1999) by David Mack and Joe Quesada; in the comics she is of Cheyenne descent, not Choctaw."
+  },
+  "eleanor-bishop": {
+   "bio": "Kate's mother, caught up in Fisk's debts and crimes."
+  },
+  "swordsman": {
+   "bio": "A sword-loving aristocrat of New York, who operates as a masked hero in Born Again.",
+   "origin": "Jack Duquesne is a wealthy man with excellent swordsmanship. In 2024, he took Ronin's sword at a black market auction. He was framed for killing his uncle by his fiancée Eleanor Bishop at Wilson Fisk's request, then helped Kate Bishop fight the Tracksuit Mafia. By 2027, he became the sword-wielding hero Swordsman, held in Mayor Fisk's prison.",
+   "powers": "He has no superpowers. He is an excellent swordsman.",
+   "family": "His uncle is Armand Duquesne III, killed by Eleanor Bishop. He was once engaged to Eleanor Bishop.",
+   "comics": "Swordsman debuted in The Avengers #19 (1965) by Stan Lee and Don Heck."
+  },
+  "kazi": {
+   "bio": "Maya's right-hand man in the Tracksuit Mafia."
+  },
+  "laura-barton": {
+   "bio": "Clint's wife, once a S.H.I.E.L.D. agent numbered 19.",
+   "origin": "Laura Barton is a former S.H.I.E.L.D. agent, known by the code name Agent 19. She lived in secret with her children on a farm the Avengers knew nothing about, until the whole team stopped by in 2015. She and her children vanished in the snap and returned in 2023.",
+   "powers": "She has no superpowers. She is a former S.H.I.E.L.D. agent.",
+   "family": "Clint Barton's wife. Her three children are Cooper, Lila and Nathaniel."
+  },
+  "moon-knight": {
+   "bio": "A former mercenary with multiple personalities, the avatar of the moon god Khonshu."
+  },
+  "layla-el-faouly": {
+   "bio": "An archaeologist, Marc's wife and the avatar of the goddess Taweret."
+  },
+  "arthur-harrow": {
+   "bio": "A former avatar of Khonshu who becomes the leader of a cult worshipping Ammit."
+  },
+  "khonshu": {
+   "bio": "The Egyptian moon god who picks mortals as his fists of punishment."
+  },
+  "ammit": {
+   "bio": "An Egyptian goddess who punishes people before they commit crimes."
+  },
+  "taweret": {
+   "bio": "The hippo goddess who guides souls across the realm of the dead."
+  },
+  "america-chavez": {
+   "bio": "A girl who can open portals between universes and who has no other variants. Now she studies at Kamar-Taj."
+  },
+  "christine-palmer-838": {
+   "bio": "The multiverse expert of Earth-838, who gave the number 616 to the main universe."
+  },
+  "mordo-838": {
+   "bio": "The Sorcerer Supreme of Earth-838, an Illuminati member."
+  },
+  "professor-x-838": {
+   "bio": "An Illuminati member, a variant of the Professor X from the Fox films."
+  },
+  "mister-fantastic-838": {
+   "bio": "The smartest man on Earth-838, an Illuminati member killed by Wanda."
+  },
+  "captain-carter-838": {
+   "bio": "The Illuminati's super-soldier Peggy Carter; not the Captain Carter of What If...?."
+  },
+  "captain-marvel-838": {
+   "bio": "Maria Rambeau, who took the powers in place of Carol Danvers and joined the Illuminati."
+  },
+  "black-bolt-838": {
+   "bio": "The Inhuman king with a destructive voice, an Illuminati member."
+  },
+  "sinister-strange": {
+   "bio": "A Strange corrupted by the Darkhold, living alone in a universe shattered by incursions."
+  },
+  "ms-marvel": {
+   "bio": "A Jersey City teenager who creates hard light thanks to the Quantum Band and a mutant gene. The one who starts the young heroes' team.",
+   "origin": "Kamala Khan is a Pakistani American teenager in Jersey City who idolizes Carol Danvers. A mysterious bangle awakens latent cosmic energy powers from the Noor dimension, and later she is revealed to be a mutant. She took the title Ms. Marvel at AvengerCon and faced Damage Control and the Clandestines. After The Marvels, she began gathering a team of young heroes, starting with Kate Bishop.",
+   "powers": "A latent mutant awakened by the bangle, she makes glowing objects out of hard light, including stretching her arms and legs.",
+   "family": "Her parents are Yusuf and Muneeba Khan, and her brother is Aamir. Her grandmother is Sana and her great-grandmother is Aisha.",
+   "comics": "A brief appearance in Captain Marvel #14 (2013), a full appearance in All-New Marvel Now! Point One #1 (2014), created by Sana Amanat, Stephen Wacker, G. Willow Wilson, Adrian Alphona and Jamie McKelvie."
+  },
+  "bruno-carrelli": {
+   "bio": "Kamala's tech-savvy best friend."
+  },
+  "muneeba-khan": {
+   "bio": "Kamala's mother.",
+   "origin": "Muneeba Khan is Kamala Khan's mother, living in Jersey City. Her family plays an important part in Kamala's life. The mysterious bangle was passed down through the generations on her mother's side, starting with Aisha.",
+   "powers": "No superpowers.",
+   "family": "Her husband is Yusuf Khan. Her children are Aamir and Kamala. Her mother is Sana, who lives in Karachi; her grandmother is Aisha, a Clandestine."
+  },
+  "yusuf-khan": {
+   "bio": "Kamala's father, who works in banking in New York in Born Again.",
+   "origin": "Yusuf Khan is a Pakistani American father in Jersey City, gentle and full of affection. He supported his daughter Kamala after learning she is Ms. Marvel. His family once took refuge on the S.A.B.E.R. station in The Marvels.",
+   "powers": "An ordinary person. In Daredevil: Born Again, he is a bank manager.",
+   "family": "He is Muneeba's husband and the father of Kamala and Aamir Khan."
+  },
+  "nakia-bahadir": {
+   "bio": "Kamala's best friend, who joins the mosque council."
+  },
+  "najma": {
+   "bio": "The leader of the Clandestines, exiled from the Noor dimension."
+  },
+  "kamran": {
+   "bio": "Najma's son, who inherited his mother's light powers."
+  },
+  "red-dagger": {
+   "bio": "A young warrior in the Red Daggers society in Karachi."
+  },
+  "p-cleary": {
+   "name": "Agent P. Cleary",
+   "bio": "A Damage Control agent who watches superhumans, from Peter Parker and Kamala to Simon Williams.",
+   "origin": "P. Cleary is an agent of the Department of Damage Control. He questioned Peter Parker and his loved ones after Mysterio exposed Spider-Man's identity. Later he investigated the AvengerCon incident involving Kamala Khan. In Wonder Man, he hired Trevor Slattery to spy on the actor Simon Williams, who was suspected of having superpowers.",
+   "powers": "He has no superpowers. He is a government investigative agent."
+  },
+  "mighty-thor": {
+   "bio": "Jane Foster during her time wielding Mjolnir. She is the same person as Jane Foster, given a separate entry because of the Mighty Thor title."
+  },
+  "gorr": {
+   "bio": "A father who lost his child because of the gods' indifference, and who uses the Necrosword to kill gods."
+  },
+  "zeus": {
+   "bio": "King of the gods in Omnipotence City, Thor's new enemy."
+  },
+  "love": {
+   "bio": "Gorr's daughter, revived by Eternity, Thor's adopted child and battle companion.",
+   "origin": "Love is the daughter of Gorr the God Butcher and the last of their race. After the girl died, Gorr used a wish with the entity Eternity to revive his child. Before dying, Gorr asked Thor to look after Love, and she became Thor's adopted child.",
+   "family": "Gorr's biological daughter, Thor's adopted child."
+  },
+  "hercules": {
+   "bio": "Zeus' son, ordered to hunt Thor."
+  },
+  "she-hulk": {
+   "bio": "A lawyer with Hulk powers, Bruce Banner's cousin."
+  },
+  "titania": {
+   "bio": "A celebrity with super strength, She-Hulk's rival."
+  },
+  "nikki-ramos": {
+   "bio": "Jennifer Walters' assistant and best friend."
+  },
+  "todd-phelps": {
+   "bio": "A billionaire who sets up the hate forum Intelligencia to oppose She-Hulk."
+  },
+  "skaar": {
+   "bio": "Hulk's son, born on Sakaar."
+  },
+  "werewolf-by-night": {
+   "bio": "A werewolf who hides himself among monster hunters."
+  },
+  "elsa-bloodstone": {
+   "bio": "Heir to the Bloodstone gem, who gives up her family's monster-hunting tradition."
+  },
+  "man-thing": {
+   "bio": "A giant swamp creature, a friend of Jack Russell."
+  },
+  "verussa-bloodstone": {
+   "bio": "Ulysses' widow, who hosts the hunt."
+  },
+  "jovan": {
+   "bio": "A monster hunter who competes for the Bloodstone gem."
+  },
+  "namor": {
+   "bio": "The immortal king of Talokan, a mutant with wings on his ankles. Both an opponent and an ally of Wakanda.",
+   "origin": "Namor is the king of Talokan, revered by his people as the feathered serpent god K'uk'ulkan. In 1571, his mother Fen drank a herb containing vibranium while pregnant to avoid smallpox, which forced her and the Yucatan people to move to the sea floor and found Talokan. When Riri Williams' vibranium detector threatened the kingdom, he forced Wakanda into an alliance and demanded that they hand over Riri. After the battle between the two nations, he and Shuri agreed to a truce and became allies.",
+   "powers": "The herb made him a mutant from birth: pointed ears, wings on his ankles that let him fly, and the ability to breathe both on land and underwater.",
+   "family": "His mother is Fen. His cousin is Namora.",
+   "comics": "Debuted in Marvel Comics #1 (1939) by Bill Everett (earlier in Motion Picture Funnies Weekly #1, which was not released)."
+  },
+  "namora": {
+   "bio": "A Talokan female warrior, Namor's cousin.",
+   "origin": "Namora is a Talokan female warrior, Namor's cousin and right-hand woman. She respects Namor like a father. She fought beside Namor in the war with Wakanda.",
+   "family": "Namor's cousin.",
+   "comics": "Debuted in Marvel Mystery Comics #82 (1947), drawn by Ken Bald; the writer has not been identified."
+  },
+  "attuma": {
+   "bio": "A fierce Talokan warrior.",
+   "origin": "Attuma is a warrior of the underwater kingdom of Talokan and a close ally of King Namor. He took part in the attack on Wakanda and faced Okoye.",
+   "powers": "As a Talokan, he is stronger than an ordinary person and lives underwater. He fights with traditional weapons.",
+   "comics": "Attuma debuted in Fantastic Four #33 (1964) by Stan Lee and Jack Kirby; in the comics he is a barbaric Atlantean warlord and an enemy of Namor."
+  },
+  "ironheart": {
+   "bio": "A young Chicago genius who builds her own flying armor and who made a deal with Mephisto.",
+   "origin": "Riri Williams is an MIT student who built the vibranium detector for the sea floor, which exposed Namor and the kingdom of Talokan. Okoye and Shuri tracked her down in Cambridge, Massachusetts, and she was pulled into the war between Wakanda and Talokan. She later got her own series, Ironheart.",
+   "powers": "She has no superpowers. She is an engineering genius who builds her own flying armor.",
+   "family": "Her mother is Ronnie Williams. Her stepfather Gary Williams is deceased.",
+   "comics": "A brief appearance in Invincible Iron Man vol. 2 #7 (2016), a full appearance in issue #9 the same year, created by Brian Michael Bendis and Mike Deodato."
+  },
+  "toussaint": {
+   "bio": "The secret son of T'Challa and Nakia, who will be Black Panther in the third film.",
+   "origin": "Toussaint is the son of Nakia and the late king T'Challa of Wakanda, with the royal name T'Challa II. Nakia raised him in Haiti, far from the throne of Wakanda.",
+   "family": "His father is T'Challa and his mother is Nakia."
+  },
+  "kevin-bacon": {
+   "bio": "A real-life actor, Peter Quill's idol."
+  },
+  "kraglin": {
+   "bio": "Yondu's former henchman, who inherits the Yaka arrow and joins the Guardians.",
+   "origin": "Kraglin Obfonteri is a Xandarian, first mate of Yondu Udonta's Ravager group. In 2014, when the other Ravagers mutinied, he stayed loyal to Yondu and helped rescue the Guardians from Ego. After Yondu died, he inherited the Yaka arrow along with a similar electronic fin. In 2023, he took part in the battle with Thanos and later joined the Guardians.",
+   "powers": "He has no superpowers. He controls the Yaka arrow with the electronic fin.",
+   "family": "Yondu Udonta is his leader and brother figure.",
+   "comics": "Debuted in Tales to Astonish #46 (1963) by Stan Lee, Ernie Hart and Don Heck."
+  },
+  "cosmo": {
+   "bio": "A space dog who can move objects with her mind, a Guardians member.",
+   "origin": "Cosmo is a dog launched into space by the Soviet Union in 1966. She was brought to Knowhere by the Collector. She joined the Guardians in 2025 and looks after Knowhere.",
+   "powers": "The space flight gave her psychic powers: moving objects with her mind, reading thoughts and speaking.",
+   "family": "She is close to Rocket and Kraglin.",
+   "comics": "Cosmo debuted in Nova vol. 4 #8 (2008) by Dan Abnett and Andy Lanning; in the comics Cosmo is a male dog."
+  },
+  "kang": {
+   "bio": "A conqueror of many timelines, exiled to the Quantum Realm by his own variants."
+  },
+  "modok": {
+   "bio": "Darren Cross (Yellowjacket), who survived deformed after Ant-Man and was rebuilt by Kang. The same person, given a separate entry for his new form."
+  },
+  "jentorra": {
+   "bio": "Leader of the resistance of the Quantum Realm people."
+  },
+  "krylar": {
+   "bio": "A Quantum Realm noble who follows Kang."
+  },
+  "immortus": {
+   "bio": "One of the three variants who head the Council of Kangs."
+  },
+  "high-evolutionary": {
+   "bio": "A scientist who created Rocket and many species in pursuit of a perfect society."
+  },
+  "adam-warlock": {
+   "bio": "A perfect being created by the Sovereign, who later joins the Guardians."
+  },
+  "lylla": {
+   "bio": "A lab otter, Rocket's first friend."
+  },
+  "gravik": {
+   "bio": "A rebel Skrull leader who wants to take over Earth."
+  },
+  "giah": {
+   "bio": "Talos' daughter, a Super-Skrull who carries the powers of many heroes."
+  },
+  "sonya-falsworth": {
+   "bio": "An MI6 officer, Fury's unpredictable ally."
+  },
+  "raava": {
+   "bio": "A Skrull who poses as James Rhodes in the White House."
+  },
+  "varra": {
+   "bio": "Nick Fury's Skrull wife."
+  },
+  "dar-benn": {
+   "bio": "A Kree leader who wants to save Hala by taking resources from elsewhere."
+  },
+  "prince-yan": {
+   "name": "Prince Yan",
+   "bio": "The prince of Aladna, a planet where people communicate by singing."
+  },
+  "binary": {
+   "bio": "Maria Rambeau of a universe with X-Men, who carries the Binary power."
+  },
+  "beast-binary": {
+   "name": "Hank McCoy / Beast (Binary universe)",
+   "bio": "Beast takes care of Monica after she is stuck in another universe. It is unclear whether he is the Beast of Earth-10005."
+  },
+  "henry-lopez": {
+   "bio": "Maya's uncle, owner of the roller rink in Tamaha."
+  },
+  "chula": {
+   "bio": "Maya Lopez's grandmother."
+  },
+  "bonnie": {
+   "bio": "Maya's cousin and childhood friend."
+  },
+  "biscuits": {
+   "bio": "Maya's kind cousin."
+  },
+  "wolverine-dp3": {
+   "bio": "A Wolverine regarded as the worst in the multiverse for leaving the X-Men to die. Now he lives on Earth-10005 with Deadpool and Laura."
+  },
+  "cassandra-nova": {
+   "bio": "Charles Xavier's twin sister, ruler of the Void."
+  },
+  "mr-paradox": {
+   "bio": "A TVA employee who wants to erase dying timelines early."
+  },
+  "gambit": {
+   "bio": "A mutant who channels kinetic energy into cards. Returns from the Void and is present among the X-Men in Doomsday.",
+   "origin": "Remy LeBeau is a mutant who never had his own film, banished to The Void. He joined the resistance with Blade, Elektra and X-23 to help Deadpool and Wolverine against Cassandra Nova.",
+   "powers": "A gene mutation gives him the ability to channel kinetic energy into objects so they explode, usually playing cards. He also fights well with a staff.",
+   "comics": "Gambit debuted in The Uncanny X-Men Annual #14 and The Uncanny X-Men #266 (1990) by Chris Claremont and Jim Lee; in the comics he is a longtime X-Men member from New Orleans, while the film version is a version that never had its own debut."
+  },
+  "pyro": {
+   "bio": "A fire-controlling mutant, once a follower of Magneto, banished to the Void as Cassandra's henchman.",
+   "origin": "John Allerdyce was a student at Xavier's school who was dissatisfied with the X-Men's way of life. At the end of X2, he followed Magneto. In Deadpool & Wolverine, he serves Cassandra Nova as a henchman in The Void but secretly passes information to Paradox.",
+   "powers": "A gene mutation gives him the ability to control fire, but he cannot create it himself, so he must use a lighter.",
+   "comics": "Pyro debuted in Uncanny X-Men #141 (1981) by Chris Claremont and John Byrne; in the comics he is an Australian in the Brotherhood of Evil Mutants."
+  },
+  "rio-vidal": {
+   "bio": "The embodiment of Death, Agatha's ex-lover."
+  },
+  "lilia-calderu": {
+   "bio": "A 450-year-old Sicilian witch who lives her life out of order."
+  },
+  "jennifer-kale": {
+   "bio": "A potion-making witch, a survivor of the Witches' Road."
+  },
+  "alice-wu-gulliver": {
+   "bio": "A protective witch, the daughter of a rock star."
+  },
+  "sharon-davis": {
+   "bio": "A Westview resident once controlled by Wanda, known as Mrs. Hart.",
+   "origin": "Sharon Davis is a Westview resident, Todd Davis' wife. When Wanda created the world of Westview, she was turned into \"Mrs. Hart\", Arthur Hart's wife and a neighbor of Wanda and Vision. Many years later, Agatha Harkness pulled her into the coven to replace the Green Witch on the Witches' Road. She died of poisoning in one of the trials on that road.",
+   "powers": "No superpowers.",
+   "family": "Her husband is Todd Davis."
+  },
+  "nicholas-scratch": {
+   "bio": "Agatha's son, co-author of the Witches' Road song."
+  },
+  "spider-man-yfn": {
+   "bio": "A Spider-Man sponsored by Norman Osborn instead of Tony Stark.",
+   "origin": "Peter Parker is a new student turned hero in the universe of Your Friendly Neighborhood Spider-Man. He was sponsored by Norman Osborn instead of Tony Stark. He gradually doubts Norman's heavy-handed advice.",
+   "powers": "Spider venom gives him strength, agility, spider-sense and the ability to cling to walls.",
+   "family": "He lives with Aunt May. Harry Osborn and Nico Minoru are close friends.",
+   "comics": "Debuted in Amazing Fantasy #15 (1962) by Stan Lee and Steve Ditko."
+  },
+  "norman-osborn-yfn": {
+   "bio": "The boss of Oscorp, Peter's scheming mentor.",
+   "origin": "Norman Osborn is the boss of Oscorp. He sponsors Spider-Man in place of Tony Stark but hides his own goals. He advises Peter to use heavy-handed methods.",
+   "powers": "An ordinary person, a wealthy businessman and scientist.",
+   "family": "He is Harry Osborn's father.",
+   "comics": "The Green Goblin debuted in The Amazing Spider-Man #14 (1964), and the Norman Osborn identity was revealed in #37 (1966), by Stan Lee and Steve Ditko."
+  },
+  "nico-minoru-yfn": {
+   "bio": "Peter's close friend, who hides the origin of her magic.",
+   "origin": "Nico Minoru is Peter's close friend at school. She hides her magical abilities and where they come from.",
+   "powers": "She has magical abilities.",
+   "comics": "Debuted in Runaways #1 (2003) by Brian K. Vaughan and Adrian Alphona. In the comics, she is the child of two sorcerers in the Pride group and does not know Peter."
+  },
+  "tombstone-yfn": {
+   "bio": "A model student drawn into a gang, who gets a body hard as stone.",
+   "origin": "Lonnie Lincoln is a model student and football star at Peter's school. He was drawn into a gang, his body was transformed and he later took over the 110th gang.",
+   "powers": "His transformed body gives him skin hard as stone and superhuman strength.",
+   "comics": "Debuted in Web of Spider-Man #36 (1988) by Gerry Conway and Alex Saviuk."
+  },
+  "harry-osborn-yfn": {
+   "bio": "Norman's son, a friend of Spider-Man and the founder of W.E.B.",
+   "origin": "Harry Osborn is Norman's son and Peter's friend. He is enthusiastic about Spider-Man and set up the W.E.B. project to support the hero. He is caught between his friends and his father.",
+   "powers": "An ordinary person.",
+   "family": "He is Norman Osborn's son and Peter's friend.",
+   "comics": "Debuted in The Amazing Spider-Man #31 (1965) by Stan Lee and Steve Ditko."
+  },
+  "doctor-octopus-yfn": {
+   "bio": "A scientist who sells technology to criminals.",
+   "origin": "Otto Octavius is a scientist in the universe of Your Friendly Neighborhood Spider-Man. He sells weapons technology to criminals. He was captured by Ross and Iron Man.",
+   "powers": "He is a genius scientist and engineer.",
+   "comics": "Debuted in The Amazing Spider-Man #3 (1963) by Stan Lee and Steve Ditko."
+  },
+  "scorpion-yfn": {
+   "bio": "Leader of the Scorpions gang, the most dangerous opponent of the first season.",
+   "origin": "Mac Gargan is the leader of the Scorpions gang in the universe of Your Friendly Neighborhood Spider-Man. He is the most dangerous opponent of the first season and nearly killed Peter.",
+   "comics": "Mac Gargan debuted in The Amazing Spider-Man #19 (1964) and became the Scorpion in #20 (1965), by Stan Lee and Steve Ditko."
+  },
+  "daredevil-yfn": {
+   "bio": "A masked hero investigating Oscorp.",
+   "origin": "In the universe of Your Friendly Neighborhood Spider-Man, Daredevil is a masked hero investigating Oscorp. He broke into Oscorp and ran into Spider-Man. He planted Jeanne Foucault inside Oscorp to keep watch.",
+   "comics": "Debuted in Daredevil #1 (1964) by Stan Lee and Bill Everett."
+  },
+  "doctor-strange-yfn": {
+   "bio": "A sorcerer who chases a symbiote through time and accidentally helps create Spider-Man."
+  },
+  "iron-man-yfn": {
+   "bio": "The Iron Man of the timeline where he is not Peter's mentor."
+  },
+  "ruth-bat-seraph": {
+   "bio": "A former Israeli Black Widow, in charge of security for President Ross."
+  },
+  "sidewinder": {
+   "bio": "Leader of the Serpent mercenary group."
+  },
+  "heather-glenn": {
+   "bio": "A psychologist, Matt Murdock's ex-girlfriend, who takes over the Muse mask.",
+   "origin": "Heather Glenn is a psychotherapist in New York who briefly dated Matt Murdock. When her patient Bastian Cooper was revealed as the killer Muse and tried to kill her, Daredevil appeared to save her, and Heather herself was the one who finished Muse. That event made her hate self-appointed vigilantes and she accepted the post of Commissioner of Mental Health under Mayor Wilson Fisk. Post-traumatic stress disorder made her see Muse in hallucinations, then she became the second Muse.",
+   "powers": "She has no superpowers. She is a psychotherapy specialist.",
+   "family": "Matt Murdock's ex-girlfriend.",
+   "comics": "Debuted in Daredevil #126 (1975) by Marv Wolfman and Bob Brown; in the comics she is only Daredevil's girlfriend, and becoming Muse is the series' own plot point."
+  },
+  "muse": {
+   "bio": "A serial killer who paints with blood."
+  },
+  "white-tiger": {
+   "bio": "A hero who carries a power amulet, killed by a corrupt police officer."
+  },
+  "white-tiger-angela": {
+   "bio": "Hector's niece, who takes back the amulet and the title.",
+   "origin": "Angela del Toro is a New York police officer, the niece of Hector Ayala. After her uncle died, she kept investigating the case and faced the serial killer Muse. She took her uncle's amulet and became the new White Tiger.",
+   "powers": "The family's jade amulet gives its wearer superhuman strength, speed and fighting skill. She also has the skills of a police officer.",
+   "family": "She is the niece of Hector Ayala, the previous White Tiger.",
+   "comics": "Debuted in Daredevil vol. 2 #58 (2004) by Brian Michael Bendis and Alex Maleev."
+  },
+  "mr-charles": {
+   "bio": "A CIA person who recruits people with superpowers for covert operations.",
+   "origin": "Mr. Charles is an influential political figure who works for CIA Director Valentina Allegra de Fontaine. He recruits people with superpowers such as Luke Cage and becomes an opponent of Mayor Wilson Fisk. When Jessica Jones refused to work for the CIA, he sent people to attack her home."
+  },
+  "bb-urich": {
+   "bio": "A young journalist, Ben Urich's niece, who secretly opposes Fisk.",
+   "origin": "BB Urich is a journalist who runs The BB Report and is the niece of Ben Urich, who was killed by Fisk. On the surface she promotes Mayor Fisk, but she secretly tries to expose him. She anonymously runs a show criticizing Fisk under the nickname 'Mayor Kingpin'.",
+   "powers": "An ordinary person, a journalist.",
+   "family": "Her uncle is the journalist Ben Urich. Daniel Blake is her friend."
+  },
+  "sheila-rivera": {
+   "bio": "Fisk's former aide, later the mayor of New York.",
+   "origin": "Sheila Rivera was the manager of Wilson Fisk's mayoral campaign, then worked in his administration while Fisk was mayor of New York. After Fisk was expelled, she became acting mayor.",
+   "powers": "No superpowers."
+  },
+  "sentry": {
+   "bio": "The only surviving test subject of the Sentry project, stronger than the whole Avengers but carrying the dark side, the Void.",
+   "origin": "Robert \"Bob\" Reynolds was once a drug addict and volunteered for an experiment by Valentina Allegra de Fontaine and the O.X.E. Group. He lost his memory but was said to be stronger than all the Avengers combined, and Valentina planned to use him in place of the Avengers. His weak mental health produced the Void persona, which swallows everything into darkness. The Thunderbolts team talked to him and helped him regain control.",
+   "powers": "The O.X.E. Group experiment gave him power beyond the Avengers. The Void persona pulls everything into darkness.",
+   "family": "Attached to the Thunderbolts team.",
+   "comics": "Debuted in The Sentry #1 (2000) by Paul Jenkins and Jae Lee."
+  },
+  "mel": {
+   "bio": "Valentina's assistant, who gradually turns against her."
+  },
+  "the-hood": {
+   "bio": "A Chicago thief boss with power from Mephisto's cloak."
+  },
+  "natalie-washington": {
+   "bio": "Riri's late best friend, recreated as an AI and then revived in a deal with Mephisto."
+  },
+  "mephisto": {
+   "bio": "A demon from another dimension who grants wishes in exchange for souls."
+  },
+  "zeke-stane": {
+   "bio": "Obadiah Stane's son, a reluctant technology dealer."
+  },
+  "ronnie-williams": {
+   "bio": "Riri's mother."
+  },
+  "xavier-washington": {
+   "bio": "Natalie's older brother, a friend of Riri."
+  },
+  "zelma-stanton": {
+   "bio": "A young witch in Chicago, a friend of Riri."
+  },
+  "john-king": {
+   "bio": "Parker Robbins' cousin and knife man."
+  },
+  "mister-fantastic": {
+   "bio": "Leader of the Fantastic Four, the best mind on Earth-828 and an old friend of Doom.",
+   "origin": "Reed Richards is a genius scientist who designed the ship that took the four into space on Earth-828. The cosmic rays gave the whole group superpowers, and Reed became the leader of the Fantastic Four. When Galactus demands his son, he must find a way to save both his family and the planet.",
+   "powers": "The cosmic rays give him the ability to stretch his body into any shape. His genius intellect is his greatest weapon.",
+   "family": "He is Sue Storm's husband and Franklin's father. Ben Grimm is his best friend.",
+   "comics": "Debuted in Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  },
+  "invisible-woman": {
+   "bio": "A Fantastic Four member, founder of the Future Foundation and Franklin's mother.",
+   "origin": "Sue Storm is a crew member on the flight into space on Earth-828. The cosmic rays gave her the ability to turn invisible and create force fields. She is a pillar of the Fantastic Four and the leader of the Future Foundation.",
+   "powers": "She turns invisible, makes other things invisible and creates very strong force fields thanks to the cosmic rays. She is also skilled at diplomacy.",
+   "family": "She is Reed Richards' wife, Franklin's mother and Johnny Storm's sister.",
+   "comics": "Debuted in The Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  }
+ }
+}

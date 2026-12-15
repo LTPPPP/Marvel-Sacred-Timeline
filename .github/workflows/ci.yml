@@ -15,19 +15,23 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 24
+          cache: npm
+      - run: npm ci
       - name: Kiểm tra logic
-        run: node --test test.mjs
+        run: npm test
+      - name: Bản dịch đủ chưa
+        run: node i18n.mjs check en
       - name: Kiểm dữ liệu và build
-        run: node build.mjs
+        run: npm run build
       - name: Lưu bản build
         uses: actions/upload-artifact@v7
         with:
-          name: dist
-          path: dist/
+          name: out
+          path: out/
           retention-days: 7

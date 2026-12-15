@@ -1,0 +1,736 @@
+{
+ "characters": {
+  "mystique": {
+   "bio": "Shapeshifting mutant, Magneto's henchwoman in the original trilogy and the one who bends the timeline in Days of Future Past.",
+   "origin": "Raven grew up with Charles Xavier as his adopted sister after sneaking into his home as a child. She followed Magneto after 1962. In the original trilogy, she is his henchwoman. In Days of Future Past, her decision not to kill Trask changes the timeline.",
+   "powers": "A genetic mutation lets her change shape into anyone. She also has scaly blue skin, agility and fighting skill.",
+   "family": "Charles Xavier is her adoptive brother. Hank McCoy has feelings for her.",
+   "comics": "Mystique debuted in Ms. Marvel #16 (1978) by Chris Claremont and Dave Cockrum. In the comics she is the mother of Nightcrawler and the adoptive mother of Rogue, not Xavier's adoptive sister."
+  },
+  "jean-grey": {
+   "bio": "The most powerful psychic of the X-Men, who becomes Phoenix twice in two different timelines.",
+   "origin": "Jean Grey is Xavier's first student and becomes a doctor and an X-Men member. She sacrifices herself at Alkali Lake, then returns as Phoenix in The Last Stand. In the new timeline, she absorbs a cosmic force during a space mission in 1992.",
+   "powers": "A genetic mutation gives her telepathy and telekinesis. The Phoenix side is a nearly limitless source of energy that Xavier had to lock away in her mind.",
+   "family": "Scott Summers is her lover. Charles Xavier is her teacher. In the original trilogy, Logan also has feelings for her.",
+   "comics": "Jean Grey debuted as Marvel Girl in The X-Men #1 (1963) by Stan Lee and Jack Kirby. In the comics the Phoenix is a separate cosmic entity, not just another side of her mind."
+  },
+  "cyclops": {
+   "bio": "X-Men leader who fires energy beams from his eyes, Jean's lover.",
+   "origin": "Scott Summers is a mutant who cannot control the energy beams from his eyes, brought to the school by Charles Xavier. He becomes the X-Men's field leader and Jean Grey's lover. In the old timeline, he is killed by Jean in her Phoenix state.",
+   "powers": "A genetic mutation makes his eyes constantly fire energy beams. He must wear glasses or a visor made of ruby quartz to hold them back.",
+   "family": "Alex Summers (Havok) is his brother in the new timeline. Jean Grey is his lover and Charles Xavier is his teacher.",
+   "comics": "Cyclops debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby. In the comics Havok is his younger brother, not his older brother as in X-Men: Apocalypse."
+  },
+  "storm": {
+   "bio": "Weather-controlling mutant and pillar of the X-Men. In the new timeline, she was once a Horseman of Apocalypse.",
+   "origin": "Ororo Munroe is a mutant brought to the school by Xavier, who becomes a teacher and a pillar of the X-Men. In the new timeline, she is a child pickpocket in Cairo recruited by Apocalypse as a Horseman, then turns to help the X-Men.",
+   "powers": "A genetic mutation gives her control over the weather: wind, lightning, storms and flight.",
+   "comics": "Storm debuted in Giant-Size X-Men #1 (1975) by Len Wein and Dave Cockrum."
+  },
+  "rogue": {
+   "bio": "A girl who absorbs memories and powers through her skin, whom Logan treats like a little sister.",
+   "origin": "Marie runs away from home after her first kiss with her boyfriend puts him in a coma. She meets Logan in Canada and is brought to Xavier's school. Magneto captures her to use her power to run a machine that turns people into mutants.",
+   "powers": "A genetic mutation makes her absorb the memories, life force and powers of others when her skin touches theirs, and she cannot control it.",
+   "family": "Logan treats her like a little sister. Bobby Drake is her boyfriend.",
+   "comics": "Rogue debuted in Avengers Annual #10 (1981) by Chris Claremont and Michael Golden. In the comics she first appears as a villain of the Brotherhood and is Mystique's adopted daughter."
+  },
+  "beast": {
+   "bio": "Blue-furred scientist, a member of the first X-Men team and later a cabinet secretary.",
+   "origin": "Hank McCoy is a young scientific genius working for the CIA when Charles Xavier finds him. He tries to cure his deformed feet with a serum and accidentally turns into a blue-furred creature. In the old timeline, he becomes the Secretary of Mutant Affairs before returning to fight alongside the X-Men.",
+   "powers": "A genetic mutation gives him beast-like strength, speed and agility. He is also an outstanding scientist who built Cerebro and the Blackbird jet.",
+   "family": "Charles Xavier is his teacher and close friend. In the new timeline, he has feelings for Raven (Mystique).",
+   "comics": "Beast debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby. In the comics he first had only large, strong hands and feet, and the blue fur came later."
+  },
+  "nightcrawler": {
+   "bio": "Blue-skinned teleporting mutant, devout and kind.",
+   "origin": "Kurt Wagner is a German mutant who once performed in a circus. In X2, he is brainwashed by Stryker into attacking the President, then helps the X-Men. In the new timeline, he is rescued by Mystique from a cage fighting arena in East Berlin in 1983.",
+   "powers": "A genetic mutation gives him instant teleportation, plus agility and a nimble tail.",
+   "family": "He is a devout Catholic.",
+   "comics": "Nightcrawler debuted in Giant-Size X-Men #1 (1975), created by Dave Cockrum. In the comics he is Mystique's son."
+  },
+  "iceman": {
+   "bio": "Ice mutant who grew up at Xavier's school and fights to the end in the Sentinel future.",
+   "origin": "Bobby Drake is a student at Xavier's school, close to Rogue and later her boyfriend. In X2, he reveals to his family that he is a mutant. He becomes an X-Men member and fights to the end in the Sentinel future.",
+   "powers": "A genetic mutation gives him the ability to lower temperatures, create ice and turn his body into ice.",
+   "family": "The Drake family lives in Boston. His younger brother Ronny calls the police when he learns Bobby is a mutant. Rogue is his girlfriend, and later he grows close to Kitty Pryde.",
+   "comics": "Iceman debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "kitty-pryde": {
+   "bio": "Mutant who phases through matter and sends Logan's consciousness back to 1973.",
+   "origin": "Kitty Pryde is a student and then an X-Men member at Xavier's school. In the Sentinel future, she uses her power to send Logan's consciousness back to 1973 and holds his consciousness there.",
+   "powers": "A genetic mutation lets her phase through matter. In Days of Future Past, she can also send another person's consciousness into the past.",
+   "family": "Bobby Drake has feelings for her in The Last Stand.",
+   "comics": "Kitty Pryde debuted in Uncanny X-Men #129 (1980) by Chris Claremont and John Byrne. In the comics' Days of Future Past, it is Kitty herself whose consciousness is sent to the past, not Logan."
+  },
+  "sabretooth": {
+   "bio": "Savage beast mutant, Magneto's henchman in the 2000 film and Logan's brother in Origins.",
+   "origin": "In the 2000 X-Men film, Sabretooth is Magneto's violent henchman. X-Men Origins: Wolverine shows that Victor Creed is Logan's brother, who fights in many wars and then joins Stryker's team. In Deadpool & Wolverine, he is beaten by Logan in The Void.",
+   "powers": "A genetic mutation gives him strength, animal senses, claws and a healing factor.",
+   "family": "Logan is his younger brother in X-Men Origins: Wolverine.",
+   "comics": "Sabretooth debuted in Iron Fist #14 (1977) by Chris Claremont and John Byrne."
+  },
+  "william-stryker": {
+   "bio": "Military man behind Weapon X and Logan's adamantium skeleton, a recurring enemy across several films.",
+   "origin": "William Stryker is a U.S. Army officer who hates mutants after his mutant son causes the death of his wife. He founds Team X and is behind the Weapon X program that bonds adamantium to Logan's bones. In X2, he attacks Xavier's school and plans to use Cerebro to kill every mutant.",
+   "powers": "A normal human, a soldier and a scientist. He uses a drug extracted from his son's brain fluid to control mutants.",
+   "family": "His son is Jason Stryker, a mutant with the power to create illusions.",
+   "comics": "William Stryker debuted in the graphic novel X-Men: God Loves, Man Kills (1982) by Chris Claremont and Brent Anderson. In the comics he is a fanatical preacher with no connection to Weapon X."
+  },
+  "juggernaut-fox": {
+   "bio": "The unstoppable mutant, who appears in The Last Stand and in another version in Deadpool 2.",
+   "origin": "Cain Marko is an imprisoned mutant, freed by Magneto to join the Brotherhood in The Last Stand. In Deadpool 2, another version is held in the Ice Box and is released by Russell.",
+   "powers": "In the films, his power is a genetic mutation: unstoppable strength and momentum. His helmet blocks telepathy.",
+   "family": "In Deadpool 2, he becomes Russell's ally.",
+   "comics": "Juggernaut debuted in The X-Men #12 (1965) by Stan Lee and Jack Kirby. In the comics he is Xavier's stepbrother and gets his power from the Gem of Cyttorak, and he is not a mutant."
+  },
+  "deadpool": {
+   "bio": "Immortal mercenary who knows he is in a movie. The first Fox character to cross over into the MCU, starring in Deadpool & Wolverine.",
+   "origin": "Wade Wilson is a former special forces soldier who works as a mercenary. When he is dying of cancer, he joins Ajax's Weapon X program and is tortured to trigger his mutant gene. He survives with a healing factor but disfigured skin, then becomes Deadpool to take revenge.",
+   "powers": "The Weapon X program activates a healing factor that makes him nearly immortal. He is skilled with swords, guns and close combat, and he knows he is in a movie.",
+   "family": "Vanessa Carlysle is the woman he loves. His close friends include Weasel, Blind Al, Dopinder, Peter and Colossus.",
+   "comics": "Deadpool debuted in The New Mutants #98 (1991) by Rob Liefeld and Fabian Nicieza."
+  },
+  "gambit-origins": {
+   "bio": "Card-playing mutant who charges objects with energy, the version played by Taylor Kitsch."
+  },
+  "silver-fox": {
+   "bio": "Logan's former lover, used by Stryker."
+  },
+  "sebastian-shaw": {
+   "bio": "Energy-absorbing mutant and head of the Hellfire Club, who creates Magneto's hatred."
+  },
+  "moira-mactaggert-fox": {
+   "bio": "CIA agent, ally and the woman Charles loves.",
+   "origin": "Moira MacTaggert is a CIA agent who discovers the Hellfire Club and asks Charles Xavier for help in 1962. After the Cuban battle, Charles erases her memory. In 1983, she meets the X-Men again while investigating Apocalypse.",
+   "powers": "A normal human, a trained intelligence agent.",
+   "family": "Charles Xavier has feelings for her. In Apocalypse, she has a son.",
+   "comics": "Moira MacTaggert debuted in The X-Men #96 (1975) by Chris Claremont and Dave Cockrum. In the comics she is a Scottish geneticist, not a CIA agent."
+  },
+  "emma-frost-fox": {
+   "bio": "Diamond-form psychic of the Hellfire Club."
+  },
+  "mariko-yashida": {
+   "bio": "Heir to the Yashida corporation, the woman Logan loves in Japan."
+  },
+  "yukio-fox": {
+   "bio": "Swordswoman who sees other people's deaths before they happen. Different from Yukio in Deadpool 2."
+  },
+  "silver-samurai": {
+   "bio": "The soldier Logan saved in Nagasaki, who in old age wants to steal his immortality."
+  },
+  "viper-fox": {
+   "bio": "Mutant who uses venom and serves Yashida."
+  },
+  "quicksilver-fox": {
+   "bio": "Super-fast kid, Magneto's son in the Fox films, different from the MCU's Pietro.",
+   "origin": "Peter Maximoff is a super-fast teenager whom Logan and Charles ask to break into the Pentagon prison to rescue Magneto in 1973. In 1983, he saves the whole Xavier school from an explosion. He knows Magneto is his father but has not dared to tell him.",
+   "powers": "A genetic mutation gives him super speed, enough to make everything around him seem frozen.",
+   "family": "Magneto is his father. He lives with his mother and has a younger sister.",
+   "comics": "Quicksilver debuted in The X-Men #4 (1964) by Stan Lee and Jack Kirby. In the comics his name is Pietro and he is Wanda's twin brother."
+  },
+  "bolivar-trask": {
+   "bio": "Inventor of the Sentinels, whose death once led to a doomed future."
+  },
+  "vanessa-carlysle": {
+   "bio": "Wade's love, the person who makes him want to be better.",
+   "origin": "Vanessa is a sex worker who meets Wade at a bar and becomes his lover, then his fiancee. Wade leaves her when he gets cancer. She is kidnapped by Ajax, dies at the start of Deadpool 2, then is saved by Wade using Cable's time travel device.",
+   "powers": "A normal human.",
+   "family": "Wade Wilson is her lover. By Deadpool & Wolverine, the two have broken up.",
+   "comics": "Vanessa Carlysle debuted in X-Force #19 (1993) by Fabian Nicieza and Greg Capullo, and was later established to have appeared since The New Mutants #98 (1991). In the comics she is the shapeshifting mutant Copycat."
+  },
+  "ajax": {
+   "bio": "The man who tortures Wade and triggers his mutant gene."
+  },
+  "colossus": {
+   "bio": "Upright steel-skinned X-Man, Deadpool's conscience.",
+   "origin": "Piotr Rasputin is a Russian mutant who appears as a student at Xavier's school in X2. In the Deadpool films, he is an X-Men member who tries to pull Deadpool onto the heroic path.",
+   "powers": "A genetic mutation lets him turn his body into organic steel, giving him great strength and durability.",
+   "comics": "Colossus debuted in Giant-Size X-Men #1 (1975) by Len Wein and Dave Cockrum."
+  },
+  "negasonic-teenage-warhead": {
+   "bio": "X-Men trainee who can explode, Yukio's girlfriend.",
+   "origin": "Ellie Phimister is an X-Men trainee who follows Colossus to bring Deadpool back. She is surly but gradually grows close to Wade. In Deadpool 2, she has Yukio as her girlfriend.",
+   "powers": "A genetic mutation lets her create energy explosions from her body, and she can fly by the blast's thrust.",
+   "family": "Yukio is her girlfriend.",
+   "comics": "Negasonic Teenage Warhead debuted in New X-Men #115 (2001) by Grant Morrison and Frank Quitely."
+  },
+  "blind-al": {
+   "bio": "Blind elderly roommate whose tongue is as sharp as Wade's.",
+   "origin": "Blind Al is a blind old woman who shares an apartment with Wade Wilson. She knows everything about Wade and trades barbs with him just as bitterly.",
+   "powers": "A normal human. She is skilled at assembling IKEA furniture despite being unable to see, and has a mysterious past she often hints at.",
+   "comics": "Blind Al debuted in Deadpool #1 (1997) by Joe Kelly and Ed McGuinness. In the comics she is a hostage held by Deadpool, and their relationship is much darker than in the films."
+  },
+  "weasel": {
+   "bio": "Owner of the mercenary bar, Wade's friend.",
+   "origin": "Weasel is the owner of the bar Sister Margaret's, where mercenaries gather, and he is Wade's close friend. He takes bets in the bar on who lives and who dies.",
+   "powers": "A normal human with wide connections among mercenaries.",
+   "family": "Wade Wilson is his close friend.",
+   "comics": "Weasel (Jack Hammer) debuted in Cable #3 (1993) by Fabian Nicieza and Klaus Janson."
+  },
+  "cable": {
+   "bio": "Half-machine warrior from the future, who goes from enemy to Deadpool's ally."
+  },
+  "domino": {
+   "bio": "Mercenary with super luck."
+  },
+  "russell-collins": {
+   "bio": "Fire-shooting teenager whom Deadpool pulls back from a path of killing."
+  },
+  "peter-wisdom": {
+   "bio": "Normal human in X-Force, Wade's friend, who returns in Deadpool & Wolverine.",
+   "origin": "Peter is an ordinary man with no powers who applies to Deadpool's X-Force only because he read the ad. He is one of the few X-Force members who survive the first parachute jump. In Deadpool & Wolverine, he works selling cars with Wade and encourages Wade to become Deadpool again.",
+   "powers": "A normal human with no superpowers.",
+   "comics": "Pete Wisdom debuted in Excalibur #86 (1995) by Warren Ellis and Ken Lashley. In the comics he is a British intelligence agent who can throw 'hot knives' of energy, very different from the ordinary man in the films."
+  },
+  "apocalypse": {
+   "bio": "Ancient mutant who considers himself a god.",
+   "origin": "En Sabah Nur is the first mutant, worshiped as a god in ancient Egypt. In 3600 BC, he is betrayed and buried under a pyramid. In 1983, he awakens and recruits four Horsemen, Magneto, Storm, Psylocke and Angel, to cleanse the world.",
+   "powers": "He can transfer his consciousness into another mutant's body to take their powers, so he lives for many thousands of years. He controls matter, teleports and amplifies the power of his Horsemen.",
+   "comics": "Apocalypse made a brief appearance in X-Factor #5 and fully debuted in X-Factor #6 (1986), by Louise Simonson and Jackson Guice."
+  },
+  "x-23": {
+   "bio": "Logan's genetic daughter from the Transigen program, who returns in Deadpool & Wolverine.",
+   "origin": "Laura is created by Transigen from Logan's DNA as a living weapon. In 2029, the girl escapes from the lab and is taken by Logan to the Canadian border. In Deadpool & Wolverine, she is in The Void and persuades Logan to fight.",
+   "powers": "Genes from Logan give her a healing factor, animal senses and adamantium claws on her hands and feet.",
+   "family": "Logan is her genetic father. Gabriela Lopez is the nurse who saved her from Transigen.",
+   "comics": "X-23 debuted in the animated series X-Men: Evolution (2003), created by Craig Kyle and Christopher Yost, and then entered the comics in NYX #3 (2004)."
+  },
+  "caliban": {
+   "bio": "Albino mutant who tracks other mutants. The Apocalypse version is played by a different actor.",
+   "origin": "Caliban is an albino mutant with the ability to detect other mutants. In X-Men: Apocalypse, he is a black market information dealer in East Berlin. In Logan, he lives with Logan at the Mexican border and helps care for the frail Charles Xavier.",
+   "powers": "A genetic mutation lets him sense and track other mutants. He is very sensitive to sunlight.",
+   "comics": "Caliban debuted in Uncanny X-Men #148 (1981) by Chris Claremont and Dave Cockrum."
+  },
+  "donald-pierce": {
+   "bio": "Leader of the half-machine Reavers of Transigen."
+  },
+  "zander-rice": {
+   "bio": "Transigen scientist who creates Laura and X-24."
+  },
+  "vuk": {
+   "bio": "Leader of the D'Bari race who hunts the power of the Phoenix."
+  },
+  "dani-moonstar": {
+   "bio": "Cheyenne girl who makes other people's fears real."
+  },
+  "magik": {
+   "bio": "Space-bending sorceress with the Soulsword."
+  },
+  "wolfsbane": {
+   "bio": "Scottish mutant who turns into a werewolf."
+  },
+  "cannonball": {
+   "bio": "Mutant who flies like a cannonball."
+  },
+  "sunspot": {
+   "bio": "Mutant who absorbs and emits heat. Another version appears in the future of Days of Future Past."
+  },
+  "cecilia-reyes": {
+   "bio": "Doctor who creates energy shields, working for Essex."
+  },
+  "legion": {
+   "bio": "Charles Xavier's son, a mutant who can bend reality and has a fragmented mind."
+  },
+  "syd-barrett": {
+   "bio": "Girl who swaps bodies on touch, David's love and counterweight."
+  },
+  "shadow-king-legion": {
+   "bio": "Psychic parasite living in David's head."
+  },
+  "professor-x-legion": {
+   "bio": "The Legion series' version of Xavier, David's father."
+  },
+  "reed-strucker": {
+   "bio": "Prosecutor who becomes a protector of mutants."
+  },
+  "caitlin-strucker": {
+   "bio": "Nurse, the mother who holds the Strucker family together."
+  },
+  "lauren-strucker": {
+   "bio": "Mutant who creates force shields."
+  },
+  "andy-strucker": {
+   "bio": "Mutant who breaks down matter, easily pulled in by extremists."
+  },
+  "polaris": {
+   "bio": "Magneto's daughter who controls magnetic fields."
+  },
+  "eclipse": {
+   "bio": "Light-controlling mutant of the underground."
+  },
+  "blink-gifted": {
+   "bio": "Mutant who opens teleport portals, the version in The Gifted."
+  },
+  "thunderbird": {
+   "bio": "Underground leader with superior senses and strength."
+  },
+  "spider-man-raimi": {
+   "bio": "Tobey Maguire's Spider-Man, who shoots webs from his wrists. Meets the MCU's Peter Parker in No Way Home under the nickname \"Peter-Two\".",
+   "origin": "Peter Parker is a shy student in Queens, bitten by a genetically modified spider on a field trip. He refuses to stop a robber, and that man later shoots Uncle Ben dead. He becomes Spider-Man to live up to his uncle's teaching.",
+   "powers": "The genetically modified spider gives him strength, agility, spider sense and the ability to shoot webs directly from his wrists.",
+   "family": "He is the nephew of May and Ben Parker. He loves Mary Jane Watson, and Harry Osborn is his best friend.",
+   "comics": "Debuted in Amazing Fantasy #15 (1962) by Stan Lee and Steve Ditko."
+  },
+  "green-goblin": {
+   "bio": "Scientist with a demonic personality, the greatest enemy of Raimi's Peter and the one who kills the MCU's Aunt May in No Way Home.",
+   "origin": "Norman Osborn is the owner of Oscorp. When his military project is about to be cut, he tests a strength-enhancing serum on himself. The drug drives him mad and splits off the Green Goblin personality.",
+   "powers": "The serum gives him superhuman strength and durability. He uses a flying glider, pumpkin bombs and Oscorp military armor.",
+   "family": "He is Harry Osborn's father.",
+   "comics": "Green Goblin debuted in The Amazing Spider-Man #14 (1964) by Stan Lee and Steve Ditko."
+  },
+  "mary-jane-raimi": {
+   "bio": "Peter's love in Raimi's films, an actress who is always pulled into danger.",
+   "origin": "Mary Jane Watson is the girl next door whom Peter has secretly loved since childhood. She pursues an acting career and is taken hostage several times by Spider-Man's enemies. She knows Peter is Spider-Man and chooses to stay with him.",
+   "powers": "A normal human, an actress and singer.",
+   "family": "She is Peter Parker's lover and once dated Harry Osborn.",
+   "comics": "Made a brief appearance in The Amazing Spider-Man #25 (1965) and fully appeared in #42 (1966)."
+  },
+  "harry-osborn-raimi": {
+   "bio": "Peter's best friend, haunted by his father's death.",
+   "origin": "Harry Osborn is Norman's son and Peter's best friend. He believes Spider-Man killed his father. After discovering that Peter is Spider-Man, he uses his father's technology to become the New Goblin, and finally sacrifices himself to save Peter.",
+   "powers": "He uses Oscorp's serum and Goblin technology, which give him strength and a flying glider.",
+   "family": "He is Norman Osborn's son and Peter's best friend. He once dated Mary Jane.",
+   "comics": "Debuted in The Amazing Spider-Man #31 (1965) by Stan Lee and Steve Ditko."
+  },
+  "aunt-may-raimi": {
+   "bio": "Peter's aunt, the moral compass of the trilogy.",
+   "origin": "May Parker raises Peter after his parents die, together with her husband Ben. After Ben's death, she lives alone and always worries about Peter. She is his moral anchor, reminding Peter that everybody needs a hero.",
+   "powers": "A normal human.",
+   "family": "She is Ben Parker's wife and Peter's aunt.",
+   "comics": "Debuted as Aunt May in Strange Tales #97 (1962), and was named May Parker from Amazing Fantasy #15 (1962), by Stan Lee and Steve Ditko."
+  },
+  "uncle-ben-raimi": {
+   "bio": "The uncle whose death creates Spider-Man.",
+   "origin": "Ben Parker is Peter's uncle, who raises him together with his wife May. He teaches Peter that with great power comes great responsibility. He is shot dead by a robber, which leads Peter to become Spider-Man.",
+   "powers": "A normal human.",
+   "family": "He is May Parker's husband and Peter's uncle.",
+   "comics": "Debuted as Uncle Ben in Strange Tales #97 (1962), and was named Ben Parker from Amazing Fantasy #15 (1962), by Stan Lee and Steve Ditko."
+  },
+  "j-jonah-jameson-raimi": {
+   "bio": "Owner of the Daily Bugle who hates Spider-Man. J. K. Simmons later plays a different version in the MCU.",
+   "origin": "J. Jonah Jameson is the editor-in-chief of the Daily Bugle, who hates Spider-Man and calls him a menace. He hires Peter to photograph Spider-Man without knowing who Peter is.",
+   "powers": "A normal human, a journalist.",
+   "comics": "Debuted in The Amazing Spider-Man #1 (1963) by Stan Lee and Steve Ditko."
+  },
+  "doctor-octopus": {
+   "bio": "Physicist dominated by four mechanical arms, cured by the MCU's Peter Parker in No Way Home.",
+   "origin": "Otto Octavius is a physicist funded by Oscorp to build a fusion reactor. He uses four mechanical arms controlled by a neural chip. The failed experiment kills his wife and destroys the chip, and the artificially intelligent arms take control of him.",
+   "powers": "Four mechanical arms attached to his spine give him strength and the ability to climb. He is also a genius scientist.",
+   "family": "His wife is Rosie, who dies in the experiment. He is someone Peter admires.",
+   "comics": "Debuted in The Amazing Spider-Man #3 (1963) by Stan Lee and Steve Ditko."
+  },
+  "sandman": {
+   "bio": "Thief who turns to sand because he wants to save his daughter, returns in No Way Home.",
+   "origin": "Flint Marko is an escaped convict who needs money to treat his daughter's illness. While fleeing, he falls into a particle test machine and is turned into sand. It turns out he is the man who actually shot Ben Parker dead.",
+   "powers": "The experiment turned his body into sand, giving him the ability to shapeshift, grow and heal.",
+   "family": "He has a sick daughter, Penny, and an ex-wife, Emma.",
+   "comics": "Debuted in The Amazing Spider-Man #4 (1963) by Stan Lee and Steve Ditko."
+  },
+  "venom-raimi": {
+   "bio": "Reporter who receives the symbiote Peter threw away, not Tom Hardy's Venom."
+  },
+  "gwen-stacy-raimi": {
+   "bio": "Police captain's daughter, Peter's classmate."
+  },
+  "spider-man-webb": {
+   "bio": "Andrew Garfield's Spider-Man, who carries the pain of losing Gwen. He is redeemed when he catches MJ in No Way Home under the nickname \"Peter-Three\".",
+   "origin": "Peter Parker is a teenager raised by Aunt May and Uncle Ben after his parents disappear. While learning about his father, he is bitten by a genetically modified spider at Oscorp. Uncle Ben is shot dead after Peter's moment of indifference, and he puts on the Spider-Man suit while hunting for his uncle's killer.",
+   "powers": "Genetically modified spider venom gives him strength, agility, spider sense and wall-crawling. He builds his own web-shooting devices from Oscorp's thread.",
+   "family": "He is the son of Richard and Mary Parker and the nephew of May and Ben. His lover is Gwen Stacy.",
+   "comics": "Debuted in Amazing Fantasy #15 (1962) by Stan Lee and Steve Ditko."
+  },
+  "gwen-stacy-webb": {
+   "bio": "Young scientist, Peter's love, who dies in the fight with the Goblin.",
+   "origin": "Gwen Stacy is Peter's smart classmate and an intern at Oscorp. She knows Peter is Spider-Man and helps him against the Lizard. She dies falling during the battle with the Green Goblin.",
+   "powers": "A normal human, a young scientist.",
+   "family": "She is George Stacy's daughter and Peter's lover.",
+   "comics": "Debuted in The Amazing Spider-Man #31 (1965) by Stan Lee and Steve Ditko. In the comics she also dies at the hands of the Green Goblin in The Night Gwen Stacy Died (1973)."
+  },
+  "lizard": {
+   "bio": "One-armed biologist who turns into a giant reptile, returns in No Way Home.",
+   "origin": "Curt Connors is a biologist who lost an arm, working at Oscorp with Richard Parker on cross-species genetics. He injects himself with a serum made from lizard genes to regrow the arm, but turns into the Lizard. He wants to turn the whole city into reptiles.",
+   "powers": "The serum gives him strength, the ability to regrow limbs and a giant reptilian form.",
+   "family": "He is Richard Parker's colleague.",
+   "comics": "Debuted in The Amazing Spider-Man #6 (1963) by Stan Lee and Steve Ditko."
+  },
+  "electro": {
+   "bio": "Electrical engineer who longs to be noticed, returns in No Way Home.",
+   "origin": "Max Dillon is an electrical engineer at Oscorp, lonely and a fan of Spider-Man. While repairing power lines, he is shocked and falls into a tank of genetically modified electric eels, becoming Electro. Feeling betrayed by Spider-Man, he grows hateful.",
+   "powers": "The accident gives him the ability to absorb and control electricity and turn into electrical energy.",
+   "comics": "Debuted in The Amazing Spider-Man #9 (1964) by Stan Lee and Steve Ditko."
+  },
+  "george-stacy-webb": {
+   "bio": "New York police captain, Gwen's father.",
+   "origin": "George Stacy is a New York police captain who hunts Spider-Man. When he learns Peter is Spider-Man, he helps him against the Lizard and dies protecting the city. Before dying, he makes Peter promise to stay away from Gwen.",
+   "powers": "A normal human, a police officer.",
+   "family": "He is Gwen Stacy's father.",
+   "comics": "Debuted in The Amazing Spider-Man #56 (1968) by Stan Lee and John Romita Sr."
+  },
+  "aunt-may-webb": {
+   "bio": "The aunt who raises Peter alone after Uncle Ben's death.",
+   "origin": "May Parker and her husband Ben raise Peter after his parents leave. Ben dies because of a robber, and she raises Peter alone. She knows secrets about Peter's parents and tells him in the second film.",
+   "powers": "A normal human. In the second film, she studies to become a nurse.",
+   "family": "She is Ben Parker's wife and Peter's guardian.",
+   "comics": "Debuted as Aunt May in Strange Tales #97 (1962), and was named May Parker from Amazing Fantasy #15 (1962), by Stan Lee and Steve Ditko."
+  },
+  "uncle-ben-webb": {
+   "bio": "Peter's uncle in the Webb version."
+  },
+  "harry-osborn-webb": {
+   "bio": "Seriously ill heir to Oscorp, who causes Gwen's death."
+  },
+  "rhino-webb": {
+   "bio": "Russian robber in mechanical armor."
+  },
+  "venom": {
+   "bio": "Reporter and symbiote sharing one body. Once strayed into the MCU between Let There Be Carnage and No Way Home and was sent back.",
+   "origin": "Eddie Brock is an investigative reporter in San Francisco who loses his job after confronting Carlton Drake of the Life Foundation. While sneaking into the lab, he is taken over by an alien symbiote named Venom. The two gradually become an anti-hero pair, eating bad guys and protecting the city.",
+   "powers": "The symbiote gives him strength, speed, a healing factor, shapeshifting and the ability to create tentacles. It fears loud sounds and fire.",
+   "family": "He was once engaged to Anne Weying. Mrs. Chen is a close acquaintance.",
+   "comics": "The symbiote debuted in The Amazing Spider-Man #252 (1984) as an alien costume. Venom fully debuted in #300 (1988), created by David Michelinie and Todd McFarlane."
+  },
+  "anne-weying": {
+   "bio": "Lawyer, Eddie's ex, once She-Venom.",
+   "origin": "Anne Weying is a San Francisco lawyer and Eddie Brock's fiancee. She breaks up with Eddie when he secretly reads her firm's documents to investigate the Life Foundation. She briefly carries the Venom symbiote to save Eddie, and later gets engaged to Dan Lewis.",
+   "powers": "A normal human, a lawyer. While carrying Venom, she becomes She-Venom with the symbiote's power.",
+   "family": "She is Eddie Brock's former fiancee and Dan Lewis's fiancee.",
+   "comics": "Debuted in The Amazing Spider-Man #375 (1993) by David Michelinie and Mark Bagley. She became She-Venom in Venom: Sinner Takes All (1995). In the comics she is Eddie's ex-wife."
+  },
+  "riot": {
+   "bio": "Life Foundation billionaire who merges with the leader symbiote."
+  },
+  "dora-skirth": {
+   "bio": "Life Foundation scientist who changes sides."
+  },
+  "dan-lewis": {
+   "bio": "Kind doctor, Anne's new partner.",
+   "origin": "Dan Lewis is a kind doctor in San Francisco, Anne Weying's new boyfriend. He examines Eddie, discovers the symbiote and helps Anne save Eddie. In the second film, he gets engaged to Anne and helps rescue her from Carnage.",
+   "powers": "A normal human, a doctor.",
+   "family": "He is Anne Weying's fiance."
+  },
+  "mrs-chen": {
+   "bio": "Convenience store owner close to Eddie. Also appears in Across the Spider-Verse.",
+   "origin": "Mrs. Chen is a convenience store owner in San Francisco and an acquaintance of Eddie Brock. She knows the secret about Venom and keeps it for Eddie. In the second film, she briefly carries a symbiote to help Venom.",
+   "powers": "A normal human, a shopkeeper. While carrying Venom, she briefly has the symbiote's power."
+  },
+  "carnage": {
+   "bio": "Serial killer carrying the red symbiote born from Venom.",
+   "origin": "Cletus Kasady is a serial killer held in San Quentin. During an interview with Eddie Brock, he bites Eddie and swallows part of the symbiote, which gives birth to the red symbiote Carnage. He breaks out of prison and demands to marry his old love Frances Barrison (Shriek), then is killed by Venom.",
+   "powers": "The red symbiote gives him strength, speed, a healing factor and the ability to turn his body into tentacles and blades. Carnage is stronger than Venom because he was born from that symbiote.",
+   "family": "Since childhood he killed his relatives and was sent to St. Estes, where he met and fell in love with Frances Barrison.",
+   "comics": "Fully debuted in The Amazing Spider-Man #361 (1992) by David Michelinie and Mark Bagley."
+  },
+  "shriek": {
+   "bio": "Woman with an ultrasonic scream, Kasady's lover."
+  },
+  "patrick-mulligan": {
+   "bio": "San Francisco detective taken over by a symbiote.",
+   "origin": "Patrick Mulligan is a San Francisco police detective who follows the Cletus Kasady case and suspects Eddie. He is attacked by Shriek, and at the end of the film his eyes glow blue, a sign that a symbiote has taken him over. Later he carries a symbiote and gets involved in Knull's affairs.",
+   "powers": "A normal human, a detective. Later he carries a symbiote and has its power.",
+   "comics": "Debuted in Venom/Carnage #1 (2004) by Peter Milligan and Clayton Crain. In issue #2 he becomes the symbiote Toxin."
+  },
+  "morbius": {
+   "bio": "Doctor who becomes a living vampire by curing his own illness."
+  },
+  "milo-morbius": {
+   "bio": "Morbius's adopted brother and dark mirror."
+  },
+  "martine-bancroft": {
+   "bio": "Doctor, Morbius's lover."
+  },
+  "emil-nicholas": {
+   "bio": "Teacher and father figure of Morbius and Milo."
+  },
+  "simon-stroud": {
+   "bio": "FBI agent who tracks Morbius."
+  },
+  "madame-web": {
+   "bio": "Paramedic who sees the future."
+  },
+  "julia-cornwall": {
+   "bio": "Young woman who will become a Spider-Woman."
+  },
+  "anya-corazon": {
+   "bio": "Young woman who will have spider powers."
+  },
+  "mattie-franklin": {
+   "bio": "Rebellious young woman who will have spider powers."
+  },
+  "ezekiel-sims-mw": {
+   "bio": "Thief of a rare spider, with spider powers and a premonition of his own death."
+  },
+  "ben-parker-mw": {
+   "bio": "Cassie's fellow paramedic, hinted in the film to be the future Peter Parker's uncle."
+  },
+  "mary-parker-mw": {
+   "bio": "Ben's sister-in-law, mother of a newborn boy."
+  },
+  "rex-strickland": {
+   "bio": "Military commander who hunts symbiotes at Area 51."
+  },
+  "teddy-paine": {
+   "bio": "Scientist passionate about alien life."
+  },
+  "sadie-christmas": {
+   "bio": "Teddy's assistant, sympathetic to the symbiotes."
+  },
+  "martin-moon": {
+   "bio": "Hippie father obsessed with UFOs."
+  },
+  "knull": {
+   "bio": "God of darkness who created the symbiotes, imprisoned by them."
+  },
+  "kraven": {
+   "bio": "Hunter with savage animal senses, son of a Russian crime boss."
+  },
+  "nikolai-kravinoff": {
+   "bio": "Ruthless drug lord, father of Sergei and Dmitri."
+  },
+  "chameleon-sony": {
+   "bio": "Kraven's younger brother, who has a talent for mimicry and later gains shapeshifting."
+  },
+  "calypso": {
+   "bio": "Lawyer whose ancestors knew secret arts, Kraven's ally."
+  },
+  "rhino-sony": {
+   "bio": "Crime boss who turns rhino-skinned through experiments."
+  },
+  "the-foreigner": {
+   "bio": "Assassin who uses hypnosis to disturb the perception of time."
+  },
+  "miles-morales": {
+   "bio": "Brooklyn kid who inherits the Spider-Man role, lead of the animated trilogy.",
+   "origin": "Miles is a Brooklyn teenager bitten by a radioactive spider from Alchemax while painting graffiti with his uncle Aaron. He witnesses Peter Parker of his world die at the hands of Kingpin and takes over the role of Spider-Man. In Across the Spider-Verse, he learns that the spider that bit him came from Earth-42.",
+   "powers": "The spider bite gives him spider powers such as wall-crawling and spider sense, plus two powers of his own: invisibility and the 'venom strike' that discharges bioelectricity.",
+   "family": "His father is the police officer Jefferson Davis and his mother is the nurse Rio Morales. His uncle Aaron Davis is someone he is close to. Gwen Stacy and Peter B. Parker are his friend and his mentor.",
+   "comics": "Miles Morales debuted in Ultimate Fallout #4 (2011) by Brian Michael Bendis and Sara Pichelli."
+  },
+  "kingpin-spider-verse": {
+   "bio": "Crime boss who breaks reality to get his wife and son back.",
+   "origin": "Wilson Fisk is a New York crime boss. His wife Vanessa and son Richard die in a car accident after fleeing because they saw him fighting Spider-Man. He has a particle accelerator built at Alchemax to bring alternate versions of them back from parallel universes.",
+   "powers": "A normal human, but with a huge frame and fearsome physical strength. He runs a criminal empire with Prowler, Doc Ock and many henchmen.",
+   "family": "His wife is Vanessa Fisk and his son is Richard, both dead.",
+   "comics": "Kingpin debuted in The Amazing Spider-Man #50 (1967) by Stan Lee and John Romita Sr."
+  },
+  "prowler-spider-verse": {
+   "bio": "Miles's uncle, Kingpin's assassin.",
+   "origin": "Aaron Davis is Miles's uncle, outwardly a fun uncle but secretly working as the assassin Prowler for Kingpin. When he discovers that the Spider-Man he is chasing is Miles, he cannot bring himself to shoot and is killed by Kingpin.",
+   "powers": "A normal human, using the Prowler armor with claws, gloves and high-tech gear.",
+   "family": "Jefferson Davis is his brother and Miles is his nephew. He and Jefferson are estranged.",
+   "comics": "Aaron Davis debuted in Ultimate Comics: Spider-Man #1 (2011) by Brian Michael Bendis and Sara Pichelli."
+  },
+  "doc-ock-spider-verse": {
+   "bio": "Alchemax scientist."
+  },
+  "jefferson-davis": {
+   "bio": "Police officer, Miles's father.",
+   "origin": "Jefferson is an NYPD officer in Brooklyn who at first sees Spider-Man as a dangerous self-styled hero. He gradually changes as he watches the new Spider-Man save the city from Kingpin. In Across the Spider-Verse, he is about to be promoted to captain.",
+   "powers": "A normal human, a trained police officer.",
+   "family": "His wife is the nurse Rio Morales and his son is Miles. Aaron Davis is his brother, and the two are estranged.",
+   "comics": "Jefferson Davis debuted in Ultimate Comics Spider-Man #1 (2011) by Brian Michael Bendis and Sara Pichelli."
+  },
+  "the-spot": {
+   "bio": "Alchemax scientist full of dimensional portal holes, Miles's enemy.",
+   "origin": "Johnathon Ohnn is an Alchemax scientist who is present when Kingpin's accelerator explodes during Miles's battle. The explosion turns his body into one full of dimensional portal holes. He blames Miles, then gradually learns to travel across universes and becomes a multiverse threat.",
+   "powers": "The accelerator explosion left his body carrying dimensional portals, letting him teleport, open holes anywhere and later travel between universes.",
+   "comics": "The Spot debuted in Peter Parker, the Spectacular Spider-Man #97 (1984) and was named in #98, by Al Milgrom and Herb Trimpe. In the comics he is only a minor villain."
+  },
+  "peter-b-parker": {
+   "bio": "Middle-aged Spider-Man, Miles's mentor and father of baby Mayday.",
+   "origin": "Peter B. Parker is the Spider-Man of another universe, now middle-aged, separated from Mary Jane and depressed. He is pulled into Miles Morales's world by Kingpin's accelerator and reluctantly teaches Miles to be Spider-Man. Later he makes up with Mary Jane and has a daughter, Mayday.",
+   "powers": "He has strength, agility, spider sense and wall-crawling from a radioactive spider bite. He shoots webs with wrist devices.",
+   "family": "He is Mary Jane Watson's husband and baby Mayday Parker's father. He regards Miles as his student.",
+   "comics": "This is the version of Peter Parker created by the film Into the Spider-Verse. Peter Parker debuted in Amazing Fantasy #15 (1962) by Stan Lee and Steve Ditko."
+  },
+  "spider-gwen": {
+   "bio": "Spider-Woman of Earth-65, who accidentally causes Peter's death in her world.",
+   "origin": "On Earth-65, Gwen Stacy is bitten by the radioactive spider instead of Peter Parker and becomes Spider-Woman. Peter of her world turns into the Lizard and dies after the fight with her, so she is seen as a killer. She is pulled into Miles's world, then joins Miguel O'Hara's Spider-Society.",
+   "powers": "She has spider powers from the radioactive spider bite. She is a drummer in a band and good at ballet, which makes her flexible.",
+   "family": "Her father is George Stacy, a police officer hunting Spider-Woman. She is a close friend of Miles Morales.",
+   "comics": "Debuted in Edge of Spider-Verse #2 (2014) by Jason Latour and Robbi Rodriguez."
+  },
+  "spider-man-noir": {
+   "bio": "Black and white spider detective of the 1930s, the animated version.",
+   "origin": "Peter Parker of Earth-90214 lives in New York in 1933, in the middle of the Great Depression. He becomes a spider detective in a world of only black and white. He is pulled into Miles's world, helps him stop Kingpin, then returns.",
+   "powers": "He has spider powers, and is a detective who can fight and carries a gun.",
+   "comics": "Debuted in Spider-Man: Noir #1 (2009) by David Hine, Fabrice Sapolsky and Carmine Di Giandomenico."
+  },
+  "spider-ham": {
+   "bio": "A spider bitten by a pig, so he becomes a spider-pig.",
+   "origin": "Peter Porker was originally a spider bitten by a radioactive pig and turned into a spider-pig. He lives in a cartoon universe. He is pulled into Miles's world and then returns, and later joins the team that rescues Miles.",
+   "powers": "He has spider powers and cartoon properties: he uses hammers, toys and absurd objects.",
+   "comics": "Debuted in Marvel Tails Starring Peter Porker, the Spectacular Spider-Ham (1983), created by Larry Hama, Tom DeFalco and Mark Armstrong."
+  },
+  "peni-parker": {
+   "bio": "Girl who pilots the SP//dr robot from a future New York.",
+   "origin": "Peni Parker is a girl from a New York of the year 3145. She controls the SP//dr robot through a mind link with the radioactive spider living inside the machine. She is pulled into Miles's world by Kingpin's accelerator and helps him together with the other Spider-People.",
+   "powers": "She pilots the SP//dr robot through a neural link with the radioactive spider inside. She is also skilled with technology.",
+   "comics": "Debuted in Edge of Spider-Verse #5 (2014) by Gerard Way and Jake Wyatt."
+  },
+  "spider-punk": {
+   "bio": "Anti-establishment punk musician in New London.",
+   "origin": "Hobie Brown is a punk musician in New London who opposes every authority. He joins the Spider-Society but does not believe in Miguel's rules. He helps Miles escape and leaves a dimension-jumping device for Gwen.",
+   "powers": "He has spider powers, fights with an electric guitar and has a rebellious spirit.",
+   "family": "He is a close friend of Gwen Stacy.",
+   "comics": "Debuted in The Amazing Spider-Man #10 (2015) by Dan Slott and Olivier Coipel."
+  },
+  "spider-man-2099": {
+   "bio": "Half-vampire Spider-Man, who founds the Spider-Society to protect the \"canon events\".",
+   "origin": "Miguel O'Hara is the Spider-Man of 2099. After visiting another universe and causing it to collapse, he founds the Spider-Society to protect the \"canon events\". He regards Miles Morales as a mistake that threatens the multiverse.",
+   "powers": "He has strength, agility, fangs and claws from altered genes. He uses future technology to jump between universes.",
+   "family": "He was once attached to a version of a daughter in another universe, and that loss shaped him.",
+   "comics": "Debuted as a preview in The Amazing Spider-Man #365 (1992) and officially in Spider-Man 2099 #1 the same year, by Peter David and Rick Leonardi."
+  },
+  "spider-man-india": {
+   "bio": "The cheerful Spider-Man of Mumbattan.",
+   "origin": "Pavitr Prabhakar is the Spider-Man of Mumbattan, a city blending Mumbai and Manhattan on Earth-50101. He is a member of Miguel O'Hara's Spider-Society but has a cheerful, optimistic personality. In Across the Spider-Verse, his universe nearly collapses when a 'canon event' is broken.",
+   "powers": "He has spider powers such as wall-crawling, strength, agility and spider sense.",
+   "family": "His girlfriend is Gayatri, the daughter of Inspector Singh. Inspector Singh's death is the 'canon event' whose prevention nearly destroys his universe.",
+   "comics": "Spider-Man India debuted in Spider-Man: India #1 (2004) by Sharad Devarajan, Suresh Seetharaman and Jeevan J. Kang. In the comics he gets his powers from the magic of a yogi."
+  },
+  "prowler-42": {
+   "bio": "Miles of a world with no Spider-Man, who becomes the Prowler.",
+   "origin": "On Earth-42, the radioactive spider was taken to another universe, so this world has no Spider-Man. The Miles of this world follows the path of his uncle Aaron and becomes the Prowler. At the end of Across the Spider-Verse, he captures the Miles of Earth-1610.",
+   "powers": "A normal human, using the Prowler armor and high-tech gear, skilled in combat.",
+   "family": "His mother is Rio Morales and his uncle is Aaron Davis, who is still alive in this world.",
+   "comics": "Miles G. Morales / Prowler of Earth-42 is a character created for the film Spider-Man: Across the Spider-Verse (2023)."
+  },
+  "spider-noir-ben-reilly": {
+   "bio": "Aging private detective and former hero of 1930s New York, the live-action version."
+  },
+  "robbie-robertson-noir": {
+   "bio": "Bold journalist, Ben's friend."
+  },
+  "cat-hardy-noir": {
+   "bio": "Nightclub singer with a plot to take revenge on Silvermane."
+  },
+  "janet-ruiz": {
+   "bio": "Secretary, then Ben's partner."
+  },
+  "silvermane-noir": {
+   "bio": "Irish-born mafia boss."
+  },
+  "sandman-noir": {
+   "bio": "Bodyguard who turns to sand, Cat's lover."
+  },
+  "tombstone-noir": {
+   "bio": "Silvermane's stone-hard-skinned henchman, Marko's friend."
+  },
+  "mister-fantastic-2005": {
+   "bio": "Stretching scientist of the Tim Story films.",
+   "origin": "Reed Richards is a scientist short on money who has to ask Victor von Doom to fund a trip to a space station to study a cosmic storm. The storm arrives early, gives the group their powers, and Reed leads the team. He looks for a way to cure Ben and marries Sue.",
+   "powers": "Cosmic rays give him the ability to stretch his body. He is a genius scientist.",
+   "family": "He is Sue Storm's husband and Ben Grimm's close friend.",
+   "comics": "Debuted in Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  },
+  "invisible-woman-2005": {
+   "bio": "Scientist who turns invisible and creates force shields.",
+   "origin": "Sue Storm is a geneticist working for Victor von Doom, who once loved Reed Richards. The cosmic storm gives her invisibility. She marries Reed in the second film.",
+   "powers": "Cosmic rays give her invisibility and the ability to create force fields.",
+   "family": "She is Reed Richards's wife and Johnny Storm's sister.",
+   "comics": "Debuted in The Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  },
+  "human-torch-2005": {
+   "bio": "Chris Evans's living torch, who returns in Deadpool & Wolverine in The Void.",
+   "origin": "Johnny Storm goes along with his sister Sue on the flight to Victor von Doom's space station. The cosmic storm gives him the ability to burst into flame and fly. He loves fame and enjoys the team's celebrity.",
+   "powers": "Cosmic rays give him the ability to ignite, fly and shoot fire. In the second film, touching the Silver Surfer makes him swap powers with another person.",
+   "family": "He is Sue Storm's younger brother.",
+   "comics": "Debuted in Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  },
+  "the-thing-2005": {
+   "bio": "Stone-bodied pilot of the 2005-2007 films.",
+   "origin": "Ben Grimm is an astronaut and Reed's close friend, who goes on the flight to Doom's station. The cosmic storm turns him into a man of stone. His fiancee leaves him, but he finds Alicia Masters.",
+   "powers": "Stone skin from cosmic rays gives him huge strength and durability.",
+   "family": "He is Reed's close friend. His lover is Alicia Masters.",
+   "comics": "Debuted in Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  },
+  "doctor-doom-2005": {
+   "bio": "Billionaire who turns to metal and controls electricity.",
+   "origin": "Victor von Doom is the billionaire who funds Reed Richards's flight to the space station. The cosmic storm turns his skin to metal and gives him electrical powers. He gradually turns evil and seeks to destroy the Fantastic Four.",
+   "powers": "Cosmic rays give him control of electricity and metal skin. In the second film, he steals the Silver Surfer's power.",
+   "family": "He is Reed's rival, including in love over Sue Storm.",
+   "comics": "Debuted in The Fantastic Four #5 (1962) by Stan Lee and Jack Kirby."
+  },
+  "alicia-masters-2005": {
+   "bio": "Blind artist, Ben's lover.",
+   "origin": "Alicia Masters is a blind sculptor in New York. She meets Ben Grimm after he turns to stone, and she loves him for the person he is inside. She stays with Ben in the second film.",
+   "powers": "A normal human, a sculptor.",
+   "family": "She is Ben Grimm's lover.",
+   "comics": "Debuted in The Fantastic Four #8 (1962) by Stan Lee and Jack Kirby."
+  },
+  "silver-surfer-2007": {
+   "bio": "Herald of Galactus, who gives up his freedom to save his home."
+  },
+  "mister-fantastic-2015": {
+   "bio": "Young genius of the reboot."
+  },
+  "invisible-woman-2015": {
+   "bio": "Researcher, Franklin Storm's adopted child."
+  },
+  "human-torch-2015": {
+   "bio": "Hot-headed mechanic, Sue's brother."
+  },
+  "the-thing-2015": {
+   "bio": "Reed's childhood best friend."
+  },
+  "doctor-doom-2015": {
+   "bio": "Disgruntled programmer who merges with Planet Zero."
+  },
+  "franklin-storm": {
+   "bio": "Scientist who leads the Baxter Building institute."
+  },
+  "blade": {
+   "bio": "Daywalking vampire hunter played by Wesley Snipes, who returns in The Void in Deadpool & Wolverine.",
+   "origin": "Eric Brooks is born when his mother is bitten by a vampire during labor, so he carries part vampire blood. He grows up with Abraham Whistler and becomes a vampire hunter, hunting them across the three New Line films. In Deadpool & Wolverine, he is one of those banished to The Void.",
+   "powers": "As a 'daywalker', he has a vampire's strength, speed and healing factor but does not fear sunlight. He uses swords, silver guns, garlic and a serum to suppress his thirst for blood.",
+   "family": "His mother is Vanessa Brooks, who was turned into a vampire by Deacon Frost. Abraham Whistler is his mentor and adoptive father.",
+   "comics": "Blade debuted in The Tomb of Dracula #10 (1973) by Marv Wolfman and Gene Colan. The original comic version is a normal human immune to vampire bites and not yet a daywalker as in the films."
+  },
+  "whistler": {
+   "bio": "Blade's mentor and weaponsmith.",
+   "origin": "Whistler is a vampire hunter whose family was murdered by vampires. He finds Blade as a child, raises him and hunts vampires with him.",
+   "powers": "A normal human, skilled at making weapons, silver bullets and the serum that helps Blade suppress his thirst for blood. He is also a mechanic and a veteran gunman.",
+   "family": "His wife and daughter were killed by vampires. Blade is the man he regards as a son.",
+   "comics": "Whistler is a character David S. Goyer created for the Blade (1998) screenplay, and he appeared on screen earlier in Spider-Man: The Animated Series (1995). He does not exist in the comics, where Blade's mentor is Jamal Afari."
+  },
+  "deacon-frost": {
+   "bio": "Rebel vampire who wants to become the blood god."
+  },
+  "karen-jenson": {
+   "bio": "Hematologist who accompanies Blade."
+  },
+  "quinn": {
+   "bio": "Frost's henchman who regrows limbs."
+  },
+  "nomak": {
+   "bio": "The first Reaper, both a monster and a victim."
+  },
+  "nyssa-damaskinos": {
+   "bio": "Vampire warrior with honor."
+  },
+  "damaskinos": {
+   "bio": "Old vampire lord who wants a perfect species."
+  },
+  "scud": {
+   "bio": "Two-faced mechanic."
+  },
+  "reinhardt-blade": {
+   "bio": "Assassin of the Bloodpack."
+  },
+  "hannibal-king": {
+   "bio": "Humorous former vampire of the Nightstalkers."
+  },
+  "abigail-whistler": {
+   "bio": "Archer, Whistler's daughter."
+  },
+  "drake-dracula": {
+   "bio": "The first vampire."
+  },
+  "danica-talos": {
+   "bio": "Vampire leader who awakens Drake."
+  },
+  "daredevil-fox": {
+   "bio": "Blind lawyer played by Ben Affleck. Deadpool & Wolverine mentions that he has died."
+  }
+ }
+}

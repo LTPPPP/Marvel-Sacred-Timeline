@@ -24,9 +24,14 @@ Lần ba: dòng thời gian tách nhánh như cảnh Ancient One chỉ cho Hulk 
 - [x] Ảnh đi kèm trang (`dist/img/`), không cần web ngoài
 - [x] Chia phim MCU theo Phase trên dòng thời gian
 - [x] Hồ sơ nhân vật: nguồn gốc, vì sao có sức mạnh, gia đình và quá khứ, bản truyện tranh
-- [ ] Kèm đủ 1.223 ảnh trên claude.ai (hiện 499 vì giới hạn 512 tệp mỗi artifact)
+- [x] Kèm đủ 1.223 ảnh (bản Next.js trên Vercel; claude.ai artifact không còn dùng)
+- [x] Trang nhân vật dùng ảnh trong phim (hoặc poster phim đầu tiên), không dùng ảnh đời thường của diễn viên
+- [x] Làm sáng Phase đang diễn ra, phim mới nhất và mốc Hôm nay
+- [x] Tìm kiếm và lọc ở tab Đa vũ trụ
 
 ## Nguyên tắc
 - Không bịa: chỗ chưa chắc ghi ở trường `note` và hiện ra trên trang.
 - Phim sắp chiếu chỉ dùng thông tin chính thức, không đưa tin rò rỉ.
 - Đơn giản và đo được trước; không thêm backend, DB, AI khi quy mô chưa cần.
+- [x] Chuyển sang Next.js, giữ dải sáng và hiệu ứng
+- [x] Tiếng Anh: chữ giao diện và toàn bộ nội dung, nút đổi ngôn ngữ

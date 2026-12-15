@@ -1,0 +1,435 @@
+{
+ "characters": {
+  "human-torch": {
+   "bio": "Sue's younger brother, a Fantastic Four member who can fly and control fire.",
+   "origin": "Johnny Storm is an astronaut on the flight that took the Fantastic Four into space on Earth-828. The cosmic rays changed his genes and gave him the power to burst into flame and fly. He became a celebrity and is the most energetic member of the team.",
+   "powers": "The cosmic rays let him ignite his whole body, fly, throw fire and control heat. He is also good at decoding languages, which helps the team understand the Silver Surfer's signals.",
+   "family": "He is Sue Storm's younger brother, Reed Richards' brother-in-law and Franklin's uncle.",
+   "comics": "Debuted in Fantastic Four #1 (1961) by Stan Lee and Jack Kirby, as a new version of the android Human Torch of 1939."
+  },
+  "the-thing": {
+   "bio": "A pilot with a body of stone, and Reed's best friend.",
+   "origin": "Ben Grimm is a pilot on the Fantastic Four's flight into space on Earth-828. The cosmic rays turned him into an orange rock man. He cannot change back, but he is still the kindest and most loyal member of the team.",
+   "powers": "The stone skin from the cosmic rays gives him huge strength and toughness. He is a skilled pilot.",
+   "family": "He is Reed Richards' best friend and treats Sue, Johnny and baby Franklin as family.",
+   "comics": "Debuted in Fantastic Four #1 (1961) by Stan Lee and Jack Kirby."
+  },
+  "galactus": {
+   "bio": "A being who survived from the previous universe, a devourer of planets."
+  },
+  "silver-surfer": {
+   "bio": "Herald of Galactus, who once traded his freedom to save the planet Zenn-La."
+  },
+  "franklin-richards": {
+   "bio": "Reed and Sue's child, who carries cosmic power that both Galactus and Doom notice.",
+   "origin": "Franklin Richards is the child of Reed Richards and Sue Storm, born on Earth-828 while Galactus is heading for Earth. Galactus wants the boy because he senses his cosmic power, and the Fantastic Four must risk everything to protect their child. In the final scene, he uses his power to revive Sue.",
+   "powers": "He was born with huge cosmic power, possibly because both parents carry cosmic ray mutations. His full powers have not been made clear.",
+   "family": "He is the son of Reed Richards and Sue Storm and the nephew of Johnny Storm. Ben Grimm is a close uncle figure.",
+   "comics": "Debuted in Fantastic Four Annual #6 (1968) by Stan Lee and Jack Kirby."
+  },
+  "mole-man": {
+   "bio": "Ruler of the underground kingdom of Subterranea."
+  },
+  "herbie": {
+   "bio": "The Fantastic Four's robot assistant.",
+   "origin": "H.E.R.B.I.E. is an assistant robot built by Reed Richards. It works in the Fantastic Four's home on Earth-828. It does the housework and looks after baby Franklin.",
+   "powers": "An assistant robot built by Reed, which does the housework and helps with calculations.",
+   "family": "It belongs to the Fantastic Four family.",
+   "comics": "Created by Stan Lee and Jack Kirby for the animated series The New Fantastic Four (1978), and brought into the comics in Fantastic Four #209 (1979)."
+  },
+  "doctor-doom": {
+   "bio": "Ruler of Latveria, both a scientist and a sorcerer. The main villain of Doomsday and Secret Wars.",
+   "origin": "On Earth-828, Victor von Doom is Reed Richards' old college friend and now rules the country of Latveria. He first appears in the mid-credits scene of The Fantastic Four: First Steps, next to baby Franklin.",
+   "powers": "He combines science, armor technology and magic.",
+   "family": "He was once a close friend of Reed Richards in college.",
+   "comics": "Debuted in The Fantastic Four #5 (1962) by Stan Lee and Jack Kirby."
+  },
+  "noni": {
+   "bio": "A former Dora Milaje in 1260 BC, given a mission by Hatut Zaraze."
+  },
+  "nkati": {
+   "bio": "A former Wakandan warrior who rebelled in the Mediterranean."
+  },
+  "bkai": {
+   "bio": "A Wakandan spy living among the Greek soldiers."
+  },
+  "basha": {
+   "bio": "A Wakandan spy in 1400."
+  },
+  "iron-fist-jorani": {
+   "bio": "The Iron Fist of K'un-Lun in 1400, many centuries before Danny Rand."
+  },
+  "tafari": {
+   "bio": "A Wakandan prince in 1896."
+  },
+  "kuda": {
+   "bio": "A Hatut Zaraze agent who guides Tafari."
+  },
+  "black-panther-future": {
+   "name": "Future Black Panther",
+   "bio": "A queen of Wakanda five centuries after 1896, living in a future destroyed by the Horde."
+  },
+  "ms-marvel-zombies": {
+   "bio": "Kamala grew up in the zombie apocalypse, a main character of Marvel Zombies."
+  },
+  "scarlet-witch-zombies": {
+   "bio": "Wanda turned into a zombie but kept her mind, and rules the undead."
+  },
+  "blade-knight": {
+   "bio": "Blade became Khonshu's representative in the zombie universe."
+  },
+  "yelena-belova-zombies": {
+   "bio": "Yelena survives in Ohio with Alexei and Melina."
+  },
+  "red-guardian-zombies": {
+   "bio": "The zombie universe's Alexei."
+  },
+  "shang-chi-zombies": {
+   "bio": "Shang-Chi uses the ten rings to hold back the zombie bite."
+  },
+  "katy-chen-zombies": {
+   "bio": "Shang-Chi's companion in the zombie universe."
+  },
+  "ironheart-zombies": {
+   "bio": "Riri survives in New York with Kamala."
+  },
+  "kate-bishop-zombies": {
+   "bio": "The zombie universe's Kate."
+  },
+  "spider-man-zombies": {
+   "name": "Peter Parker (zombie universe)",
+   "bio": "Spider-Man, a survivor from the zombie episode of What If...? through to Marvel Zombies.",
+   "origin": "Peter Parker is one of the survivors when the zombie virus spreads across the world. He and the remaining heroes search for a cure and run to Wakanda. In Marvel Zombies, he keeps surviving with the living head of Scott Lang.",
+   "powers": "Spider venom gives him strength, agility, spider-sense and the ability to cling to walls. He uses a web-shooting device."
+  },
+  "baron-zemo-zombies": {
+   "bio": "Zemo runs the refuge known as The Raft."
+  },
+  "infinity-hulk": {
+   "bio": "Banner absorbed the energy of the Infinity Stones to keep Earth from being destroyed."
+  },
+  "wonder-man": {
+   "bio": "A Hollywood actor who hides his ion powers."
+  },
+  "doorman": {
+   "bio": "A doorman whose body works like a portal, the reason Hollywood banned superhumans."
+  },
+  "von-kovak": {
+   "bio": "Director of the Wonder Man remake in the show."
+  },
+  "janelle-jackson": {
+   "bio": "Simon Williams' agent."
+  },
+  "eric-williams": {
+   "bio": "Simon Williams' older brother."
+  },
+  "joe-pantoliano": {
+   "bio": "A real-life actor, and Trevor's professional rival in the show."
+  },
+  "josh-gad": {
+   "bio": "A real-life actor, who goes missing inside Doorman."
+  },
+  "ma-gnucci": {
+   "bio": "Matriarch of the Gnucci crime family and an enemy of the Punisher."
+  },
+  "lisa-castle": {
+   "bio": "Frank Castle's late daughter."
+  },
+  "dre": {
+   "bio": "A shop owner in Little Sicily who is protected by the Punisher."
+  },
+  "jean-grey-mcu": {
+   "bio": "A young mutant with psychic powers, who debuts in Brand New Day and will belong to the new X-Men team.",
+   "origin": "Jean Grey is a mutant with psychic powers who appears in New York in Spider-Man: Brand New Day. She controls Bruce Banner's mind, making him turn back into an out-of-control Hulk who clashes with Peter Parker. Peter must defend the city with help from the Punisher and finally figures out that the psychic behind it is Jean Grey.",
+   "powers": "As a mutant, she has psychic powers and can control other people's minds.",
+   "comics": "Debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "bill-metzger": {
+   "bio": "A Damage Control director who experiments on superhumans."
+  },
+  "jean-dewolff": {
+   "bio": "An NYPD inspector and ally of Spider-Man."
+  },
+  "scorpion": {
+   "bio": "A criminal caught by Spider-Man in Homecoming, who later wears armor with a scorpion tail.",
+   "origin": "Mac Gargan is a professional criminal and one of the men who planned to buy weapons from Adrian Toomes. In 2017, he is stopped by Spider-Man on the Staten Island ferry and arrested by the FBI. In prison, he asks Toomes about Spider-Man's identity so he can take revenge. By 2028, he breaks out of prison, puts on armor with a scorpion tail and becomes the Scorpion.",
+   "powers": "He has no superpowers. He uses armor with a mechanical scorpion tail.",
+   "comics": "Debuted as Mac Gargan in The Amazing Spider-Man #19 (1964) and became the Scorpion in issue #20 (1965), created by Stan Lee and Steve Ditko."
+  },
+  "jocasta": {
+   "bio": "An android carrying the consciousness of a dead scientist, and the killer Butcherbird."
+  },
+  "paladin": {
+   "bio": "A bounty hunter who inherited a title that is centuries old."
+  },
+  "virgil-horton": {
+   "bio": "Phineas Horton's grandson, a S.W.O.R.D. member who once rebuilt Vision."
+  },
+  "lisa-molinari": {
+   "bio": "Tommy's pickpocket best friend in London."
+  },
+  "friday": {
+   "bio": "The AI that replaced J.A.R.V.I.S. at Tony Stark's side from Age of Ultron.",
+   "origin": "F.R.I.D.A.Y. is the AI Tony Stark uses in place of J.A.R.V.I.S. after J.A.R.V.I.S. merged into Vision. It helps Tony in the armor and in the battles up to Endgame. Later, it appears again in VisionQuest.",
+   "powers": "An artificial intelligence that controls the Iron Man armor and Stark's systems.",
+   "family": "Tony Stark is its creator.",
+   "comics": "F.R.I.D.A.Y. debuted in Iron Man vol. 3 #53 (2002) by Mike Grell and Ryan Odagawa."
+  },
+  "cyclops-mcu": {
+   "bio": "Marvel Studios' new version of Cyclops, debuting in 2028."
+  },
+  "storm-mcu": {
+   "bio": "Marvel Studios' new version of Storm, debuting in 2028."
+  },
+  "rogue-mcu": {
+   "bio": "Marvel Studios' new version of Rogue, debuting in 2028."
+  },
+  "emma-frost-mcu": {
+   "bio": "Marvel Studios' new version of Emma Frost, debuting in 2028."
+  },
+  "professor-x-mcu": {
+   "bio": "Marvel Studios' new version of Professor X, debuting in 2028."
+  },
+  "mister-sinister-mcu": {
+   "bio": "The announced villain of the 2028 X-Men film."
+  },
+  "ghost-rider-mcu": {
+   "bio": "A supernatural motorcycle rider played by Ryan Gosling, with his own film in 2028.",
+   "origin": "In Agents of S.H.I.E.L.D., Johnny Blaze is the Ghost Rider who passed the Spirit of Vengeance to Robbie Reyes. The version played by Ryan Gosling has not debuted yet, so his on-screen origin has not been revealed.",
+   "powers": "Ghost Rider carries the Spirit of Vengeance, with a skull burning in hellfire and a blazing motorcycle.",
+   "comics": "Johnny Blaze debuted in Marvel Spotlight #5 (1972) by Gary Friedrich, Roy Thomas and Mike Ploog."
+  },
+  "cyclops-97": {
+   "bio": "Captain of the X-Men in the animated series.",
+   "origin": "Scott Summers is the captain of the X-Men in the animated series and Professor X's closest student. He marries Jean Grey and they have a son, Nathan. After Xavier leaves, he keeps leading the team.",
+   "powers": "A gene mutation gives him energy beams from his eyes, which he must hold back with ruby quartz glasses. He is a skilled tactical commander.",
+   "family": "He is Jean Grey's husband and the father of Nathan (Cable). Madelyne Pryor is a clone of Jean who once lived with him.",
+   "comics": "Debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "jean-grey-97": {
+   "bio": "Cyclops' wife, who once carried the Phoenix Force.",
+   "origin": "Jean Grey is an X-Men member in the animated series who was once possessed by the Phoenix Force. In X-Men '97, she discovers that her clone Madelyne Pryor has been living in her place. She keeps fighting alongside Cyclops.",
+   "powers": "A gene mutation gives her psychic powers and telekinesis. The Phoenix Force once gave her cosmic power.",
+   "family": "She is Cyclops' wife and Nathan's mother. Madelyne Pryor is her clone.",
+   "comics": "Debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "rogue-97": {
+   "bio": "A mutant who absorbs other people's powers and loves Gambit.",
+   "origin": "Rogue is a girl from the American South who worked for Mystique before joining the X-Men. Her power means she cannot touch anyone. In X-Men '97, she loses Gambit on Genosha.",
+   "powers": "A gene mutation lets her draw other people's memories and powers through her skin. She has permanent strength and flight from absorbing Ms. Marvel's powers.",
+   "family": "Mystique is her adoptive mother. She loves Gambit and has feelings for Magneto.",
+   "comics": "Debuted in The Avengers Annual #10 (1981) by Chris Claremont and Michael Golden."
+  },
+  "gambit-97": {
+   "bio": "Sacrifices himself to save Genosha, then is used by Apocalypse.",
+   "origin": "Remy LeBeau is a former New Orleans thief who joined the X-Men in the animated series. In X-Men '97, he sacrifices himself to save Genosha from the Sentinels. In season 2, Apocalypse revives him as a servant.",
+   "powers": "A gene mutation lets him charge objects, such as playing cards, with kinetic energy so they explode. He is skilled with a staff and at stealing.",
+   "family": "He is Rogue's lover.",
+   "comics": "Debuted in Uncanny X-Men Annual #14 and Uncanny X-Men #266 (1990) by Chris Claremont and Jim Lee."
+  },
+  "magneto-97": {
+   "bio": "Xavier's successor as leader of the X-Men.",
+   "origin": "Magneto is a survivor of a Nazi concentration camp, and an old friend and later enemy of Charles Xavier. In X-Men '97, he receives Xavier's will and leads the X-Men. After the Genosha disaster, he returns to his extremist path.",
+   "powers": "A gene mutation lets him control magnetic fields and metal on a huge scale.",
+   "family": "He is a longtime friend of Charles Xavier. He and Rogue have feelings for each other.",
+   "comics": "Debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "professor-x-97": {
+   "bio": "The founder of the X-Men, returning from the Shi'ar empire.",
+   "origin": "Charles Xavier is the psychic who founded the X-Men, believing that humans and mutants can live together. At the end of the 1992 series, he is taken to the Shi'ar empire to save his life. In X-Men '97, he returns to Earth.",
+   "powers": "A gene mutation gives him the strongest psychic power on the planet. He uses Cerebro to find mutants.",
+   "family": "He is the teacher of the X-Men and a longtime friend of Magneto. He loves Lilandra, queen of the Shi'ar.",
+   "comics": "Debuted in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "wolverine-97": {
+   "bio": "The animated series' Wolverine, voiced by Cal Dodd since 1992.",
+   "origin": "Logan is a mutant with a mysterious past, who had adamantium bonded to his bones by the Weapon X program. He joined the X-Men and became their most hot-tempered fighter. In X-Men '97, Magneto pulls the adamantium out of his body.",
+   "powers": "A gene mutation gives him healing, animal senses and bone claws. His adamantium skeleton and claws were bonded on by Weapon X.",
+   "family": "He secretly loves Jean Grey, and is a close friend of Morph and like a father to Jubilee.",
+   "comics": "Debuted in The Incredible Hulk #180 (1974), created by Len Wein, John Romita Sr. and Herb Trimpe."
+  },
+  "storm-97": {
+   "bio": "A weather-controlling mutant and pillar of the X-Men.",
+   "origin": "Ororo Munroe is a mutant who was worshipped as a goddess in Africa before joining the X-Men. In X-Men '97, she loses her powers and then struggles to get them back. She is one of the team's pillars.",
+   "powers": "A gene mutation lets her control the weather: wind, lightning and storms, and she can fly.",
+   "family": "She is a longtime X-Men teammate, close to Jean and Rogue.",
+   "comics": "Debuted in Giant-Size X-Men #1 (1975) by Len Wein and Dave Cockrum."
+  },
+  "apocalypse-97": {
+   "bio": "One of the first mutants, and the big enemy of season 2.",
+   "origin": "Apocalypse is En Sabah Nur, one of the first mutants, who has lived since ancient Egypt. He believes in survival of the fittest and has repeatedly tried to purge the world. In X-Men '97, he becomes the big threat of season 2.",
+   "powers": "A gene mutation gives him body transformation, size changing, huge strength and an almost immortal lifespan. He also uses Celestial technology.",
+   "family": "He often turns other mutants into Horsemen who serve him.",
+   "comics": "Debuted unnamed in Marvel Graphic Novel #17 (1985) and appeared fully in X-Factor #6 (1986), created by Louise Simonson and Jackson Guice."
+  },
+  "bastion-97": {
+   "bio": "A human-machine hybrid created by Nimrod, the villain of season 1."
+  }
+ },
+ "universes": {
+  "tva": {
+   "designation": "Outside the timeline",
+   "desc": "Not a universe but an organization outside time, founded by He Who Remains to prune every branch that strays from the Sacred Timeline. After Loki keeps the branches alive, the TVA switches to monitoring them."
+  },
+  "the-void": {
+   "designation": "The end of time",
+   "desc": "A junkyard at the end of time, where whatever the TVA prunes falls and is eaten by the monster Alioth. The Lokis and the resistance in Deadpool & Wolverine survive here. Different from the Void, the dark side of Sentry."
+  },
+  "quantum-realm": {
+   "name": "Quantum Realm",
+   "designation": "A dimension below the atomic level",
+   "desc": "Not a parallel universe but a dimension below the physical world, outside ordinary space and time. The place where Kang was exiled by his variants."
+  },
+  "council-of-kangs": {
+   "name": "Council of Kangs",
+   "designation": "No designation",
+   "desc": "The place where countless Kang variants from many timelines gather in the Quantumania mid-credits scene, led by Immortus, Rama-Tut and Centurion. Its location is not stated."
+  },
+  "timely-branch": {
+   "name": "Victor Timely's timeline",
+   "desc": "The branch where Ravonna and Miss Minutes drop the TVA notebook for the boy Victor Timely in 1868, so that he grows up to be an inventor instead of Kang. No designation."
+  },
+  "earth-838": {
+   "name": "The Illuminati's universe",
+   "desc": "A world protected by the Illuminati, where Wanda lives in peace with Billy and Tommy. Christine Palmer here calls the MCU main universe 616. Most of the Illuminati are killed by Wanda."
+  },
+  "earth-617": {
+   "name": "Defender Strange's universe",
+   "desc": "Where the Doctor Strange who dies at the start of Multiverse of Madness comes from. The number was given by director Sam Raimi in the commentary, and the film does not mention it."
+  },
+  "incursion-strange-universe": {
+   "name": "Sinister Strange's shattered universe",
+   "designation": "No designation",
+   "desc": "A world that collapsed from incursions, with only one Strange left, corrupted by the Darkhold. The Earth-616 Strange takes his Darkhold to dreamwalk."
+  },
+  "earth-828": {
+   "name": "The Fantastic Four's universe",
+   "desc": "An Earth with a retro-futuristic 1960s style, where the Fantastic Four are the only superheroes and which is also Doctor Doom's home. The number comes from the August 28 birthday of the artist Jack Kirby."
+  },
+  "binary-universe": {
+   "name": "The universe with X-Men in The Marvels",
+   "designation": "No designation",
+   "desc": "Where Monica Rambeau wakes up, with Maria Rambeau as Binary and Beast played by Kelsey Grammer. Many people think it is Earth-10005, but the film does not confirm this."
+  },
+  "worst-wolverine-universe": {
+   "name": "Home of the yellow-suit Wolverine",
+   "designation": "No designation",
+   "desc": "A universe where the X-Men were killed by humans while Logan was out drinking. This Logan later moved to live on Earth-10005."
+  },
+  "earth-1127": {
+   "desc": "The universe that the TVA sees colliding with Earth-10005 in the mid-credits scene of Avengers Endgame: Encore. The two sides bombard each other to survive."
+  },
+  "what-if-multiverse": {
+   "name": "The universes in What If...?",
+   "designation": "Many branches; only Earth-625 is given a number",
+   "desc": "A combined entry for the separate branches of the What If...? series: the worlds of Captain Carter, Star-Lord T’Challa, Strange Supreme, Infinity Ultron, Kahhori and more. This is not a single universe. The world where Nebula is in the Nova Corps is called Earth-625."
+  },
+  "zombie-universe": {
+   "name": "The zombie universe",
+   "designation": "No designation on screen",
+   "desc": "Branches off when Janet van Dyne carries the quantum virus out of the Quantum Realm in 2018. It starts in the episode “What If... Zombies?!” and continues in Marvel Zombies."
+  },
+  "yfnsm-universe": {
+   "name": "The universe of Your Friendly Neighborhood Spider-Man",
+   "designation": "No designation",
+   "desc": "The timeline where Peter is bitten during a fight between Doctor Strange and a symbiote, and Norman Osborn sponsors him in place of Tony Stark. The project was first meant to sit in the main line, then was split off."
+  },
+  "earth-92131": {
+   "name": "The X-Men '97 universe",
+   "desc": "The world of X-Men: The Animated Series (1992–1997) and X-Men ’97. The number comes from the comics and Marvel reference books, and is not said on screen. Not part of the Sacred Timeline."
+  }
+ },
+ "events": {
+  "westview-hex": {
+   "name": "The Westview Hex",
+   "desc": "Wanda unknowingly traps a whole town in a sitcom so she can live with Vision. This event gives Monica superpowers, restores White Vision's memories and creates the spirits of Billy and Tommy."
+  },
+  "sylvie-kills-he-who-remains": {
+   "name": "Sylvie kills He Who Remains",
+   "when": "Outside the timeline",
+   "desc": "The death of the keeper of the Sacred Timeline lets branches grow freely and Kang variants appear. Because it happens outside time, you cannot say it is “before” or “after” any year of Earth-616."
+  },
+  "emergence-tiamut": {
+   "name": "The Celestial Tiamut emerges",
+   "desc": "Sersi turns the hatching Celestial to stone in the middle of the Indian Ocean. Its body becomes Celestial Island, a source of adamantium that nearly brings countries to war three years later."
+  },
+  "no-way-home-spell": {
+   "name": "The botched forgetting spell and the cracked multiverse",
+   "when": "Late 2024",
+   "desc": "Peter interrupts the spell, so Strange's spell pulls in people from other universes who know Peter Parker is Spider-Man. To send them home, Strange makes the whole world forget who Peter is. MJ and Ned still forget when Brand New Day begins."
+  },
+  "wundagore-darkhold": {
+   "name": "Wanda destroys the Darkhold at Wundagore",
+   "when": "Around early 2025",
+   "desc": "Wanda erases every copy of the Darkhold in the multiverse, then buries herself under the mountain. Three years later, Doom comes to this very place to wake her."
+  },
+  "incursions": {
+   "name": "Incursions: universes colliding",
+   "when": "Earlier on Earth-838; spreading through 2028",
+   "desc": "When two universes touch, one or both are destroyed. Multiverse of Madness says a footprint left in another universe can cause it. By Encore, the TVA sees them break out in large numbers and Strange blames Doom."
+  },
+  "talokan-wakanda-war": {
+   "name": "Talokan attacks Wakanda",
+   "desc": "Namor floods the capital and causes Ramonda's death. Shuri wins and spares him, forming an alliance between the two vibranium nations."
+  },
+  "kang-defeated": {
+   "name": "Kang is defeated in the Quantum Realm",
+   "desc": "Scott and Hope push Kang into the energy core. The Council of Kangs stirs, while the TVA records that one variant was dealt with in a realm neighboring 616."
+  },
+  "skrull-invasion": {
+   "name": "Gravik's rebellion",
+   "when": "Around 2026",
+   "desc": "The Skrulls disguise themselves as humans to stir up war. Gravik dies, but the American president declares war on all aliens."
+  },
+  "marvels-rift": {
+   "name": "The reality tear and Monica's disappearance",
+   "desc": "Dar-Benn's Quantum Band tears open the boundary between two universes. Monica mends it from the other side and gets stuck in a world with X-Men."
+  },
+  "loki-holds-the-branches": {
+   "name": "Loki holds the timeline branches",
+   "when": "Outside the timeline",
+   "desc": "Loki breaks the Temporal Loom and personally holds every timeline in the shape of a tree. This lets the branches live instead of being pruned, and the multiverse exists until Doomsday."
+  },
+  "time-ripper-earth-10005": {
+   "name": "Earth-10005 escapes erasure",
+   "desc": "Logan's death makes Fox's X-Men universe lose its anchor being and fade away. Wade and another Wolverine destroy the Time Ripper, and the TVA confirms that the universe has stopped decaying."
+  },
+  "galactus-earth-828": {
+   "name": "Galactus arrives on Earth-828",
+   "desc": "Galactus demands the child Franklin in exchange for Earth and is pushed into a portal. Franklin's power later draws in Doctor Doom."
+  },
+  "fisk-becomes-mayor": {
+   "name": "Wilson Fisk becomes mayor of New York",
+   "when": "Late 2026 – 2027",
+   "desc": "Fisk wins the election, bans vigilante heroes and sets up the AVTF. He is forced to leave New York after Matt reveals his identity in court."
+  },
+  "red-hulk-white-house": {
+   "name": "Red Hulk wrecks the White House",
+   "when": "Early 2027",
+   "desc": "President Ross transforms in front of the cameras, then resigns. After this incident, Sam Wilson begins rebuilding the Avengers."
+  },
+  "void-new-york": {
+   "name": "The Void swallows New York and the New Avengers are born",
+   "when": "Mid 2027",
+   "desc": "Bob's dark side turns the people into shadows before Yelena's group pulls him back. Valentina declares them the New Avengers, opening a dispute with Sam's team."
+  },
+  "doom-collects-heroes": {
+   "name": "Doom collects the most powerful people",
+   "desc": "The credits scenes shown in 2026 show Doom capturing Banner (Endgame: Encore), waking Wanda (VisionQuest) and hunting Strange (the extended Brand New Day). Strange also mentions “Danvers”."
+  },
+  "zombie-outbreak": {
+   "name": "The zombie pandemic",
+   "when": "2018 (zombie universe)",
+   "desc": "Hank Pym finds Janet already infected with the virus and brings it back to Earth. Most of the Avengers turn into zombies within weeks."
+  },
+  "watcher-breaks-oath": {
+   "name": "The Watcher breaks his oath",
+   "when": "Outside the timeline",
+   "desc": "The Watcher forms the Guardians of the Multiverse to stop Infinity Ultron. This violation gets him put on trial by his own kind in the last season."
+  },
+  "spider-paradox": {
+   "name": "The loop that created Spider-Man",
+   "desc": "A spider carrying Peter's own blood falls through a portal into the past and bites him. This universe's Spider-Man is the cause of himself."
+  }
+ }
+}

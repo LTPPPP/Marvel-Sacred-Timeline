@@ -1,7 +1,7 @@
 // node photos.mjs : tải ảnh trong assets/images.json về assets/img/ (bản thumbnail 250px của Wikimedia).
 // Trang đăng trên claude.ai chặn ảnh từ web ngoài, nên ảnh phải đi kèm trang.
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { photoName } from './src/logic.js';
+import { photoName } from './lib/logic.js';
 
 const { titles, characters, people } = JSON.parse(readFileSync('assets/images.json', 'utf8'));
 const urls = [...new Set([titles, characters, people].flatMap((m) => Object.values(m).map((v) => v.src)))];

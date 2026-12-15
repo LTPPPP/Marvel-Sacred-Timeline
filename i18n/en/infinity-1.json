@@ -1,0 +1,712 @@
+{
+ "titles": {
+  "iron-man": {
+   "synopsis": "Tony Stark, a weapons-making billionaire, is captured by the Ten Rings terrorist group in Afghanistan and discovers they are using his own company's weapons. With shrapnel lodged near his heart, he builds a miniature arc reactor and the first armor to escape. Back home, Tony stops selling weapons, perfects the armor, and finds out the traitor is sitting inside his own company.",
+   "ending": "Obadiah Stane dies when the large reactor is overloaded. Tony tells the press publicly that he is Iron Man. After-credit: Nick Fury comes to Tony's house, tells him he has entered a bigger universe, and mentions the Avengers Initiative.",
+   "cast": [
+    {
+     "role": "Kidnapped, builds the first armor, then returns to destroy Stark weapons that fell into terrorist hands."
+    },
+    {
+     "role": "Tony's assistant. She gets proof that Stane hired people to kill him, and sets off the reactor to take Stane down."
+    },
+    {
+     "role": "Colonel James Rhodes, a close friend in the Air Force. He finds Tony in the desert and covers up the incident for him."
+    },
+    {
+     "role": "Head of Stark Industries. He sells weapons to the Ten Rings, hires them to kill Tony, then wears the Iron Monger armor."
+    },
+    {
+     "role": "A fellow prisoner and doctor. He saves Tony's heart with an electromagnet and sacrifices himself so Tony can escape."
+    },
+    {
+     "role": "S.H.I.E.L.D. agent who monitors Tony's case and helps Pepper deal with Stane."
+    },
+    {
+     "role": "Tony's driver and bodyguard."
+    },
+    {
+     "role": "The artificial intelligence that runs Tony's home and armor (voice)."
+    },
+    {
+     "role": "Appears after the credits to talk to Tony about the Avengers Initiative."
+    },
+    {
+     "role": "Leads the Ten Rings who capture Tony and force him to build the Jericho missile. Later betrayed by Stane."
+    },
+    {
+     "role": "Vanity Fair reporter. She shows Tony proof that Stark weapons fell into terrorist hands."
+    },
+    {
+     "role": "Stane's engineer, helpless against Tony's demand to rebuild the miniature reactor."
+    }
+   ],
+   "note": "Year in the story: the book An Official Timeline (2023) places it in early 2008. The older timeline in The First 10 Years (2018) says 2010.",
+   "plot": [
+    "Tony Stark inherits the weapons company Stark Industries from his late father Howard. He goes to Afghanistan with his close friend James Rhodes to demonstrate the Jericho missile. On the way back, the convoy is ambushed by the Ten Rings, and Tony is hit by shrapnel from a missile his own company made.",
+    "In the cave, Dr. Yinsen, another prisoner, attaches an electromagnet to Tony's chest so the shrapnel does not travel to his heart. Raza, the leader, promises to free Tony if he builds a Jericho for him. Both know he will not keep his word.",
+    "Instead of building the missile, Tony and Yinsen secretly build a miniature arc reactor and a crude suit of armor. When they are discovered, Yinsen sacrifices himself to buy time. Tony breaks out, burns the weapons stockpile, then flies into the desert, where Rhodes finds him.",
+    "Back in the US, Tony announces he is ending weapons production, which worries Obadiah Stane, his father's longtime partner, that the company will go bankrupt. Tony quietly builds a stronger reactor and a new armor. Pepper Potts puts the old reactor in a glass case as a keepsake.",
+    "Reporter Christine Everhart shows Tony that Stark weapons are still reaching the Ten Rings and are devastating Yinsen's village. He flies over in the armor to save the villagers, then has to reveal his secret to Rhodes when US Air Force jets chase him.",
+    "Stane is the one who sold weapons to the Ten Rings and once hired them to kill Tony. He wipes out Raza's group, takes the first armor pieces back, and builds a giant suit. Pepper finds proof on the company computer and tells S.H.I.E.L.D. agent Phil Coulson.",
+    "No engineer can build the miniature reactor, so Stane paralyzes Tony and rips the one out of his chest. Tony survives thanks to the old reactor Pepper kept, then fights Stane despite low power. Pepper overloads the factory's large reactor, and Stane falls and dies.",
+    "S.H.I.E.L.D. prepares a cover story for the press conference. Tony drops the script and tells the cameras directly that he is Iron Man."
+   ],
+   "credits": [
+    "After-credit: Nick Fury waits in Tony's house, tells him he is not the only superhero, and mentions the Avengers Initiative. This scene leads into The Avengers (2012)."
+   ],
+   "facts": [
+    "The last line, 'I am Iron Man', was improvised by Robert Downey Jr. Tony says it again at the decisive moment of Avengers: Endgame.",
+    "The Ten Rings in the cave are only one branch. The organization's real leader, Wenwu, does not appear until Shang-Chi and the Legend of the Ten Rings (2021). Raza returns in the series VisionQuest (2026).",
+    "A replica of Captain America's shield sits among the clutter in Tony's workshop, placed there by director Jon Favreau for comic book fans.",
+    "Terrence Howard played James Rhodes in the first film only. From Iron Man 2, the role belongs to Don Cheadle.",
+    "The engineer Stane scolds for failing to build the miniature reactor is William Ginter Riva. Eleven years later, he returns as one of Mysterio's henchmen in Spider-Man: Far From Home."
+   ]
+  },
+  "the-incredible-hulk": {
+   "synopsis": "Bruce Banner hides in Brazil after a gamma experiment turned him into Hulk. The experiment was part of an effort to recreate the World War II super-soldier program. General Ross hunts him to turn Hulk into a weapon and has special forces soldier Emil Blonsky injected with a serum. Banner returns to the US to see Betty again and look for a way to cure himself.",
+   "ending": "Blonsky turns into the Abomination, wrecks Harlem, and is beaten by Hulk. Banner runs away again and practices controlling the transformation. Final scene (before the credits): Tony Stark finds General Ross and tells him a team is being assembled.",
+   "cast": [
+    {
+     "role": "Bruce Banner looks for a cure, then deliberately becomes Hulk to stop the Abomination in Harlem."
+    },
+    {
+     "role": "Bruce's ex-girlfriend and General Ross's daughter. She helps him run."
+    },
+    {
+     "role": "The general who hunts Hulk to use as a weapon. In the end he has to release Banner to fight the Abomination."
+    },
+    {
+     "role": "Emil Blonsky, a soldier addicted to power. He forces an injection of Banner's blood and turns into a monster."
+    },
+    {
+     "role": "The scientist 'Mr. Blue'. He helps Banner but secretly clones his blood, and that blood falls into a wound on his head."
+    },
+    {
+     "role": "Meets General Ross in a bar and mentions forming a team."
+    },
+    {
+     "role": "A psychiatrist and Betty's new boyfriend. He tells General Ross that Banner has returned, then regrets it."
+    },
+    {
+     "role": "Student Culver watches the computer lab. He lets Banner use a computer in exchange for pizza."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Iron Man, Tony Stark publicly admits he is Iron Man, and Nick Fury mentions the Avengers Initiative. At the end of The Incredible Hulk, Tony himself seeks out General Ross to talk about forming a team."
+    }
+   ],
+   "note": "The book An Official Timeline places the film in spring 2010, the same time as Iron Man 2 and Thor, although the film came out in theaters in 2008. Disney+ places it after Iron Man 2.",
+   "plot": [
+    "At Culver University, Bruce Banner tries out an experiment that General Thaddeus Ross says is meant to help people resist gamma radiation. In fact, Ross is trying to recreate the World War II super-soldier program. Banner turns into Hulk, injures his girlfriend Betty, Ross's daughter, and runs away.",
+    "Five years later, Banner works at a soda factory in Rio de Janeiro. He practices breathing to keep his heart rate low and asks a mysterious online contact called 'Mr. Blue' to find a cure. A drop of his blood falls into a bottle, which helps Ross trace his hiding place.",
+    "Ross sends a special forces team led by Emil Blonsky to capture him, but Hulk beats them. Blonsky craves that power, so he lets Ross inject him with a super-soldier serum.",
+    "Banner goes back to Culver to see Betty. Her new boyfriend, Dr. Leonard Samson, tells Ross, and the army surrounds the campus. Hulk crushes Blonsky's bones, shields Betty from gunfire, and carries her away.",
+    "In New York, Mr. Blue reveals himself: he is the biologist Samuel Sterns. His cure can temporarily block one transformation. But he has also cloned Banner's blood into a large supply, which is what Banner fears most.",
+    "Banner is captured. Blonsky forces Sterns to inject him with Banner's blood and becomes the Abomination. During the struggle, that blood drips into the wound on Sterns's head and starts to change him.",
+    "The Abomination wrecks Harlem. Banner persuades Ross to release him, jumps from the helicopter, and becomes Hulk. He nearly chokes his opponent to death but stops when he hears Betty cry out, then runs away again.",
+    "A month later, Banner hides in British Columbia and practices transforming on purpose. In a bar, Tony Stark finds Ross and says a team is being put together. This scene comes before the credits."
+   ],
+   "facts": [
+    "Mark Ruffalo replaced Edward Norton as Bruce Banner from The Avengers (2012). It is still the same character in the same timeline.",
+    "A cut opening scene showed Banner going to the Arctic planning to kill himself. In the broken ice, you briefly see Captain America's frozen body.",
+    "The Abomination returns in Shang-Chi (2021) and She-Hulk (2022). Samuel Sterns and Betty Ross had to wait until Captain America: Brave New World (2025) to return.",
+    "The computer student played by Martin Starr was later confirmed by Marvel to be Roger Harrington, Peter Parker's teacher in the three Spider-Man films.",
+    "Thaddeus Ross was played by William Hurt until Black Widow. After his death, Harrison Ford took the role in Brave New World."
+   ]
+  },
+  "iron-man-2": {
+   "synopsis": "The whole world knows Tony is Iron Man. The government demands the armor, rival Justin Hammer wants to copy it, and Ivan Vanko wants revenge for his father. Meanwhile, the palladium in the reactor in his chest is poisoning Tony and pushing him toward self-destruction. Clues from his father Howard Stark help him create a new element to replace the palladium.",
+   "ending": "Tony and Rhodes work together to take down Vanko. Fury only wants to use Tony as a consultant because of his difficult personality. After-credit: Coulson finds a large hammer in a crater in New Mexico.",
+   "cast": [
+    {
+     "role": "Fights palladium poisoning, creates a new element, and confronts Vanko."
+    },
+    {
+     "role": "Takes Tony's Mark II armor for the Air Force, becomes War Machine, then fights alongside him."
+    },
+    {
+     "role": "Made CEO of Stark Industries by Tony and starts officially dating him."
+    },
+    {
+     "role": "S.H.I.E.L.D. agent placed as the assistant 'Natalie Rushman' to evaluate Tony."
+    },
+    {
+     "role": "Ivan Vanko. He uses an arc reactor to build electric whips, then takes control of Hammer's drone fleet."
+    },
+    {
+     "role": "An arms dealer who helps Vanko break out of prison to build armor for him."
+    },
+    {
+     "role": "Hands Howard's keepsake to Tony and evaluates him for the Avengers."
+    },
+    {
+     "role": "Keeps watch on Tony, then is sent to New Mexico."
+    },
+    {
+     "role": "Breaks into Hammer's facility with Natasha."
+    },
+    {
+     "role": "Appears in old archive footage, leaving his son the diagram of the new element."
+    },
+    {
+     "role": "Tony's AI assistant. He tracks the poisoning level and helps build the diagram of the new element (voice)."
+    },
+    {
+     "role": "The senator who demands that Tony hand the armor over to the government."
+    },
+    {
+     "role": "Ivan's father and co-inventor of the arc reactor. His death drives his son to take revenge."
+    },
+    {
+     "role": "Reporter who accompanies Justin Hammer in Monaco."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Iron Man, Tony admits at a press conference that he is Iron Man. Iron Man 2 shows the consequences: the government demands the armor, Ivan Vanko comes for revenge, and the reactor he built in the cave is poisoning him."
+    },
+    {
+     "why": "In the meeting with Fury at the end of Iron Man 2, a screen plays news of Hulk fighting at Culver University. This tells us that Iron Man 2 and The Incredible Hulk happen almost at the same time."
+    }
+   ],
+   "note": "The film says it takes place six months after Iron Man, but the book An Official Timeline places Iron Man in 2008 and this film in spring 2010. The First 10 Years (2018) says 2011. The Official Timeline book places it at the same time as The Incredible Hulk and Thor.",
+   "plot": [
+    "In Russia, Anton Vanko dies in poverty just as the television shows Tony Stark admitting he is Iron Man. His son Ivan uses his father's old blueprints to build an arc reactor of his own.",
+    "Six months later, Tony reopens the Stark Expo and refuses to hand the armor over to the government, despite Senator Stern and rival Justin Hammer. He hides from everyone that the palladium core is poisoning his blood.",
+    "Believing he is about to die, Tony gives Pepper the role of CEO and takes on 'Natalie Rushman' as his new assistant. At the Monaco race track, Vanko attacks him with a pair of electric whips to show the world that Iron Man can bleed too.",
+    "Hammer fakes Vanko's death to get him out of prison and hires him to build armor. At a birthday party, Tony gets drunk while wearing the armor. Rhodes puts on the Mark II to stop his friend, then takes it to the Air Force.",
+    "Nick Fury visits Tony and tells him that Natalie is Natasha Romanoff, a S.H.I.E.L.D. agent. He says Howard Stark co-founded S.H.I.E.L.D. and once invented the reactor with Anton Vanko, before Anton was expelled for trying to sell it.",
+    "In the model of the 1974 Stark Expo left by his father, Tony recognizes the diagram of a new element. With J.A.R.V.I.S., he synthesizes it, replaces the palladium core, and recovers.",
+    "At the Expo, Vanko takes control of both Hammer's drone swarm and Rhodes's War Machine armor. Natasha and Happy Hogan break into Hammer's workshop to give control back to Rhodes. The two friends join forces to take down Vanko, who blows himself up along with his armor and the drones.",
+    "Tony and Pepper kiss on a rooftop. Fury announces that S.H.I.E.L.D. only wants to invite Tony as a consultant because his personality is too hard to work with."
+   ],
+   "credits": [
+    "After-credit: Coulson arrives in New Mexico and reports that he has found it: a hammer lying in the middle of a crater. It is Mjolnir, leading into Thor (2011)."
+   ],
+   "facts": [
+    "In 2017, director Jon Watts suggested that the boy in the Iron Man mask whom Tony saves at the Expo is young Peter Parker. Kevin Feige and Tom Holland both supported this idea, but the film does not say it.",
+    "Tony uses a replica of Captain America's shield to prop up the pipe and keep it straight while building the new element.",
+    "A member of the Ten Rings helped Vanko get to Monaco, connecting to the group that kidnapped Tony in Iron Man.",
+    "Senator Stern is revealed to be a Hydra agent in Captain America: The Winter Soldier."
+   ]
+  },
+  "thor": {
+   "synopsis": "Asgardian prince Thor aggressively breaks the peace treaty with the Frost Giants. His father Odin strips his powers and banishes him to New Mexico. The hammer Mjolnir now obeys only the worthy. While Thor learns humility alongside the scientist Jane Foster, his brother Loki discovers his true origins and seizes the throne.",
+   "ending": "Thor is willing to sacrifice himself for others, so Mjolnir accepts him. He then destroys the Bifrost Bridge to save Jotunheim and loses his way back to Jane. Loki lets go and falls into the abyss. After-credit: Nick Fury shows Erik Selvig the Tesseract, while an invisible Loki manipulates him.",
+   "cast": [
+    {
+     "role": "Banished to Earth, learns to be worthy of Mjolnir and stops Loki's plan."
+    },
+    {
+     "role": "Learns he is the son of the Frost Giant king, takes the throne, and plans to destroy Jotunheim to win his father's approval."
+    },
+    {
+     "role": "An astrophysicist who finds Thor and studies the bridge that connects the worlds."
+    },
+    {
+     "role": "King of Asgard. He banishes Thor to teach his son a lesson."
+    },
+    {
+     "role": "Guardian of the Bifrost Bridge. He defies Loki's orders to let Thor's friends go down to Earth."
+    },
+    {
+     "role": "Asgardian warrior who goes down to Earth to call Thor back."
+    },
+    {
+     "role": "Jane's mentor. He helps Thor escape S.H.I.E.L.D., then is invited to study the Tesseract."
+    },
+    {
+     "role": "S.H.I.E.L.D. commander who locks down the hammer's landing site and confiscates Jane's data."
+    },
+    {
+     "role": "S.H.I.E.L.D. marksman who aims his bow at Thor when he sneaks in to take the hammer."
+    },
+    {
+     "role": "Hands the Tesseract research to Selvig after the credits."
+    },
+    {
+     "role": "Jane's intern. She takes Thor down with a taser the first time they meet."
+    },
+    {
+     "role": "Queen of Asgard. She watches over Odin's sleep and believes Thor will return."
+    },
+    {
+     "role": "King of the Frost Giants and Loki's biological father, killed by Loki himself."
+    },
+    {
+     "role": "One of Thor's three warrior friends, goes to New Mexico to find him."
+    },
+    {
+     "role": "The dashing swordsman of the three warriors. He defies Loki's orders to help Thor."
+    },
+    {
+     "role": "The quiet warrior who follows Thor to Jotunheim and down to Earth."
+    },
+    {
+     "role": "S.H.I.E.L.D. agent who works with Coulson in New Mexico."
+    }
+   ],
+   "links": [
+    {
+     "why": "The Iron Man 2 after-credit scene shows Coulson finding a hammer in New Mexico. Thor (2011) explains that it is Mjolnir, thrown down to Earth by Odin along with his own son."
+    },
+    {
+     "why": "In Thor (2011), Selvig is wary of S.H.I.E.L.D. because a colleague who specialized in gamma had disappeared when they came looking. That person hints at Bruce Banner, the fugitive of The Incredible Hulk."
+    },
+    {
+     "why": "Coulson and S.H.I.E.L.D. debut in Iron Man while investigating Tony Stark. In Thor (2011), Coulson himself locks down where Mjolnir fell and thinks the Destroyer machine is Stark's."
+    }
+   ],
+   "note": "An Official Timeline places the film in spring 2010. The First 10 Years (2018) says 2011.",
+   "plot": [
+    "In 965, King Odin of Asgard defeats the Frost Giants on Earth and takes the Casket of Ancient Winters, the power source of King Laufey. The two sides keep a fragile peace treaty.",
+    "In the present, Thor's coronation is interrupted when a few Frost Giants sneak into the vault. Against his father's orders, Thor drags Loki, Sif, and the three warriors Volstagg, Fandral, and Hogun to Jotunheim to start a fight.",
+    "Odin punishes Thor for his arrogance. He strips his power, banishes him to Earth, and puts a spell on Mjolnir so that only the worthy can use it.",
+    "In New Mexico, Jane Foster, Darcy Lewis, and Erik Selvig hit Thor with their car. S.H.I.E.L.D., led by Coulson, fences off where the hammer fell and confiscates Jane's data. Thor sneaks in to take the hammer but cannot lift it. Broken, he is captured.",
+    "On Asgard, Loki learns he is Laufey's biological son, adopted by Odin. Odin falls into a long sleep and Loki takes the throne. He goes down to Earth and lies to Thor that their father is dead.",
+    "Sif and the three warriors defy Loki to look for Thor. Loki sends the Destroyer, a war machine, to kill him. Thor offers his life in exchange for everyone's safety. That act makes Mjolnir accept him and restores his power.",
+    "Loki lures Laufey into Asgard, then kills him to win credit, and then uses the Bifrost Bridge to destroy Jotunheim. Thor smashes the bridge to stop it, knowing he will lose his way back to Jane.",
+    "Hanging over the abyss, Loki begs for Odin's approval but is refused, and lets go. Thor makes peace with his father, while Jane on Earth keeps looking for a way to reopen the gate."
+   ],
+   "credits": [
+    "After-credit: Nick Fury asks Erik Selvig to study a mysterious cube, which is the Tesseract. An invisible Loki stands beside them, controlling Selvig into accepting. This scene leads straight into The Avengers."
+   ],
+   "facts": [
+    "Odin's vault holds an Infinity Gauntlet. It was originally a fun detail for fans. In Thor: Ragnarok, Hela knocks it over and says it is a fake.",
+    "Clint Barton / Hawkeye makes his first appearance in the scene where he aims his bow at Thor in the S.H.I.E.L.D. area.",
+    "Fandral was played by Josh Dallas. From The Dark World, the role changes to Zachary Levi.",
+    "When the Destroyer lands, agent Sitwell asks if it is Stark's. Coulson replies that Stark never tells him anything."
+   ]
+  },
+  "captain-america-the-first-avenger": {
+   "setIn": "1943–1945 (opens and ends in the present day)",
+   "synopsis": "In World War II, the frail young man Steve Rogers is chosen to receive the super-soldier serum for his courage, not his physical strength. He becomes Captain America and faces Red Skull, the Hydra leader who is using the Tesseract to build weapons. In that war, Steve loses his close friend Bucky and falls in love with Peggy Carter.",
+   "ending": "The Tesseract opens a portal and carries Red Skull away. Steve crashes the plane into the Arctic ice and wakes up almost 70 years later, when the war is over and everyone thinks he is dead. After-credit: Fury gives Steve a mission, leading straight into The Avengers.",
+   "cast": [
+    {
+     "role": "From a young man rejected for service to a super-soldier, he sacrifices himself to stop Hydra's bombs."
+    },
+    {
+     "role": "British intelligence officer who believes in Steve from the start and promises him a dance that never happens."
+    },
+    {
+     "role": "Bucky Barnes, Steve's close friend, falls from a train and is believed dead."
+    },
+    {
+     "role": "Johann Schmidt, the Hydra boss. He steals the Tesseract and is swept away when he touches it."
+    },
+    {
+     "role": "Hydra scientist who builds weapons from the Tesseract, captured by the Allies."
+    },
+    {
+     "role": "Engineer who makes the vibranium shield, and after the war recovers the Tesseract from the sea floor."
+    },
+    {
+     "role": "Inventor of the serum. He chooses Steve and is assassinated by Hydra."
+    },
+    {
+     "role": "Colonel who commands the SSR unit fighting Hydra."
+    },
+    {
+     "role": "Greets Steve when he wakes up in the 21st century."
+    },
+    {
+     "role": "Prisoner rescued by Steve, becomes a pillar of the Howling Commandos."
+    },
+    {
+     "role": "Member of the Howling Commandos, helps capture Zola on the train."
+    },
+    {
+     "role": "Japanese-American soldier in the Howling Commandos, in charge of communications."
+    },
+    {
+     "role": "Hydra assassin who shoots Erskine dead and steals the last vial of serum."
+    }
+   ],
+   "links": [
+    {
+     "why": "After the Thor (2011) credits, Nick Fury asks Erik Selvig to study a glowing cube. The First Avenger shows it is the Tesseract, which Hydra took from Norway in 1942 and Howard Stark later pulled from the sea floor."
+    },
+    {
+     "why": "Howard Stark appears in old footage in Iron Man 2 as a distant father. The First Avenger lets us meet him when he was young, building the shield for Captain America."
+    },
+    {
+     "why": "In The Incredible Hulk, General Ross tries to recreate the World War II super-soldier serum, creating Hulk and the Abomination. The First Avenger tells how the original serum turned Steve Rogers into Captain America."
+    }
+   ],
+   "note": "Wikipedia summarizes the opening scene of the Tesseract theft as March 1942, while An Official Timeline puts the main part from June 1943 to March 1945.",
+   "plot": [
+    "In the present, scientists find an old plane in the Arctic. Inside are a round shield and a frozen man. The story goes back to 1942: Johann Schmidt, the Hydra boss, steals the Tesseract in Tønsberg, Norway.",
+    "In New York, the frail Steve Rogers is turned down again and again when he tries to enlist. At the Stark expo, Dr. Abraham Erskine hears him talking with his close friend Bucky Barnes and gives him a chance in the super-soldier program.",
+    "In the training camp, Steve throws himself onto a fake grenade to shield the others, which ends Colonel Phillips's doubts. Erskine tells him Schmidt once used an unfinished version of the serum and was disfigured by it.",
+    "The serum and the vita rays make Steve physically perfect. Right after that, a Hydra assassin shoots Erskine dead and the last vial is broken. Steve becomes the only super-soldier of the American army, but is only assigned to do shows selling war bonds.",
+    "In Italy in 1943, Steve hears that Bucky's unit has been captured. Peggy Carter and Howard Stark take him across the line, and he rescues hundreds of prisoners alone. Schmidt tears off his mask, revealing the red face of Red Skull.",
+    "Steve forms the Howling Commandos, receives Howard's vibranium shield, and takes down Hydra bases one by one. He and Peggy slowly fall in love.",
+    "In 1945, the team attacks a train carrying Arnim Zola. They capture Zola, but Bucky falls into a ravine and is considered dead.",
+    "On Schmidt's bomber, the Tesseract pops out of its frame. Schmidt grabs it with his bare hand and is pulled into space. With no safe place to land, Steve promises Peggy a dance over the radio, then crashes the plane into the ice.",
+    "Howard recovers the Tesseract but cannot find Steve. Nearly 70 years later, Steve wakes up in a fake 1940s room, runs out into Times Square, and meets Nick Fury. His only regret is that he missed a date."
+   ],
+   "credits": [
+    "After-credit: Fury finds Steve in the gym and gives him a mission to save the world, followed by the trailer for The Avengers."
+   ],
+   "facts": [
+    "The Tesseract was hidden in Tønsberg, Norway. The village of New Asgard, home to Asgardian refugees in Avengers: Endgame, is also in Tønsberg.",
+    "The 1943 Stark expo has a display case with a robot, hinting at the original Human Torch from the comics. The series VisionQuest (2026) reuses this robot.",
+    "Hugo Weaving did not return as Red Skull. Ross Marquand replaced him in Avengers: Infinity War and Endgame.",
+    "Chris Evans played the Human Torch in the two Fantastic Four films from Fox (2005, 2007), and returned to that role in Deadpool & Wolverine (2024).",
+    "The film calls vibranium a rare metal without saying where it comes from. Black Panther (2018) reveals the largest mine is in Wakanda."
+   ]
+  },
+  "the-avengers": {
+   "synopsis": "Loki comes to Earth and steals the Tesseract from S.H.I.E.L.D., using his scepter to take over the will of Selvig and Hawkeye. Nick Fury assembles Iron Man, Captain America, Thor, Hulk, Black Widow, and then Hawkeye into a team. They quarrel, then have to learn to fight together when the Chitauri army pours down on New York.",
+   "ending": "Tony carries a nuclear missile through the portal to destroy the Chitauri mothership. Natasha uses the scepter to close the portal, and Thor takes Loki and the Tesseract back to Asgard. Mid-credit: the one behind Loki is revealed. It is Thanos.",
+   "cast": [
+    {
+     "role": "Tracks the Tesseract and carries a nuclear missile through the portal."
+    },
+    {
+     "role": "Newly awake in the modern age, becomes the team's commander in the Battle of New York."
+    },
+    {
+     "role": "Comes to take his brother home to face justice and fights alongside the Avengers."
+    },
+    {
+     "role": "Traces the Tesseract's radiation, then takes control of Hulk to fight the Chitauri and take down Loki."
+    },
+    {
+     "role": "Recruits Banner, frees Barton, and closes the portal."
+    },
+    {
+     "role": "Controlled by the scepter in the first half, wakes up and joins the Battle of New York."
+    },
+    {
+     "role": "Trades the Tesseract for the Chitauri army to rule Earth."
+    },
+    {
+     "role": "Assembles the team and defies the Security Council when they launch a missile at New York."
+    },
+    {
+     "role": "Stabbed by Loki. His death pushes the whole team to unite."
+    },
+    {
+     "role": "Fury's right hand on the Helicarrier."
+    },
+    {
+     "role": "Controlled into building the portal machine, but still planted a way to close it."
+    },
+    {
+     "role": "The true master of the Chitauri army, revealed in the mid-credit scene."
+    },
+    {
+     "role": "Opens the Stark tower with Tony and misses his call when he flies into the portal."
+    },
+    {
+     "role": "AI that assists Tony in the Battle of New York (voice)."
+    },
+    {
+     "role": "Thanos's intermediary, who gives the Chitauri army to Loki."
+    },
+    {
+     "role": "S.H.I.E.L.D. agent on the Helicarrier."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Thor (2011), Loki falls from the Bifrost Bridge, then in the after-credit scene he secretly manipulates Selvig to get close to the Tesseract. In The Avengers, he returns to steal that cube and lead an invasion of Earth."
+    },
+    {
+     "why": "The First Avenger tells how Red Skull used the Tesseract to build weapons, how Howard Stark pulled it from the sea, and how Steve Rogers slept in ice for almost 70 years. The Avengers begins just as Steve has woken up and the Tesseract is stolen."
+    },
+    {
+     "why": "In Iron Man 2, Natasha Romanoff secretly evaluates Tony and concludes he should only be invited as a consultant. So in The Avengers, Tony is at first an outsider and is still bitter about it."
+    },
+    {
+     "why": "Nick Fury mentions the Avengers Initiative to Tony after the Iron Man credits. The Avengers is when that idea becomes a real team. The reactor Tony built in Iron Man also keeps Loki's scepter from controlling him."
+    },
+    {
+     "why": "At the end of The Incredible Hulk, Bruce Banner fights the Abomination in Harlem and runs away. The Avengers finds him treating poor people in Kolkata. The role of Banner changes from Edward Norton to Mark Ruffalo."
+    }
+   ],
+   "plot": [
+    "Loki receives a Chitauri army from the one called The Other, in exchange for delivering the Tesseract. The cube opens a portal by itself at the S.H.I.E.L.D. research facility. Loki steps out, uses the scepter to control Erik Selvig and Clint Barton, and steals it.",
+    "Fury restarts the Avengers Initiative. Natasha goes to Kolkata to invite Bruce Banner to track gamma radiation, Coulson goes to find Tony Stark, and Fury calls Steve Rogers.",
+    "In Stuttgart, Loki lets himself be captured after Barton gets the iridium. Thor comes to take his brother home, fights Tony and Steve in the forest, then agrees to cooperate. Loki is locked up on the Helicarrier.",
+    "The heroes discover that S.H.I.E.L.D. planned to use the Tesseract as a weapon and start quarreling. Barton leads an attack on the ship, Banner loses control and becomes Hulk, and Loki stabs Coulson and escapes. Natasha knocks Barton back to his senses.",
+    "Coulson's death makes the whole team set aside their conflict. Loki uses Selvig's machine to open a portal above Stark Tower in New York, and the Chitauri pour down.",
+    "The six protect the city under Steve's command. Hulk smashes Loki into the floor. Selvig wakes up and tells Natasha the scepter can close the portal.",
+    "The Security Council launches a nuclear missile at Manhattan. Tony catches it, flies through the portal, and blows up the Chitauri mothership, then falls unconscious as Natasha closes the portal. Hulk catches him.",
+    "Thor takes Loki and the Tesseract back to Asgard. The team parts, and Fury believes they will return when the world needs them."
+   ],
+   "credits": [
+    "Mid-credit: The Other reports the failure to his master, who turns around and smiles. It is Thanos, the villain of Infinity War and Endgame.",
+    "After-credit: the exhausted team sits eating shawarma in silence. This scene is just for fun."
+   ],
+   "facts": [
+    "The shawarma scene was filmed one day after the world premiere. Chris Evans had to wear a fake jaw to cover his beard.",
+    "Thanos in the mid-credit scene was played by Damion Poitier. From Guardians of the Galaxy, Josh Brolin took the role.",
+    "The stone in Loki's scepter is only revealed to be the Mind Stone in Avengers: Age of Ultron. The Tesseract holds the Space Stone.",
+    "The series Agents of S.H.I.E.L.D. tells that Coulson was secretly saved after Loki's stab."
+   ]
+  },
+  "iron-man-3": {
+   "setIn": "December 2013 – early 2014",
+   "synopsis": "After the Battle of New York, Tony cannot sleep, has panic attacks, and builds dozens of armors to calm himself. A terrorist calling himself the Mandarin destroys his home after Tony publicly challenges him. With a broken armor and help from a boy in Tennessee, he traces Aldrich Killian's Extremis technology.",
+   "ending": "The Mandarin is only a hired actor. Pepper, now with Extremis powers, takes down Killian. Tony blows up the armors and has the shrapnel removed from his chest. After-credit: it turns out Tony has been telling the story to Bruce Banner, who fell asleep.",
+   "cast": [
+    {
+     "role": "Struggles with trauma after the Battle of New York and foils the Extremis plot."
+    },
+    {
+     "role": "Injected with Extremis by Killian, then uses that power to finish him off."
+    },
+    {
+     "role": "Goes by Iron Patriot, has his armor stolen, then helps Tony rescue the president."
+    },
+    {
+     "role": "Head of A.I.M. whom Tony once stood up. He uses Extremis and sets up a fake Mandarin."
+    },
+    {
+     "role": "An addicted actor hired to play the Mandarin."
+    },
+    {
+     "role": "Creator of Extremis. She turns against Killian and is killed by him."
+    },
+    {
+     "role": "Badly hurt in an explosion, which makes Tony challenge the Mandarin."
+    },
+    {
+     "role": "A boy in Tennessee who gives Tony shelter and helps him investigate."
+    },
+    {
+     "role": "Bruce Banner sits listening to Tony's story after the credits."
+    },
+    {
+     "role": "AI that flies the armor to take Tony to Tennessee and controls the armor fleet in the final battle (voice)."
+    },
+    {
+     "role": "Veteran using Extremis, wears the Iron Patriot armor to seize the president."
+    },
+    {
+     "role": "Veteran using Extremis, hunts Tony in Tennessee."
+    },
+    {
+     "role": "President of the US, captured by Killian to be executed on television."
+    },
+    {
+     "role": "Meets Tony at the 1999 New Year's Eve party, years before the kidnapping."
+    }
+   ],
+   "links": [
+    {
+     "why": "In The Avengers, Tony carries a nuclear missile through the portal and nearly dies. Iron Man 3 shows the cost: he cannot sleep, has panic attacks, and builds dozens of armors to calm himself."
+    },
+    {
+     "why": "In Iron Man 2, Rhodes takes one of Tony's armors and becomes War Machine, and Pepper becomes CEO. In Iron Man 3, that armor is repainted as Iron Patriot and Pepper already lives with Tony."
+    },
+    {
+     "why": "The Ten Rings group kidnaps Tony in Iron Man. Iron Man 3 has someone using that organization's name to commit terrorism, and at the end Tony has the shrapnel from the kidnapping removed from his chest."
+    }
+   ],
+   "note": "The film implicitly places it around late 2012 (13 years after the 1999 New Year's Eve, a few months after The Avengers), and The First 10 Years also says 2012. An Official Timeline (2023) corrects this to December 22–25, 2013, after Thor: The Dark World. Disney+ also places it after that film.",
+   "plot": [
+    "On New Year's Eve 1999, Tony meets the scientist Maya Hansen, inventor of Extremis, a therapy that lets the body regrow itself. He also leaves Aldrich Killian, a disabled scientist, waiting on the roof and never shows up.",
+    "After the Battle of New York, Tony cannot sleep, has panic attacks, and builds dozens of armors. Pepper worries because he can no longer live a normal life.",
+    "A terrorist calling himself the Mandarin claims responsibility for a series of explosions. Happy Hogan is badly hurt in one of them, and Tony angrily reads out his home address on camera to challenge him. Helicopters arrive and destroy his house.",
+    "The experimental armor takes Tony to a town in Tennessee, then runs out of power. A boy, Harley Keener, helps him investigate. He works out that the 'bombings' are actually wounded soldiers injected with Extremis who explode.",
+    "Following a signal to Miami, Tony finds that the Mandarin is just Trevor Slattery, a hired actor. The mastermind is Killian, boss of A.I.M. He has captured Pepper and injected her with Extremis. When Maya objects, he kills her.",
+    "Killian's men wear the Iron Patriot armor stolen from Rhodes to seize President Ellis on Air Force One. Tony saves the passengers but cannot keep the president.",
+    "On an oil rig, Tony and Rhodes attack along with dozens of armors controlled by J.A.R.V.I.S. Rhodes saves the president. Pepper falls into the fire but survives thanks to Extremis, and she herself finishes off Killian.",
+    "Tony blows up all the armors as a promise to Pepper, has her cured of Extremis, has the shrapnel removed from his chest, and throws the reactor into the sea. He affirms that even without the machines, he is still Iron Man."
+   ],
+   "credits": [
+    "After-credit: it turns out Tony has been telling the whole story to Bruce Banner, and Banner fell asleep from the start. This scene shows the two became friends after The Avengers, without any film announcing it."
+   ],
+   "facts": [
+    "The real Mandarin does exist. The short film All Hail the King (2014) hints at it, and Shang-Chi (2021) introduces him: Wenwu, leader of the Ten Rings.",
+    "Trevor Slattery returns in Shang-Chi and the series Wonder Man (2026).",
+    "Harley Keener, grown up, stands silently at Tony's funeral in Avengers: Endgame.",
+    "Extremis is reused in Agents of S.H.I.E.L.D. and in the Super-Skrull program in Secret Invasion (2023).",
+    "Yinsen from Iron Man appears briefly in the 1999 New Year's Eve scene, just as he once said the two had met."
+   ]
+  },
+  "thor-the-dark-world": {
+   "synopsis": "The Nine Realms are about to align, and Jane Foster is accidentally possessed by the Aether, an ancient weapon. Malekith and the Dark Elves awaken and attack Asgard to take it back. Thor has to free Loki from prison and defy his father together with his brother.",
+   "ending": "Frigga dies protecting Jane. Malekith is defeated in Greenwich. Loki fakes his death, then secretly sits on the throne in the form of Odin. Mid-credit: Sif and Volstagg send the Aether to the Collector because they do not want to keep two Infinity Stones side by side.",
+   "cast": [
+    {
+     "role": "Takes Jane back to Asgard, allies with Loki, and fights Malekith across the worlds."
+    },
+    {
+     "role": "Unwilling host of the Aether, uses scientific devices to help take down Malekith."
+    },
+    {
+     "role": "Prisoner released to avenge his mother, fakes his death, then takes Odin's place."
+    },
+    {
+     "role": "Leader of the Dark Elves who wants to use the Aether to plunge the universe into darkness."
+    },
+    {
+     "role": "Imprisons Loki and wants to keep Asgard defensive instead of acting recklessly."
+    },
+    {
+     "role": "Thor's mother, sacrifices herself to hide Jane from Malekith."
+    },
+    {
+     "role": "Helps Thor defy Odin to take Jane out of Asgard."
+    },
+    {
+     "role": "Supports the escape and carries the Aether to the Collector."
+    },
+    {
+     "role": "Still unsettled after being controlled by Loki, finds the Convergence point at Greenwich."
+    },
+    {
+     "role": "Agrees to keep the Aether and reveals his wish to gather all six stones."
+    },
+    {
+     "role": "Jane's assistant, rescues Selvig and helps place the device at Greenwich."
+    },
+    {
+     "role": "Malekith's lieutenant, turns into the monster Kurse and kills Frigga."
+    },
+    {
+     "role": "Helps Thor get Jane out of Asgard, and takes the Aether to the Collector with Sif."
+    },
+    {
+     "role": "Covers the escape from Asgard."
+    },
+    {
+     "role": "Returns to his home Vanaheim after the Nine Realms are pacified."
+    },
+    {
+     "role": "The Collector's servant in the mid-credit scene."
+    },
+    {
+     "role": "Just Loki in disguise to tease Thor."
+    }
+   ],
+   "links": [
+    {
+     "why": "In The Avengers, Loki leads an army against New York and is taken back by Thor along with the Tesseract. The Dark World opens with Loki in prison for that crime. The Tesseract is in Asgard, so the Aether has to be sent elsewhere."
+    },
+    {
+     "why": "At the end of Thor (2011), Thor breaks the Bifrost Bridge and loses his way back to Jane, while Loki resents his father for hiding his origins. The Dark World continues both stories: Thor meets Jane again and is forced to trust Loki."
+    }
+   ],
+   "plot": [
+    "In ancient times, Bor, Odin's father, defeats Malekith and the Dark Elves, who wanted to use a weapon called the Aether to plunge the universe into darkness. Bor hides the Aether, and Malekith goes into hibernation, waiting for the day he can return.",
+    "Loki is thrown in prison by Odin for the attack on New York. Thor puts down unrest across the Nine Realms but still misses Jane. A Convergence is coming: the worlds will align and spatial gateways will open without warning.",
+    "In London, Jane is pulled through a gateway and the Aether enters her body. Thor takes her to Asgard. Odin tells them that the thing will kill her.",
+    "Malekith awakens and attacks Asgard to find Jane. Frigga sacrifices herself protecting her. Odin wants to stay in defensive mode. Thor secretly frees Loki, who knows the secret route, so they can avenge their mother together.",
+    "On Svartalfheim, the two brothers pretend to betray each other to trick Malekith into drawing the Aether out of Jane. But Thor cannot destroy it, and Malekith absorbs its power and leaves. Loki falls after killing Kurse, Malekith's lieutenant.",
+    "With Selvig and Darcy, Jane realizes the center of the Convergence is in Greenwich. Thor fights Malekith across several worlds, while Jane's group uses scientific devices to teleport him to Svartalfheim, where he is crushed by his own ship.",
+    "Thor refuses the throne to live on Earth. As soon as he turns away, 'Odin' on the throne reveals himself to be Loki, still alive."
+   ],
+   "credits": [
+    "Mid-credit: Sif and Volstagg send the Aether to the Collector, because the Tesseract is already in Asgard and two Infinity Stones should not be kept near each other. The Collector mutters that there are five more. This scene leads to Guardians of the Galaxy and Infinity War.",
+    "After-credit: Thor returns to Earth and kisses Jane, while a beast from Jotunheim is still running loose in London."
+   ],
+   "facts": [
+    "The mid-credit scene was shot directly by James Gunn, director of Guardians of the Galaxy.",
+    "In the script, Loki really dies. Because test audiences did not believe it, the studio changed it so he lives and sits on the throne.",
+    "The Aether is the Reality Stone, originally in liquid form. In Infinity War, Thanos turns it into a solid stone.",
+    "Chris Evans appears for a few seconds when Loki turns into Captain America to tease Thor.",
+    "Thor: Ragnarok opens with a play reenacting Loki's fake death, with Matt Damon playing Loki."
+   ]
+  },
+  "captain-america-the-winter-soldier": {
+   "synopsis": "Steve Rogers works for S.H.I.E.L.D. but doubts Project Insight, three armed aircraft that destroy a threat before it happens. Fury is shot by the assassin the Winter Soldier, and Steve is wanted along with Natasha. They discover that Hydra has grown inside S.H.I.E.L.D. for decades.",
+   "ending": "The Winter Soldier is Bucky. Secret files are leaked online and S.H.I.E.L.D. collapses. Mid-credit: Hydra's Strucker holds Loki's scepter and the Maximoff twins. After-credit: Bucky visits the Smithsonian museum to look for his past.",
+   "cast": [
+    {
+     "role": "Exposes Hydra in S.H.I.E.L.D. and refuses to keep fighting when he recognizes Bucky."
+    },
+    {
+     "role": "Runs with Steve, then makes all the secrets public, including her own past."
+    },
+    {
+     "role": "Sam Wilson, a former paratrooper rescuer. He gives them shelter and joins the fight with his flight wings."
+    },
+    {
+     "role": "Assassin brainwashed by Hydra. He hunts Fury and Steve, and finally pulls Steve out of the river."
+    },
+    {
+     "role": "Doubts Insight, survives an assassination attempt, and fakes his death to fight back."
+    },
+    {
+     "role": "Senior S.H.I.E.L.D. leader and secret head of Hydra."
+    },
+    {
+     "role": "Helps Fury fake his death and controls the aircraft so they shoot each other."
+    },
+    {
+     "role": "Brock Rumlow, captain of S.T.R.I.K.E. and a Hydra man."
+    },
+    {
+     "role": "Now old and frail, visited by Steve."
+    },
+    {
+     "role": "Consciousness stored in an old computer, tells how Hydra infiltrated S.H.I.E.L.D."
+    },
+    {
+     "role": "Agent posing as a neighbor to protect Steve."
+    },
+    {
+     "role": "One of Strucker's two test subjects in the mid-credit scene."
+    },
+    {
+     "role": "S.H.I.E.L.D. agent who is really Hydra. He reveals the purpose of Insight and is killed by Bucky."
+    },
+    {
+     "role": "Mercenary who leads the ship hijacking in the opening."
+    },
+    {
+     "role": "Senator revealed to be Hydra and arrested."
+    },
+    {
+     "role": "Hydra leader who holds the scepter and the twins in the mid-credit scene."
+    },
+    {
+     "role": "Pietro Maximoff runs at super speed in the cell in the mid-credit scene."
+    }
+   ],
+   "links": [
+    {
+     "why": "In The First Avenger, Bucky falls from the train and Steve thinks his friend is dead, while the Hydra scientist Arnim Zola is captured. The Winter Soldier reveals that Bucky was turned into an assassin by Hydra, and that Zola rebuilt Hydra inside S.H.I.E.L.D."
+    },
+    {
+     "why": "After the alien attack on New York in The Avengers, S.H.I.E.L.D. rushed to build Project Insight. The Loki scepter left behind after that battle falls into Hydra's hands in the mid-credit scene of The Winter Soldier."
+    },
+    {
+     "why": "Senator Stern forces Tony Stark to hand over his armor in Iron Man 2. The Winter Soldier reveals he is a Hydra man."
+    },
+    {
+     "why": "In Item 47, Jasper Sitwell is a friendly S.H.I.E.L.D. agent. The Winter Soldier reveals he is really Hydra."
+    }
+   ],
+   "plot": [
+    "Two years after the Battle of New York, Steve Rogers works for S.H.I.E.L.D. in Washington and befriends Sam Wilson, a former paratrooper rescuer. During a hostage rescue on a ship, he finds that Natasha was given a separate task by Fury: copying data.",
+    "Fury shows Steve Project Insight: three Helicarriers linked to satellites to eliminate a threat before it happens. Steve objects. When the data cannot be opened, Fury himself grows suspicious and asks Alexander Pierce to delay the project.",
+    "Fury is ambushed, then shot by the Winter Soldier assassin right in Steve's apartment. Before 'dying', he gives Steve a USB drive and tells him to trust no one. Steve refuses to tell Pierce what he knows and becomes wanted.",
+    "Steve and Natasha trace a bunker in New Jersey, where Arnim Zola's consciousness is stored in a computer. Zola tells them Hydra has grown inside S.H.I.E.L.D. since after World War II, causing wars and assassinations so that humanity will willingly trade freedom for security.",
+    "They hide at Sam's house. Sam once used the Falcon flight wings. Jasper Sitwell is forced to talk: Zola's algorithm will select millions of people who could resist Hydra so the Helicarriers can shoot them down. The Winter Soldier attacks, his mask falls off, and Steve recognizes Bucky.",
+    "Fury turns out to have faked his death. The group plans to swap the control chips of the three ships. Steve calls over the loudspeaker for S.H.I.E.L.D. staff to fight Hydra, Natasha leaks all the secret files online, and Fury shoots Pierce dead.",
+    "On the last ship, Steve finishes swapping the chip, then drops his shield, refusing to fight his own friend. The Helicarriers shoot each other down. Steve falls into the Potomac River and is pulled to shore by Bucky.",
+    "S.H.I.E.L.D. falls apart. Fury pretends to be dead so he can hunt Hydra in Europe, Natasha goes to testify, and Steve and Sam begin looking for Bucky."
+   ],
+   "credits": [
+    "Mid-credit: Baron Strucker of Hydra holds Loki's scepter and two survivors of his experiments, the twins Wanda and Pietro Maximoff. This scene leads into Avengers: Age of Ultron.",
+    "After-credit: Bucky stands in front of a memorial exhibit for himself at the Smithsonian museum. His story continues in Captain America: Civil War."
+   ],
+   "facts": [
+    "Sitwell mentions the name Stephen Strange in Insight's target list, two years before Doctor Strange reached theaters.",
+    "Fury's fake gravestone is inscribed with Ezekiel 25:17, a nod to Samuel L. Jackson's role in Pulp Fiction.",
+    "Senator Stern, who demanded the armor in Iron Man 2, is a Hydra member.",
+    "Brock Rumlow is badly burned at the end of the film and returns as Crossbones in Civil War.",
+    "The fall of S.H.I.E.L.D. also changed the series Agents of S.H.I.E.L.D., which was airing at the time, completely."
+   ]
+  }
+ }
+}

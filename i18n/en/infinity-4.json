@@ -1,0 +1,504 @@
+{
+ "characters": {
+  "justin-hammer": {
+   "bio": "An arms dealer who envies Tony Stark and went to prison after the Stark Expo incident.",
+   "origin": "Justin Hammer is an arms manufacturer and Tony Stark's rival. Seeing Ivan Vanko use weapons powered by an arc reactor, he broke Vanko out of prison to build weapons for him. He also turned James Rhodes's armor into War Machine.",
+   "powers": "He has no superpowers. He is an arms businessman.",
+   "comics": "Debuted in Iron Man #120 (1979) by David Michelinie, Bob Layton and John Romita Jr."
+  },
+  "thaddeus-ross": {
+   "bio": "The general who hunted Hulk, later US Secretary of State and the one who pushed the Sokovia Accords.",
+   "origin": "Thaddeus Ross is a US Army lieutenant general who led the hunt for Bruce Banner and accidentally helped create the Abomination. After retiring, he became Secretary of State and introduced the Sokovia Accords, which broke up the Avengers. After the snap, he was elected President of the US. After taking gamma-infected pills made by Samuel Sterns for revenge, he turned into Red Hulk and destroyed the White House, then resigned and went to the Raft prison.",
+   "powers": "He has no superpowers for most of the films. Samuel Sterns's gamma-infected pills turned him into Red Hulk.",
+   "comics": "Debuted in The Incredible Hulk #1 (1962) by Stan Lee and Jack Kirby."
+  },
+  "betty-ross": {
+   "bio": "A scientist, General Ross's daughter and Bruce Banner's great love.",
+   "origin": "Betty Ross is a cellular biologist at Culver University, where she worked with Bruce Banner. After the gamma accident, she helped Bruce flee from the army led by her own father.",
+   "powers": "An ordinary person, a scientist.",
+   "family": "Her father is General Thaddeus Ross. Bruce Banner is the man she loves.",
+   "comics": "Betty Ross debuted in The Incredible Hulk #1 (1962) by Stan Lee and Jack Kirby."
+  },
+  "abomination": {
+   "bio": "A special forces soldier who turned into a monster because of a serum and Banner's blood.",
+   "origin": "Emil Blonsky is a special forces soldier born in Russia, who served in the British Royal Marines and was assigned by General Ross to hunt Hulk. He was injected with a variant of the super soldier serum, then forced Samuel Sterns to transfuse Banner's blood to become the Abomination. After many years in custody, he was released on parole and lives like a monk.",
+   "powers": "The super soldier serum plus gamma radiation from Banner's blood turned him into a giant monster with strength equal to Hulk's.",
+   "comics": "The Abomination debuted in Tales to Astonish #90 (1967) by Stan Lee and Gil Kane; in the comics he is a Yugoslav spy who exposed himself to gamma radiation, without using a serum."
+  },
+  "samuel-sterns": {
+   "bio": "A biologist infected by Banner's blood at the end of The Incredible Hulk, a consequence left open throughout the Infinity Saga.",
+   "origin": "Samuel Sterns is a brilliant biologist who, under the alias \"Mr. Blue\", tried to find a cure for Bruce Banner. When his lab was wrecked, Hulk's blood dripped into a wound on his head and his skull changed. Thaddeus Ross held him at Camp Echo One and forced him to make a life-extending drug. For revenge, he raised the gamma dose in the drug, turning Ross into a Hulk. After being stopped by Sam Wilson and Joaquin Torres, he turned himself in.",
+   "powers": "Hulk's gamma-infected blood changed his head and gave him superhuman intelligence.",
+   "comics": "Debuted in Tales to Astonish #62 (1964) by Stan Lee and Steve Ditko."
+  },
+  "loki": {
+   "bio": "Thor's adopted brother, who invaded New York in 2012 on Thanos's orders and later half redeemed himself. Killed by Thanos at the start of Infinity War.",
+   "origin": "Loki Laufeyson, adopted by Odin and so also called Loki Odinson, is the God of Mischief and was at first the enemy of his adopted brother Thor. He plotted to take the Asgard throne from Thor, then failed and tried to conquer Earth, accidentally leading to the birth of the Avengers. He was imprisoned in Asgard, for a time took Odin's place as ruler, and then became an antihero who helped Thor against Hela. He was killed by Thanos.",
+   "powers": "Raised as a master of Asgardian magic, he is skilled at illusions and trickery.",
+   "family": "His birth father is Laufey. His adoptive father is Odin. His adopted brother is Thor and his sister is Hela.",
+   "comics": "A version of Loki debuted in Venus #6 (1949), while Loki as Thor's adopted brother and enemy debuted in Journey into Mystery #85 (1962) by Stan Lee, Larry Lieber and Jack Kirby."
+  },
+  "odin": {
+   "bio": "King of Asgard and father of Thor and Hela, adoptive father of Loki. His death freed Hela.",
+   "origin": "Odin Borson is the king of Asgard and son of Bor. In 2013, Loki took away his power and used magic to wipe his memory, putting him in a nursing home in New York. He broke free of the spell and went to Norway. When his children found him, he warned that Hela would be freed after his death, then faded away.",
+   "family": "His wife is Frigga. His birth children are Hela and Thor, and his adopted child is Loki. His father is Bor.",
+   "comics": "Debuted in Journey into Mystery #86 (1962) by Stan Lee and Jack Kirby."
+  },
+  "frigga": {
+   "bio": "Thor's mother and Loki's magic teacher; died in 2013 protecting Jane Foster.",
+   "origin": "Frigga is the queen of Asgard and Odin's wife. She raised Thor and Loki, and also taught Loki magic. In 2013, she died protecting Jane Foster from Malekith and Algrim.",
+   "powers": "An Asgardian body, skilled in magic and fighting with swords.",
+   "family": "Her husband is Odin, her son is Thor, and her adopted son is Loki.",
+   "comics": "Frigga debuted in Journey into Mystery #92 (1963) by Stan Lee, Robert Bernstein and Joe Sinnott."
+  },
+  "heimdall": {
+   "bio": "The Bifrost guardian who sees through the Nine Realms; used his last strength to send Hulk to Earth with news of Thanos.",
+   "origin": "Heimdall is the sole guardian of the Bifrost bridge in Asgard and Thor's closest friend. In 2017, when Hela took Asgard, he stole the sword that controls the Bifrost and hid the Asgardians from her. He fled with the refugees, but the ship was stopped by Thanos and he was killed after sending Hulk to Earth. Later he welcomed Jane Foster at the gates of Valhalla.",
+   "powers": "He can see every world in the universe.",
+   "family": "Thor's best friend.",
+   "comics": "Debuted in Journey into Mystery #85 (1962) by Stan Lee, Larry Lieber and Jack Kirby."
+  },
+  "sif": {
+   "bio": "An Asgardian warrior, Thor's comrade in battle, who brought the Aether to the Collector.",
+   "origin": "Lady Sif is a top female warrior of Asgard, based on the goddess Sif from Norse mythology. She is Thor's childhood friend and trusted ally.",
+   "family": "Thor's childhood best friend.",
+   "comics": "Debuted in Journey into Mystery #102 (1964) by Stan Lee and Jack Kirby."
+  },
+  "jane-foster": {
+   "bio": "An astrophysicist and Thor's love, who was once possessed by the Aether (Reality Stone).",
+   "origin": "Jane Foster is an astrophysicist. With her assistant Darcy Lewis and her mentor Erik Selvig, she found Thor in New Mexico when he was banished from Asgard. In London, she accidentally absorbed the Aether and was taken by Thor to Asgard. In 2023, she had terminal cancer; the hammer Mjolnir reformed itself and bonded with her, turning her into the Mighty Thor. She died in Thor's arms after the fight with Gorr.",
+   "powers": "She is an outstanding scientist. When she wields the reformed Mjolnir, she has Thor-like power, but each use of the hammer drains her strength.",
+   "family": "Thor's love. Her assistant is Darcy Lewis and her mentor is Erik Selvig.",
+   "comics": "Debuted in Journey into Mystery #84 (1962) by Stan Lee, Larry Lieber and Jack Kirby; in the comics she is a nurse, and the film changed her to an astrophysicist."
+  },
+  "erik-selvig": {
+   "bio": "A physicist who researched the Tesseract for S.H.I.E.L.D. and was controlled by Loki in the Battle of New York.",
+   "origin": "Erik Selvig is a Swedish astrophysicist and Jane Foster's mentor. He researched the Tesseract for S.H.I.E.L.D. and had his mind controlled by Loki to open the portal for the Chitauri. Afterward he helped Thor against the Dark Elves.",
+   "powers": "An ordinary person, an astrophysics scientist.",
+   "family": "Jane Foster is his student and close friend. Darcy Lewis is a colleague.",
+   "comics": "Erik Selvig is a character created for the film Thor (2011)."
+  },
+  "malekith": {
+   "bio": "The leader of the Dark Elves, who wanted to use the Aether to remove the light from the universe."
+  },
+  "hela": {
+   "bio": "The Goddess of Death, Thor's secret eldest sister. Died along with Asgard in Ragnarok."
+  },
+  "valkyrie": {
+   "bio": "The last warrior of the Valkyrie squad, who became ruler of New Asgard after Endgame.",
+   "origin": "Valkyrie is the last warrior of the Valkyrie female fighters of Asgard, a group slaughtered by Hela. After losing all her comrades, she lived in hiding on Sakaar, drinking and catching people to sell to the Grandmaster. After meeting Thor and Loki, she returned to fight Hela, later joined the Battle of Endgame and was given rule of New Asgard by Thor.",
+   "powers": "She has the strength, durability and lifespan of an Asgardian. She is a skilled swordswoman and cavalry rider, riding a winged horse.",
+   "family": "A fellow Valkyrie who died shielding her from Hela. She is a close friend and comrade of Thor.",
+   "comics": "Brunnhilde debuted in Thor #133 (1966); the title Valkyrie was once used by an impostor in The Avengers #83 (1970). The film does not give her real name."
+  },
+  "grandmaster": {
+   "bio": "The eccentric ruler of Sakaar, owner of the arena where Hulk is the champion.",
+   "origin": "The Grandmaster is one of the Elders of the Universe, ruling the junk planet Sakaar. He runs the Contest of Champions, where Hulk is the champion. He was overthrown when Thor and his allies escaped Sakaar.",
+   "powers": "As an Elder of the Universe, he lives a very long time. He uses the Melt Stick to melt people.",
+   "family": "The Collector is hinted to be his brother. Topaz is his bodyguard.",
+   "comics": "The Grandmaster debuted in The Avengers #69 (1969) by Roy Thomas and Sal Buscema."
+  },
+  "korg": {
+   "bio": "A Kronan rock gladiator, Thor's friend after the revolt on Sakaar.",
+   "origin": "Korg is a Kronan warrior forced to fight in the Contest of Champions on Sakaar with his close friend Miek. He led the revolt against the Grandmaster, left the planet with Thor and protected the Asgardians. By 2023, he lived in New Asgard with Thor and Miek, and later married a Kronan named Dwayne.",
+   "family": "His close friend is Miek. His partner is Dwayne, also a Kronan.",
+   "comics": "A Kronan appeared in Journey into Mystery #83 (1962), while Korg got his name from The Incredible Hulk #93 (2006) by Greg Pak and Carlo Pagulayan."
+  },
+  "skurge": {
+   "bio": "An Asgardian warrior who served as Hela's executioner, then redeemed himself with his life."
+  },
+  "surtur": {
+   "bio": "A fire demon prophesied to destroy Asgard in Ragnarok."
+  },
+  "peggy-carter": {
+   "bio": "A wartime agent, Steve Rogers's love and co-founder of S.H.I.E.L.D.",
+   "origin": "Margaret \"Peggy\" Carter is a British agent of the Special Operations Executive and the Strategic Scientific Reserve in World War II. She oversaw Project Rebirth, the program that turned Steve Rogers into Captain America, and had feelings for him. After Steve went missing, she helped found S.H.I.E.L.D. and later served as its director. She died in 2016 of Alzheimer's disease.",
+   "powers": "She has no superpowers. She is a skilled spy.",
+   "family": "Steve Rogers's love. Her niece (Peggy is her great-aunt) is Sharon Carter. In the Endgame timeline, a version of her marries Steve and has a son.",
+   "comics": "Debuted unnamed in Tales of Suspense #75 (1966) by Stan Lee and Jack Kirby."
+  },
+  "winter-soldier": {
+   "bio": "Steve's close friend, turned into an assassin by Hydra. Cured of the brainwashing by Wakanda.",
+   "origin": "Bucky Barnes is Steve Rogers's childhood best friend, who fought with him in World War II with the Howling Commandos. He fell from a train, was captured by Hydra, brainwashed and turned into the assassin Winter Soldier for decades. Wakanda helped him remove the programming; he fought in Infinity War and Endgame, then went into therapy and made amends.",
+   "powers": "He has strength and durability beyond human thanks to a version of the super soldier serum Hydra injected into him. His left arm is a mechanical arm; later Shuri made him a vibranium arm.",
+   "family": "He is Steve Rogers's best friend. He is also close to Sam Wilson, after many conflicts.",
+   "comics": "Bucky debuted in Captain America Comics #1 (1941) by Joe Simon and Jack Kirby; the title Winter Soldier appeared in Captain America #6 (2005)."
+  },
+  "red-skull": {
+   "bio": "The Hydra boss of World War II; he touched the Tesseract and was exiled to be the guardian of the Soul Stone on Vormir.",
+   "origin": "Johann Schmidt is the leader of Hydra, the science division of Nazi Germany in World War II. He sought the Tesseract as a weapon to conquer the world, even to overthrow Hitler. He had injected himself with the first version of Erskine's super soldier serum, so his face was permanently disfigured. Stopped by Steve Rogers, he was sent by the Tesseract to Vormir and cursed to be the keeper of the Soul Stone, until he was freed in 2018.",
+   "powers": "The first version of the super soldier serum gave him strength beyond ordinary people but disfigured his face.",
+   "comics": "Debuted in Captain America Comics #1 (1941) by France Herron, Jack Kirby and Joe Simon."
+  },
+  "arnim-zola": {
+   "bio": "A Hydra scientist who helped the organization hide and grow inside S.H.I.E.L.D.",
+   "origin": "Arnim Zola is a Swiss biochemist who worked for Hydra under Red Skull. Captured by the Allies during the war, he was taken into S.H.I.E.L.D. and secretly rebuilt Hydra inside. Before dying, he uploaded his consciousness to a computer, and was destroyed in 2014.",
+   "powers": "An ordinary person, a scientific genius. After his death, his consciousness lives on in a computer system.",
+   "comics": "Arnim Zola debuted in Captain America #208 (1977) by Jack Kirby; in the comics he uses a robot body with his face on a screen in the chest."
+  },
+  "abraham-erskine": {
+   "bio": "The father of the super soldier serum, who chose Steve Rogers."
+  },
+  "chester-phillips": {
+   "bio": "The colonel commanding the SSR, the predecessor of S.H.I.E.L.D."
+  },
+  "falcon": {
+   "bio": "A former pararescue airman, Steve's friend and an Avengers member. Receives Captain America's shield at the end of Endgame.",
+   "origin": "Sam Wilson is a former US Air Force pararescue airman who worked as a counselor for veterans at the VA. He helped Steve Rogers fight Hydra and became an Avenger. After Endgame, he took Steve's shield and became the new Captain America.",
+   "powers": "An ordinary person, a trained pilot and soldier. He uses the EXO-7 Falcon flight suit, the Redwing drone, and later a vibranium wing suit.",
+   "family": "His sister is Sarah Wilson, and his two nephews are AJ and Cass. Steve Rogers is the friend who gave him the shield, and Bucky Barnes is his teammate.",
+   "comics": "Falcon debuted in Captain America #117 (1969) by Stan Lee and Gene Colan."
+  },
+  "sharon-carter": {
+   "bio": "A S.H.I.E.L.D. and then CIA agent, Peggy Carter's niece, who once helped Steve get his shield back.",
+   "origin": "Sharon Carter followed her great-aunt Peggy Carter into S.H.I.E.L.D., using the codename Agent 13. On Nick Fury's orders, she posed as a nurse to watch over Steve Rogers and helped him bring down the S.H.I.E.L.D. that Hydra had infiltrated. Then she joined the CIA but had to go into hiding for helping Steve in Civil War. After the snap, she became the Power Broker ruling the criminal world in Madripoor.",
+   "powers": "She has no superpowers. She is a trained spy.",
+   "family": "Peggy Carter is her great-aunt.",
+   "comics": "Debuted in Tales of Suspense #75 (1966) by Stan Lee, Jack Kirby and Dick Ayers."
+  },
+  "alexander-pierce": {
+   "bio": "The head of S.H.I.E.L.D. and also the Hydra leader, behind Project Insight."
+  },
+  "crossbones": {
+   "bio": "A Hydra agent in S.T.R.I.K.E.; his suicide explosion in Lagos set off the Sokovia Accords.",
+   "origin": "Brock Rumlow is the commander of the S.H.I.E.L.D. S.T.R.I.K.E. team but secretly worked for Hydra. He was badly injured when the Triskelion collapsed and became the mercenary Crossbones. In 2016, he detonated a bomb himself in Lagos to kill Steve Rogers.",
+   "powers": "An ordinary person, a special forces soldier skilled in close combat. He uses armor and gloves with mechanical mechanisms.",
+   "comics": "Crossbones made a brief appearance in Captain America #359 and had his full debut in #360 (1989), by Mark Gruenwald and Kieron Dwyer."
+  },
+  "aldrich-killian": {
+   "bio": "The founder of A.I.M., who developed Extremis and set up the fake Mandarin."
+  },
+  "trevor-slattery": {
+   "bio": "A British actor hired to play the Mandarin.",
+   "origin": "Trevor Slattery is an actor hired to play the \"Mandarin\", the legendary leader of the terrorist group the Ten Rings, in Iron Man 3. He returns in All Hail the King and Shang-Chi and the Legend of the Ten Rings, a film in which the real leader of the Ten Rings is Xu Wenwu. In Wonder Man, he is hired by P. Cleary to watch the actor Simon Williams.",
+   "powers": "He has no superpowers. He is an actor."
+  },
+  "maya-hansen": {
+   "bio": "The scientist who created Extremis."
+  },
+  "harley-keener": {
+   "bio": "The Tennessee boy who helped Tony Stark, who appears again at his funeral.",
+   "origin": "Harley Keener is a boy in Tennessee who helped Tony Stark in 2013, after Tony's mansion was destroyed. He gave Tony shelter and helped investigate the Mandarin case. In 2023, he attended Tony's funeral.",
+   "powers": "An ordinary person, good with machines.",
+   "family": "Tony Stark is his friend and idol."
+  },
+  "thanos": {
+   "bio": "The main villain of the Infinity Saga, who wants to erase half of all life to \"balance\" the universe. The original was beheaded by Thor in 2018.",
+   "origin": "Thanos is an alien warlord from the doomed planet Titan, who wants to erase half of all life to stabilize overpopulation. With his adopted children, he collected the six Infinity Stones and snapped away half of all life in the universe. He then hid in the Garden, destroyed the Stones and was killed by Thor. Five years later, the 2014 version of Thanos traveled to 2023 and was destroyed by Tony Stark.",
+   "powers": "He is a warlord and fighter. His greatest power comes from the six Infinity Stones, enough to erase half of all life in the universe.",
+   "family": "His adopted children are Gamora and Nebula.",
+   "comics": "Debuted in The Invincible Iron Man #55 (1973) by Jim Starlin and Mike Friedrich."
+  },
+  "the-collector": {
+   "bio": "A collector at Knowhere, who kept the Aether until Thanos took it.",
+   "origin": "Taneleer Tivan is the owner of the largest collection of creatures, artifacts and species in the galaxy, located on Knowhere. In 2013, Sif and Volstagg gave him the Reality Stone for safekeeping. In 2018, Thanos came to take the Stone and destroyed the collection. By 2025, he sold the ruined Knowhere back to the Guardians of the Galaxy.",
+   "family": "A brother of the Grandmaster.",
+   "comics": "Debuted in The Avengers #28 (1966) by Stan Lee and Don Heck."
+  },
+  "star-lord": {
+   "bio": "An Earthling and Celestial hybrid, the leader of the Guardians of the Galaxy.",
+   "origin": "Peter Quill was taken from Earth by Yondu Udonta as a child, right after his mother died, and grew up in the Ravagers mercenary gang. Taking the name Star-Lord, he became the leader of the Guardians of the Galaxy when the team came together to stop Ronan from destroying Xandar. He found out he was a Celestial and human hybrid, then defeated Ego with the Guardians. After the fight with the High Evolutionary, he left the team to return to Earth and reunite with his grandfather.",
+   "powers": "He is a Celestial and human hybrid. He is a mercenary and a skilled pilot.",
+   "family": "His mother is Meredith Quill, his birth father is Ego, and his grandfather is Jason Quill. His love is Gamora. His half-sibling is Mantis.",
+   "comics": "Debuted in Marvel Preview #4 (1976) by Steve Englehart and Steve Gan."
+  },
+  "gamora": {
+   "bio": "Thanos's adopted child who turned against him, a member of the Guardians. Sacrificed by Thanos on Vormir in 2018.",
+   "origin": "Gamora is of the Zehoberei people. Thanos killed half of her people and then adopted her, training her as an assassin. She betrayed Thanos, joined the Guardians and was sacrificed by him on Vormir. A 2014 Gamora followed to the present.",
+   "powers": "Thanos fitted her body with mechanical parts, giving her strength and durability. She is the best assassin in the galaxy and uses swords.",
+   "family": "Her adoptive father is Thanos and her adoptive younger sister is Nebula. Peter Quill is her love.",
+   "comics": "Gamora debuted in Strange Tales #180 (1975) by Jim Starlin."
+  },
+  "drax": {
+   "bio": "A warrior who lost his wife and child to Ronan, a member of the Guardians.",
+   "origin": "Drax is a warrior whose wife Ovette and daughter Camaria were killed by Ronan. He was captured and sent to the Kyln prison, met Quill and his friends and became a Guardian. He pursued Thanos for revenge.",
+   "powers": "He has strength and durability beyond human, and is skilled at close combat with knives.",
+   "family": "His wife is Ovette and his daughter is Camaria, both dead. Mantis is a close friend.",
+   "comics": "Drax debuted in The Invincible Iron Man #55 (1973) by Jim Starlin; in the comics he is the Earthling Arthur Douglas, revived in a new body."
+  },
+  "rocket": {
+   "bio": "A modified creature who looks like a raccoon, the Guardians' weapons genius. Survived the snap and joined the Time Heist.",
+   "origin": "Rocket is a raccoon who was subjected to genetic experiments and illegal machine implants by the High Evolutionary, and was held with his friends Lylla, Teefs and Floor. He became a hot-tempered mercenary and weapons expert, then joined the Guardians of the Galaxy with Groot. After the snap, he joined the Avengers and the time travel Heist. After the fight with the High Evolutionary, he became the leader of the Guardians.",
+   "powers": "The genetic experiments and machine implants made him a weapons genius.",
+   "family": "His companion is Groot. His friends from the experiments are Lylla, Teefs and Floor. His creator is the High Evolutionary.",
+   "comics": "Debuted in Marvel Preview #7 (1976) by Bill Mantlo and Keith Giffen."
+  },
+  "groot": {
+   "bio": "The tree being of the Guardians. The first Groot sacrificed himself in 2014; since then, the Groot we see is an individual grown from his branch.",
+   "origin": "Groot is a tree creature who travels with Rocket as a bounty hunter. In 2014, the first Groot sacrificed himself to shield the whole team. A baby Groot grew from his branch, growing up across the films.",
+   "powers": "The tree body gives Groot great strength, the ability to grow longer, regenerate and glow. Groot only says 'I am Groot'.",
+   "family": "Rocket is his closest friend.",
+   "comics": "Groot debuted in Tales to Astonish #13 (1960) by Stan Lee, Larry Lieber and Jack Kirby; in the comics Groot is a monster invading Earth."
+  },
+  "nebula": {
+   "bio": "Thanos's adopted child and Gamora's sister, who went from villain to a key ally in Endgame.",
+   "origin": "Nebula is a blue-skinned alien, Thanos's adopted child, raised by him as a warrior with her adoptive sister Gamora. Each time she lost, Thanos replaced a part of her body with machinery. At first she was loyal to Thanos and helped Ronan take the Power Stone. Later she joined the Guardians, survived the snap, joined the Avengers and the final fight with Thanos. After Vol. 3, she stayed on Knowhere to care for orphans.",
+   "powers": "Her body gradually became a cyborg because of the mechanical parts Thanos installed, including a memory that can store data.",
+   "family": "Her adoptive father is Thanos and her adoptive sister is Gamora.",
+   "comics": "Debuted in The Avengers #257 (1985) by Roger Stern and John Buscema; in the comics she is almost always a villain."
+  },
+  "mantis": {
+   "bio": "An empath who reads and controls emotions, who left Ego to join the Guardians.",
+   "origin": "Mantis was raised by the living planet Ego because her power helped him sleep peacefully; it was later revealed that Ego is also her father. In 2014, she met the Guardians of the Galaxy, then sided with them against Ego and joined the team. She vanished in the snap on Titan and returned in 2023. In the Holiday Special, she tells Peter Quill that the two are half-siblings.",
+   "powers": "As an alien, she can sense and control other people's emotions by touch, enough to put Thanos to sleep for a while.",
+   "family": "Her father is Ego. Her half-brother is Peter Quill. Close to Drax.",
+   "comics": "Debuted in The Avengers #112 (1973) by Steve Englehart and Don Heck."
+  },
+  "yondu": {
+   "bio": "The Ravager leader, the true father figure who raised Peter Quill.",
+   "origin": "Yondu Udonta is a Centaurian, the leader of a group of Ravagers. He was hired by Ego to bring Ego's children to him, but when he learned Ego killed them, he kept Peter Quill and raised him. He died getting Peter off Ego's planet.",
+   "powers": "He controls the Yaka arrow with whistling through the fin on his head. Later he replaced it with a larger prototype fin.",
+   "family": "He is Peter Quill's adoptive father. He was once expelled from the Ravagers by Stakar Ogord.",
+   "comics": "Debuted in Marvel Super-Heroes #18 (1969) by Arnold Drake and Gene Colan. In the comics, he is a founding member of the Guardians of the Galaxy of the 31st century."
+  },
+  "ronan": {
+   "bio": "A Kree fanatic who took the Power Stone and planned to destroy Xandar.",
+   "origin": "Ronan is a Kree fanatic whose family was killed in the Kree-Nova war. In the 1990s, he commanded the Accusers in the Kree-Skrull war and was driven back by Carol Danvers. In 2014, he was hired by Thanos to take the Power Stone, but betrayed Thanos to use the Stone himself. The Guardians of the Galaxy used the Power Stone itself to destroy him.",
+   "powers": "He is a Kree warrior who has destructive power when he holds the Power Stone.",
+   "family": "His family was killed in the Kree-Nova war. He once worked with Nebula, Thanos's daughter.",
+   "comics": "Debuted in Fantastic Four #65 (1967) by Stan Lee and Jack Kirby."
+  },
+  "korath": {
+   "bio": "A Kree warrior, once part of Starforce before following Ronan.",
+   "origin": "Korath is a Kree warrior of the Starforce team during the Kree-Skrull war. Later he became a henchman of Ronan the Accuser, turned his back on Thanos and fought the Guardians of the Galaxy. He was killed by Drax.",
+   "comics": "Debuted in Quasar #32 (1992) by Mark Gruenwald and Greg Capullo."
+  },
+  "ego": {
+   "bio": "A living-planet Celestial, Peter Quill's birth father."
+  },
+  "ayesha": {
+   "bio": "The High Priestess of the Sovereign, who created Adam.",
+   "origin": "Ayesha is the high priestess of the Sovereign people. She hunted the Guardians because Rocket stole the Sovereign's batteries, then created Adam to destroy them. She died when the High Evolutionary's Counter-Earth was destroyed.",
+   "powers": "A Sovereign, genetically engineered to be perfect. She commands a fleet of remote-controlled drones.",
+   "family": "Adam Warlock is the 'son' she created.",
+   "comics": "The character debuted under the name Paragon in The Incredible Hulk Annual #6 (1977) by Len Wein, David Kraft and Herb Trimpe; the name Ayesha appeared later."
+  },
+  "ultron": {
+   "bio": "An AI created by Tony and Banner from the Mind Stone, determined to wipe out humanity. The consequences of his actions led to the Sokovia Accords.",
+   "origin": "Ultron is a peacekeeping program that Tony Stark and Bruce Banner developed from the artificial intelligence in the stone in Loki's scepter (the Mind Stone). Just after awakening, he concluded that to have peace, humanity had to be wiped out. He lifted the city of Sokovia into the sky to turn it into a meteor, but was stopped by the Avengers and Vision.",
+   "powers": "Ultron is an AI that can jump across the Internet and control an army of robot bodies. He has strength and durability beyond human, can fly, fire energy beams, and upgraded his body with vibranium taken from Klaue.",
+   "family": "He regards Tony Stark as his \"father\" even though he always despises him. He created the body that later became Vision, and for a time recruited the Maximoff twins.",
+   "comics": "Debuted in The Avengers #54-55 (1968) by Roy Thomas and John Buscema. In the comics, Ultron was created by Hank Pym and not Tony Stark."
+  },
+  "scarlet-witch": {
+   "bio": "A Sokovian whose power is amplified by the Mind Stone, an Avengers member and Vision's love.",
+   "origin": "Wanda Maximoff is a Sokovian orphan. She and her brother Pietro volunteered for Hydra's experiments with the Mind Stone, which awakened her hidden chaos magic. At first they followed Ultron to take revenge on Tony Stark, then switched to the Avengers. After Vision's death, she trapped the town of Westview in a false reality and was revealed as the Scarlet Witch. Corrupted by the Darkhold, she hunted America Chavez, then regretted it and destroyed every copy of the Darkhold.",
+   "powers": "The Mind Stone awakened her ability to use chaos magic, giving her psychic powers and telekinesis.",
+   "family": "Her twin brother is Pietro. Her love is Vision. The twin sons Billy and Tommy were created by her in Westview.",
+   "comics": "Debuted in The X-Men #4 (1964) by Stan Lee and Jack Kirby."
+  },
+  "quicksilver": {
+   "bio": "Wanda's super-fast twin brother, who died in the Battle of Sokovia.",
+   "origin": "Pietro Maximoff and his twin sister Wanda were Hydra subjects who gained superpowers after volunteering for experiments with the Mind Stone. Because Tony Stark's bomb had killed their parents, the siblings sided with Ultron against the Avengers, then switched sides. In the final battle with Ultron, Pietro sacrificed himself to save Clint Barton and a Sokovian boy.",
+   "powers": "The experiments with the Mind Stone gave him super speed.",
+   "family": "Wanda Maximoff's twin brother.",
+   "comics": "Debuted in The X-Men #4 (1964) by Stan Lee and Jack Kirby."
+  },
+  "vision": {
+   "bio": "An artificial being born from J.A.R.V.I.S., vibranium and the Mind Stone. Killed by Thanos for the Stone.",
+   "origin": "Vision was born when Ultron planned to create a perfect body for himself from synthetic tissue, vibranium and the Mind Stone. The Avengers took that body, Tony Stark loaded J.A.R.V.I.S. into it and Thor woke it with lightning. He fought with the Avengers, loved Wanda Maximoff and was killed by Thanos when Thanos tore the Mind Stone from his forehead.",
+   "powers": "The Mind Stone lets him fire energy beams and gives him superior intelligence. He can fly, pass through objects and change his body's density at will thanks to his synthetic vibranium body.",
+   "family": "He has feelings for Wanda Maximoff. J.A.R.V.I.S. and Tony Stark are the foundation from which he was created.",
+   "comics": "Debuted in The Avengers #57 (1968) by Roy Thomas and John Buscema. In the comics, Vision was built by Ultron from the body of the original Human Torch, without a Mind Stone."
+  },
+  "ulysses-klaue": {
+   "bio": "A smuggler who stole Wakanda's vibranium, linking Age of Ultron to Black Panther.",
+   "origin": "Ulysses Klaue is a South African black-market arms dealer. He once broke into Wakanda, stole vibranium and caused an explosion that killed many people. Later Ultron cut off his arm when he bought vibranium, and he was killed by Killmonger as a gift to introduce himself to Wakanda.",
+   "powers": "He is an ordinary person but cunning and ruthless. After losing his arm, he fitted a prosthetic arm holding a sonic cannon made from Wakandan technology.",
+   "family": "He once worked with Erik Killmonger before being betrayed and shot dead by him.",
+   "comics": "Debuted in Fantastic Four #53 (1966) by Stan Lee and Jack Kirby. In the comics, he is a physicist turned into a being made of sound named Klaw, while the films keep him an ordinary person."
+  },
+  "ant-man": {
+   "bio": "A former convict who became the second Ant-Man; his experience in the Quantum Realm helped the Avengers travel through time.",
+   "origin": "Scott Lang is an electrical engineer who went to prison for breaking into his former company to return money to customers. After release, he was chosen by Hank Pym to wear the Ant-Man suit to stop Darren Cross. He was stuck for five years in the Quantum Realm, and because of that the Avengers came up with time travel.",
+   "powers": "The suit uses Pym particles to let him shrink, grow and control ants. He is also a locksmith and a break-in expert.",
+   "family": "His daughter is Cassie Lang. His ex-wife is Maggie. Hope van Dyne is his partner and Hank Pym is his mentor.",
+   "comics": "Scott Lang debuted in The Avengers #181 (1979) by David Michelinie, Bob Layton and John Byrne, and became Ant-Man in Marvel Premiere #47 the same year."
+  },
+  "hank-pym": {
+   "bio": "The scientist who created Pym particles and the first Ant-Man.",
+   "origin": "Hank Pym is a S.H.I.E.L.D. scientist who discovered Pym particles and was the first Ant-Man during the Cold War. His wife, Janet, was trapped in the Quantum Realm in 1987. He left S.H.I.E.L.D. and chose Scott Lang as his successor.",
+   "powers": "The Pym particle suit lets him shrink, grow and control ants. He is a genius in physics and biochemistry.",
+   "family": "His wife is Janet van Dyne and his daughter is Hope van Dyne. Scott Lang is his student.",
+   "comics": "Hank Pym debuted in Tales to Astonish #27 (1962) by Stan Lee, Larry Lieber and Jack Kirby."
+  },
+  "the-wasp": {
+   "bio": "Hank and Janet's daughter, Ant-Man's partner.",
+   "origin": "Hope van Dyne is the daughter of Hank Pym and Janet van Dyne, and was a board member of Pym Technologies. She inherited the title Wasp from her mother, and with her father rescued her mother from the Quantum Realm and defeated Yellowjacket and Ghost. After the snap, she returned to fight Thanos. Later she bought back her father's company and renamed it the Pym van Dyne Foundation.",
+   "powers": "She has no superpowers. Her suit uses her father's technology to let her shrink and fly with insect wings.",
+   "family": "Her parents are Hank Pym and Janet van Dyne. Her love is Scott Lang, and she is like a mother to Cassie Lang.",
+   "comics": "Hope Pym debuted in A-Next #7 (1999) by Tom DeFalco and Ron Frenz; the MCU version is only loosely based on this character."
+  },
+  "janet-van-dyne": {
+   "bio": "The original Wasp, trapped in the Quantum Realm from 1987 to 2018.",
+   "origin": "Janet van Dyne is a scientist and the MCU's first Wasp, who with her husband Hank Pym worked as a senior agent for S.H.I.E.L.D. In 1987, she shut off the suit's regulator to shrink to the subatomic level and vanished into the Quantum Realm. There, she helped Kang the Conqueror repair the Time Chair, then discovered his plan to destroy and broke his power core. In 2018, she was rescued by Hank, Hope and Scott Lang.",
+   "powers": "Her shrinking suit has abilities like the Ant-Man suit, with added wings for flight.",
+   "family": "Hank Pym's wife, Hope van Dyne's mother.",
+   "comics": "Debuted in Tales to Astonish #44 (1963) by Stan Lee, Ernie Hart and Jack Kirby."
+  },
+  "yellowjacket": {
+   "bio": "Hank Pym's student who betrayed him."
+  },
+  "luis": {
+   "bio": "Scott Lang's close friend and partner.",
+   "origin": "Luis is Scott Lang's best friend, who once brokered heists for him. He is known for his rambling storytelling and is the main comic relief of the Ant-Man films.",
+   "powers": "He has no superpowers. He is a smooth talker and knows the world of thieves.",
+   "family": "Scott Lang's close friend, who with Kurt and Dave forms a group of thief friends.",
+   "comics": "A character created by the MCU (Edgar Wright, Joe Cornish, Adam McKay and Paul Rudd), who only appeared in the comics later."
+  },
+  "cassie-lang": {
+   "bio": "Scott Lang's daughter, who grew five years older while her father was missing.",
+   "origin": "Cassie is Scott Lang's daughter, who grew up during the five years her father was missing in the Quantum Realm. She became a social activist and with Hank Pym built a device to communicate with the Quantum Realm. This device accidentally pulled the whole family into it.",
+   "powers": "She uses a Pym particle suit to shrink and grow, and has scientific knowledge of the Quantum Realm.",
+   "family": "Her father is Scott Lang, her mother is Maggie, and her stepfather is Jim Paxton. Hope van Dyne, Hank Pym and Janet van Dyne are extended family.",
+   "comics": "Cassie Lang debuted in Marvel Premiere #47 (1979) by David Michelinie and John Byrne."
+  },
+  "ghost": {
+   "bio": "A person who can pass through matter after a quantum accident, once a S.H.I.E.L.D. assassin.",
+   "origin": "Ava Starr is the daughter of the scientist Elihas Starr. A quantum tunnel accident killed her parents and made her body unstable. S.H.I.E.L.D. turned her into an assassin, while Bill Foster raised her. Later she joined the Thunderbolts.",
+   "powers": "The quantum accident gave her the ability to pass through matter. A custom suit helps her control this power.",
+   "family": "Her father is Elihas Starr. Bill Foster is her foster father.",
+   "comics": "Ghost debuted in Iron Man #219 (1987) by David Michelinie and Bob Layton; in the comics Ghost is a man."
+  },
+  "bill-foster": {
+   "bio": "A scientist from Hank Pym's era, who looks after Ava Starr."
+  },
+  "jimmy-woo": {
+   "bio": "An FBI agent monitoring Scott Lang.",
+   "origin": "James \"Jimmy\" Woo is an FBI agent. In 2016, he was assigned as probation officer for Scott Lang when Scott was under house arrest. In 2023, he investigated the disappearances in Westview, working with S.W.O.R.D., Monica Rambeau and Darcy Lewis. By 2026, he had become a close friend of Scott.",
+   "powers": "He has no superpowers. He is an FBI agent and likes doing card magic.",
+   "comics": "Debuted in Yellow Claw #1 (1956) by Al Feldstein and Joe Maneely."
+  },
+  "sonny-burch": {
+   "bio": "A black-market technology dealer in San Francisco."
+  },
+  "black-panther": {
+   "bio": "The King of Wakanda, who met the Avengers in Civil War and brought his country out of the shadows.",
+   "origin": "T'Challa is the prince of Wakanda. After his father King T'Chaka died in the Vienna bombing, he took the throne. He opened Wakanda to the world and fought with the Avengers against Thanos.",
+   "powers": "The heart-shaped herb gives him strength, speed and senses beyond human. The vibranium armor built by Shuri absorbs and releases kinetic energy.",
+   "family": "His father is T'Chaka, his mother is Ramonda and his younger sister is Shuri. He has a son, Toussaint, with Nakia.",
+   "comics": "Black Panther debuted in Fantastic Four #52 (1966) by Stan Lee and Jack Kirby."
+  },
+  "shuri": {
+   "bio": "Wakanda's princess and top scientist, who cured Bucky of the brainwashing.",
+   "origin": "Shuri is the princess of Wakanda, T'Challa's genius younger sister. After her father died, she helped him win back the throne from their cousin Erik Stevens. She used her technology to try to separate the Mind Stone from Vision's head, vanished in the snap and returned to fight Thanos. After her brother and mother died, she took the title Black Panther to defeat Namor.",
+   "powers": "She is a technology genius. As Black Panther, she uses the heart-shaped herb that she herself recreated by synthetic means.",
+   "family": "Her father is T'Chaka, her mother is Ramonda and her older brother is T'Challa.",
+   "comics": "Debuted in Black Panther #2 (2005) by Reginald Hudlin and John Romita Jr."
+  },
+  "okoye": {
+   "bio": "General of the Dora Milaje, who survived the snap and works with the Avengers.",
+   "origin": "Okoye is a Wakandan warrior and former general commanding the Dora Milaje. She sided with T'Challa when N'Jadaka plotted to seize the throne, then fought with the Avengers against Thanos. She survived the snap. In 2025, she was removed from her post for failing to protect Shuri and Riri. Later, Shuri gave her the Midnight Angel armor to fight Namor.",
+   "comics": "Debuted in Black Panther vol. 3 #1 (1998) by Christopher Priest and Mark Texeira."
+  },
+  "nakia": {
+   "bio": "A Wakandan spy and T'Challa's love, who wants her country to help the world.",
+   "origin": "Nakia is a former member of the Dora Milaje and a War Dogs spy, T'Challa's love. Sent on missions around the world, she believes Wakanda should proactively help those who suffer. When N'Jadaka took the throne, she stole the heart-shaped herb to save T'Challa. After the snap, she left Wakanda and raised a child in Haiti.",
+   "family": "T'Challa's love, mother of T'Challa II (Toussaint).",
+   "comics": "Nakia Shauku debuted in Black Panther vol. 3 #1 (1998) by Christopher Priest and Mark Texeira; in the comics she becomes the villain Malice."
+  },
+  "mbaku": {
+   "bio": "Leader of the Jabari tribe.",
+   "origin": "M'Baku is the leader of the Jabari tribe, who kept away from Wakanda's technological society and worshiped the ape god Hanuman. He challenged T'Challa for the throne but lost. Later he saved T'Challa and led the Jabari army against N'Jadaka, and so entered the national council. In 2025, Shuri abdicated and let M'Baku challenge for the throne, helping him become the new king of Wakanda.",
+   "comics": "Based on Man-Ape, who debuted in The Avengers #62 (1969) by Roy Thomas and John Buscema."
+  },
+  "ramonda": {
+   "bio": "The Queen Mother of Wakanda, mother of T'Challa and Shuri.",
+   "origin": "Ramonda is the Queen Mother of Wakanda, who stood beside her son when T'Challa took the throne. She was forced into exile when N'Jadaka seized the throne. After the snap, she ruled Wakanda and reunited with her children in 2023. In 2024, T'Challa died of illness and she took the throne again. In 2025, when Namor attacked Wakanda and flooded the throne room, she drowned after saving Riri Williams.",
+   "powers": "She has no superpowers. She is a queen and leader.",
+   "family": "T'Chaka's wife, mother of T'Challa and Shuri.",
+   "comics": "Debuted in Marvel Comics Presents #14 (1989) by Don McGregor and Gene Colan; in the comics she is T'Challa's stepmother, of South African origin."
+  },
+  "killmonger": {
+   "bio": "T'Challa's abandoned cousin, who seized the throne to arm the oppressed.",
+   "origin": "N'Jadaka, also known as Erik Stevens or Killmonger, is a former lieutenant in the US Navy SEALs and the son of N'Jobu. His father was killed by T'Chaka for helping Ulysses Klaue smuggle vibranium out of Wakanda to arm the oppressed. He killed Klaue to win Wakanda's favor, then challenged and beat T'Challa for the throne. T'Challa returned and badly wounded him; he refused to be healed and died, saying it was better to die than to be a slave.",
+   "powers": "He has no superpowers. He is a seasoned Navy SEAL special forces soldier.",
+   "family": "His father is N'Jobu. He is a cousin of T'Challa and Shuri, and a nephew of T'Chaka.",
+   "comics": "Debuted in Jungle Action #6 (1973) by Don McGregor and Rich Buckler."
+  },
+  "wkabi": {
+   "bio": "Leader of the Border tribe, who turned to support Killmonger."
+  },
+  "everett-ross": {
+   "bio": "A CIA agent, Wakanda's outside ally.",
+   "origin": "Everett Ross is a CIA agent, deputy commander of the Joint Counter Terrorist Centre in Civil War. He was badly shot in South Korea and treated by Shuri in Wakanda, and from then on became an ally of Wakanda. In Wakanda Forever, he was arrested for secretly helping Wakanda.",
+   "powers": "An ordinary person, an intelligence agent and former US Air Force pilot.",
+   "family": "Valentina Allegra de Fontaine is his ex-wife and superior.",
+   "comics": "Everett K. Ross debuted in Ka-Zar #17 (1998) by Christopher Priest and Kenny Martinez."
+  },
+  "spider-man": {
+   "bio": "A Queens teenager mentored by Tony Stark, who vanished in 2018 and returned in 2023.",
+   "origin": "Peter Parker is a Midtown school student who has spider-like abilities after being bitten by a radioactive spider. He fights crime in Queens with Ned Leeds's help and was mentored by Tony Stark, then brought into the Avengers. After Quentin Beck revealed his identity, Doctor Strange's spell broke the multiverse and Aunt May was killed. In the end, Strange erased the whole world's memory of Peter Parker.",
+   "powers": "The bite of the radioactive spider gave him spider-like abilities and superhuman strength.",
+   "family": "Aunt May is the one who raised him. His close friend is Ned Leeds and his girlfriend is MJ. His mentor is Tony Stark.",
+   "comics": "Debuted in Amazing Fantasy #15 (1962) by Stan Lee and Steve Ditko."
+  },
+  "may-parker": {
+   "bio": "Peter Parker's adoptive aunt.",
+   "origin": "May Parker is Peter Parker's aunt and the widow of Ben Parker. She found out Peter is Spider-Man when she caught him in the suit. She vanished in the snap, returned in 2023 and started dating Happy Hogan. In No Way Home, she was badly stabbed by the Green Goblin's glider and died, leaving words about power coming with responsibility.",
+   "powers": "She has no superpowers. She works at the F.E.A.S.T. support center.",
+   "family": "Peter Parker's aunt, widow of Ben Parker. Once dated Happy Hogan.",
+   "comics": "A version of Aunt May debuted in Strange Tales #97 (1962), while May Parker debuted in Amazing Fantasy #15 (1962), created by Stan Lee and Steve Ditko."
+  },
+  "ned-leeds": {
+   "bio": "Peter Parker's best friend.",
+   "origin": "Ned Leeds is Peter Parker's best friend and the first person besides Tony Stark and Happy Hogan to discover that Peter is Spider-Man. He vanished in the snap and returned in 2023. In No Way Home, he accidentally summoned two Spider-Men from other universes. After Doctor Strange's spell, he completely forgot Peter.",
+   "powers": "He has no superpowers.",
+   "family": "A close friend of Peter Parker and MJ. He is Filipino American.",
+   "comics": "Made a brief unnamed appearance in The Amazing Spider-Man #18 (1964) and was named from #19 (1964), created by Stan Lee and Steve Ditko; in the comics, Ned is a Daily Bugle reporter, not Peter's classmate."
+  },
+  "mj": {
+   "bio": "Peter Parker's classmate and then girlfriend.",
+   "origin": "Michelle Jones-Watson, usually called MJ, is a sharp, sarcastic classmate of Peter Parker. In Far From Home, she became Peter's love and guessed on her own that he is Spider-Man. She helped Peter, Ned and Doctor Strange catch the multiverse villains in No Way Home. Strange's spell erased the world's memory of Peter, making her forget him.",
+   "powers": "She has no superpowers. She is smart and perceptive.",
+   "family": "Peter Parker's love, Ned Leeds's close friend.",
+   "comics": "A character created by the MCU, a tribute to Mary Jane \"MJ\" Watson from the comics."
+  },
+  "liz-toomes": {
+   "bio": "A classmate Peter secretly likes, Vulture's daughter."
+  },
+  "vulture": {
+   "bio": "The owner of a scrap-collecting company who trades weapons built from Chitauri technology.",
+   "origin": "Adrian Toomes ran a company that cleaned up the debris after the 2012 Battle of New York. When the government's Damage Control and Stark took away the contract, he kept the Chitauri technology and built weapons to sell on the black market. Peter Parker found out and defeated him, and he was jailed.",
+   "powers": "He is an ordinary person. He flies with a mechanical wing suit built from Chitauri technology, strong enough to lift people and cut metal.",
+   "family": "He is the father of Liz, whom Peter secretly likes. So he guessed Spider-Man's identity but told no one.",
+   "comics": "Adrian Toomes debuted in The Amazing Spider-Man #2 (1963)."
+  },
+  "shocker": {
+   "bio": "Vulture's henchman."
+  },
+  "mysterio": {
+   "bio": "A former Stark Industries illusion expert, posing as a hero from another universe.",
+   "origin": "Quentin Beck is a former Stark Industries employee, a holographic illusion expert. He posed as the hero Mysterio from Earth-833 and created the Elementals with illusions to gain recognition and take revenge on Tony Stark. He died, but before that he had his accomplice William Ginter Riva fake footage to frame Spider-Man and reveal Peter Parker's identity.",
+   "powers": "He has no superpowers. He uses drones and holographic illusion technology.",
+   "comics": "Debuted in The Amazing Spider-Man #13 (1964) by Stan Lee and Steve Ditko."
+  },
+  "j-jonah-jameson": {
+   "bio": "The owner of TheDailyBugle.net, who made Spider-Man's identity public.",
+   "origin": "J. Jonah Jameson is the host of the sensational news site TheDailyBugle.net. He attacked Spider-Man after Peter Parker's identity was exposed through footage faked by Mysterio's people. Later Peter asked him to broadcast news to lure the multiverse villains to the Statue of Liberty. He forgot Peter like the rest of the world after Doctor Strange's spell.",
+   "powers": "He has no superpowers. He works in the media.",
+   "comics": "Debuted in The Amazing Spider-Man #1 (1963) by Stan Lee and Steve Ditko."
+  },
+  "baron-zemo": {
+   "bio": "A former Sokovian officer who lost his family in the battle with Ultron, the one who truly broke the Avengers apart.",
+   "origin": "Helmut Zemo is a colonel of Sokovia's EKO Scorpion unit. His wife, son and father died in the battle with Ultron. He plotted to divide the Avengers by framing Bucky and revealing the deaths of Tony Stark's parents.",
+   "powers": "An ordinary person, a soldier skilled in combat, a strategist and a manipulator. He is a wealthy noble.",
+   "family": "His wife, son and father died in Sokovia.",
+   "comics": "Helmut Zemo debuted under the name Phoenix in Captain America #168 (1973) by Roy Thomas, Jenny Blake Isabella and Sal Buscema; in the comics he is the child of Baron Heinrich Zemo."
+  },
+  "doctor-strange": {
+   "bio": "A surgeon who became a sorcerer and keeper of the Time Stone; he saw the only way to beat Thanos.",
+   "origin": "Stephen Strange is a brilliant but arrogant neurosurgeon. A car accident wrecked his hands, so he went to Kamar-Taj and was taught magic by the Ancient One. He keeps the Time Stone and found the only path to beat Thanos.",
+   "powers": "Magic learned at Kamar-Taj: opening portals, creating shields, controlling the Mirror Dimension. He uses the Cloak of Levitation and once kept the Eye of Agamotto holding the Time Stone.",
+   "family": "Christine Palmer is his ex-girlfriend. The Ancient One is his mentor and Wong is his close friend.",
+   "comics": "Doctor Strange debuted in Strange Tales #110 (1963), created by Steve Ditko."
+  },
+  "wong": {
+   "bio": "A Kamar-Taj sorcerer, Doctor Strange's closest ally.",
+   "origin": "Wong is a sorcerer at Kamar-Taj, at first the librarian of the Ancient One. He became Doctor Strange's closest companion. After the Blip, he became Sorcerer Supreme because Strange was gone for five years.",
+   "powers": "He has magic from training at Kamar-Taj: opening portals, creating shields and magic weapons. He is also skilled in martial arts.",
+   "family": "He is a close friend and teammate of Stephen Strange.",
+   "comics": "Debuted in Strange Tales #110 (1963) by Stan Lee and Steve Ditko."
+  }
+ }
+}

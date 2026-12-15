@@ -1,7 +1,7 @@
 // node images.mjs : tra URL ảnh trên Wikipedia, ghi assets/images.json. Chỉ lưu địa chỉ và ghi công, không tải ảnh về.
 // Poster lấy từ trang Wikipedia nằm trong "sources" của phim; ảnh người lấy từ trang của diễn viên.
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
-import { actorKey } from './src/logic.js';
+import { actorKey } from './lib/logic.js';
 
 const parts = readdirSync('data').filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(`data/${f}`, 'utf8')));
 const titles = parts.flatMap((p) => p.titles), characters = parts.flatMap((p) => p.characters);

@@ -2,3 +2,9 @@ dist/
 node_modules/
 .DS_Store
 .claude/settings.local.json
+public/img/
+public/data/
+public/index.html
+.next/
+out/
+next-env.d.ts

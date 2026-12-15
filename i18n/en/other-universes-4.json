@@ -1,0 +1,963 @@
+{
+ "titles": {
+  "daredevil-netflix": {
+   "setIn": "around 2015-2017",
+   "synopsis": "The blind lawyer Matt Murdock uses his superhuman senses to protect Hell's Kitchen, which is being rebuilt after the Battle of New York. The three seasons revolve around the fight with Wilson Fisk, the arrival of the Punisher and Elektra, and Matt's wavering faith. Matt must always answer one question: is it allowed to kill bad people?",
+   "ending": "At the end of season 3, Matt does not kill Fisk but forces him back to prison in exchange for Vanessa's safety. Matt, Foggy and Karen plan to reopen the office. Dex has spinal surgery and a bullseye target is revealed in his eye.",
+   "cast": [
+    {
+     "role": "A lawyer by day and a hero by night, fighting Fisk's empire."
+    },
+    {
+     "role": "Wilson Fisk builds an empire, goes to prison, then manipulates even the FBI."
+    },
+    {
+     "role": "The first client, who becomes a journalist daring to face Fisk."
+    },
+    {
+     "role": "Best friend and partner, hurt by Matt's secret."
+    },
+    {
+     "role": "Frank Castle debuts in season 2, a contrast to Matt's no-kill rule."
+    },
+    {
+     "role": "An ex-lover who is a weapon of The Hand and dies at the end of season 2."
+    },
+    {
+     "role": "Dex, an FBI agent turned by Fisk into a fake Daredevil in season 3."
+    },
+    {
+     "role": "The nurse who treats Matt's wounds and links the Netflix series."
+    },
+    {
+     "role": "The woman who accepts the real Fisk and marries him."
+    },
+    {
+     "role": "The blind teacher who taught Matt to fight and leads The Chaste against The Hand."
+    },
+    {
+     "role": "Fisk's loyal assistant, shot dead by Karen."
+    },
+    {
+     "role": "A veteran journalist who helps Karen investigate Fisk and is killed by him."
+    },
+    {
+     "role": "A heroin boss, one of the Five Fingers of The Hand."
+    },
+    {
+     "role": "A ninja of The Hand, Matt's opponent in seasons 1 and 2."
+    },
+    {
+     "role": "An FBI agent used by Fisk who dies to expose him."
+    },
+    {
+     "role": "A nun who cares for Matt, who turns out to be his mother."
+    },
+    {
+     "role": "Matt's priest, who dies shielding Karen."
+    },
+    {
+     "role": "A small-time criminal who appears in most of the Netflix series."
+    }
+   ],
+   "links": [
+    {
+     "why": "The Battle of New York in The Avengers devastates Hell's Kitchen. Daredevil begins as Wilson Fisk profits from rebuilding that neighborhood, and Matt Murdock fights him."
+    }
+   ],
+   "note": "Canon: in January 2024, Brad Winderbaum (Marvel Studios) said he was confident in treating Daredevil as part of the Sacred Timeline, and Disney+ placed all the Netflix series into the MCU timeline order. Disney+ places season 1 between Guardians of the Galaxy and Age of Ultron, season 2 after Ant-Man, and season 3 before Thor: Ragnarok. To watch in the correct order, watch The Defenders before season 3.",
+   "runtime": "39 episodes",
+   "plot": [
+    "Season 1: The blind lawyer Matt Murdock opens a firm with Foggy Nelson and takes Karen Page as his first client. At night he fights the gangs that are splitting up Hell's Kitchen after the Battle of New York, with the nurse Claire Temple treating his wounds.",
+    "Season 1: Behind it all is Wilson Fisk, who loves Vanessa and believes he is saving the city. Karen shoots his assistant Wesley dead, and Fisk kills the journalist Ben Urich. Matt puts on the red suit, defeats him and hands him to the police.",
+    "Season 2: The Punisher, Frank Castle, slaughters the gangs that killed his family, forcing Matt to argue about killing. Frank's trial falls apart and the Nelson & Murdock firm breaks up.",
+    "Season 2: His ex-lover Elektra pulls Matt into the war between his teacher Stick and The Hand, which sees her as the Black Sky weapon. Elektra dies taking a blow for Matt, and The Hand digs up her body.",
+    "Season 3: Matt survives the collapse of Midland Circle, is cared for by the nun Maggie and loses his faith. Fisk gets out of prison by giving evidence to the FBI, and uses the agent Dex, dressed as Daredevil, to kill people and smear Matt.",
+    "Season 3: Matt learns that Maggie is his mother. Agent Nadeem leaves a recording accusing Fisk before he is killed. In the three-way fight, Matt does not kill Fisk but trades his silence about Vanessa for his friends' safety. Dex breaks his spine and has surgery."
+   ],
+   "facts": [
+    "Season 2 takes place before The Defenders, and season 3 after. To understand why Matt is thought dead, you need to watch The Defenders in between.",
+    "The Battle of New York in The Avengers is called \"the incident\" and is the reason Hell's Kitchen land is cheap enough for Fisk to take over.",
+    "Charlie Cox's Matt returns in Spider-Man: No Way Home, She-Hulk, Echo and Daredevil: Born Again. Fisk returns from Hawkeye."
+   ]
+  },
+  "jessica-jones": {
+   "setIn": "around 2015-2017",
+   "synopsis": "The alcoholic private investigator Jessica Jones has superhuman strength and psychological wounds from Kilgrave, who controls others with his words. Later seasons dig into the origin of her powers and her rift with her adoptive sister Trish. The question running through the series is whether she is a hero or not.",
+   "ending": "In season 1, she breaks Kilgrave's neck. At the end of season 3, she hands over Trish, now the killer Hellcat, to the police and plans to leave but comes back.",
+   "cast": [
+    {
+     "role": "A gruff detective facing the man who once controlled her."
+    },
+    {
+     "role": "The mind controller who haunts Jessica."
+    },
+    {
+     "role": "A famous adoptive sister who gradually becomes an extreme Hellcat."
+    },
+    {
+     "role": "A bar owner with unbreakable skin, Jessica's lover in season 1."
+    },
+    {
+     "role": "A neighbor who gets clean, then becomes an assistant."
+    },
+    {
+     "role": "A sharp lawyer who often hires Jessica."
+    },
+    {
+     "role": "Jessica's mother, alive in season 2 with powers out of control."
+    },
+    {
+     "role": "The nurse who saves Luke in the season 1 finale."
+    },
+    {
+     "role": "A student forced by Kilgrave to kill her parents, who kills herself so Jessica can act."
+    },
+    {
+     "role": "A police officer using IGH's power-enhancing drug, slowly losing control."
+    },
+    {
+     "role": "The IGH doctor who gave Jessica, Alisa and Trish their abilities."
+    },
+    {
+     "role": "A season 3 serial killer who hates those he sees as cheaters."
+    },
+    {
+     "role": "A man who senses bad people through headaches, Jessica's lover in season 3."
+    },
+    {
+     "role": "Trish's mother, who abused her daughter as a child and is killed by Sallinger."
+    }
+   ],
+   "links": [
+    {
+     "why": "Daredevil introduces Claire Temple, a nurse who specializes in treating heroes in Hell's Kitchen. At the end of Jessica Jones season 1, she is the one who saves Luke Cage and says she knows someone else with abilities."
+    },
+    {
+     "why": "The Battle of New York in The Avengers leaves many people having lost loved ones and hating those with superpowers. In Jessica Jones, one such client sets a trap to kill Jessica."
+    }
+   ],
+   "note": "Canon: in January 2024, Brad Winderbaum (Marvel Studios) said he was confident in treating Daredevil as part of the Sacred Timeline, and Disney+ placed all the Netflix series into the MCU timeline order. Disney+ places season 1 before Age of Ultron, season 2 after Doctor Strange, and season 3 between Ragnarok and Ant-Man and the Wasp.",
+   "director": "Melissa Rosenberg; season 3 adds Scott Reynolds",
+   "runtime": "39 episodes",
+   "plot": [
+    "Season 1: Jessica takes a case to find a student, Hope, and realizes that Kilgrave, who once controlled her with his words, is alive. Hope is ordered by him to kill her parents. Jessica tries to catch him alive to clear her.",
+    "Season 1: She falls in love with Luke Cage, though she hides that Kilgrave once forced her to kill his wife. Hope kills herself so Jessica has a free hand, and Jessica breaks Kilgrave's neck when he thinks he has regained control.",
+    "Season 2: Jessica investigates IGH, which gave her powers, and meets her mother Alisa, who survived the old accident but is stronger and prone to killing rages. Trish is addicted to IGH's drug and volunteers for experiments to gain powers.",
+    "Season 2: Jessica plans to take her mother into hiding. Trish tracks them to Playland Park and shoots Alisa dead. Jessica takes the blame but does not forgive her adoptive sister.",
+    "Season 3: Trish becomes a masked hero and temporarily makes peace with Jessica to catch Sallinger, a serial killer with no powers. He kills Trish's mother Dorothy.",
+    "Season 3: Trish kills a corrupt police officer, a contractor and even Sallinger while he is being escorted. Luke Cage tells her he once had to send his brother to the Raft prison. Jessica defeats Trish, hands her to the police, then gives up the idea of leaving New York."
+   ],
+   "facts": [
+    "Mike Colter's Luke Cage debuts here, almost a year before his own series.",
+    "Kilgrave dies in season 1 but still appears as a hallucination in season 2 and as a voice in the series finale.",
+    "Krysten Ritter returns as Jessica in season 2 of Daredevil: Born Again.",
+    "The Raft, where Trish is held, is the underwater prison that appeared in Captain America: Civil War."
+   ]
+  },
+  "luke-cage": {
+   "setIn": "around 2015-2017",
+   "synopsis": "Luke Cage, with skin that cannot be pierced, wants to live quietly in Harlem. He is forced to protect the neighborhood from the boss Cottonmouth, Mariah Dillard and Diamondback, then Bushmaster in season 2. Harlem is both his new home and his moral test.",
+   "ending": "Mariah is poisoned by her daughter and leaves the club to Luke. He accepts the role of \"boss\" keeping order in Harlem. The ending is left open because the series was canceled.",
+   "cast": [
+    {
+     "role": "The hero of Harlem, tempted by power."
+    },
+    {
+     "role": "A tough detective who loses an arm in The Defenders and uses a prosthetic arm in season 2."
+    },
+    {
+     "role": "Luke's lover, who leaves because of his anger."
+    },
+    {
+     "role": "A councilwoman who becomes Harlem's crime boss."
+    },
+    {
+     "role": "Owner of the club Harlem's Paradise, killed by Mariah."
+    },
+    {
+     "role": "Mariah's scheming right hand."
+    },
+    {
+     "role": "A half-brother who comes to take revenge on Luke."
+    },
+    {
+     "role": "A Jamaican rival with a feud against the Stokes family."
+    },
+    {
+     "role": "A barbershop owner and Luke's spiritual father, whose death pushes him to act."
+    },
+    {
+     "role": "Mariah's daughter, an herbalist, who poisons her mother."
+    },
+    {
+     "role": "Misty's corrupt partner, Cottonmouth's inside man."
+    },
+    {
+     "role": "Shades's former prison mate, who works as an informant and is shot by Shades himself."
+    },
+    {
+     "role": "Luke's father, a pastor, who makes peace with his son in season 2."
+    },
+    {
+     "role": "Luke's late wife, who hid the experiment from him."
+    },
+    {
+     "role": "Danny Rand helps Luke raid the herb factory in season 2."
+    },
+    {
+     "role": "Drinks and practices one-armed fighting with Misty."
+    },
+    {
+     "role": "The familiar information dealer from Daredevil."
+    }
+   ],
+   "links": [
+    {
+     "why": "Luke Cage debuts in Jessica Jones as the owner of a bulletproof bar, who has lost his wife and loves Jessica. Luke Cage explains that he moved to Harlem after that and reveals where he got his powers."
+    },
+    {
+     "why": "Daredevil introduces the nurse Claire Temple, who leaves the hospital after The Hand attacks. In Luke Cage, she goes back to Harlem, removes the bullets from Luke and becomes his girlfriend."
+    }
+   ],
+   "note": "Canon: in January 2024, Brad Winderbaum (Marvel Studios) said he was confident in treating Daredevil as part of the Sacred Timeline, and Disney+ placed all the Netflix series into the MCU timeline order. Disney+ places season 1 after Ant-Man and season 2 between Doctor Strange and Ragnarok.",
+   "runtime": "26 episodes",
+   "plot": [
+    "Season 1: Luke sweeps Pop's barbershop and washes dishes at the club Harlem's Paradise. When Pop dies in a shooting by mistake caused by Cottonmouth's henchmen, he openly attacks Cottonmouth's empire.",
+    "Season 1: The past is revealed: Luke was the police officer Carl Lucas, framed and sent to Seagate prison, and got bulletproof skin from an experiment. Mariah Dillard kills Cottonmouth in a rage and blames Luke.",
+    "Season 1: Diamondback, a half-brother who hates Luke, shoots him with custom bullets. Luke beats him in the street but is sent back to prison for having escaped before. Mariah escapes charges.",
+    "Season 2: Luke becomes famous, and his growing temper makes Claire leave. Bushmaster from Jamaica, strengthened by herbs, demands Harlem back from the Stokes family, who harmed his family.",
+    "Season 2: Misty Knight wears a prosthetic arm given by Danny Rand, and Danny comes to help Luke in a few fights. Mariah slaughters a Jamaican restaurant, leading her lover Shades to turn himself in.",
+    "Season 2: Her daughter Tilda poisons Mariah in prison. She leaves the club to Luke. He accepts it and sees himself as Harlem's sheriff, while Misty worries he will become the new boss."
+   ],
+   "facts": [
+    "Each season 1 episode is named after a song by the group Gang Starr, and the club hosts real performers.",
+    "Luke is cleared between the two seasons thanks to police files hidden in the barbershop. Foggy Nelson is his lawyer.",
+    "The series was canceled in October 2018, before it could show the consequences of Luke taking the club."
+   ]
+  },
+  "iron-fist": {
+   "setIn": "around 2015-2017",
+   "synopsis": "Danny Rand returns to New York after 15 years missing, with the divine fist of K'un-Lun. He demands his family company back and fights The Hand, then faces his brother Davos in season 2. The story asks who deserves to hold that power.",
+   "ending": "Season 2 closes with Davos stripped of his power and Colleen becoming New York's Iron Fist. Danny and Ward leave to track down Orson Randall. Months later, he has learned to channel the Iron Fist's power into two guns.",
+   "cast": [
+    {
+     "role": "Danny Rand, a billionaire and martial artist searching for himself."
+    },
+    {
+     "role": "The owner of a dojo, who finally receives the Iron Fist power."
+    },
+    {
+     "role": "From rival to Danny's companion."
+    },
+    {
+     "role": "A childhood friend who turns against Danny."
+    },
+    {
+     "role": "A K'un-Lun brother who wants to steal the Iron Fist."
+    },
+    {
+     "role": "The man who faked his death and caused the deaths of Danny's parents."
+    },
+    {
+     "role": "Pulls Danny and Colleen into the war with The Hand."
+    },
+    {
+     "role": "The leader of The Hand, behind the plane crash and the heroin ring."
+    },
+    {
+     "role": "Colleen's teacher, who leads another faction of The Hand."
+    },
+    {
+     "role": "A veteran with multiple personalities, hired to capture Danny in season 2."
+    },
+    {
+     "role": "Helps Colleen hunt Davos in season 2."
+    },
+    {
+     "role": "A lawyer who helps Danny prove his identity."
+    }
+   ],
+   "links": [
+    {
+     "why": "Daredevil season 2 brings The Hand to light: ninjas who revive the dead and bury secrets under New York. Iron Fist shows that the organization has also crept into Rand Enterprises, and that Danny was trained his whole life to destroy it."
+    },
+    {
+     "why": "At the end of Luke Cage season 1, Claire Temple plans to learn self-defense. Iron Fist makes her a student of Colleen Wing, then she becomes the link between Danny Rand and Luke."
+    }
+   ],
+   "note": "Canon: in January 2024, Brad Winderbaum (Marvel Studios) said he was confident in treating Daredevil as part of the Sacred Timeline, and Disney+ placed all the Netflix series into the MCU timeline order. Disney+ places season 1 after Ant-Man and season 2 between Doctor Strange and Ragnarok.",
+   "runtime": "23 episodes",
+   "plot": [
+    "Season 1: Danny Rand, thought dead with his parents in the Himalayas, returns to reclaim Rand Enterprises. Ward and Joy Meachum do not believe him and put him in a psychiatric hospital, until Joy recognizes an old friend.",
+    "Season 1: Danny discovers that The Hand, enemy of the city of K'un-Lun, is using his company to smuggle heroin. Ward's father Harold was once revived by them. Danny's new love, Colleen Wing, turns out to come from The Hand's Bakuto faction.",
+    "Season 1: Harold was the one who caused the plane crash that killed Danny's parents, and Ward shoots him dead. Davos is angry that Danny abandoned guarding the gate. When Danny returns, K'un-Lun has vanished.",
+    "Season 2: Danny keeps the peace between the gangs in Chinatown. Davos and Joy use a ritual to steal the Iron Fist power, then kill criminals without mercy.",
+    "Season 2: Danny breaks a leg and is helped by Colleen and Misty. The killer Mary Walker, who has multiple personalities, keeps switching sides.",
+    "Season 2: Colleen takes the power in Danny's place and defeats Davos. Danny and Ward go looking for Orson Randall. A few months later, he can fire Iron Fist energy through two guns."
+   ],
+   "facts": [
+    "The Iron Fist is what The Hand needs in The Defenders to open the door under New York.",
+    "Claire Temple trains at Colleen's dojo and follows the two to China in season 1.",
+    "Mary Walker is Typhoid Mary from the comics, a familiar enemy of Daredevil."
+   ]
+  },
+  "the-defenders": {
+   "setIn": "around 2015-2016",
+   "synopsis": "Daredevil, Jessica Jones, Luke Cage and Iron Fist meet while following a conspiracy beneath New York. They must join forces to stop The Hand, which has revived Elektra as a weapon. This is the meeting point of the four earlier Netflix series.",
+   "ending": "The team blows up Midland Circle to bury The Hand. Matt stays with Elektra and is thought dead, but the last scene shows him alive in a convent.",
+   "cast": [
+    {
+     "role": "Torn between duty and his love for Elektra."
+    },
+    {
+     "role": "A skeptical detective who finds clues about the building."
+    },
+    {
+     "role": "Just out of prison, protecting the Harlem youths used by The Hand."
+    },
+    {
+     "role": "The key The Hand needs to open the gate."
+    },
+    {
+     "role": "Revived as Black Sky and kills Alexandra."
+    },
+    {
+     "role": "The leader of The Hand who wants to live forever."
+    },
+    {
+     "role": "Matt's teacher, killed by Elektra."
+    },
+    {
+     "role": "Loses an arm in the final fight."
+    },
+    {
+     "role": "The link between the four heroes."
+    },
+    {
+     "role": "Plants the explosives and beheads her former teacher Bakuto."
+    },
+    {
+     "role": "One of the Five Fingers of The Hand."
+    },
+    {
+     "role": "Returns from the dead and cuts off Misty's arm."
+    },
+    {
+     "role": "One of the Five Fingers, a silent hunter."
+    },
+    {
+     "role": "One of the Five Fingers, recruits Harlem youths. Killed by Stick."
+    },
+    {
+     "role": "Brings the Daredevil suit back to Matt."
+    },
+    {
+     "role": "Waits for news of Matt in the church."
+    },
+    {
+     "role": "Taken into the police station for protection."
+    },
+    {
+     "role": "Jessica's assistant, who almost becomes a victim of The Hand."
+    },
+    {
+     "role": "A lawyer who warns Jessica to stay away from the Midland Circle case."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of Daredevil season 2, Elektra dies, The Hand digs up her body, and Matt gives up the mask. The Defenders brings her back as a weapon of The Hand, forcing Matt to return as Daredevil."
+    },
+    {
+     "why": "At the end of Iron Fist season 1, Danny sees that K'un-Lun has vanished and The Hand ninjas' bodies lie everywhere. The Defenders picks up his hunt right away and explains what The Hand needs his fist for."
+    },
+    {
+     "why": "At the end of Luke Cage season 1, Luke is sent back to Seagate prison. The Defenders opens when he is freed and investigates the Harlem youths who died working for The Hand."
+    },
+    {
+     "why": "Jessica Jones season 1 leaves Jessica famous for killing Kilgrave and unwilling to take any more cases. The Defenders pulls her back with a missing person and has her meet Luke Cage again."
+    }
+   ],
+   "note": "Canon: in January 2024, Brad Winderbaum (Marvel Studios) said he was confident in treating Daredevil as part of the Sacred Timeline, and Disney+ placed all the Netflix series into the MCU timeline order. Disney+ places it between Ant-Man and Civil War.",
+   "runtime": "8 episodes",
+   "plot": [
+    "Danny and Colleen chase The Hand back to New York. Matt has given up the mask, Luke has just left prison, and Jessica takes a case to find a missing architect. A strange earthquake shakes the whole city.",
+    "Alexandra, the dying leader of The Hand, has used the last of the reviving substance to bring Elektra back as the Black Sky weapon.",
+    "Four clues lead to the Midland Circle building. The four fight together for the first time in a hallway and run into a Chinese restaurant to hide.",
+    "Stick tells them that the five leaders of The Hand were banished from K'un-Lun and need the Iron Fist to open a door deep underground. They capture the leader Sowande. Stick kills him.",
+    "The group ties Danny up to hide him. Stick plans to kill Danny to be sure, but Elektra bursts in, kills Stick, captures Danny, then kills Alexandra to take power.",
+    "Elektra tricks Danny into punching open the door. Inside is a dragon skeleton that gives the immortality substance. Mining it would make New York collapse.",
+    "Colleen and Claire plant the explosives. Bakuto cuts off Misty's arm before Colleen kills him. Matt stays with Elektra as the building collapses.",
+    "Everyone mourns Matt, but he wakes up in a convent next to a nun."
+   ],
+   "credits": [
+    "After the final episode, Netflix shows a trailer for The Punisher, the series about Frank Castle that debuted three months later."
+   ],
+   "facts": [
+    "The nun in the last scene is Maggie, whom Daredevil season 3 reveals to be Matt's mother.",
+    "The arm Misty loses here is replaced by a prosthetic built by Rand Enterprises in Luke Cage season 2.",
+    "The first season of all four series, along with Daredevil season 2, take place before The Defenders."
+   ]
+  },
+  "the-punisher": {
+   "setIn": "around 2016-2017",
+   "synopsis": "Frank Castle thinks he has finished avenging his family when he discovers a CIA conspiracy from his time in Afghanistan. With the hacker Micro, he tracks down his old friend Billy Russo. In season 2 he shields the girl Amy from the killer Pilgrim. The series asks how a soldier lives when there is no more war.",
+   "ending": "At the end of season 2, Frank shoots Billy dead, spares Pilgrim for the sake of his two children and sends Amy to Florida. Three months later, he has fully accepted being the Punisher.",
+   "cast": [
+    {
+     "role": "Frank Castle searches for the truth and accepts that he cannot stop fighting."
+    },
+    {
+     "role": "David Lieberman, a hacker who faked his death and helps Frank in season 1."
+    },
+    {
+     "role": "A comrade who betrays him and is disfigured by Frank into Jigsaw."
+    },
+    {
+     "role": "A Homeland Security agent hunting both Frank and Billy."
+    },
+    {
+     "role": "A journalist who believes in Frank's human side."
+    },
+    {
+     "role": "A veteran friend who always helps Frank."
+    },
+    {
+     "role": "A teenage girl holding blackmail evidence in season 2."
+    },
+    {
+     "role": "A devout killer forced to hunt Amy."
+    },
+    {
+     "role": "A CIA official codenamed Agent Orange, who commanded Cerberus and is killed by Frank."
+    },
+    {
+     "role": "A traumatized veteran who bombs the city and dies from his own bomb."
+    },
+    {
+     "role": "Micro's wife, who thinks her husband is dead and is close to Frank."
+    },
+    {
+     "role": "A psychologist who loves and hides Russo in season 2."
+    },
+    {
+     "role": "The police officer from Daredevil who hunts Frank, then lets him go."
+    },
+    {
+     "role": "Forced by Frank to sell guns and information."
+    }
+   ],
+   "links": [
+    {
+     "why": "Daredevil season 2 tells how Frank Castle lost his whole family, hunted the gangs and was believed dead in an explosion. The Punisher continues right from there and shows that the massacre was a conspiracy to silence him."
+    }
+   ],
+   "note": "Canon: in January 2024, Brad Winderbaum (Marvel Studios) said he was confident in treating Daredevil as part of the Sacred Timeline, and Disney+ placed all the Netflix series into the MCU timeline order. Disney+ places season 1 after Homecoming and season 2 between Ragnarok and Ant-Man and the Wasp. Ebon Moss-Bachrach later plays the Earth-828 Thing, and the two roles are unrelated.",
+   "runtime": "26 episodes",
+   "plot": [
+    "Season 1: Frank kills the last men involved in the massacre of his family, then lives anonymously. Micro, an NSA specialist who faked his death, finds him to expose Cerberus, a secret unit in Afghanistan that smuggled heroin and killed for the CIA.",
+    "Season 1: Frank's family was killed to silence him. Agent Dinah Madani traces the same case, while the veteran Lewis Wilson bombs the city and his close friend Billy Russo is revealed as a traitor.",
+    "Season 1: Frank kills the CIA official Rawlins, who commanded Cerberus. At a carousel, he slashes Russo's face to pieces but lets him live. Madani helps him get a new identity.",
+    "Season 2: Frank saves Amy, a girl who holds photos used to blackmail the Schultz family, and is hunted by John Pilgrim, a devout former neo-Nazi.",
+    "Season 2: Russo loses his memory, forms a gang of veterans and falls for the psychologist Krista Dumont, who hides him.",
+    "Season 2: Frank shoots Russo dead, spares Pilgrim for the sake of his two children and makes the Schultz family pay. He sends Amy to Florida, and three months later he is firing on criminals again."
+   ],
+   "facts": [
+    "Jon Bernthal's Frank debuts in season 2 of Daredevil, where the public believes he is dead.",
+    "Russo goes by Jigsaw in the comics. Season 2 leaves his face covered in scars rather than patched together like in the film Punisher: War Zone.",
+    "Bernthal returns in Daredevil: Born Again, the special The Punisher: One Last Kill and Spider-Man: Brand New Day."
+   ]
+  },
+  "agent-carter": {
+   "synopsis": "Peggy Carter works at the SSR in the postwar years, looked down on by her male colleagues. She secretly helps Howard Stark clear his name, then in season 2 goes to Los Angeles to investigate the strange substance Zero Matter. Peggy is also learning how to carry on without Steve Rogers.",
+   "ending": "Season 2 ends when Whitney Frost is stripped of Zero Matter and Peggy gets together with Sousa. A stranger shoots Thompson to take files, and the mystery is not solved because the series was canceled.",
+   "cast": [
+    {
+     "role": "A spy who overcomes prejudice to protect Steve's legacy."
+    },
+    {
+     "role": "Stark's butler and Peggy's companion."
+    },
+    {
+     "role": "An inventor falsely accused of selling weapons."
+    },
+    {
+     "role": "A wounded agent who trusts and loves Peggy."
+    },
+    {
+     "role": "An ambitious agent who takes credit for Peggy's work."
+    },
+    {
+     "role": "A killer from the program that preceded the Black Widow."
+    },
+    {
+     "role": "A brilliant movie star slowly consumed by Zero Matter in season 2."
+    },
+    {
+     "role": "The SSR chief in New York, who sacrifices himself to save his staff from a bomb vest."
+    },
+    {
+     "role": "Leviathan's hypnotist doctor, using the false name Ivchenko."
+    },
+    {
+     "role": "A Black scientist turned intangible by Zero Matter."
+    },
+    {
+     "role": "Jarvis's wife, shot by Frost."
+    },
+    {
+     "role": "A War Department man who works for the Council of Nine."
+    },
+    {
+     "role": "A mafia boss infatuated with Whitney Frost."
+    },
+    {
+     "role": "A waitress, Peggy's close friend in New York."
+    },
+    {
+     "role": "Gets to know Fennhoff in prison."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of The First Avenger, Steve Rogers crashes a plane into the ice while talking to Peggy Carter. Agent Carter continues her story a year later: still mourning him and having to win a place in the intelligence world."
+    },
+    {
+     "why": "The One-Shot Agent Carter shows Peggy Carter being looked down on by her male SSR colleagues and finishing a mission on her own. The Agent Carter series expands that same idea, though a few details do not match."
+    }
+   ],
+   "note": "Canon not settled: in February 2025, Winderbaum only said he was interested in thinking about how to fit the ABC series into canon. Even so, James D'Arcy's Edwin Jarvis appeared in Avengers: Endgame, one of the rare series characters to step into a film.",
+   "runtime": "18 episodes",
+   "plot": [
+    "Season 1: New York, 1946. Peggy Carter is assigned to make coffee at the SSR. Howard Stark is suspected of selling weapons to the enemy. He asks her to secretly clear his name, with the butler Jarvis along.",
+    "Season 1: Peggy recovers weapons stolen by the organization Leviathan and finds that Stark kept a vial of Steve's blood from her. Her neighbor Dottie Underwood is a spy trained from childhood in the Soviet Union.",
+    "Season 1: Dr. Ivchenko, really Johann Fennhoff, uses hypnosis to cause the chief Dooley's death and plans to have Stark release poison gas over New York. Peggy persuades Stark to turn back, and she pours the vial of blood into the river to say goodbye to Steve.",
+    "Season 2: In 1947 in Los Angeles, Peggy and Sousa investigate a glowing corpse. An explosion of Zero Matter leaves the scientist Jason Wilkes without a body and gives the movie star Whitney Frost the ability to consume others.",
+    "Season 2: Frost kills her husband, takes control of the Council of Nine and shoots Jarvis's wife Ana. Thompson plays a double game between her and the SSR.",
+    "Season 2: Peggy's team opens a rift and uses a gamma cannon to draw the Zero Matter out of Frost, driving her mad. Peggy stays with Sousa. Thompson is shot and the files on Peggy are taken."
+   ],
+   "facts": [
+    "At the end of season 1, Fennhoff shares a cell with Arnim Zola. His brainwashing technique hints at the origin of the Winter Soldier.",
+    "Dottie's school that trains girls as killers is the predecessor of the Red Room, which trained the Black Widow.",
+    "James D'Arcy plays Edwin Jarvis, after whom Tony Stark named the AI J.A.R.V.I.S. He returns briefly in Avengers: Endgame.",
+    "Daniel Sousa returns in season 7 of Agents of S.H.I.E.L.D., which reveals he was supposed to be killed in 1955."
+   ]
+  },
+  "agents-of-shield": {
+   "setIn": "2013-2019 (with time travel)",
+   "synopsis": "Phil Coulson mysteriously comes back to life and leads a team of agents handling the supernatural. From Hydra's exposure, the series opens up to the Inhumans, Ghost Rider, the virtual world Framework, the future of 2091 and a time-spanning war with the Chronicoms. The hacker Skye joins the team in the first episode and gradually becomes the strongest Inhuman, Quake.",
+   "ending": "The team defeats the Chronicoms and returns to the original timeline. A year later they part ways: Daisy goes into space with Sousa and Kora, Fitz and Simmons raise their daughter, May teaches at the academy, and the LMD Coulson travels the world.",
+   "cast": [
+    {
+     "role": "Team leader. His death and his copies are the emotional spine."
+    },
+    {
+     "role": "A quiet pilot and fighter, Coulson's support."
+    },
+    {
+     "role": "From the hacker Skye to the Inhuman Daisy Johnson, who creates tremors."
+    },
+    {
+     "role": "A genius engineer with a dark side in the Framework."
+    },
+    {
+     "role": "A biochemist who crosses space and time to find Fitz."
+    },
+    {
+     "role": "A teammate who turns out to be Hydra, later possessed by Hive."
+    },
+    {
+     "role": "A calm mechanic who becomes director of S.H.I.E.L.D."
+    },
+    {
+     "role": "A super-fast Inhuman who always snaps back to his old spot."
+    },
+    {
+     "role": "Robbie Reyes, the Ghost Rider of season 4."
+    },
+    {
+     "role": "A father given powers by Centipede, later turned into Deathlok."
+    },
+    {
+     "role": "A veteran agent, Ward's teacher and a Hydra insider."
+    },
+    {
+     "role": "Mockingbird, a skilled fighting agent in seasons 2 and 3."
+    },
+    {
+     "role": "A mercenary, Bobbi's ex-husband."
+    },
+    {
+     "role": "Daisy's father, a hot-tempered doctor who loves his child, whose memory is wiped so he can start over."
+    },
+    {
+     "role": "Daisy's mother, an Inhuman leader who drains others' life force."
+    },
+    {
+     "role": "An Inhuman who fires electricity, Daisy's lover, who sacrifices himself at the end of season 3."
+    },
+    {
+     "role": "The android who created the Framework and became Madame Hydra."
+    },
+    {
+     "role": "An Air Force general who goes from hunter to ally, then becomes Graviton in season 5."
+    },
+    {
+     "role": "The granddaughter of Fitz and Simmons, from the future."
+    },
+    {
+     "role": "A Chronicom who observes Earth, Fitz's close friend."
+    },
+    {
+     "role": "The scientist who created AIDA."
+    },
+    {
+     "role": "Joins the team in season 7 and loves Daisy."
+    },
+    {
+     "role": "Hands S.H.I.E.L.D. over to Coulson at the end of season 1."
+    },
+    {
+     "role": "Appears in the first episode and when S.H.I.E.L.D. collapses."
+    },
+    {
+     "role": "An Asgardian warrior who comes to Earth in two episodes."
+    }
+   ],
+   "links": [
+    {
+     "why": "In The Avengers, Loki kills Agent Phil Coulson, and that death unites the team. Agents of S.H.I.E.L.D. opens with him alive again and not knowing why."
+    },
+    {
+     "why": "The Winter Soldier reveals that Hydra was hidden inside S.H.I.E.L.D. and that the organization collapses. In the middle of Agents of S.H.I.E.L.D. season 1, that shock turns Coulson's team into wanted fugitives and exposes Ward as an insider."
+    },
+    {
+     "why": "At the end of Thor: The Dark World, the battle with Malekith leaves rubble in Greenwich. Episode 8 of Agents of S.H.I.E.L.D. has Coulson's team clean up, then follow an Asgardian staff."
+    },
+    {
+     "why": "Agent Carter builds Daniel Sousa, an honest colleague and love interest of Peggy Carter. Season 7 of Agents of S.H.I.E.L.D. saves him from assassination in 1955 and brings him onto the team."
+    },
+    {
+     "why": "Iron Man 3 introduces Extremis, a drug that makes people explode. The first episode of Agents of S.H.I.E.L.D. has the organization Centipede mix Extremis into a super-soldier serum."
+    },
+    {
+     "why": "Felix Blake and Jasper Sitwell go to recover a Chitauri gun in Item 47. Both agents return in Agents of S.H.I.E.L.D., a series ordered thanks to the success of the short film."
+    }
+   ],
+   "note": "Canon not settled. Unlike the Netflix series, Marvel Studios has not firmly recognized it: in August 2024, Winderbaum praised the series as fitting the Multiverse Saga but did not confirm it. In February 2025, he said he is thinking about how to fit the ABC series. The last seasons (with no Snap aftermath despite being set after Infinity War) are hard to fit with the films. The Darkhold book also has a different design in WandaVision.",
+   "runtime": "136 episodes",
+   "plot": [
+    "Season 1: Coulson, who died in the Battle of New York, forms a team of May, Ward, Fitz, Simmons and the hacker Skye to track the organization Centipede. When Hydra is exposed, Ward betrays the team along with his teacher Garrett. Nick Fury has Coulson rebuild S.H.I.E.L.D.",
+    "Season 2: Skye finds her father Cal, learns her name is Daisy Johnson and is awakened by the Terrigen mist as an Inhuman who controls tremors. Her mother Jiaying wants war with humans. Cal kills her to save their child.",
+    "Season 3: Simmons returns from a desolate planet. Ward is killed by Coulson, but an ancient Inhuman named Hive takes over his body and controls Daisy. Lincoln sacrifices himself to blow up with Hive in space.",
+    "Season 4: Daisy meets the Ghost Rider Robbie Reyes while chasing the book Darkhold. Radcliffe and the android AIDA use it to create the virtual world Framework, where Hydra rules and Fitz is a villain. Coulson borrows the Ghost Rider's power to burn AIDA.",
+    "Season 5: The team is sent to the year 2091, when Earth has shattered and the Kree enslave humans. Back in the present, they stop Glenn Talbot, driven mad by gravitonium. Fitz dies, and Coulson spends his last days in Tahiti with May.",
+    "Season 6: The team looks for the Fitz who is still in cryosleep in space and faces Sarge, who wears Coulson's face, along with Izel. Chronicom androids destroy the base and go back to the past to erase S.H.I.E.L.D.",
+    "Season 7: The team and an android Coulson chase the Chronicoms through the years 1931, 1955, 1973 and 1983, and save Daniel Sousa from his set death.",
+    "Season 7: Nathaniel Malick steals the power of Kora, Daisy's sister. May and Kora teach the Chronicoms empathy, and Daisy destroys Nathaniel. The team returns to the original timeline and each goes their own way."
+   ],
+   "facts": [
+    "Most episodes have a short segment at the end like a post-credits scene. Episode 2 has Nick Fury played by Samuel L. Jackson.",
+    "Episodes 16-17 of season 1 take place at the same time as The Winter Soldier, so watch that film before episode 17 so the Hydra surprise is not spoiled.",
+    "The Darkhold returns in WandaVision and Doctor Strange in the Multiverse of Madness in a different form.",
+    "The last two seasons do not mention Thanos's snap. Season 6 deliberately avoids Infinity War and Endgame to tell its own story."
+   ]
+  },
+  "inhumans": {
+   "setIn": "around 2017",
+   "synopsis": "The Inhuman royal family on the Moon is overthrown in a coup by the king's brother Maximus and scattered to Hawaii. Black Bolt, whose voice is destructive, must find his family again and win back his people. Having lost the throne, the royal family realizes for the first time how unjust the society they ruled is.",
+   "ending": "Attilan is destroyed. Black Bolt locks Maximus in a vault, then lives in exile on Earth with his people. The series was canceled after one season.",
+   "cast": [
+    {
+     "role": "A king who stays silent because his voice can flatten a city."
+    },
+    {
+     "role": "A queen whose hair, which holds her power, is cut off."
+    },
+    {
+     "role": "A brother without powers who stages the coup."
+    },
+    {
+     "role": "A strategist who sees the weakness in everything."
+    },
+    {
+     "role": "A commander whose stomp causes tremors."
+    },
+    {
+     "role": "Medusa's younger sister, who controls the elements."
+    },
+    {
+     "role": "A space engineer who helps Medusa on Earth."
+    },
+    {
+     "role": "Commander of Maximus's guard, who can revive himself and finally leaves him."
+    },
+    {
+     "role": "The royal family's fish-man, who fakes his death to help Black Bolt."
+    },
+    {
+     "role": "A geneticist secretly working for Maximus."
+    },
+    {
+     "actor": "Digital imagery",
+     "role": "Crystal's giant teleporting dog."
+    }
+   ],
+   "links": [
+    {
+     "why": "From season 2 on, Agents of S.H.I.E.L.D. says that the Kree created the Inhumans and that the Terrigen mist spreads across the ocean, awakening people who carry the gene. Inhumans uses that same wave of new people as the reason Triton comes down to Earth."
+    }
+   ],
+   "note": "Released in IMAX theaters on September 1, 2017 with the first two episodes, and aired on ABC from September 29, 2017. Canon is unclear like the other ABC series. Anson Mount returns in Multiverse of Madness, but as the Black Bolt of Earth-838, a different variant.",
+   "runtime": "8 episodes",
+   "plot": [
+    "Triton is attacked in Hawaii while looking for new Inhumans. On the Moon, the hidden city Attilan divides classes by ability, and Maximus, who has no powers, is resentful.",
+    "Maximus stages a coup. The teleporting dog Lockjaw takes Black Bolt, Medusa, Karnak and Gorgon to Hawaii, each to a different place. Medusa's fighting hair is shaved off, and Crystal is held back.",
+    "Black Bolt is arrested by the police because he will not speak. Medusa meets the scientist Louise and they go together to rescue her husband.",
+    "Dr. Declan, who works for Maximus, wants Black Bolt's DNA so Maximus can be transformed again. General Auran, who can revive herself, hunts the royal family.",
+    "Mordis, who fires energy from his eyes, plans to kill everyone. Gorgon stomps a building down and sacrifices himself. The family reunites, Triton appears, and it is revealed that Black Bolt anticipated the coup.",
+    "The royal family returns to negotiate. Maximus breaks his word, and Karnak uses Auran's DNA to revive Gorgon.",
+    "Maximus rigs a machine so Attilan collapses if he dies. Black Bolt evacuates the people to Earth, learns that Maximus once forged a letter that led to their parents' deaths, then locks him alone in the vault."
+   ],
+   "facts": [
+    "Inhumans was once a feature film on the MCU's Phase 3 schedule, was removed from the schedule in 2016, then became a series.",
+    "The first two episodes were shown in IMAX theaters before going to television.",
+    "Anson Mount returns with a different Black Bolt, from Earth-838, in Doctor Strange in the Multiverse of Madness."
+   ]
+  },
+  "runaways": {
+   "setIn": "around 2017-2018",
+   "synopsis": "Six Los Angeles teenagers discover their parents belong to the crime organization Pride. They run away with a dinosaur and learn to use their powers to stop their families and bigger forces. The hardest enemy to face is always the person who raised them.",
+   "ending": "The group travels back in time to save Gert and defeat Morgan le Fay, and the future Chase sacrifices himself. Alex hides a letter from his future self telling him to kill Nico.",
+   "cast": [
+    {
+     "role": "The brains of the group, with a betraying dark side in the future."
+    },
+    {
+     "role": "A witch who wields the Staff of One."
+    },
+    {
+     "role": "A glowing half-alien, in love with Nico."
+    },
+    {
+     "role": "Bonded with the dinosaur Old Lace, and died in the final battle once."
+    },
+    {
+     "role": "Builds energy gauntlets and a time machine."
+    },
+    {
+     "role": "The youngest, with superstrength."
+    },
+    {
+     "role": "The alien behind Pride."
+    },
+    {
+     "role": "A witch from the Dark Dimension in season 3."
+    },
+    {
+     "role": "Nico's mother, CEO of WIZARD, former owner of the magic staff."
+    },
+    {
+     "role": "Alex's father, a former gangster turned real estate tycoon."
+    },
+    {
+     "role": "Karolina's mother, leader of the Gibborim church, who later helps her children."
+    },
+    {
+     "role": "Chase's father, a violent genius possessed by Jonah."
+    },
+    {
+     "role": "Chase's mother, who merges into the computer system to save her children."
+    },
+    {
+     "role": "Gert's mother, a scientist possessed by Jonah's family."
+    },
+    {
+     "role": "Gert's father, who created the dinosaur Old Lace."
+    },
+    {
+     "role": "A shapeshifting alien who claims to be Karolina's fiancée."
+    },
+    {
+     "role": "Teleports the group into the Dark Dimension."
+    },
+    {
+     "role": "Helps the group find their friend in season 3."
+    }
+   ],
+   "links": [
+    {
+     "why": "Doctor Strange (2016) shows the Dark Dimension, Dormammu's dark realm that power-hungry people want to pull to Earth. Runaways season 3 lets the witch Morgan le Fay escape from the realm of the same name and plan to merge it with Earth."
+    },
+    {
+     "why": "Season 4 of Agents of S.H.I.E.L.D. revolves around the Darkhold, a book of spells that corrupts whoever reads it. Runaways season 3 has Morgan le Fay use the same book to lure Nico."
+    }
+   ],
+   "note": "Made as part of the MCU, but not among the Netflix series that Disney+ placed in the timeline. Its current canon status has not been stated clearly by Marvel Studios.",
+   "runtime": "33 episodes",
+   "plot": [
+    "Season 1: Six friends have drifted apart after the death of Nico's sister Amy, and by chance see their parents sacrifice a girl in the basement. One by one, they find the magic staff, their powers, the gauntlets and the dinosaur Old Lace.",
+    "Season 1: Their parents, the group Pride, are forced by Jonah, an alien and Karolina's biological father, to drill into Los Angeles. The children stop the drill, are framed for murder and run away.",
+    "Season 2: The group takes shelter in a mansion sunk underground. They destroy Jonah's ship, but his family escapes and possesses the group's parents.",
+    "Season 2: Alex puts his parents in prison. Chase temporarily returns to Pride. He, Karolina and Janet are locked in a pod to feed the aliens.",
+    "Season 3: The group rescues their friends and eliminates Jonah's family. The witch Morgan le Fay lures Nico with magic, then spreads spells through phones. Cloak and Dagger arrive to help the group escape the Dark Dimension.",
+    "Season 3: They push Morgan away but Gert dies. Three years later, the future Chase takes them back to the past to save her and stop the Alex of 2028. The present Alex hides the letter telling him to kill Nico."
+   ],
+   "facts": [
+    "Tandy and Tyrone from Cloak & Dagger appear in two episodes of season 3, after their series ended.",
+    "The Darkhold that Morgan uses also appears in season 4 of Agents of S.H.I.E.L.D.",
+    "The character Tina Minoru had a brief role in Doctor Strange (2016), played by Linda Louise Duan. The film does not name her, so Runaways cast a different actress.",
+    "The name Mancha in the final letter hints at Victor Mancha, Ultron's son in the comics. The series was canceled, so this clue is left open."
+   ]
+  },
+  "cloak-and-dagger": {
+   "setIn": "around 2018",
+   "synopsis": "Tandy and Tyrone in New Orleans have powers of light and darkness after the Roxxon oil rig explosion in their childhood. They rely on each other to expose corruption and a ring that kidnaps women. One takes away hope, the other sees fear, and they are only whole when they are together.",
+   "ending": "The two defeat Andre Deschaine in the Loa dimension, and Tyrone is cleared. Both leave New Orleans to be heroes, then stop by Runaways season 3.",
+   "cast": [
+    {
+     "role": "Tandy Bowen throws daggers of light and sees other people's hope."
+    },
+    {
+     "role": "Tyrone Johnson teleports through darkness and is framed for killing a police officer."
+    },
+    {
+     "role": "Detective Brigid O'Reilly splits off a violent half in season 2."
+    },
+    {
+     "role": "A musician who feeds on his victims' despair."
+    },
+    {
+     "role": "A corrupt police officer who killed Tyrone's brother."
+    },
+    {
+     "role": "Tyrone's mother, who seeks justice for her son on her own."
+    },
+    {
+     "role": "Tandy's mother, struggling with addiction and memories of being beaten by her husband."
+    },
+    {
+     "role": "Tyrone's girlfriend, a voodoo priestess who explains the couple's fate."
+    },
+    {
+     "role": "Tyrone's father, who keeps the cloak of his eldest son."
+    },
+    {
+     "role": "A priest at Tyrone's school, with his own guilt."
+    },
+    {
+     "role": "A Roxxon engineer, Tandy's friend."
+    },
+    {
+     "role": "A nurse controlled by Andre, who lures girls into the trap."
+    },
+    {
+     "role": "The Roxxon executive who caused the rig explosion."
+    }
+   ],
+   "links": [
+    {
+     "why": "Luke Cage introduces Misty Knight, a detective of the Harlem police. In Cloak & Dagger, Detective O'Reilly moves from Harlem to New Orleans and says she is a friend of Misty's."
+    },
+    {
+     "why": "Runaways is about six Los Angeles teenagers fighting their parents. After Cloak & Dagger wraps up, Tandy and Tyrone leave New Orleans and appear in Runaways season 3 to help the group."
+    }
+   ],
+   "note": "The same unclear canon status as Runaways.",
+   "runtime": "20 episodes",
+   "plot": [
+    "Season 1: On the night the Roxxon rig explodes, Tandy loses her father, and Tyrone's older brother is shot dead by the police officer Connors. The two children save each other in the water, then are apart for eight years, until they meet again and their powers awaken.",
+    "Season 1: Tyrone looks for a way to expose Connors with Detective O'Reilly. Tandy looks for the truth about her father, learns that Roxxon blamed him, and painfully realizes he beat her mother.",
+    "Season 1: Leaking Roxxon energy turns the city's people mad. O'Reilly is shot into the water by Connors, and he is swallowed by Tyrone's cloak. The two absorb the energy together and save New Orleans.",
+    "Season 2: O'Reilly gains a violent second self called Mayhem, who kills bad people. Tandy investigates missing girls and is captured by Lia, a member of her own support group.",
+    "Season 2: The mastermind Andre Deschaine, a musician who feeds on despair, wants to become a god. Tandy and Tyrone enter the Loa dimension and overcome their own fears to defeat him.",
+    "Season 2: Connors confesses everything, then is killed by Adina, Tyrone's mother, to avenge her eldest son. Tyrone is cleared, and the two get in a car and leave the city to help others."
+   ],
+   "credits": [
+    "After the credits of the season 1 finale, O'Reilly rises from the water with changed eyes, foreshadowing Mayhem in season 2."
+   ],
+   "facts": [
+    "Roxxon is a corporation that appears throughout the MCU, from Iron Man and Agent Carter to Loki.",
+    "O'Reilly once worked in Harlem and says she is a friend of Misty Knight. The series also mentions Tony Stark and Danny Rand.",
+    "The story of the two ends in Runaways season 3, where they go to Los Angeles to help the young group."
+   ]
+  },
+  "helstrom": {
+   "setIn": "around 2020",
+   "synopsis": "The siblings Daimon and Ana are children of a serial killer with demon blood. They are estranged but must join forces when the demon living in their mother looks for a way out. The family's past is as frightening as any demon.",
+   "ending": "Basar is destroyed and Gabriella gives birth to a baby girl who is the reborn Kthara, then joins the Blood group. A month later, the fast-growing child is taken by her father \"Papa\", who names her Lily.",
+   "cast": [
+    {
+     "role": "An ethics professor and exorcist, at times possessed by a demon."
+    },
+    {
+     "role": "Owner of an auction house who hunts evil people, resenting both her father and mother."
+    },
+    {
+     "role": "The mother who was possessed by a demon for twenty years."
+    },
+    {
+     "role": "A Vatican envoy used for the demon's rebirth."
+    },
+    {
+     "role": "The keeper of arcane secrets."
+    },
+    {
+     "role": "The head doctor who raised Daimon."
+    },
+    {
+     "role": "The killer father, who returns in the final scene."
+    },
+    {
+     "role": "Ana's close friend and partner, who becomes the new keeper."
+    },
+    {
+     "role": "The demon that possessed Victoria's body for twenty years, then is reborn through Gabriella."
+    },
+    {
+     "role": "The demon that possessed the nurse Spivey, then possessed Daimon and is burned by Ana."
+    }
+   ],
+   "note": "At release, the producer Paul Zbyszewski made clear the series is not part of the MCU.",
+   "runtime": "10 episodes",
+   "plot": [
+    "Daimon teaches ethics and works as an exorcist in Portland. His sister Ana trades in antiques in San Francisco and secretly kills bad people. Their mother, Victoria, was possessed by a demon and kept in an institution for twenty years.",
+    "A crypt is opened, and a human skull is released. The two siblings meet again out of fear that their killer father will return. The Vatican sends Gabriella to watch Daimon.",
+    "Ana's partner Yen is haunted by the skull and kills someone. Caretaker, a member of the secret group The Blood, helps them understand that the skull is an object that guards a demon.",
+    "The demon inside their mother is named Kthara. Ana chokes her mother until she stops breathing, then revives her to drive the demon out, and Victoria regains her senses.",
+    "Kthara enters Gabriella, and her fellow demon Basar possesses Daimon. In those two bodies, they make Gabriella pregnant so Kthara can be reborn.",
+    "Ana, Victoria and Yen piece together the demon-killing knife. Ana separates Basar from Daimon, then burns him.",
+    "Gabriella gives birth to a baby girl and leaves the Church for The Blood. The Helstrom family raises the baby. A month later, the child, who has grown rapidly, is taken by a man who calls himself Papa and calls her Lily."
+   ],
+   "facts": [
+    "In the comics, the two siblings are children of the devil Satan and go by Son of Satan and Satana. The series changes their father into a killer with demonic power.",
+    "Helstrom is the last series by Marvel Television before that group merged into Marvel Studios. The producer said it is not tied to the MCU.",
+    "Daniel Cudmore, who plays Basar, was Colossus in the X-Men films."
+   ]
+  }
+ },
+ "characters": {
+  "wolverine-fox": {
+   "bio": "An immortal mutant with adamantium claws, the thread running through the Fox film series. He dies in 2029 in Logan. The companion of Deadpool in Deadpool & Wolverine is a different variant.",
+   "origin": "James Howlett is born in 19th-century Canada and lives through many wars with his brother Victor. Stryker bonds adamantium to his bones through the Weapon X program, then wipes his memory. He joins the X-Men, and in Logan he dies in 2029 while protecting Laura.",
+   "powers": "A genetic mutation gives him healing, animal senses and bone claws. The Weapon X program coated his whole skeleton and claws with adamantium.",
+   "family": "Victor Creed (Sabretooth) is his brother. Laura (X-23) is his genetic daughter. Charles Xavier is his mentor, and Jean Grey is the woman he loves.",
+   "comics": "Wolverine debuts in The Incredible Hulk #180 (1974) by Len Wein, Herb Trimpe and John Romita Sr. (design)."
+  },
+  "professor-x": {
+   "bio": "The telepath who founded the X-Men, believing humans and mutants can live together. Played by Patrick Stewart and James McAvoy at two ages.",
+   "origin": "Charles Xavier is a wealthy telepath with a doctorate from Oxford. In 1962, he helps the CIA against the Hellfire Club, is paralyzed after the Cuban battle and founds a school for mutants. He leads the X-Men with the belief that mutants and humans can live together.",
+   "powers": "A genetic mutation gives him the world's strongest psychic power: reading and controlling minds. Cerebro amplifies his power so he can find mutants around the world.",
+   "family": "Raven (Mystique) is his adoptive sister. Erik Lehnsherr is a close friend and rival. He has feelings for Moira MacTaggert.",
+   "comics": "Professor X debuts in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  },
+  "magneto": {
+   "bio": "A Holocaust survivor who controls metal, Xavier's close friend and greatest rival.",
+   "origin": "Erik Lehnsherr's power appears when he is separated from his parents at the Auschwitz camp. He hunts Sebastian Shaw, befriends Charles Xavier, then parts from him because he believes mutants must protect themselves from humans. He founds the Brotherhood of Mutants.",
+   "powers": "A genetic mutation gives him the ability to control magnetic fields and metal. His helmet blocks telepathy.",
+   "family": "His parents die in the Holocaust. Peter Maximoff (Quicksilver) is his son. In Apocalypse, he loses his wife Magda and daughter Nina.",
+   "comics": "Magneto debuts in The X-Men #1 (1963) by Stan Lee and Jack Kirby."
+  }
+ }
+}

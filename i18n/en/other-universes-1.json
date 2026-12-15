@@ -1,0 +1,907 @@
+{
+ "titles": {
+  "x-men": {
+   "setIn": "around 2000 (the film says \"not too distant future\")",
+   "synopsis": "Logan, who has lost his memory, and a young girl named Rogue are taken in by Professor X at his school for mutants. They are pulled into the conflict between the X-Men and Magneto, who wants to turn the world's leaders into mutants. This film laid the foundation for the whole Fox series.",
+   "ending": "The X-Men destroy the machine at the Statue of Liberty and save Rogue. Magneto goes to a plastic prison. Mystique poses as Senator Kelly (who is dead), and Logan sets out to find his past at Alkali Lake.",
+   "cast": [
+    {
+     "role": "A wanderer with amnesia who joins the X-Men to protect Rogue."
+    },
+    {
+     "role": "A moderate who believes humans and mutants can live together. He is poisoned through the Cerebro machine."
+    },
+    {
+     "role": "Captures Rogue so she can run a machine that turns ordinary people into mutants."
+    },
+    {
+     "role": "A teenage girl who drains power through her skin, and Magneto's target."
+    },
+    {
+     "role": "The X-Men's doctor. She is telepathic and Logan has feelings for her."
+    },
+    {
+     "role": "The X-Men's field leader and Jean's boyfriend."
+    },
+    {
+     "role": "A teacher who controls the weather and takes down Toad."
+    },
+    {
+     "role": "Magneto's shapeshifting henchwoman. She sabotages Cerebro and takes Kelly's place."
+    },
+    {
+     "role": "Magneto's brutal henchman, who hunts Logan and Rogue."
+    },
+    {
+     "role": "Bobby Drake, Rogue's first close friend at school. Mystique takes his form to trick her."
+    },
+    {
+     "role": "Magneto's agile henchman with a long tongue. He kidnaps Kelly and loses to Storm."
+    },
+    {
+     "role": "An anti-mutant senator. Magneto turns him into a mutant and he dies."
+    }
+   ],
+   "note": "The film gives no specific year. 2000 is an estimate based on the release year.",
+   "plot": [
+    "In 1944 at Auschwitz, young Erik Lehnsherr is separated from his parents and bends an iron gate with his magnetic powers.",
+    "Years later, Senator Robert Kelly demands a law forcing mutants to reveal their identities. Charles Xavier worries that his old friend Erik, now Magneto, will answer with violence.",
+    "A teenage girl named Marie drains her boyfriend's life force with a kiss and runs away, taking the name Rogue. She meets Logan in Canada. Sabretooth attacks them, and Cyclops and Storm rescue them and bring them to Xavier's school.",
+    "Mystique and Toad kidnap Kelly. Magneto tests the machine that turns ordinary people into mutants on him, but Kelly's body cannot take it and he melts into water after escaping back to the school.",
+    "Mystique poses as Bobby Drake to lure Rogue away from the school and sabotages Cerebro. Magneto captures Rogue on a train. He wants to pass his powers to her and make her run the machine in his place, and die in his place.",
+    "Xavier falls into a coma because Cerebro was sabotaged. Jean Grey uses the machine and learns that the device is on Liberty Island, aimed at the world leaders meeting on Ellis Island.",
+    "The X-Men defeat Magneto's side inside the Statue of Liberty. Logan destroys the machine, then passes his healing ability to Rogue to save her, nearly dying himself.",
+    "Mystique escapes and poses as Kelly. Xavier points Logan to an abandoned base in Canada where he can look for his past, then visits Magneto in the plastic prison to play chess."
+   ],
+   "facts": [
+    "The scene of young Erik bending the camp gate in 1944 is recreated in the opening of X-Men: First Class, reusing footage of child actor Brett Morris.",
+    "Magneto's prison is made entirely of plastic because he can control metal. His escape is shown in X2.",
+    "Logan's healing ability is first shown when Rogue absorbs it in this film, after he accidentally stabs her during a nightmare. This detail sets up his rescue of her at the end of the film."
+   ]
+  },
+  "x2": {
+   "setIn": "around 2003",
+   "synopsis": "After a mutant attacks the White House, Colonel William Stryker uses it as an excuse to raid Professor X's school. The X-Men have to team up with Magneto to stop a plan to use Cerebro to kill all mutants. Logan faces the man who bonded adamantium to his bones.",
+   "ending": "Jean Grey sacrifices herself to save the team from the collapsing dam at Alkali Lake. The final scene reveals the shadow of a phoenix under the lake's surface, setting up The Last Stand.",
+   "cast": [
+    {
+     "role": "Searches for his past and faces Stryker, who created his adamantium skeleton."
+    },
+    {
+     "role": "Manipulated by Stryker into using Cerebro against mutants."
+    },
+    {
+     "role": "Escapes prison, briefly allies with the X-Men, then turns Cerebro's target against humans."
+    },
+    {
+     "role": "Her power grows unusually strong, and she sacrifices herself to save the team's jet."
+    },
+    {
+     "role": "Brainwashed by Stryker to attack the White House, then helps the X-Men."
+    },
+    {
+     "role": "A soldier who hates mutants and masterminds the raid and the genocide plan."
+    },
+    {
+     "role": "Helps Magneto escape prison and infiltrates Stryker's base."
+    },
+    {
+     "role": "Goes with Jean to find Nightcrawler and rescue the children."
+    },
+    {
+     "role": "Rogue's boyfriend, who learns to fight after the school falls."
+    },
+    {
+     "role": "Captured and controlled by Stryker. He nearly kills Jean, then comes to his senses, and loses her at the end of the film."
+    },
+    {
+     "role": "Absorbs Pyro's power to put out the fire, then flies the jet to pick up the whole team."
+    },
+    {
+     "role": "A student who controls fire. He is disillusioned with humans and leaves with Magneto."
+    },
+    {
+     "role": "Yuriko Oyama, a bodyguard controlled by Stryker, with adamantium claws. She dies fighting Logan."
+    },
+    {
+     "role": "Stryker's son, who creates illusions to force Xavier to operate Cerebro."
+    },
+    {
+     "role": "A steel-skinned student who leads his classmates to safety when the school is raided."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of X-Men (2000), Magneto goes to the plastic prison, Mystique poses as Senator Kelly, and Logan goes to find his past in Canada. X2 continues all three threads: Magneto escapes, Mystique helps him, and Logan meets Stryker."
+    }
+   ],
+   "note": "The year in the story is an estimate. The film does not state it.",
+   "plot": [
+    "Nightcrawler teleports into the White House and nearly kills the President. Colonel William Stryker uses this as a reason to get permission to investigate Xavier's school.",
+    "Logan finds nothing at the Alkali Lake base and returns to the school. Meanwhile, Jean Grey's powers grow unusually strong and she struggles to control them.",
+    "Xavier and Cyclops visit Magneto in prison and are captured by Stryker. His soldiers raid the school. Logan gets Rogue, Iceman and Pyro to safety, and Stryker calls Wolverine by his name as if he knows him.",
+    "Mystique helps Magneto escape prison. In Boston, Iceman's family calls the police and Pyro fights back with fire.",
+    "Magneto saves the X-Men's jet and forms an alliance. He reveals that Stryker used his son Jason to control Nightcrawler, and wants to force Xavier to kill all mutants with a second Cerebro.",
+    "The group infiltrates the base under the Alkali Lake dam. Logan recognizes the place where adamantium was bonded to him and kills Yuriko Oyama, who also has adamantium claws.",
+    "Magneto blocks Cerebro but changes its target to humans, then leaves with Mystique and Pyro. Nightcrawler and Storm get in in time to free Xavier.",
+    "The dam breaks. Jean steps out of the jet, uses her power to lift it and hold back the water, and is then swept under. The X-Men give Stryker's files to the President. A phoenix shadow appears under the lake."
+   ],
+   "facts": [
+    "The phoenix shadow on the lake is the last scene of the film, not a post-credits scene. It foreshadows Jean's return as Phoenix in The Last Stand.",
+    "Stryker is played by three actors in the series: Brian Cox in X2, Danny Huston in X-Men Origins: Wolverine, and Josh Helman in Days of Future Past and Apocalypse.",
+    "Cerebro was made to find mutants. X2 shows that if Xavier concentrates hard enough, the machine can kill everyone he touches."
+   ]
+  },
+  "x-men-the-last-stand": {
+   "setIn": "around 2006",
+   "synopsis": "A \"cure\" for the mutant gene is announced and divides the mutant community. At the same time, Jean Grey returns with an uncontrollable Phoenix personality and leans toward Magneto's side. The X-Men must choose between saving Jean and saving everyone.",
+   "ending": "Phoenix kills Cyclops and Professor X, and Logan is forced to kill Jean. Magneto loses his powers but shows signs of recovering, and after the credits Xavier's consciousness speaks through another patient's body.",
+   "cast": [
+    {
+     "role": "Leads the X-Men in the final battle and personally ends Jean's life because he loves her."
+    },
+    {
+     "role": "Resurrected as Phoenix, she kills Scott and Xavier."
+    },
+    {
+     "role": "Takes over the school after Professor X dies."
+    },
+    {
+     "role": "Builds a mutant army to attack the cure's production site at Alcatraz."
+    },
+    {
+     "role": "Once locked Phoenix away in Jean's mind, and is wiped out by Jean herself."
+    },
+    {
+     "role": "The minister in charge of mutant affairs, who resigns to fight alongside the X-Men."
+    },
+    {
+     "role": "Chooses to take the cure so she can touch other people."
+    },
+    {
+     "role": "Saves the boy who is the source of the cure from Juggernaut."
+    },
+    {
+     "role": "A mutant whose strength lets him smash through anything, and who sides with Magneto."
+    },
+    {
+     "role": "Devastated by losing Jean, he is killed by her the moment they meet again."
+    },
+    {
+     "role": "Takes a cure dart in Magneto's place, becomes human, is abandoned by him, and gives away his hideout."
+    },
+    {
+     "role": "Rogue's boyfriend, who fights Pyro one on one at Alcatraz."
+    },
+    {
+     "role": "Magneto's right hand, who loses to his old friend Iceman."
+    },
+    {
+     "role": "An X-Men member in the Battle of Alcatraz."
+    },
+    {
+     "role": "Warren Worthington III, son of the head of the pharmaceutical company. He refuses to be cured and uses his wings to save his father."
+    },
+    {
+     "role": "A super-fast mutant who can sense other people's abilities, and follows Magneto."
+    },
+    {
+     "role": "Jimmy, a boy who neutralizes powers around him and is the source of the cure."
+    },
+    {
+     "role": "The doctor caring for the comatose patient in the post-credits scene."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of X2, Jean Grey drowns while saving the team and a phoenix shadow appears under the lake. The Last Stand brings her back as Phoenix, the violent personality Xavier once locked away."
+    },
+    {
+     "why": "X-Men (2000) introduces Rogue, the girl who cannot touch anyone, and the fraying friendship between Xavier and Magneto. The Last Stand closes both: Rogue takes the cure, and Xavier dies in front of Magneto."
+    }
+   ],
+   "note": "The events of this film are erased from the new timeline by Days of Future Past. Xavier's return in his old form in The Wolverine is not clearly explained on screen by any film.",
+   "plot": [
+    "Years earlier, Xavier and Magneto visit young Jean Grey's home to invite her to the school. In the present, the Worthington company announces a drug that removes the mutant gene, made from the body of a boy named Jimmy.",
+    "Magneto believes the cure will become a weapon and gathers mutants to oppose it. Mystique takes a cure dart in his place, loses her powers, and is abandoned by him.",
+    "Cyclops returns to Alkali Lake and meets Jean alive, but she makes him disintegrate. Xavier explains that he once locked a personality named Phoenix in Jean's mind, powerful and dangerous.",
+    "Jean wakes up and goes back to her old home. Xavier and Magneto both go to claim her. Phoenix destroys the house and kills Xavier in front of Logan and Storm, then goes with Magneto.",
+    "Rogue leaves the school to take the cure. Storm decides to keep the school running, and the X-Men prepare for battle.",
+    "Magneto moves the Golden Gate Bridge to Alcatraz Island to kill Jimmy. Kitty Pryde saves the boy from Juggernaut, Iceman beats Pyro, and Beast injects a cure that makes Magneto lose his powers.",
+    "Phoenix loses control and destroys everything. Only Logan can get close, thanks to his healing ability. Jean begs him to save her, and he stabs her.",
+    "Beast becomes the ambassador to the United Nations and Storm becomes the headmistress. In San Francisco, Magneto still makes a metal chess piece tremble slightly."
+   ],
+   "credits": [
+    "After the credits, Dr. Moira MacTaggert visits a comatose patient and hears him greet her in Xavier's voice. This scene reveals that Xavier's consciousness is still alive, setting up his appearance in The Wolverine."
+   ],
+   "facts": [
+    "Days of Future Past erases the events of The Last Stand from the new timeline. In 2023 after history changes, both Jean and Scott are alive.",
+    "Kelsey Grammer's Beast returns in the post-credits scene of The Marvels, in a different universe.",
+    "Juggernaut is remade in Deadpool 2 with Ryan Reynolds' voice, different from the version played by Vinnie Jones."
+   ]
+  },
+  "x-men-origins-wolverine": {
+   "setIn": "1845 to around 1979",
+   "synopsis": "Tells the origin of James Howlett and his brother Victor Creed through many wars, then their time in Stryker's mutant team. When his lover is murdered, Logan accepts an adamantium bonding to take revenge and realizes he was deceived. The film explains why he remembers nothing of his past.",
+   "ending": "Logan takes down Weapon XI (Wade Wilson, turned into a mute weapon) but is shot in the head with an adamantium bullet and loses his memory. Professor X takes in the rescued mutant children, including Scott.",
+   "cast": [
+    {
+     "role": "Becomes Weapon X to take revenge, then loses all his memories."
+    },
+    {
+     "role": "Logan's brother Victor Creed, who hunts his old teammates for Stryker."
+    },
+    {
+     "role": "Forms a mutant team and takes their powers to create a super weapon."
+    },
+    {
+     "role": "A talkative mercenary turned into Weapon XI. This version is mocked and ignored by the Deadpool films."
+    },
+    {
+     "role": "An escapee from the island who takes Logan to Stryker's base."
+    },
+    {
+     "role": "Logan's lover, forced by Stryker to stage her own death."
+    },
+    {
+     "role": "Guides the children with telepathy, then takes them onto the jet."
+    },
+    {
+     "role": "Scott Summers as a teenager, captured so his eye beams can be taken for Weapon XI."
+    },
+    {
+     "role": "Stryker's loyal sharpshooter, who dies while chasing Logan."
+    },
+    {
+     "role": "A former teammate who can teleport. He helps Logan and is killed by Victor."
+    },
+    {
+     "role": "An obese former Team X member who tells Logan about the island."
+    },
+    {
+     "role": "A former teammate who controls electrical devices, and Victor's first victim."
+    }
+   ],
+   "links": [
+    {
+     "why": "X2 only hints that Stryker once bonded adamantium to Logan's bones at Alkali Lake. X-Men Origins: Wolverine tells that story in full: why Logan agreed and how he was deceived."
+    },
+    {
+     "why": "X-Men (2000) introduces Logan as a wanderer who does not remember who he is. X-Men Origins: Wolverine goes back and shows Stryker shooting him to take his memory."
+    }
+   ],
+   "note": "Continuity conflicts: Sabretooth is Logan's brother here, but the 2000 film never mentions it. Emma Frost appears as a girl even though First Class (1962) already has an adult Emma. Wade Wilson does not match the Deadpool films. Everything from 1973 on is rewritten by Days of Future Past.",
+   "plot": [
+    "In 1845, young James Howlett sees his father killed, grows bone claws, and kills the murderer, who turns out to be his real father. He runs away with his half-brother Victor Creed.",
+    "The brothers do not age and fight through the Civil War, both World Wars and Vietnam. Victor grows more brutal. Stryker recruits them into the mutant team Team X, but James leaves because he cannot stand killing civilians.",
+    "In 1979, James lives in Canada under the name Logan with his lover Kayla Silverfox. Stryker tells him someone is killing his old teammates, then Logan finds Kayla in a pool of blood and believes Victor did it.",
+    "Logan lets Stryker coat his bones with adamantium so he is strong enough for revenge. Hearing Stryker order his memories wiped, he wrecks the lab and escapes, killing Agent Zero when chased.",
+    "He finds Wraith and Fred Dukes and learns that Victor still works for Stryker, capturing mutants for an island. Victor kills Wraith. Gambit, who once escaped the island, takes Logan to Three Mile Island.",
+    "Kayla is alive. Stryker holds her sister to force her to spy on Logan and stage her death. Wade Wilson has had his mouth sewn shut, been given the powers of many mutants, and become Weapon XI.",
+    "Logan and Victor take down Weapon XI together. Kayla is shot while leading the young mutants out. Xavier takes in the children.",
+    "Stryker fires two adamantium bullets into Logan's head. He survives but forgets everything, and does not recognize Kayla's body."
+   ],
+   "credits": [
+    "In the middle of the credits, Stryker is held by military police for questioning about the death of General Munson, whom he killed.",
+    "After the credits in the theatrical cut, Logan drinks in Japan and says he drinks to remember. This scene hints at the Japan setting of The Wolverine.",
+    "After the credits in the disc version, Weapon XI's hand crawls out and touches the head, which is still alive."
+   ],
+   "facts": [
+    "The sewn-mouth Deadpool was disliked by audiences. Deadpool (2016) mocks this version, and the mid-credits scene of Deadpool 2 lets Wade go back in time and shoot it dead.",
+    "Patrick Stewart plays Xavier walking, in digitally de-aged footage, and is not credited.",
+    "Emma, Kayla's sister, has diamond skin. The character was originally meant to be Emma Frost, but First Class uses a different Emma Frost.",
+    "An adamantium bullet is enough to erase Logan's memories. A bullet like that returns at the climax of Logan (2017)."
+   ]
+  },
+  "x-men-first-class": {
+   "synopsis": "Two young men, Charles Xavier and Erik Lehnsherr, meet while both hunting Sebastian Shaw, who wants to start a nuclear war. They gather the first generation of young mutants and face the Cuban Missile Crisis. The friendship of Charles and Erik shows why one founded the X-Men and the other became Magneto.",
+   "ending": "Erik kills Shaw, puts on his helmet and becomes Magneto, taking Raven with him. Charles is hit by a stray bullet, loses the use of his legs and opens his school.",
+   "cast": [
+    {
+     "role": "An optimistic young telepath who guides Erik and the first generation of mutants."
+    },
+    {
+     "role": "A concentration camp survivor who seeks revenge on Shaw, and parts from Charles at the end of the film."
+    },
+    {
+     "role": "Charles's adoptive sister. She learns to be proud of her true form, then follows Erik."
+    },
+    {
+     "role": "A young scientist who injects himself with a serum and turns into a blue-furred beast."
+    },
+    {
+     "role": "A former Nazi doctor who killed Erik's mother and pulls the strings of the Cuban crisis."
+    },
+    {
+     "role": "A CIA agent who discovers mutants and has her memory erased by Charles."
+    },
+    {
+     "role": "A telepath who turns to diamond and serves Shaw."
+    },
+    {
+     "role": "Turns down an invitation to join, in a short bar scene."
+    },
+    {
+     "role": "Alex Summers fires energy beams from his chest and learns to aim them."
+    },
+    {
+     "role": "Sean Cassidy uses his scream to fly and to detect submarines."
+    },
+    {
+     "role": "Armando Muñoz adapts himself to survive, but is killed by Shaw."
+    },
+    {
+     "role": "A mutant with dragonfly wings who leaves the group for Shaw, then follows Erik."
+    },
+    {
+     "role": "A red-skinned teleporting mutant and Shaw's assassin."
+    },
+    {
+     "role": "Shaw's henchman who creates cyclones."
+    }
+   ],
+   "links": [
+    {
+     "why": "X-Men (2000) shows Xavier and Magneto as old friends on opposite sides. First Class goes back to 1962 to tell how they met, formed a team and parted."
+    }
+   ],
+   "note": "Conflicts: the 2000 film says Charles met Erik when he was 17. The Last Stand and Origins have Charles still walking after 1962. Moira is a Scottish doctor in The Last Stand but a CIA agent here.",
+   "plot": [
+    "In 1944, Klaus Schmidt kills Erik's mother in front of him to force him to show his powers. In the same year, young Charles Xavier in New York meets Raven, a shapeshifting girl, and takes her in as his sister.",
+    "In 1962, Erik hunts Schmidt, now Sebastian Shaw. CIA agent Moira MacTaggert sees Shaw, with the mutants Emma Frost, Azazel and Riptide, pressure an American colonel to place missiles in Turkey.",
+    "Moira asks Charles for help. Charles saves Erik from drowning when he tries to stop Shaw's submarine, then the two use Hank McCoy's Cerebro machine to find young mutants.",
+    "Shaw attacks the base, kills Darwin and lures Angel away. The remaining group returns to Charles's mansion to train. Charles helps Erik find strength in happy memories instead of only in anger.",
+    "Hank makes a serum so he can look normal, but turns into a blue-furred beast. Erik persuades Raven not to hide her true form.",
+    "During the Cuban Missile Crisis, Erik lifts Shaw's submarine onto the shore. Charles holds Shaw still with his mind, and Erik pushes a coin through his head to avenge his mother.",
+    "The fleets of both countries fire on the mutants. Erik sends the missiles back. Moira shoots at him, and a bullet is deflected into Charles's spine.",
+    "The two part ways. Charles uses a wheelchair, opens his school and erases Moira's memory. Erik becomes Magneto, takes Raven with him and frees Emma Frost."
+   ],
+   "facts": [
+    "The opening at Auschwitz recreates the opening scene of X-Men (2000) almost exactly.",
+    "Hugh Jackman appears for a few seconds as Logan and tells Charles and Erik to get out of the bar.",
+    "Rebecca Romijn, Mystique of the first trilogy, appears briefly when Raven turns into an older woman.",
+    "Magneto's telepathy-blocking helmet originally belonged to Shaw."
+   ]
+  },
+  "the-wolverine": {
+   "setIn": "2013 (opening in 1945)",
+   "synopsis": "Devastated by having killed Jean, Logan goes to Japan to meet the soldier he once saved in Nagasaki. The man wants to take Logan's immortality, while Logan loses his healing ability and must protect the man's granddaughter Mariko. It is the story of Logan learning to forgive himself and to stop seeing long life as a curse.",
+   "ending": "Yashida appears in a Silver Samurai armor and cuts off Logan's adamantium claws before he is killed. Two years later, Magneto and a living Xavier find Logan to warn him of a new threat (leading into Days of Future Past).",
+   "cast": [
+    {
+     "role": "Loses his healing ability and learns to go on living after Jean's death."
+    },
+    {
+     "role": "The heir to the Yashida corporation, protected by Logan."
+    },
+    {
+     "role": "A swordswoman who foresees deaths and travels with Logan."
+    },
+    {
+     "role": "Yashida fakes his death and uses adamantium armor to drain immortality."
+    },
+    {
+     "role": "A mutant doctor who implants a parasite that blocks the healing ability."
+    },
+    {
+     "role": "Appears in Logan's guilt-filled hallucinations."
+    },
+    {
+     "role": "Mid-credits scene: looks for Logan because of the Sentinel threat."
+    },
+    {
+     "role": "Mid-credits scene: appears even though he died in The Last Stand."
+    },
+    {
+     "role": "Yashida's son, who wants to kill his daughter Mariko to take the company."
+    },
+    {
+     "role": "Leader of the ninjas guarding the Yashida family. He comes to his senses and dies helping Logan."
+    },
+    {
+     "role": "The Minister of Justice and Mariko's treacherous fiancé."
+    }
+   ],
+   "links": [
+    {
+     "why": "At the end of The Last Stand, Logan is forced to stab Jean Grey to stop Phoenix. The Wolverine opens with him hiding in the woods and dreaming of her every night."
+    },
+    {
+     "why": "X-Men Origins: Wolverine shows Logan living through many wars and having adamantium coated onto his bones. The Wolverine has the enemy go after exactly those two things: his immortality and his claws."
+    }
+   ],
+   "note": "Logan loses his adamantium claws here but has them again in the future of Days of Future Past without explanation. Xavier's return is also left open.",
+   "plot": [
+    "In August 1945, prisoner Logan shields the officer Ichirō Yashida from death when the atomic bomb falls on Nagasaki.",
+    "In the present, Logan lives in the woods and keeps dreaming of Jean. Yukio, a girl who can foresee death, takes him to Tokyo to meet Yashida, who is dying of cancer.",
+    "Yashida offers to transfer Logan's healing ability to himself, and Logan refuses. That night, Dr. Green (Viper) secretly implants something in him, and the next morning news comes that Yashida has died.",
+    "The Yakuza attack the funeral to seize his granddaughter Mariko. Logan saves her but is shot and does not heal. The two flee to Nagasaki and fall in love.",
+    "Mariko is captured. Logan and Yukio force her fiancé Noburo Mori to admit that he and Shingen, Mariko's father, plotted to kill her because her grandfather left the company to her.",
+    "Logan cuts open his own chest to remove the mechanical parasite clinging to his heart, then kills Shingen. He goes to rescue Mariko at the Yashida village home and is captured by Harada's ninjas.",
+    "Viper ties him to a machine that drains immortality. The Silver Samurai armor cuts off Logan's adamantium claws. The man inside is Yashida, who faked his death.",
+    "Mariko stabs her grandfather with a broken piece of claw, Logan regrows his bone claws and throws him off a cliff. He says goodbye to Jean in a dream, and Mariko takes over the corporation."
+   ],
+   "credits": [
+    "In the middle of the credits, two years later, Logan meets Magneto and Xavier at an airport. They warn him that humans are building a weapon to wipe out mutants, which is the Sentinel of Days of Future Past."
+   ],
+   "facts": [
+    "The mid-credits scene was written by Simon Kinberg and shot by the Days of Future Past crew. James Mangold still directed that scene.",
+    "After the final battle, Logan has only bone claws. The 2023 future of Days of Future Past gives him metal claws without explanation.",
+    "Will Yun Lee, who plays Harada, previously played Kirigi, the killer of Elektra's mother in Elektra (2005)."
+   ]
+  },
+  "x-men-days-of-future-past": {
+   "synopsis": "In 2023, Sentinel robots have nearly wiped out mutants. Kitty Pryde sends Logan's consciousness back into his 1973 body to reconcile Charles with Erik and stop Mystique from assassinating Bolivar Trask, the event that gives rise to the Sentinels. The film connects the young cast of First Class with the original X-Men cast and rewrites the timeline of the whole series.",
+   "ending": "Mystique spares Trask, the Sentinel future disappears and Logan wakes up in a 2023 where Jean and Scott are alive. In 1973, Mystique poses as Stryker and pulls Logan out of the water. After the credits, Apocalypse appears in ancient Egypt.",
+   "cast": [
+    {
+     "role": "Time-travels in consciousness to 1973, and is the only one who remembers the old timeline."
+    },
+    {
+     "role": "The 1973 version is broken and must find hope again. The 2023 version commands the plan."
+    },
+    {
+     "role": "The 1973 version steals a Sentinel to attack the White House. The 2023 version risks his life to hold the door."
+    },
+    {
+     "role": "Her decision to spare Trask is the point where the timeline bends."
+    },
+    {
+     "role": "Sends and holds Logan's consciousness in the past."
+    },
+    {
+     "role": "A super-fast kid who breaks Magneto out of the Pentagon prison."
+    },
+    {
+     "role": "Looks after Charles and helps stop the assassination."
+    },
+    {
+     "role": "The weapons maker who creates the Sentinel program."
+    },
+    {
+     "role": "Guards the temple in China in 2023 and is killed by the Sentinels before history changes."
+    },
+    {
+     "role": "Holds off the Sentinels in the future."
+    },
+    {
+     "role": "Fights to protect Kitty in the future."
+    },
+    {
+     "role": "A mutant who absorbs energy, sent back in consciousness by Kitty to give warning."
+    },
+    {
+     "actor": "Fan Bingbing",
+     "role": "Opens teleport portals to fight the Sentinels."
+    },
+    {
+     "role": "A major who works for Trask and later creates Weapon X."
+    },
+    {
+     "role": "Rescued by Mystique from a military base in Vietnam."
+    },
+    {
+     "role": "A young Toad, a mutant soldier rescued by Mystique."
+    },
+    {
+     "role": "Alive in the new 2023."
+    },
+    {
+     "role": "Alive in the new 2023, and reminds Logan to stay away from Jean."
+    },
+    {
+     "role": "Appears briefly at the school in the new 2023."
+    },
+    {
+     "role": "A young En Sabah Nur in the post-credits scene."
+    }
+   ],
+   "links": [
+    {
+     "why": "First Class ends with Charles losing the use of his legs, Erik becoming Magneto and Raven leaving with him. Days of Future Past meets them again ten years later and forces the three to reconcile to stop the Sentinels."
+    },
+    {
+     "why": "In the mid-credits scene of The Wolverine, Magneto and Xavier find Logan to tell him about a weapon that kills mutants. Days of Future Past shows that this weapon is the Sentinel."
+    },
+    {
+     "why": "In The Last Stand, Phoenix kills Scott and Xavier, then Logan has to kill Jean. Days of Future Past changes history, so Logan wakes up to find all three alive."
+    },
+    {
+     "why": "X2 reveals that Stryker is the one who turned Logan into a weapon. Days of Future Past has Logan face a young Stryker in 1973, so painful memories rush back and nearly ruin the mission."
+    },
+    {
+     "why": "X-Men Origins: Wolverine places Stryker bonding adamantium to Logan in 1979. Days of Future Past changes history from 1973, so that period of Logan's life must have gone differently."
+    }
+   ],
+   "note": "The order is set by the 1973 part, where the timeline branches. The future part is 2023. The film confirms that history after 1973 is rewritten, while what came before 1973 (First Class, the first part of Origins) stays. The scene of Mystique pulling Logan out does not fit neatly with Apocalypse showing him in Stryker's hands.",
+   "plot": [
+    "In 2023, Sentinel robots hunt and wipe out mutants and anyone who helps them. Kitty Pryde's group survives because she sends teammates' consciousness back a few days to warn them.",
+    "Xavier says it all began in 1973, when Mystique killed the weapons maker Bolivar Trask and was captured for her DNA. Only Logan can endure such a long trip.",
+    "Waking in 1973, Logan meets a Charles who is addicted to drink, uses a serum to walk and has lost his telepathy. They ask Quicksilver to break Erik out of the Pentagon prison.",
+    "In Paris, they stop Mystique, but Erik turns around and tries to kill her to change the future. The fight in the streets exposes mutants, and President Nixon approves the Sentinels.",
+    "Erik secretly plants steel in the Sentinels. Charles gives up the serum, talks to his future self through Logan's head and finds hope again.",
+    "At the Sentinel unveiling, Erik lifts the RFK stadium around the White House and demands to kill Nixon. At the same time in 2023, the Sentinels kill almost all the X-Men holding time for Logan.",
+    "Mystique shoots Erik with a plastic gun. Charles persuades her to spare Trask instead of controlling her. The public sees a mutant save the President and the Sentinel program is cancelled.",
+    "Logan wakes in the new 2023, where the school is full of people and Jean, Scott and Rogue are all alive. In 1973, Mystique poses as Stryker and pulls him out of the river."
+   ],
+   "credits": [
+    "After the credits, a crowd in ancient Egypt cheers En Sabah Nur as he builds a pyramid with his mind, while the four Horsemen watch from a distance. He is the villain of X-Men: Apocalypse."
+   ],
+   "facts": [
+    "Logan's trip splits the Fox series into two timelines: films set after 1973, like The Last Stand, are rewritten, while First Class stays.",
+    "The Rogue Cut restores a storyline cut from the theatrical version and adds a mid-credits scene: Trask sits in Magneto's old cell under the Pentagon.",
+    "A short clip of the film was once attached to the credits of The Amazing Spider-Man 2. The two films do not share a plot.",
+    "The future Blink is played by Fan Bingbing. The Gifted has a different Blink, played by Jamie Chung."
+   ]
+  },
+  "deadpool": {
+   "setIn": "around 2016",
+   "synopsis": "Former mercenary Wade Wilson accepts an experimental cancer cure and becomes an immortal with a scarred face. He puts on a mask and, while talking to the audience, hunts Ajax, who tortured him. Vanessa, the woman he loves, still thinks he is dead.",
+   "ending": "Wade kills Ajax in front of Colossus and makes up with Vanessa. After the credits he parodies Ferris Bueller and announces that Cable will be in the sequel.",
+   "cast": [
+    {
+     "role": "Narrates by breaking the fourth wall and goes after Ajax for revenge."
+    },
+    {
+     "role": "Wade's girlfriend, kidnapped by Ajax."
+    },
+    {
+     "role": "Runs the experiment that turns people into superpowered slaves."
+    },
+    {
+     "role": "A steel X-Man who keeps urging Wade to become a hero."
+    },
+    {
+     "role": "A grumpy X-Men student with explosive powers."
+    },
+    {
+     "role": "Wade's blind housemate, an older woman."
+    },
+    {
+     "role": "The owner of the mercenary bar and Wade's close friend."
+    },
+    {
+     "role": "Ajax's extremely strong right hand, who fights Colossus one on one."
+    },
+    {
+     "role": "A taxi driver who drives Deadpool to fights and asks him for relationship advice."
+    },
+    {
+     "role": "The man in a suit who lures Wade into the lab."
+    }
+   ],
+   "links": [
+    {
+     "why": "X-Men Origins: Wolverine turns Wade Wilson into a sewn-mouth weapon, the opposite of the talkative character in the comics. Deadpool retells the character from the start and mocks the old version many times."
+    }
+   ],
+   "note": "The film jokes on purpose that it is unclear which timeline it is in (\"McAvoy or Stewart?\"). Most analyses place it in the new timeline after Days of Future Past.",
+   "plot": [
+    "Deadpool ambushes Ajax's convoy on a highway, fighting while telling the audience why he is the way he is.",
+    "Two years earlier, Wade Wilson is a mercenary in love with a woman named Vanessa. Right after he proposes, he learns he has terminal cancer, and a stranger offers him a cure to try.",
+    "He quietly leaves Vanessa to enter the lab. Ajax and Angel Dust torture him for days to awaken his mutant gene, then lock him in an oxygen-starved chamber.",
+    "Wade gains a healing ability but his whole body is covered in scars. He wrecks the lab. Ajax leaves him in the rubble after saying there is a way to cure him.",
+    "Wade hides from Vanessa that he is alive, moves in with the blind Blind Al and takes the name Deadpool. He kills Ajax's henchmen one by one.",
+    "On the highway, Colossus and Negasonic Teenage Warhead step in and urge him to join the X-Men, which lets Ajax escape and kidnap Vanessa.",
+    "Wade asks the two X-Men for help. The final battle takes place on a wrecked helicarrier in a scrapyard. Ajax admits there is no cure, and Wade shoots him while Colossus lectures about morality.",
+    "Vanessa is angry at him for leaving, then sees his real face and accepts him."
+   ],
+   "credits": [
+    "After the credits, Deadpool in a bathrobe parodies the final scene of Ferris Bueller's Day Off and tells the audience to go home.",
+    "He comes back to announce that Cable will appear in the next film, Deadpool 2, and jokes about casting."
+   ],
+   "facts": [
+    "Ryan Reynolds previously played the sewn-mouth Wade Wilson in X-Men Origins: Wolverine. Deadpool mocks that version, and also Green Lantern, another role of his.",
+    "The name Deadpool comes from the betting board at Weasel's bar, where customers bet on who dies first, and Weasel put Wade's name on it.",
+    "Negasonic can explode a whole person only because Reynolds and the writers liked the name. Her powers differ from the comics."
+   ]
+  },
+  "x-men-apocalypse": {
+   "synopsis": "The first mutant, En Sabah Nur, wakes after thousands of years and wants to level the world. He recruits four Horsemen, including a Magneto who has just lost his wife and child. Charles has to rely on the young generation of Jean, Scott and Nightcrawler.",
+   "ending": "Jean releases her full power to destroy Apocalypse, and Raven trains the new X-Men team. After the credits, people from the Essex Corporation take Weapon X's blood.",
+   "cast": [
+    {
+     "role": "Targeted by Apocalypse as a new vessel, and loses his hair in the battle."
+    },
+    {
+     "role": "Loses his family and becomes a Horseman, then turns back against Apocalypse."
+    },
+    {
+     "role": "The symbol of mutants, who guides the young generation."
+    },
+    {
+     "role": "An ancient mutant who wants to purify the world."
+    },
+    {
+     "role": "A student afraid of her own power, who finishes off Apocalypse."
+    },
+    {
+     "role": "Has just awakened his powers and loses his brother Alex."
+    },
+    {
+     "role": "Saves the whole school from the explosion and hides that he is Magneto's son."
+    },
+    {
+     "role": "A thief in Cairo who becomes a Horseman, then switches sides."
+    },
+    {
+     "role": "Teleports the whole team into the final battle."
+    },
+    {
+     "role": "Hank McCoy teaches at the school and trains the new team with Raven."
+    },
+    {
+     "role": "A CIA agent who accidentally awakens Apocalypse and has her memories of Charles restored."
+    },
+    {
+     "role": "Alex Summers, Scott's brother, who dies trying to stop Apocalypse."
+    },
+    {
+     "role": "A Horseman who uses energy blades and escapes after the final battle."
+    },
+    {
+     "role": "A winged fighter given metal wings by Apocalypse, who dies when the jet crashes."
+    },
+    {
+     "role": "Captures Raven and her allies and takes them to the base that holds Weapon X."
+    },
+    {
+     "role": "Weapon X, freed by Jean, who kills the guards to escape."
+    },
+    {
+     "role": "An East Berlin black market boss who trades information on mutants."
+    }
+   ],
+   "links": [
+    {
+     "why": "Days of Future Past changes history in 1973 and, after the credits, shows En Sabah Nur in ancient Egypt. X-Men: Apocalypse continues in that new timeline, when he wakes up in 1983."
+    },
+    {
+     "why": "First Class introduces Moira, whose memory Charles erased, and Alex Summers, a first-wave student. X-Men: Apocalypse brings both back: Moira awakens the ancient mutant, and Alex brings his brother Scott to the school."
+    },
+    {
+     "why": "X2 says Stryker turned Logan into Weapon X at Alkali Lake. X-Men: Apocalypse shows that same base in 1983, when Jean, Scott and Nightcrawler free him."
+    }
+   ],
+   "note": "The characters barely age over 21 years. The ages of Angel, Jean, Scott and Storm do not match the first trilogy. Writer Simon Kinberg suggested that the characters may have been born earlier in the new timeline.",
+   "plot": [
+    "In 3600 BC, En Sabah Nur has just moved his consciousness into a new body with a healing ability when he is betrayed and buried alive under a pyramid.",
+    "In 1983, he wakes in Cairo in front of Moira MacTaggert. He believes humans have lost their way and recruits the young thief Storm as his first Horseman, then Psylocke and Angel.",
+    "Scott Summers fires his eye beams for the first time and is taken to Xavier's school by his brother Alex, where he meets Jean Grey. Raven saves Nightcrawler from a fighting ring in East Berlin.",
+    "In Poland, Erik lives quietly with his wife and child. He reveals his powers when saving a coworker. The police come to arrest him and accidentally kill his wife and child. Apocalypse finds him and makes him the fourth Horseman.",
+    "Apocalypse takes over Cerebro, makes Charles launch all the nuclear missiles into space, then kidnaps him. Alex dies in the explosion at the school. Quicksilver outruns the explosion to save everyone left.",
+    "Stryker captures Raven, Hank, Moira and Quicksilver. Scott, Jean and Nightcrawler sneak in after them and free Logan, who is Weapon X, to destroy the base. Jean gives him back some of his memories.",
+    "In Cairo, Apocalypse plans to move into Charles's body to control every mind. Erik and Storm switch sides, Charles fights him in the mental realm, and Jean lets go of all her power and burns him.",
+    "Erik and Jean rebuild the school. Raven and Hank train the new X-Men team. Quicksilver has not yet dared to tell Erik that he is his son."
+   ],
+   "credits": [
+    "After the credits, people from the Essex Corporation come to Stryker's base and take Weapon X's blood. Writer Simon Kinberg said this scene is linked to Logan. The New Mutants also reuses the Essex Corporation."
+   ],
+   "facts": [
+    "Charles loses his hair when Apocalypse begins to take over his body, which explains Xavier's look in later films.",
+    "Moira's memory was erased by Charles at the end of First Class. Apocalypse ends that thread when he gives her memory back.",
+    "Nightcrawler, Storm, Jean and Cyclops are all played by new, younger actors than in the first trilogy."
+   ]
+  },
+  "logan": {
+   "synopsis": "In 2029, mutants are nearly extinct. An aging Logan cares for a Professor X who has lost his mind, then must escort Laura, a girl made from his DNA, away from the Transigen corporation. It is the last journey of three generations of mutants to a place they believe is safe.",
+   "ending": "Professor X is killed by the clone X-24. Logan dies saving Laura and the children. Laura turns the cross on his grave into an X.",
+   "cast": [
+    {
+     "role": "A worn-out hero who finds meaning again as a father and sacrifices himself at the end."
+    },
+    {
+     "role": "Losing his mind, he once accidentally caused the deaths of many X-Men. He believes Laura is the future."
+    },
+    {
+     "role": "Laura, a living weapon girl and Logan's genetic daughter."
+    },
+    {
+     "role": "A mutant tracker who helps care for Xavier and blows himself up to save his friends."
+    },
+    {
+     "role": "Leader of the cyborg soldiers hunting Laura."
+    },
+    {
+     "role": "The scientist who made mutants stop being born and created X-24."
+    },
+    {
+     "role": "A young, strong and soulless clone of Logan, who kills Xavier and Logan."
+    },
+    {
+     "role": "A nurse who rescues Laura from Transigen and is killed by Pierce."
+    },
+    {
+     "role": "A boy who causes earthquakes and leads the children at Eden across the border."
+    },
+    {
+     "role": "A farmer who lets Logan's group stay with him and fights X-24 to his last breath."
+    }
+   ],
+   "links": [
+    {
+     "why": "X-Men (2000) shows the day Logan is given a home by Xavier. Logan is the farewell of the two: the wanderer of that time now cares for the old, mind-lost teacher until he dies."
+    },
+    {
+     "why": "Days of Future Past ends in a peaceful 2023 where the X-Men are all alive. Logan takes place in 2029 and shows that peace did not last. Director James Mangold deliberately leaves the gap in between blank."
+    },
+    {
+     "why": "The Wolverine tells of Logan seeing eternal life as a curse and looking for a reason to go on. Logan, also by director James Mangold, answers with his daughter Laura."
+    },
+    {
+     "why": "X-Men Origins: Wolverine shows the adamantium bullet as one of the rare things that can bring Logan down, when Stryker shoots him and he loses his memory. In Logan, he keeps one such bullet and Laura uses it to kill the clone X-24."
+    },
+    {
+     "why": "After the credits of X-Men: Apocalypse, the Essex Corporation takes Weapon X's blood. Logan shows that another company, Transigen, used his DNA to create Laura and X-24."
+    }
+   ],
+   "note": "A big debate: Hugh Jackman once said the film is set in \"a slightly different universe\", while James Mangold said it takes place after the end point of Days of Future Past. Deadpool & Wolverine later treats this death as belonging to Earth-10005.",
+   "plot": [
+    "In 2029, no mutant has been born in 25 years. Logan drives a hired car in El Paso and hides Xavier with Caliban in an abandoned factory in Mexico, because his seizures once killed many X-Men.",
+    "Nurse Gabriela asks Logan to take the girl Laura to Eden at the Canadian border, then is killed. Donald Pierce of Transigen tracks them down. Laura reveals claws identical to Logan's, and the three escape, while Caliban is captured.",
+    "Gabriela's video says Transigen makes children from mutant DNA to be weapons. Laura was made from Logan's DNA.",
+    "In Oklahoma City, Logan finds that the coordinates of Eden are in an X-Men comic book and assumes it is made up. Xavier's seizure paralyzes the whole hotel.",
+    "They spend the night at the farmer Will Munson's home. X-24, Logan's conscienceless clone, kills Xavier and the whole Munson family. Caliban sets off a grenade to kill himself and block Pierce.",
+    "Logan buries Xavier and then collapses from exhaustion. Laura takes him to Eden, where real children who escaped Transigen are waiting to cross the border.",
+    "When soldiers attack, Logan injects a power-boosting drug to save the children. He shoots dead Dr. Rice, who made mutants stop being born through genetically modified food. The children kill Pierce.",
+    "X-24 impales Logan on a tree trunk. Laura shoots it in the head with the adamantium bullet, then Logan dies in his daughter's arms after telling her not to become a weapon. She turns the cross on his grave into an X."
+   ],
+   "facts": [
+    "The adamantium bullet Logan carries is the kind once used to bring him down. He had thought about killing himself with it.",
+    "Logan's body is poisoned by the adamantium itself as his healing ability weakens.",
+    "At the start of Deadpool & Wolverine, Deadpool digs up Logan's grave and uses the adamantium skeleton as a weapon.",
+    "Dafne Keen returns as Laura in Deadpool & Wolverine, among the survivors at The Void."
+   ]
+  },
+  "deadpool-2": {
+   "setIn": "around 2018",
+   "synopsis": "After Vanessa is killed, Deadpool finds a reason to live by protecting the young mutant Russell. The future warrior Cable returns to kill the boy before he becomes a murderer. To save the boy, Deadpool must prove that someone truly cares about him.",
+   "ending": "Wade sacrifices himself to win Russell over and is saved when Cable turns back time. In the mid-credits scene, he fixes the time machine, saves Vanessa and Peter, and shoots the Wade from Origins dead.",
+   "cast": [
+    {
+     "role": "Forms X-Force and learns to be a \"family\" for Russell."
+    },
+    {
+     "role": "A soldier from the future who first hunts Russell to save his own wife and child."
+    },
+    {
+     "role": "An X-Force member with luck powers."
+    },
+    {
+     "role": "An abused teenage fire-starter caught between good and evil."
+    },
+    {
+     "role": "Pulls Wade into the X-Men as a trainee, then fights Juggernaut."
+    },
+    {
+     "role": "Her death starts the story, and she is saved in the mid-credits scene."
+    },
+    {
+     "role": "An ordinary man, Peter, who joins X-Force only because he saw the ad."
+    },
+    {
+     "role": "Fixes the time travel device for Wade."
+    },
+    {
+     "actor": "Ryan Reynolds (voice)",
+     "role": "A giant prisoner who tears Deadpool in half and helps Russell take revenge."
+    },
+    {
+     "role": "Negasonic's girlfriend, who helps fix the time machine."
+    },
+    {
+     "role": "Advises Wade to get over the pain of losing Vanessa."
+    },
+    {
+     "role": "Helps Wade recruit X-Force, then tells Cable everything."
+    },
+    {
+     "role": "Wants to be an assassin and runs over the headmaster."
+    },
+    {
+     "role": "The big boss in the Ice Box prison."
+    },
+    {
+     "role": "The headmaster who abuses Russell."
+    }
+   ],
+   "links": [
+    {
+     "why": "Deadpool ends with Wade killing Ajax, making up with Vanessa and promising that Cable will come. Deadpool 2 opens with Vanessa's death and brings Cable back from the future."
+    },
+    {
+     "why": "In Logan, Wolverine sacrifices himself to save his daughter Laura. Deadpool 2 opens with a joke about that death, and Deadpool also wants a meaningful death like that."
+    },
+    {
+     "why": "X-Men Origins: Wolverine turns Wade into a mute with a sewn mouth. In the mid-credits scene of Deadpool 2, Wade uses the time machine to go back and shoot that version dead."
+    },
+    {
+     "why": "X-Men: Apocalypse plants the Essex Corporation in its post-credits scene and sets up the young X-Men team. Deadpool 2 has Essex run an abusive home for young mutants, while the young X-Men team quietly closes the door to avoid Deadpool."
+    }
+   ],
+   "note": "It is unclear whether the changes to the past in the mid-credits scene are a joke or canon. Deadpool & Wolverine confirms that at least Vanessa and Peter are alive. The Essex Corporation is also mentioned here.",
+   "plot": [
+    "On the day of their anniversary, a target Deadpool failed to kill comes to their home and shoots Vanessa dead. Wade blows himself up but cannot die.",
+    "Colossus takes him to the X-Men mansion as a trainee. His first mission is to calm Russell, an abused fire-starting boy at an Essex Corporation orphanage. Wade shoots a staff member and both end up in the Ice Box prison.",
+    "The warrior Cable comes from the future to kill Russell, who will kill his wife and child. Wade fights Cable but says something dismissive about Russell, and the boy hears it.",
+    "Wade forms X-Force to save Russell from the prison convoy. The whole team dies right after the parachute jump, except Domino thanks to her luck. Russell frees Juggernaut, who tears Deadpool in half.",
+    "Cable realizes he cannot stop Russell alone and teams up with Wade, in return for a chance to talk to the boy.",
+    "At the orphanage, Colossus comes to hold off Juggernaut. Wade jumps in to take the bullet Cable fires at Russell, while wearing a power-suppressing collar, and dies. That act makes Russell stop.",
+    "Cable uses his last time jump to go back a few minutes and places Vanessa's coin on Wade's chest to stop the bullet. Dopinder drives a car into the headmaster and kills him."
+   ],
+   "credits": [
+    "In the mid-credits scene, Negasonic and Yukio fix Cable's time machine. Wade goes back to save Vanessa, then saves X-Force's Peter.",
+    "He goes on to shoot dead the sewn-mouth Wade from X-Men Origins: Wolverine, and shoots Ryan Reynolds just as he finishes reading the Green Lantern script."
+   ],
+   "facts": [
+    "Juggernaut is voiced by Ryan Reynolds himself, with the voice pitched lower.",
+    "The orphanage belongs to the Essex Corporation, a name planted in the post-credits scene of X-Men: Apocalypse.",
+    "The scene of Wade killing baby Hitler was cut after a test screening and is in the extended version.",
+    "The time machine and the saving of Vanessa are mentioned again in Deadpool & Wolverine when the TVA judges Deadpool."
+   ]
+  },
+  "dark-phoenix": {
+   "synopsis": "On a mission to rescue a spacecraft, Jean absorbs a huge cosmic entity and slowly loses control. When she learns that Charles hid her past, she leaves the X-Men and is targeted by the D'Bari race. Both the X-Men and Magneto's side split over the question of whether to save her or kill her.",
+   "ending": "Jean accidentally kills Raven, then sacrifices herself to destroy Vuk. Beast becomes the headmaster of the school, now named for Jean Grey. Charles and Erik play chess in Paris.",
+   "cast": [
+    {
+     "role": "Receives the Phoenix power and is both a victim and a danger."
+    },
+    {
+     "role": "Pays the price for his pride and his lies to Jean."
+    },
+    {
+     "role": "Wants to kill Jean to avenge Raven, then turns around to help."
+    },
+    {
+     "role": "The X-Men's field leader, who dies at Jean's hands."
+    },
+    {
+     "role": "Furious with Charles, he temporarily follows Magneto."
+    },
+    {
+     "role": "Jean's lover, who believes he can save her."
+    },
+    {
+     "role": "A core member of the team."
+    },
+    {
+     "role": "The D'Bari leader who wants to seize Jean's power."
+    },
+    {
+     "role": "Badly hurt by Jean at the start of the fight."
+    },
+    {
+     "role": "His teleporting takes the team to New York, and he lashes out on the train."
+    }
+   ],
+   "links": [
+    {
+     "why": "X-Men: Apocalypse forms the young X-Men team and has Jean release all her power to burn Apocalypse. Dark Phoenix meets that team again in 1992, when Jean's power goes beyond her control."
+    },
+    {
+     "why": "Days of Future Past rewrites history after 1973 and erases the events of The Last Stand. This lets Dark Phoenix retell the Phoenix story with a different cause and ending."
+    },
+    {
+     "why": "The Last Stand tells of Jean becoming Phoenix, killing Xavier and then dying at Logan's hands. Dark Phoenix retells it in the new timeline: the power comes from space and Jean chooses to sacrifice herself."
+    }
+   ],
+   "note": "The biggest hole in the new timeline: Jean disappears and Raven dies in 1992, while the closing scene of Days of Future Past shows Jean alive and well at the school in 2023. No film explains this.",
+   "plot": [
+    "In 1975, young Jean Grey accidentally causes a car crash that kills her mother. Xavier takes her to the school and quietly locks that memory away.",
+    "In 1992, the X-Men are loved by the public and fly up to rescue the space shuttle Endeavour. Jean absorbs a stream of cosmic energy, survives and becomes unusually strong.",
+    "That energy breaks the locked block of memory. Jean goes home and learns her father is alive and chose to abandon her. When the X-Men come to pick her up, she loses control and kills Raven.",
+    "Jean goes to the island of Genosha to ask Erik for help, but he sends her away after the army arrives. Vuk, the shapeshifting leader of the D'Bari, finds her and says that energy once destroyed their planet.",
+    "Hank blames Charles for Raven's death and follows Erik to kill Jean in New York. Charles shows Jean his memories to bring her back. Vuk is about to take her power when Scott stops him.",
+    "The army puts everyone on a train. The D'Bari attack, both mutant sides fight back together, and Jean forgives Charles.",
+    "Jean takes Vuk into space, releases all her power to destroy her and turns into the shape of a phoenix.",
+    "The school is renamed the Jean Grey school, with Hank as headmaster. Charles and Erik play chess in Paris while a fiery phoenix flies across the sky."
+   ],
+   "facts": [
+    "Dark Phoenix is the last main X-Men film made by 20th Century Fox before the rights went to Marvel Studios.",
+    "Dazzler, a mutant singer from the comics, appears in a film for the first time at the party in the woods.",
+    "Genosha in the comics is an island nation of mutants. Dark Phoenix uses it as the place where Erik builds a refugee community."
+   ]
+  }
+ }
+}

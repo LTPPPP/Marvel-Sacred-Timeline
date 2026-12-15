@@ -1,0 +1,1187 @@
+{
+ "titles": {
+  "the-consultant": {
+   "runtime": "4 min",
+   "cast": [
+    null,
+    {
+     "actor": "Maximiliano Hernández"
+    },
+    null,
+    null,
+    null
+   ]
+  },
+  "a-funny-thing-happened-on-the-way-to-thors-hammer": {
+   "runtime": "4 min"
+  },
+  "item-47": {
+   "runtime": "12 min",
+   "cast": [
+    {
+     "actor": "Maximiliano Hernández"
+    },
+    null,
+    null,
+    null
+   ]
+  },
+  "agent-carter-one-shot": {
+   "runtime": "15 min"
+  },
+  "all-hail-the-king": {
+   "runtime": "14 min"
+  },
+  "team-thor": {
+   "setIn": "2016, at the same time as Civil War",
+   "runtime": "3–6 min"
+  },
+  "team-thor-part-2": {
+   "runtime": "3–6 min"
+  },
+  "team-darryl": {
+   "runtime": "3–6 min"
+  },
+  "agents-of-shield-slingshot": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "role": "Examines Yo-Yo with Fitz."
+    },
+    null
+   ]
+  },
+  "the-incredible-hulk-returns": {
+   "runtime": "93 min"
+  },
+  "the-trial-of-the-incredible-hulk": {
+   "runtime": "95 min"
+  },
+  "the-death-of-the-incredible-hulk": {
+   "runtime": "95 min"
+  },
+  "doctor-strange-1978": {
+   "runtime": "93 min"
+  },
+  "captain-america-1979": {
+   "runtime": "97 min"
+  },
+  "captain-america-ii-death-too-soon": {
+   "runtime": "88 min"
+  },
+  "spider-man-japanese-1978": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "role": "Takuya's younger sister."
+    }
+   ]
+  },
+  "howard-the-duck": {
+   "runtime": "111 min"
+  },
+  "the-punisher-1989": {
+   "runtime": "89 min",
+   "cast": [
+    null,
+    null,
+    {
+     "actor": "Jeroen Krabbé"
+    },
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "captain-america-1990": {
+   "setIn": "1943 and 1992",
+   "runtime": "97 min",
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "role": "Bernice's daughter, helps Steve find Red Skull."
+    }
+   ]
+  },
+  "the-fantastic-four-1994": {
+   "runtime": "90 min"
+  },
+  "generation-x": {
+   "runtime": "87 min"
+  },
+  "nick-fury-agent-of-shield": {
+   "runtime": "90 min"
+  },
+  "man-thing": {
+   "runtime": "97 min"
+  },
+  "blade-the-series": {
+   "facts": [
+    "Sticky Fingaz replaces Wesley Snipes as Blade.",
+    null
+   ]
+  },
+  "spider-man-1967": {
+   "director": "Grantray-Lawrence Animation; Ralph Bakshi (season 2–3)"
+  },
+  "pryde-of-the-x-men": {
+   "runtime": "22 min"
+  },
+  "iron-man-1994": {
+   "director": "Ron Friedman (season 1); Tom Tataranowicz (season 2)"
+  },
+  "fantastic-four-1994-series": {
+   "director": "Ron Friedman (season 1); Tom Tataranowicz (season 2)"
+  },
+  "the-spectacular-spider-man": {
+   "director": "Greg Weisman and Victor Cook"
+  },
+  "wolverine-and-the-x-men": {
+   "director": "Craig Kyle and Greg Johnson"
+  },
+  "avengers-assemble": {
+   "director": "Man of Action (season 1–2)"
+  },
+  "hulk-and-the-agents-of-smash": {
+   "director": "Paul Dini and Henry Gilroy"
+  },
+  "big-hero-6": {
+   "director": "Don Hall and Chris Williams",
+   "runtime": "102 min"
+  },
+  "modok-series": {
+   "director": "Jordan Blum and Patton Oswalt"
+  },
+  "hit-monkey": {
+   "director": "Will Speck and Josh Gordon"
+  },
+  "the-spider-within": {
+   "runtime": "7 min"
+  },
+  "ultimate-avengers": {
+   "runtime": "72 min"
+  },
+  "ultimate-avengers-2": {
+   "runtime": "73 min"
+  },
+  "the-invincible-iron-man": {
+   "runtime": "83 min"
+  },
+  "next-avengers-heroes-of-tomorrow": {
+   "runtime": "78 min"
+  },
+  "iron-man-rise-of-technovore": {
+   "runtime": "88 min"
+  },
+  "avengers-confidential-black-widow-and-punisher": {
+   "runtime": "83 min"
+  },
+  "hulk-where-monsters-dwell": {
+   "runtime": "75 min"
+  },
+  "doctor-strange-the-sorcerer-supreme": {
+   "runtime": "76 min"
+  },
+  "hulk-vs": {
+   "runtime": "78 min (Hulk Vs Thor 45 min, Hulk Vs Wolverine 33 min)"
+  },
+  "planet-hulk": {
+   "runtime": "81 min"
+  },
+  "thor-tales-of-asgard": {
+   "runtime": "77 min"
+  },
+  "wolverine-anime": {
+   "cast": [
+    null,
+    null,
+    null,
+    {
+     "role": "Mariko's father, the Kuzuryu boss."
+    },
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "iron-man-armored-adventures": {
+   "facts": [
+    null,
+    null,
+    "Season 2 features Black Widow, Hawkeye, Doctor Doom and Magneto."
+   ]
+  },
+  "iron-man": {
+   "runtime": "126 min"
+  },
+  "the-incredible-hulk": {
+   "runtime": "112 min"
+  },
+  "iron-man-2": {
+   "runtime": "125 min"
+  },
+  "thor": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Maximiliano Hernández"
+    }
+   ],
+   "runtime": "114 min"
+  },
+  "captain-america-the-first-avenger": {
+   "runtime": "124 min"
+  },
+  "the-avengers": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Maximiliano Hernández"
+    }
+   ],
+   "runtime": "143 min"
+  },
+  "iron-man-3": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Stéphanie Szostak"
+    },
+    null,
+    null
+   ],
+   "runtime": "130 min"
+  },
+  "thor-the-dark-world": {
+   "runtime": "112 min"
+  },
+  "captain-america-the-winter-soldier": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Maximiliano Hernández"
+    },
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "136 min"
+  },
+  "guardians-of-the-galaxy": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Fred (dog)"
+    },
+    null
+   ],
+   "runtime": "122 min"
+  },
+  "guardians-of-the-galaxy-vol-2": {
+   "runtime": "136 min"
+  },
+  "avengers-age-of-ultron": {
+   "runtime": "141 min"
+  },
+  "ant-man": {
+   "runtime": "117 min"
+  },
+  "captain-america-civil-war": {
+   "runtime": "147 min"
+  },
+  "doctor-strange": {
+   "runtime": "115 min"
+  },
+  "spider-man-homecoming": {
+   "runtime": "133 min"
+  },
+  "thor-ragnarok": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "role": "Helps Thor and Loki find Odin."
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "130 min"
+  },
+  "black-panther": {
+   "runtime": "134 min"
+  },
+  "avengers-infinity-war": {
+   "runtime": "149 min"
+  },
+  "ant-man-and-the-wasp": {
+   "runtime": "118 min"
+  },
+  "captain-marvel": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Reggie, Archie, Rizzo and Gonzo (cats)"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "124 min"
+  },
+  "avengers-endgame": {
+   "runtime": "181 min"
+  },
+  "spider-man-far-from-home": {
+   "runtime": "129 min"
+  },
+  "the-falcon-and-the-winter-soldier": {
+   "setIn": "2024 (six months after Endgame)",
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Clé Bennett"
+    },
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "loki-s1": {
+   "title": "Loki – Season 1"
+  },
+  "black-widow": {
+   "runtime": "134 min"
+  },
+  "what-if-s1": {
+   "title": "What If...? – Season 1"
+  },
+  "shang-chi": {
+   "runtime": "132 min"
+  },
+  "eternals": {
+   "director": "Chloé Zhao",
+   "runtime": "156 min"
+  },
+  "hawkeye": {
+   "setIn": "Christmas 2024"
+  },
+  "spider-man-no-way-home": {
+   "runtime": "148 min"
+  },
+  "moon-knight": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Díana Bermudez"
+    }
+   ]
+  },
+  "doctor-strange-in-the-multiverse-of-madness": {
+   "runtime": "126 min"
+  },
+  "thor-love-and-thunder": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "role": "Parts ways with Thor alongside the Guardians."
+    },
+    {
+     "role": "Parts ways with Thor alongside the Guardians."
+    }
+   ],
+   "runtime": "119 min"
+  },
+  "i-am-groot": {
+   "title": "I Am Groot (Season 1–2)"
+  },
+  "she-hulk": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Renée Elise Goldsberry"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "werewolf-by-night": {
+   "cast": [
+    {
+     "actor": "Gael García Bernal"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "53 min"
+  },
+  "black-panther-wakanda-forever": {
+   "cast": [
+    null,
+    {
+     "actor": "Tenoch Huerta Mejía"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "161 min"
+  },
+  "guardians-holiday-special": {
+   "setIn": "Christmas 2025",
+   "runtime": "42 min"
+  },
+  "ant-man-and-the-wasp-quantumania": {
+   "runtime": "124 min"
+  },
+  "guardians-of-the-galaxy-vol-3": {
+   "runtime": "150 min"
+  },
+  "loki-s2": {
+   "title": "Loki – Season 2"
+  },
+  "the-marvels": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Nemo and Tango (cats)"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "105 min"
+  },
+  "what-if-s2": {
+   "title": "What If...? – Season 2"
+  },
+  "echo": {
+   "setIn": "May 2025"
+  },
+  "deadpool-and-wolverine": {
+   "runtime": "128 min"
+  },
+  "what-if-s3": {
+   "title": "What If...? – Season 3"
+  },
+  "your-friendly-neighborhood-spider-man": {
+   "title": "Your Friendly Neighborhood Spider-Man – Season 1"
+  },
+  "captain-america-brave-new-world": {
+   "runtime": "118 min"
+  },
+  "daredevil-born-again-s1": {
+   "title": "Daredevil: Born Again – Season 1"
+  },
+  "thunderbolts": {
+   "runtime": "127 min"
+  },
+  "ironheart": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Paul Calderón"
+    },
+    {
+     "actor": "Shea Couleé"
+    },
+    null,
+    null,
+    null,
+    {
+     "actor": "Eric André"
+    }
+   ]
+  },
+  "the-fantastic-four-first-steps": {
+   "runtime": "114 min"
+  },
+  "daredevil-born-again-s2": {
+   "title": "Daredevil: Born Again – Season 2",
+   "setIn": "2027 (six months after season 1)"
+  },
+  "punisher-special": {
+   "setIn": "2027 (at the same time as Born Again season 2)",
+   "runtime": "51 min"
+  },
+  "x-men-97": {
+   "title": "X-Men '97 (Season 1–2)"
+  },
+  "spider-man-brand-new-day": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Liza Colón-Zayas"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "145 min"
+  },
+  "avengers-doomsday": {
+   "setIn": "2028 (14 months after Thunderbolts*)",
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Tenoch Huerta Mejía"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "director": "Anthony and Joe Russo",
+   "runtime": "150 min"
+  },
+  "avengers-secret-wars": {
+   "director": "Anthony and Joe Russo"
+  },
+  "your-friendly-neighborhood-spider-man-s2": {
+   "title": "Your Friendly Neighborhood Spider-Man – Season 2"
+  },
+  "daredevil-born-again-s3": {
+   "title": "Daredevil: Born Again – Season 3",
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Élodie Yung"
+    },
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "ghost-rider-mcu": {
+   "cast": [
+    {
+     "role": "Lead role, Johnny Blaze."
+    }
+   ]
+  },
+  "x-men": {
+   "runtime": "104 min"
+  },
+  "x2": {
+   "runtime": "133 min"
+  },
+  "x-men-the-last-stand": {
+   "runtime": "104 min"
+  },
+  "x-men-origins-wolverine": {
+   "runtime": "107 min"
+  },
+  "x-men-first-class": {
+   "setIn": "1944 and 1962",
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Álex González"
+    }
+   ],
+   "runtime": "132 min"
+  },
+  "the-wolverine": {
+   "runtime": "126 min"
+  },
+  "x-men-days-of-future-past": {
+   "setIn": "2023 and 1973",
+   "runtime": "131 min"
+  },
+  "deadpool": {
+   "runtime": "108 min"
+  },
+  "x-men-apocalypse": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Tómas Lemarquis"
+    }
+   ],
+   "runtime": "144 min"
+  },
+  "logan": {
+   "runtime": "137 min"
+  },
+  "deadpool-2": {
+   "runtime": "119 min"
+  },
+  "dark-phoenix": {
+   "runtime": "114 min"
+  },
+  "the-new-mutants": {
+   "runtime": "94 min"
+  },
+  "spider-man-2002": {
+   "runtime": "121 min"
+  },
+  "spider-man-2": {
+   "runtime": "127 min"
+  },
+  "spider-man-3": {
+   "runtime": "139 min"
+  },
+  "the-amazing-spider-man": {
+   "runtime": "136 min"
+  },
+  "the-amazing-spider-man-2": {
+   "runtime": "142 min"
+  },
+  "venom": {
+   "runtime": "112 min"
+  },
+  "venom-let-there-be-carnage": {
+   "runtime": "97 min"
+  },
+  "morbius": {
+   "runtime": "104 min"
+  },
+  "madame-web": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Kerry Bishé"
+    },
+    null,
+    null,
+    {
+     "actor": "José María Yazpik"
+    }
+   ],
+   "runtime": "116 min"
+  },
+  "venom-the-last-dance": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Cristo Fernández"
+    }
+   ],
+   "runtime": "109 min"
+  },
+  "kraven-the-hunter": {
+   "runtime": "127 min"
+  },
+  "into-the-spider-verse": {
+   "runtime": "117 min"
+  },
+  "across-the-spider-verse": {
+   "runtime": "140 min"
+  },
+  "fantastic-four-2005": {
+   "runtime": "106 min"
+  },
+  "rise-of-the-silver-surfer": {
+   "runtime": "92 min"
+  },
+  "fantastic-four-2015": {
+   "runtime": "100 min"
+  },
+  "blade": {
+   "runtime": "120 min"
+  },
+  "blade-2": {
+   "runtime": "117 min"
+  },
+  "blade-trinity": {
+   "runtime": "113 min"
+  },
+  "daredevil-2003": {
+   "runtime": "103 min"
+  },
+  "elektra": {
+   "runtime": "97 min"
+  },
+  "hulk-2003": {
+   "runtime": "138 min"
+  },
+  "ghost-rider": {
+   "runtime": "110 min"
+  },
+  "ghost-rider-spirit-of-vengeance": {
+   "cast": [
+    null,
+    null,
+    {
+     "actor": "Ciarán Hinds"
+    },
+    null,
+    null,
+    null,
+    null
+   ],
+   "runtime": "95 min"
+  },
+  "the-punisher-2004": {
+   "runtime": "123 min"
+  },
+  "punisher-war-zone": {
+   "runtime": "103 min"
+  },
+  "daredevil-netflix": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Élodie Yung"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "director": "Steven S. DeKnight (season 1); Douglas Petrie, Marco Ramirez (season 2); Erik Oleson (season 3)"
+  },
+  "iron-fist": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Ramón Rodríguez"
+    },
+    null,
+    null,
+    null
+   ],
+   "director": "Scott Buck (season 1), M. Raven Metzner (season 2)"
+  },
+  "the-defenders": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Élodie Yung"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Ramón Rodríguez"
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "cloak-and-dagger": {
+   "cast": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Noëlle Renée Bercy"
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+     "actor": "Wayne Péré"
+    }
+   ]
+  }
+ },
+ "characters": {
+  "evanora-harkness": {
+   "family": "Agatha Harkness is her daughter."
+  },
+  "havok": {
+   "family": "Scott Summers (Cyclops) is his younger brother."
+  },
+  "gabriela-lopez": {
+   "name": "Gabriela López"
+  },
+  "aunt-may-1610": {
+   "name": "Aunt May (Spider-Verse)"
+  },
+  "dr-faber": {
+   "name": "Dr. Alethea Faber"
+  },
+  "aunt-cass": {
+   "name": "Aunt Cass"
+  },
+  "thaddeus-ross": {
+   "family": "His daughter is Betty Ross."
+  },
+  "taskmaster": {
+   "family": "Her father is Dreykov."
+  },
+  "wolverine-dp3": {
+   "name": "Logan / Wolverine (yellow suit)"
+  },
+  "misty-knight": {
+   "bio": "A Harlem detective with a robotic arm."
+  },
+  "maximus-inhumans": {
+   "bio": "Black Bolt's younger brother, who craves the throne."
+  }
+ },
+ "universes": {
+  "hulk-vs-universe": {
+   "name": "Hulk Vs and Thor: Tales of Asgard (2009–2011)"
+  },
+  "endgame-branch-1970": {
+   "name": "1970 Branch (Endgame)"
+  },
+  "endgame-branch-2012": {
+   "name": "2012 Branch (Endgame)"
+  },
+  "endgame-branch-2013": {
+   "name": "2013 Branch (Endgame)"
+  },
+  "endgame-branch-2014": {
+   "name": "2014 Branch (Endgame)"
+  },
+  "timely-branch": {
+   "designation": "1868/1893 Branch"
+  },
+  "spider-verse-others": {
+   "name": "Other Earths in the Spider-Verse"
+  }
+ },
+ "events": {
+  "concept-the-raft": {
+   "name": "The Raft prison"
+  },
+  "concept-celestials": {
+   "name": "The Celestials"
+  },
+  "the-blip": {
+   "when": "October 2023"
+  },
+  "stone-space": {
+   "name": "Journey of the Space Stone (Tesseract)"
+  },
+  "stone-reality": {
+   "name": "Journey of the Reality Stone (Aether)"
+  },
+  "stone-power": {
+   "name": "Journey of the Power Stone (Orb)"
+  },
+  "stone-time": {
+   "name": "Journey of the Time Stone (Eye of Agamotto)"
+  },
+  "stone-soul": {
+   "name": "Journey of the Soul Stone (Vormir)"
+  },
+  "spider-paradox": {
+   "when": "2015–2016 (YFNSM timeline)"
+  }
+ }
+}

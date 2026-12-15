@@ -1,0 +1,1762 @@
+{
+ "characters": {
+  "richard-parker-webb": {
+   "bio": "Peter's father, an Oscorp scientist who fled because he refused to build biological weapons.",
+   "origin": "Richard Parker is a geneticist at Oscorp who researches cross-species spider genetics. He discovers that Norman Osborn wants to use the research for biological weapons, so he flees with his wife and sends Peter to his brother Ben. He is killed on a plane and leaves behind a recording that explains the truth.",
+   "powers": "Ordinary human, a geneticist. Only his family's DNA lets spider venom change a person in a safe way.",
+   "family": "He is the husband of Mary, the father of Peter and the brother of Ben Parker.",
+   "comics": "Brief appearance in The Amazing Spider-Man Annual #5 (1968) by Stan Lee and Larry Lieber; full appearance in Untold Tales of Spider-Man #1 (1997)."
+  },
+  "mary-parker-webb": {
+   "name": "Mary Parker (Webb version)",
+   "bio": "Peter's mother, who died with her husband on a plane.",
+   "origin": "Mary Parker is the wife of the scientist Richard Parker. When her husband has to flee Oscorp, she leaves Peter with her brother-in-law and sister-in-law Ben and May and goes with her husband. The couple die when their plane is sabotaged.",
+   "powers": "Ordinary human.",
+   "family": "She is the wife of Richard Parker and the mother of Peter.",
+   "comics": "Brief appearance in The Amazing Spider-Man Annual #5 (1968) by Stan Lee and Larry Lieber; full appearance in Untold Tales of Spider-Man #1 (1997)."
+  },
+  "rajit-ratha": {
+   "bio": "Oscorp leader who forces Dr. Connors to test the serum on humans."
+  },
+  "flash-thompson-webb": {
+   "name": "Flash Thompson (Webb version)",
+   "bio": "A classmate who bullied Peter, then became a Spider-Man fan."
+  },
+  "gustav-fiers": {
+   "bio": "A mysterious man who works for the Osborns and prepares to form the Sinister Six.",
+   "origin": "Gustav Fiers is a mysterious man who works for the Osborns. He prepares to form the Sinister Six.",
+   "powers": "Ordinary human.",
+   "comics": "Debuted in the novel Spider-Man: The Gathering of the Sinister Six (1999) by Adam-Troy Castro, not in a comic."
+  },
+  "norman-osborn-webb": {
+   "name": "Norman Osborn (Webb version)",
+   "bio": "Oscorp owner who dies of a hereditary disease, Harry's father."
+  },
+  "donald-menken": {
+   "bio": "Oscorp vice president who betrays Harry Osborn."
+  },
+  "felicia-webb": {
+   "bio": "Harry Osborn's assistant at Oscorp."
+  },
+  "roland-treece": {
+   "bio": "Commander of the Life Foundation mercenaries."
+  },
+  "maria-venom": {
+   "bio": "A homeless woman who knows Eddie, a victim of the symbiote experiments."
+  },
+  "al-rodriguez": {
+   "bio": "FBI agent who investigates vampire cases with Simon Stroud."
+  },
+  "constance-webb": {
+   "bio": "Spider researcher in the Amazon, mother of Cassandra Webb."
+  },
+  "oneil-mw": {
+   "bio": "Paramedic, Cassie's coworker."
+  },
+  "amaria": {
+   "bio": "An assistant who uses a tracking system for Ezekiel Sims."
+  },
+  "santiago-mw": {
+   "bio": "Leader of the spider tribe in Peru."
+  },
+  "nova-moon": {
+   "bio": "The mother in the family of alien fans who helped Eddie."
+  },
+  "bartender-cristo": {
+   "name": "Bartender in Mexico",
+   "bio": "The bar worker serving the bar where Eddie sits, a survivor of the Area 51 incident."
+  },
+  "rio-morales": {
+   "bio": "Miles Morales's mother, a nurse of Puerto Rican heritage.",
+   "origin": "Rio is a Puerto Rican American nurse in Brooklyn and Miles's mother. She always supports her son and worries as he grows more distant from the family.",
+   "powers": "Ordinary human, works as a nurse.",
+   "family": "Her husband is Jefferson Davis and her son is Miles Morales.",
+   "comics": "Rio Morales debuted in Ultimate Comics Spider-Man vol. 2 #1 (2011) by Brian Michael Bendis and Sara Pichelli."
+  },
+  "aunt-may-1610": {
+   "bio": "Peter Parker's late aunt, who kept the equipment bunker and helped Miles."
+  },
+  "peter-parker-1610": {
+   "bio": "The original Spider-Man in Miles's world, killed by the Kingpin."
+  },
+  "green-goblin-1610": {
+   "bio": "The giant monster version of the Green Goblin, the Kingpin's henchman."
+  },
+  "jess-drew": {
+   "bio": "Senior member of the Spider-Society, Gwen's mentor."
+  },
+  "george-stacy-65": {
+   "bio": "A police officer and Gwen's father who hunted Spider-Woman without knowing she was his daughter."
+  },
+  "spider-byte": {
+   "bio": "A Spider-Person who operates through a virtual image from her home."
+  },
+  "scarlet-spider-sv": {
+   "bio": "A Spider-Person in the Spider-Society who likes to dwell on tragedy."
+  },
+  "lyla": {
+   "bio": "Miguel O'Hara's artificial intelligence assistant.",
+   "origin": "Lyla is the AI assistant of Miguel O'Hara in Nueva York in 2099. She manages multiverse data for the Spider-Society.",
+   "powers": "Artificial intelligence with a three-dimensional hologram form, processes data and tracks universes.",
+   "family": "She is the assistant and companion of Miguel O'Hara."
+  },
+  "dirk-leyden": {
+   "bio": "A criminal who absorbs and discharges electricity."
+  },
+  "mayor-morris": {
+   "name": "Mayor Alfred Morris",
+   "bio": "The mayor of New York who wants to end Prohibition and break the crime boss Silvermane."
+  },
+  "dr-faber": {
+   "bio": "A doctor who treats the veterans' mutations and makes them worse while trying to cure his son."
+  },
+  "ogden-noir": {
+   "bio": "The secretary, and also Dr. Faber's rapidly aging son."
+  },
+  "winston-noir": {
+   "bio": "Silvermane's right-hand man."
+  },
+  "donegal-noir": {
+   "bio": "A private detective, Ben Reilly's coworker."
+  },
+  "jimmy-addison": {
+   "bio": "A veteran who can create fire."
+  },
+  "ruby-williams": {
+   "bio": "Ben Reilly's late fiancee."
+  },
+  "debbie-mcilvane": {
+   "bio": "The fiancee who left Ben Grimm after he turned to stone."
+  },
+  "willie-lumpkin": {
+   "bio": "The Fantastic Four's friendly mailman."
+  },
+  "leonard-vdi": {
+   "bio": "Victor von Doom's assistant."
+  },
+  "general-hager": {
+   "name": "General Hager",
+   "bio": "The American general in charge of the Silver Surfer case."
+  },
+  "captain-raye": {
+   "name": "Captain Raye",
+   "bio": "An officer under General Hager, pursued by Johnny."
+  },
+  "galactus-2007": {
+   "bio": "A giant cloud-like entity that eats planets, the master of the Silver Surfer."
+  },
+  "harvey-allen": {
+   "name": "Dr. Harvey Allen",
+   "bio": "The supervisor of the Quantum Gate project for the government."
+  },
+  "vanessa-brooks": {
+   "bio": "Blade's mother, thought to have died in childbirth but actually became a vampire."
+  },
+  "gitano-dragonetti": {
+   "bio": "A pureblood vampire elder who opposes Frost's ambitions."
+  },
+  "mercury-blade": {
+   "bio": "A female vampire loyal to Deacon Frost."
+  },
+  "pearl-blade": {
+   "bio": "Keeper of the vampires' store of ancient knowledge."
+  },
+  "asad": {
+   "bio": "Damaskinos's loyal servant, a member of the Bloodpack."
+  },
+  "chupa": {
+   "bio": "A Bloodpack wrestler with a grudge against Whistler."
+  },
+  "snowman-blade": {
+   "bio": "A Bloodpack swordsman."
+  },
+  "priest-blade": {
+   "bio": "An arrogant Bloodpack member."
+  },
+  "verlaine": {
+   "bio": "A red-haired female member of the Bloodpack."
+  },
+  "asher-talos": {
+   "bio": "Danica Talos's brother, a co-conspirator in reviving Drake."
+  },
+  "jarko-grimwood": {
+   "bio": "Bodyguard of the Talos family."
+  },
+  "sommerfield": {
+   "bio": "A Nightstalkers scientist."
+  },
+  "zoe-blade": {
+   "bio": "Sommerfield's young daughter."
+  },
+  "jack-murdock-fox": {
+   "bio": "A boxer, Matt Murdock's father."
+  },
+  "nikolas-natchios": {
+   "bio": "A Greek billionaire, Elektra's father, who once did business with Fisk."
+  },
+  "wesley-fox": {
+   "bio": "Wilson Fisk's assistant."
+  },
+  "nick-manolis": {
+   "name": "Detective Nick Manolis",
+   "bio": "A New York police officer who follows Daredevil's cases."
+  },
+  "roshi-fox": {
+   "bio": "The leader of The Hand in the film Elektra."
+  },
+  "mccabe": {
+   "bio": "The contract killer hired to go after Elektra."
+  },
+  "tattoo-elektra": {
+   "bio": "A Hand assassin who controls animals from his tattoos."
+  },
+  "stone-elektra": {
+   "bio": "A giant Hand assassin."
+  },
+  "edith-banner": {
+   "bio": "Bruce Banner's mother, accidentally killed by her husband."
+  },
+  "harper-2003": {
+   "bio": "Lab assistant to Bruce and Betty."
+  },
+  "mack-gr": {
+   "bio": "Johnny Blaze's close friend and head of his tech crew."
+  },
+  "barton-blaze": {
+   "bio": "Johnny Blaze's father, a stunt motorcycle rider."
+  },
+  "methodius": {
+   "bio": "A head monk with a face covered in tattooed words, who wants to kill Danny."
+  },
+  "spacker-dave": {
+   "bio": "Frank Castle's young, heavily pierced neighbor."
+  },
+  "bumpo": {
+   "bio": "Frank Castle's big, gentle neighbor."
+  },
+  "mickey-duka": {
+   "bio": "One of Howard Saint's henchmen who becomes an informant for Frank."
+  },
+  "the-russian": {
+   "bio": "A giant assassin hired by Howard Saint."
+  },
+  "harry-heck": {
+   "bio": "An assassin and musician from Memphis."
+  },
+  "john-saint": {
+   "bio": "Howard Saint's son."
+  },
+  "frank-castle-sr": {
+   "bio": "Frank Castle's father."
+  },
+  "maria-castle-2004": {
+   "bio": "Frank Castle's wife in the 2004 film."
+  },
+  "candelaria": {
+   "bio": "A Puerto Rican fisherman who saved Frank Castle's life."
+  },
+  "martin-soap": {
+   "name": "Detective Martin Soap",
+   "bio": "A clumsy New York police officer who secretly helps the Punisher."
+  },
+  "angela-donatelli": {
+   "bio": "The widow of agent Nicky Donatelli."
+  },
+  "grace-donatelli": {
+   "bio": "Nicky and Angela's daughter."
+  },
+  "nicky-donatelli": {
+   "bio": "An FBI agent undercover in Billy Russoti's gang."
+  },
+  "cristu-bulat": {
+   "bio": "The son of a Russian mob boss, who trades in biological weapons."
+  },
+  "lenny-busker": {
+   "bio": "David's addict friend at the psychiatric hospital, the Shadow King's favorite form."
+  },
+  "melanie-bird": {
+   "bio": "Founder of Summerland, a refuge for mutants."
+  },
+  "oliver-bird": {
+   "bio": "Melanie's husband, lost in the astral plane for twenty years."
+  },
+  "cary-loudermilk": {
+   "bio": "A Summerland scientist who shares a body with Kerry."
+  },
+  "kerry-loudermilk": {
+   "bio": "A female warrior who lives in Cary's body."
+  },
+  "ptonomy-wallace": {
+   "bio": "A mutant with perfect memory who can enter other people's memories."
+  },
+  "switch-legion": {
+   "bio": "A young woman who can open corridors through time."
+  },
+  "amy-haller": {
+   "bio": "David Haller's foster sister."
+  },
+  "clark-debussy": {
+   "bio": "A Division 3 agent badly burned when David escaped."
+  },
+  "gabrielle-xavier": {
+   "bio": "David's birth mother, a Holocaust survivor."
+  },
+  "jace-turner": {
+   "bio": "An agent who hunts mutants because his daughter died at one of their protests."
+  },
+  "esme-frost": {
+   "bio": "One of three telepathic sisters who share thoughts."
+  },
+  "reeva-payge": {
+   "bio": "Leader of the Hellfire Club's Inner Circle, who wants to build a homeland for mutants through violence."
+  },
+  "roderick-campbell": {
+   "name": "Dr. Roderick Campbell",
+   "bio": "The scientist who turns mutants into Hounds."
+  },
+  "erg-gifted": {
+   "bio": "Leader of the Morlocks, who absorbs and releases energy."
+  },
+  "dreamer-gifted": {
+   "bio": "A Mutant Underground member who manipulates memories."
+  },
+  "ben-urich-mcu": {
+   "bio": "Investigative journalist at the New York Bulletin."
+  },
+  "madame-gao": {
+   "bio": "One of the five leaders of The Hand, who runs a heroin network.",
+   "origin": "Madame Gao is a capable old woman who runs her own heroin network in Hell's Kitchen. She allies with Wilson Fisk and Leland Owlsley, and she is also a leader of The Hand. She appears in Daredevil, Iron Fist and The Defenders."
+  },
+  "nobu-yoshioka": {
+   "bio": "The Hand's ninja commander in New York."
+  },
+  "ray-nadeem": {
+   "bio": "An FBI agent set up by Wilson Fisk."
+  },
+  "sister-maggie": {
+   "name": "Sister Maggie Grace",
+   "bio": "A nun at the Saint Agnes orphanage, Matt Murdock's mother."
+  },
+  "father-lantom": {
+   "bio": "The priest who hears Matt Murdock's confessions."
+  },
+  "turk-barrett": {
+   "bio": "A small-time criminal who sells guns and information.",
+   "origin": "Turk Barrett is a small-time criminal in Hell's Kitchen who lives by dealing guns and selling tips. He crosses paths with Daredevil, Luke Cage, Iron Fist and the Punisher in the Netflix series. He always survives thanks to petty cunning and knowing when to talk.",
+   "powers": "Ordinary human with no superpowers. He only has underworld connections and a black-market gun supply.",
+   "comics": "Debuted in Daredevil #69 (1970) by Roy Thomas and Gene Colan, originally a comic-relief figure with botched schemes."
+  },
+  "hope-shlottman": {
+   "bio": "A student athlete controlled by Kilgrave into killing her parents."
+  },
+  "will-simpson": {
+   "bio": "A former special forces soldier addicted to a performance-boosting drug."
+  },
+  "karl-malus": {
+   "bio": "A geneticist doctor at the IGH organization."
+  },
+  "gregory-sallinger": {
+   "bio": "A clever serial killer who likes to photograph his victims."
+  },
+  "erik-gelden": {
+   "bio": "A man who can sense other people's guilt."
+  },
+  "dorothy-walker": {
+   "bio": "Trish Walker's mother, a harsh manager."
+  },
+  "pop-hunter": {
+   "bio": "A former gangster who runs a neutral barbershop in Harlem."
+  },
+  "tilda-johnson": {
+   "bio": "An herbal doctor, Mariah Dillard's daughter."
+  },
+  "rafael-scarfe": {
+   "bio": "A corrupt detective, Misty Knight's partner."
+  },
+  "comanche-mcu": {
+   "bio": "Shades's cellmate and former lover."
+  },
+  "james-lucas": {
+   "bio": "A reverend, Luke Cage's father."
+  },
+  "reva-connors": {
+   "bio": "Luke Cage's late wife, a psychologist at Seagate prison."
+  },
+  "bakuto": {
+   "bio": "One of the five leaders of The Hand, who lures young people through a dojo.",
+   "origin": "Bakuto is one of the Five Fingers of The Hand, leading a faction that recruits young people through a dojo. He raises Colleen Wing and deceives Danny Rand. He is killed by Colleen and then revived by The Hand.",
+   "powers": "A master of swordsmanship and martial arts. He is revived by The Hand's substance.",
+   "family": "Colleen Wing is the student he raised."
+  },
+  "mary-walker": {
+   "bio": "A former special forces soldier with multiple personalities, known in the comics as Typhoid Mary."
+  },
+  "murakami": {
+   "bio": "One of the five leaders of The Hand."
+  },
+  "sowande": {
+   "bio": "One of the five leaders of The Hand, active in Harlem."
+  },
+  "william-rawlins": {
+   "bio": "CIA director of covert operations, who ordered the killing of Frank Castle's family."
+  },
+  "lewis-wilson": {
+   "bio": "A young veteran who could not readjust and became a bomber."
+  },
+  "sarah-lieberman": {
+   "bio": "Wife of David \"Micro\" Lieberman."
+  },
+  "krista-dumont": {
+   "bio": "Billy Russo's psychologist."
+  },
+  "brett-mahoney": {
+   "bio": "An honest Hell's Kitchen police officer."
+  },
+  "roger-dooley": {
+   "bio": "SSR commander in New York in 1946."
+  },
+  "johann-fennhoff": {
+   "bio": "A psychiatrist who uses hypnosis for the Leviathan organization."
+  },
+  "jason-wilkes": {
+   "bio": "An Isodyne physicist infected with Zero Matter."
+  },
+  "ana-jarvis": {
+   "bio": "Wife of Edwin Jarvis, the woman he once saved in Budapest."
+  },
+  "vernon-masters": {
+   "bio": "A government official who serves the Council of Nine."
+  },
+  "joseph-manfredi": {
+   "bio": "Los Angeles mob boss, Whitney Frost's former lover."
+  },
+  "angie-martinelli": {
+   "bio": "A waitress who dreams of acting, Peggy Carter's friend."
+  },
+  "mike-peterson": {
+   "bio": "A single father turned into a cyborg soldier."
+  },
+  "john-garrett": {
+   "bio": "A traitorous S.H.I.E.L.D. agent known as The Clairvoyant."
+  },
+  "bobbi-morse": {
+   "bio": "An agent and scientist who fights with two batons."
+  },
+  "lance-hunter": {
+   "bio": "A British mercenary on Coulson's team."
+  },
+  "cal-johnson": {
+   "bio": "A dangerous doctor, Daisy Johnson's father."
+  },
+  "jiaying": {
+   "bio": "An Inhuman made immortal by draining life force, Daisy Johnson's mother."
+  },
+  "lincoln-campbell": {
+   "bio": "An Inhuman who controls electricity."
+  },
+  "aida-shield": {
+   "bio": "Radcliffe's artificial intelligence, who longs to become a real person."
+  },
+  "glenn-talbot-mcu": {
+   "bio": "A US Air Force general who is later infected with gravitonium and becomes Graviton."
+  },
+  "deke-shaw": {
+   "bio": "A man who lives in 2091, the grandson of Fitz and Simmons."
+  },
+  "enoch-chronicom": {
+   "bio": "A Chronicom assigned to observe Earth starting 30,000 years ago."
+  },
+  "holden-radcliffe": {
+   "bio": "A scientist who believes in the superhuman theory and creates AIDA."
+  },
+  "auran": {
+   "bio": "Commander of Attilan's royal guard, with regenerative ability."
+  },
+  "triton-inhumans": {
+   "bio": "An Inhuman who lives underwater, a relative of Black Bolt."
+  },
+  "evan-declan": {
+   "bio": "A scientist who researches Inhumans in Hawaii."
+  },
+  "lockjaw": {
+   "bio": "The giant teleporting dog of the Inhuman royal family."
+  },
+  "tina-minoru": {
+   "bio": "A witch and chief technology officer, a Pride member, Nico's mother."
+  },
+  "geoffrey-wilder": {
+   "bio": "A Pride member, Alex Wilder's father."
+  },
+  "leslie-dean": {
+   "bio": "Leader of the Gibborim church, Karolina's mother."
+  },
+  "victor-stein": {
+   "bio": "Pride's genius engineer, Chase's father."
+  },
+  "janet-stein": {
+   "bio": "Chase's mother, a scientist her husband looks down on."
+  },
+  "stacey-yorkes": {
+   "bio": "A Pride biologist, Gert's mother."
+  },
+  "dale-yorkes": {
+   "bio": "A Pride biologist, Gert's father."
+  },
+  "xavin": {
+   "bio": "A shapeshifting alien who is betrothed to Karolina."
+  },
+  "melissa-bowen": {
+   "bio": "Tandy Bowen's mother."
+  },
+  "evita-fusilier": {
+   "bio": "A voodoo practitioner in New Orleans, Tyrone's girlfriend."
+  },
+  "otis-johnson": {
+   "bio": "Tyrone Johnson's father."
+  },
+  "francis-delgado": {
+   "bio": "A priest and counselor at Tyrone's school."
+  },
+  "mina-hess": {
+   "bio": "A Roxxon environmental engineer."
+  },
+  "lia-dewan": {
+   "bio": "A nurse who serves Andre Deschaine."
+  },
+  "peter-scarborough": {
+   "bio": "Head of Roxxon Gulf."
+  },
+  "chris-yen": {
+   "bio": "An auctioneer, Ana Helstrom's sworn brother."
+  },
+  "kthara": {
+   "bio": "A demoness who dwells in Victoria Helstrom, reborn as Lily."
+  },
+  "basar": {
+   "bio": "A demon who takes over other people's bodies, Kthara's trusted henchman."
+  },
+  "claire-wise": {
+   "bio": "A desperate girl who picks up a Chitauri gun with her boyfriend Bennie, later becomes a S.H.I.E.L.D. staffer."
+  },
+  "bennie-pollack": {
+   "bio": "Claire Wise's boyfriend, who makes the Chitauri gun work and is recruited by S.H.I.E.L.D."
+  },
+  "felix-blake": {
+   "bio": "A S.H.I.E.L.D. agent who appears in Item 47 and returns in the Agents of S.H.I.E.L.D. series."
+  },
+  "john-flynn": {
+   "bio": "Peggy Carter's superior at the SSR in the One-Shot Agent Carter, who gives her only desk work."
+  },
+  "jackson-norriss": {
+   "bio": "A Ten Rings member who poses as a documentary filmmaker to break Trevor Slattery out of prison."
+  },
+  "herman-seagate": {
+   "bio": "A Seagate prisoner who volunteers as butler and bodyguard for Trevor Slattery."
+  },
+  "darryl-jacobson": {
+   "bio": "An Australian office worker who was Thor's roommate and then the Grandmaster's, in three comedy shorts.",
+   "origin": "Darryl is an Australian office worker who shares a home with Thor during Thor's 'break' after Age of Ultron. He then rooms with the Grandmaster. Later he becomes a tour guide in New Asgard.",
+   "powers": "Ordinary human.",
+   "family": "Thor and the Grandmaster were once his housemates."
+  },
+  "jeffrey-mace": {
+   "bio": "The S.H.I.E.L.D. director who replaces Phil Coulson in season 4 of Agents of S.H.I.E.L.D."
+  },
+  "victor-ramon": {
+   "bio": "A former Colombian police officer turned arms dealer, who killed Yo-Yo Rodriguez's cousin."
+  },
+  "hulk-tv": {
+   "bio": "Dr. David Banner of the 1977-1990 TV series, who wanders in search of a cure for the Hulk.",
+   "origin": "David Banner is a doctor grieving because he could not save his wife in a car accident. He experiments with gamma radiation to find hidden human strength, but the dose is too high and turns him into the Hulk when he is angry. Believed dead, he wanders in search of a cure.",
+   "powers": "Gamma radiation turns him into the giant, green-skinned Hulk with extraordinary strength when he is angry. As a human, he is a doctor and scientist.",
+   "family": "His wife is Laura, who died in a car accident before his transformation.",
+   "comics": "The Hulk debuted in The Incredible Hulk #1 (1962) by Stan Lee and Jack Kirby. The TV series changed Bruce's name to David."
+  },
+  "jack-mcgee": {
+   "bio": "A tabloid reporter who spends years chasing the Hulk, not knowing Banner is alive.",
+   "origin": "Jack McGee is a reporter for the tabloid National Register. He believes the Hulk killed David Banner and Elaina Marks, so he spends years chasing the Hulk. He does not know Banner is still alive.",
+   "powers": "Ordinary human, an investigative reporter."
+  },
+  "elaina-marks": {
+   "bio": "A scientist and close friend of David Banner, who dies in the laboratory fire in the opening film."
+  },
+  "laura-banner": {
+   "bio": "David Banner's wife, who died in a car accident before he became the Hulk."
+  },
+  "mark-roberts-hulk": {
+   "bio": "Editor of the National Register, Jack McGee's boss, who always complains about McGee's Hulk obsession."
+  },
+  "thor-hulk-returns": {
+   "name": "Thor (1988 TV film)",
+   "bio": "An immortal Viking warrior exiled from Valhalla, who appears when Donald Blake calls Odin's name."
+  },
+  "donald-blake-hulk-returns": {
+   "bio": "David Banner's former student, who finds the hammer holding Thor's spirit in Norway."
+  },
+  "maggie-shaw": {
+   "bio": "A widowed doctor who falls in love with David Banner in The Incredible Hulk Returns."
+  },
+  "jack-lebeau": {
+   "bio": "A mercenary leader who kidnaps Maggie Shaw to demand the Gamma Transponder machine."
+  },
+  "daredevil-1989": {
+   "bio": "The black-clad Daredevil in The Trial of the Incredible Hulk, the first time the character was played by a live actor."
+  },
+  "kingpin-1989": {
+   "bio": "The crime boss who controls the city in The Trial of the Incredible Hulk."
+  },
+  "ellie-mendez": {
+   "bio": "A witness threatened by Wilson Fisk in The Trial of the Incredible Hulk."
+  },
+  "christa-klein": {
+   "bio": "Matt Murdock's partner in The Trial of the Incredible Hulk."
+  },
+  "albert-tendelli": {
+   "bio": "The police officer who inspires Matt Murdock to become Daredevil in the 1989 film."
+  },
+  "jasmine-hulk": {
+   "bio": "An Eastern European spy skilled at disguise, who falls in love with David Banner in The Death of the Incredible Hulk."
+  },
+  "ronald-pratt": {
+   "bio": "A scientist who researches self-healing, David Banner's last friend."
+  },
+  "amy-pratt": {
+   "bio": "A scientist, Ronald Pratt's wife."
+  },
+  "bella-ashenko": {
+   "bio": "Jasmine's younger sister and the secret head of the Eastern European spy network."
+  },
+  "kasha-hulk": {
+   "bio": "Jasmine's handler in The Death of the Incredible Hulk."
+  },
+  "spider-man-1977": {
+   "bio": "The Spider-Man of the late-1970s CBS TV series, played by Nicholas Hammond."
+  },
+  "j-jonah-jameson-1977": {
+   "bio": "Owner of the Daily Bugle in the 1977 The Amazing Spider-Man series."
+  },
+  "rita-conway": {
+   "bio": "Jameson's secretary, based on the comics character Glory Grant."
+  },
+  "captain-barbera": {
+   "name": "Captain Barbera",
+   "bio": "A New York police captain in season 1 of the 1977 The Amazing Spider-Man series."
+  },
+  "julie-masters": {
+   "bio": "A photographer for the rival newspaper, who appears in season 2 of the 1977 The Amazing Spider-Man series."
+  },
+  "doctor-strange-1978": {
+   "bio": "The psychiatrist version of Doctor Strange in the 1978 TV film."
+  },
+  "morgan-le-fay-1978": {
+   "bio": "A sorceress who serves a demon in the 1978 Dr. Strange film."
+  },
+  "thomas-lindmer": {
+   "bio": "The previous Sorcerer Supreme and Stephen Strange's teacher in the 1978 film."
+  },
+  "wong-1978": {
+   "bio": "Thomas Lindmer's aide in the 1978 Dr. Strange film."
+  },
+  "clea-lake": {
+   "bio": "A girl possessed by Morgan le Fay in the 1978 Dr. Strange film, named after Clea from the comics."
+  },
+  "captain-america-1979": {
+   "bio": "A modern-day former Marine who inherits his father's nickname, Captain America.",
+   "origin": "Steve Rogers is a former Marine who lives by painting and drifts around in a van. After an assassination attempt nearly kills him, he is injected with the FLAG serum developed by his own father. He survives, grows stronger and takes on the nickname Captain America that his father once carried.",
+   "powers": "The FLAG serum ('Full Latent Ability Gain') developed by his father boosts his strength and reflexes.",
+   "family": "His father was a government agent in the 1940s, called Captain America, and the developer of the FLAG serum.",
+   "comics": "Captain America debuted in Captain America Comics #1 (1941) by Joe Simon and Jack Kirby; the 1979 version is very different because he is a modern man inheriting his father's title, not a World War II soldier."
+  },
+  "simon-mills": {
+   "bio": "A biochemist and intelligence official who runs the FLAG project.",
+   "origin": "Simon Mills is a biochemist and intelligence official behind the FLAG project. After Steve is injected with the serum to save his life, he recruits him and gives him a costume based on Steve's own drawing.",
+   "powers": "Ordinary human, a scientist who researches biochemistry and holds authority in intelligence circles."
+  },
+  "wendy-day": {
+   "bio": "A scientist who works with Simon Mills in the two 1979 Captain America films.",
+   "origin": "Wendy Day is a doctor on Simon Mills's team at the FLAG project. She monitors Steve's health after he is injected with the serum.",
+   "powers": "Ordinary human, a doctor and researcher."
+  },
+  "lou-brackett": {
+   "bio": "The conspirator who uses a neutron bomb in the film Captain America (1979)."
+  },
+  "general-miguel": {
+   "name": "General Miguel",
+   "bio": "A terrorist who names himself a general in Captain America II: Death Too Soon."
+  },
+  "ian-ilson": {
+   "bio": "A professor who researches aging, kidnapped by General Miguel."
+  },
+  "spider-man-japanese": {
+   "bio": "Toei's Spider-Man: a Marvel costume but his own origin and the giant robot Leopardon."
+  },
+  "professor-monster": {
+   "name": "Professor Monster",
+   "bio": "Leader of the alien Iron Cross army in Toei's Spider-Man."
+  },
+  "amazoness": {
+   "bio": "A female commander of the Iron Cross army."
+  },
+  "garia": {
+   "bio": "The last survivor of Spider Planet, the source of Takuya Yamashiro's power."
+  },
+  "hitomi-sakuma": {
+   "bio": "Takuya Yamashiro's girlfriend."
+  },
+  "shinko-yamashiro": {
+   "bio": "Takuya Yamashiro's younger sister."
+  },
+  "howard-the-duck-1986": {
+   "bio": "A talking duck from Duckworld, the main character of the 1986 film."
+  },
+  "beverly-switzler": {
+   "bio": "Singer of the band Cherry Bomb in Cleveland, Howard's best friend."
+  },
+  "phil-blumburtt": {
+   "bio": "An enthusiastic lab assistant who helps Howard the Duck."
+  },
+  "dark-overlord": {
+   "bio": "A creature from a distant region of space, who takes over Dr. Walter Jenning's body."
+  },
+  "punisher-1989": {
+   "bio": "Frank Castle of the 1989 film, a former undercover police officer who lives in the sewers."
+  },
+  "jake-berkowitz": {
+   "bio": "A police detective, Frank Castle's former partner in the 1989 film."
+  },
+  "gianni-franco": {
+   "bio": "The mob boss who caused the death of Frank Castle's family in the 1989 film."
+  },
+  "lady-tanaka": {
+   "bio": "Yakuza leader in The Punisher (1989)."
+  },
+  "shake-punisher": {
+   "bio": "A down-and-out actor who likes to speak in rhyme, the Punisher's only ally in the 1989 film."
+  },
+  "samantha-leary": {
+   "bio": "A police detective who works with Jake Berkowitz."
+  },
+  "tommy-franco": {
+   "bio": "Son of the mob boss Gianni Franco in the 1989 film."
+  },
+  "captain-america-1990": {
+   "bio": "Steve Rogers of the 1990 film, once paralyzed and frozen in ice until the 1990s."
+  },
+  "red-skull-1990": {
+   "bio": "The Italian Red Skull in the 1990 film, taken away for experiments as a child."
+  },
+  "tom-kimball": {
+   "bio": "The US president in Captain America (1990)."
+  },
+  "sam-kolawetz": {
+   "bio": "A journalist and close friend of President Kimball."
+  },
+  "valentina-de-santis": {
+   "bio": "Red Skull's daughter and top assassin in the 1990 film."
+  },
+  "general-fleming": {
+   "name": "General Fleming",
+   "bio": "An American officer who colludes with the Red Skull in the 1990 film."
+  },
+  "bernice-stewart": {
+   "bio": "Steve Rogers's wartime love in the 1990 film."
+  },
+  "sharon-cooperman": {
+   "bio": "Bernice's daughter, who accompanies Steve Rogers in the modern day in the 1990 film."
+  },
+  "mister-fantastic-1994": {
+   "bio": "Reed Richards of the unreleased 1994 film."
+  },
+  "invisible-woman-1994": {
+   "bio": "Sue Storm of the unreleased 1994 film."
+  },
+  "human-torch-1994": {
+   "bio": "Johnny Storm of the unreleased 1994 film."
+  },
+  "the-thing-1994": {
+   "bio": "Ben Grimm of the unreleased 1994 film."
+  },
+  "doctor-doom-1994": {
+   "bio": "Reed Richards's classmate turned tyrant in the 1994 film."
+  },
+  "alicia-masters-1994": {
+   "bio": "A blind artist, Ben Grimm's love interest in the 1994 film."
+  },
+  "the-jeweler": {
+   "bio": "A thief who lives underground in the 1994 Fantastic Four film."
+  },
+  "jubilee-gen-x": {
+   "bio": "Jubilee of the Generation X TV film."
+  },
+  "emma-frost-gen-x": {
+   "bio": "Emma Frost, co-headmistress of the Xavier school in Generation X."
+  },
+  "banshee-gen-x": {
+   "bio": "The Irish mutant who runs the Xavier school with Emma Frost in Generation X."
+  },
+  "skin-gen-x": {
+   "bio": "A student with stretchy skin in Generation X."
+  },
+  "monet-gen-x": {
+   "bio": "A super-strong, confident student in Generation X."
+  },
+  "mondo-gen-x": {
+   "bio": "A student who takes on the properties of whatever he touches in Generation X."
+  },
+  "russel-tresh": {
+   "bio": "Emma Frost's former colleague, obsessed with the power of dreams."
+  },
+  "nick-fury-1998": {
+   "bio": "Nick Fury played by David Hasselhoff in the 1998 TV film."
+  },
+  "viper-1998": {
+   "bio": "Baron Strucker's daughter, leader of Hydra in the 1998 Nick Fury film."
+  },
+  "valentina-de-fontaine-1998": {
+   "bio": "A S.H.I.E.L.D. agent who once loved Nick Fury in the 1998 film."
+  },
+  "alexander-pierce-1998": {
+   "bio": "A young S.H.I.E.L.D. agent in the 1998 film, not a traitor like the MCU version."
+  },
+  "kate-neville": {
+   "bio": "A psychic S.H.I.E.L.D. agent in the 1998 Nick Fury film."
+  },
+  "dum-dum-dugan-1998": {
+   "bio": "Nick Fury's longtime teammate in the 1998 film."
+  },
+  "arnim-zola-1998": {
+   "bio": "A scientist who once made the Death's Head virus for Hitler in the 1998 film."
+  },
+  "man-thing-2005": {
+   "bio": "A Seminole chief who is killed and turned into a monster guarding the swamp in the 2005 film."
+  },
+  "kyle-williams": {
+   "bio": "The young sheriff of Bywater in the film Man-Thing (2005)."
+  },
+  "teri-richards": {
+   "bio": "A local teacher in Bywater in the film Man-Thing (2005)."
+  },
+  "fred-schist": {
+   "bio": "The owner of an oil company drilling on sacred land in the film Man-Thing (2005)."
+  },
+  "rene-laroque": {
+   "bio": "A resistor who lives in the swamp, who once helped Schist buy land and then regretted it."
+  },
+  "eric-fraser": {
+   "bio": "Bywater's deputy sheriff in the film Man-Thing (2005)."
+  },
+  "krista-starr": {
+   "bio": "An Iraq veteran turned into a vampire and working as an informant for Blade."
+  },
+  "marcus-van-sciver": {
+   "bio": "The powerful leader of the Chthon clan in Blade: The Series."
+  },
+  "shen-blade": {
+   "bio": "Blade's technical expert and weapons maker in the series."
+  },
+  "chase-blade": {
+   "bio": "A vampire who works for Marcus Van Sciver."
+  },
+  "agent-collins-blade": {
+   "name": "Agent Collins",
+   "bio": "An FBI agent in Blade: The Series."
+  },
+  "spider-man-1967": {
+   "bio": "The Spider-Man of the 1967 cartoon, whom Miguel O'Hara meets on Earth-67."
+  },
+  "j-jonah-jameson-1967": {
+   "bio": "Owner of the Daily Bugle in the 1967 Spider-Man cartoon."
+  },
+  "betty-brant-1967": {
+   "bio": "Receptionist at the Daily Bugle in the 1967 Spider-Man cartoon."
+  },
+  "doctor-octopus-1967": {
+   "bio": "Doctor Octopus of the 1967 Spider-Man cartoon."
+  },
+  "green-goblin-1967": {
+   "bio": "Green Goblin of the 1967 Spider-Man cartoon."
+  },
+  "mysterio-1967": {
+   "bio": "Mysterio of the 1967 Spider-Man cartoon."
+  },
+  "spider-man-amazing-friends": {
+   "bio": "A college-student Spider-Man, a member of the Spider-Friends team in the 1981 cartoon."
+  },
+  "iceman-amazing-friends": {
+   "bio": "A former X-Man who lives with Peter Parker in the 1981 cartoon."
+  },
+  "firestar-amazing-friends": {
+   "bio": "A heat-generating mutant created specially for Spider-Man and His Amazing Friends."
+  },
+  "may-parker-amazing-friends": {
+   "bio": "Aunt May, who lets the Spider-Friends board in her home in the 1981 cartoon."
+  },
+  "green-goblin-amazing-friends": {
+   "bio": "Green Goblin of Spider-Man and His Amazing Friends."
+  },
+  "lightwave": {
+   "bio": "Iceman's half-brother, who controls light and works for S.H.I.E.L.D."
+  },
+  "kitty-pryde-pryde": {
+   "bio": "A new student at the Xavier school in the 1989 pilot episode."
+  },
+  "professor-x-pryde": {
+   "bio": "Professor Xavier of the 1989 pilot episode."
+  },
+  "wolverine-pryde": {
+   "bio": "An Australian-accented Wolverine in the 1989 pilot episode."
+  },
+  "nightcrawler-pryde": {
+   "bio": "Nightcrawler of the 1989 pilot episode."
+  },
+  "cyclops-pryde": {
+   "bio": "The X-Men's team leader in the 1989 pilot episode."
+  },
+  "storm-pryde": {
+   "bio": "Storm of the 1989 pilot episode."
+  },
+  "magneto-pryde": {
+   "bio": "Leader of the Brotherhood of Mutant Terrorists in the 1989 pilot episode."
+  },
+  "emma-frost-pryde": {
+   "bio": "Magneto's henchwoman in the 1989 pilot episode."
+  },
+  "spider-man-tas": {
+   "bio": "The Spider-Man of the 1994 cartoon, in the same universe as X-Men: The Animated Series."
+  },
+  "mary-jane-tas": {
+   "bio": "Peter Parker's girlfriend in the 1994 cartoon."
+  },
+  "black-cat-tas": {
+   "bio": "Peter's wealthy classmate, who later becomes the heroine Black Cat."
+  },
+  "j-jonah-jameson-tas": {
+   "bio": "Owner of the Daily Bugle in the 1994 cartoon."
+  },
+  "kingpin-tas": {
+   "bio": "The crime boss of the 1994 Spider-Man cartoon."
+  },
+  "venom-tas": {
+   "bio": "Eddie Brock of the 1994 Spider-Man cartoon."
+  },
+  "green-goblin-tas": {
+   "bio": "Norman Osborn of the 1994 Spider-Man cartoon."
+  },
+  "doctor-octopus-tas": {
+   "bio": "Doctor Octopus of the 1994 Spider-Man cartoon."
+  },
+  "hobgoblin-tas": {
+   "bio": "A hired thug in a goblin mask, once engaged to Felicia Hardy."
+  },
+  "madame-web-tas": {
+   "bio": "The seer who prepares Spider-Man for the multiversal battle in the 1994 cartoon."
+  },
+  "iron-man-1994": {
+   "bio": "Iron Man of the 1994-1996 cartoon."
+  },
+  "war-machine-1994": {
+   "bio": "James Rhodes of the 1994 Iron Man cartoon."
+  },
+  "mandarin-1994": {
+   "bio": "Iron Man's main enemy in the 1994 cartoon, whose power comes from ten rings."
+  },
+  "spider-woman-1994": {
+   "bio": "A heroine of the Force Works team, who has feelings for Tony Stark."
+  },
+  "hawkeye-1994": {
+   "bio": "Hawkeye of the Force Works team in the 1994 cartoon."
+  },
+  "scarlet-witch-1994": {
+   "bio": "Scarlet Witch of the Force Works team in the 1994 cartoon."
+  },
+  "modok-1994": {
+   "bio": "A giant-headed villain who serves the Mandarin in the 1994 cartoon."
+  },
+  "mister-fantastic-1994-series": {
+   "name": "Reed Richards / Mister Fantastic (1994 cartoon)",
+   "bio": "Reed Richards of the 1994 Fantastic Four cartoon."
+  },
+  "invisible-woman-1994-series": {
+   "name": "Susan Storm / Invisible Woman (1994 cartoon)",
+   "bio": "Sue Storm of the 1994 Fantastic Four cartoon."
+  },
+  "human-torch-1994-series": {
+   "name": "Johnny Storm / Human Torch (1994 cartoon)",
+   "bio": "Johnny Storm of the 1994 Fantastic Four cartoon."
+  },
+  "the-thing-1994-series": {
+   "name": "Ben Grimm / The Thing (1994 cartoon)",
+   "bio": "Ben Grimm of the 1994 Fantastic Four cartoon."
+  },
+  "doctor-doom-1994-series": {
+   "name": "Doctor Doom (1994 cartoon)",
+   "bio": "Doctor Doom of the 1994 Fantastic Four cartoon, who returns in The Incredible Hulk (1996)."
+  },
+  "silver-surfer-1994-series": {
+   "name": "Norrin Radd / Silver Surfer (1994 cartoon)",
+   "bio": "Silver Surfer of the 1994 Fantastic Four cartoon."
+  },
+  "galactus-1994-series": {
+   "name": "Galactus (1994 cartoon)",
+   "bio": "Galactus of the 1994 Fantastic Four cartoon."
+  },
+  "hulk-1996": {
+   "bio": "The Hulk of the 1996-1997 cartoon."
+  },
+  "she-hulk-1996": {
+   "bio": "She-Hulk of the 1996-1997 cartoon."
+  },
+  "betty-ross-1996": {
+   "bio": "Betty Ross of the 1996 Hulk cartoon."
+  },
+  "thaddeus-ross-1996": {
+   "bio": "General Ross of the 1996 Hulk cartoon."
+  },
+  "rick-jones-1996": {
+   "bio": "Bruce Banner's close friend in the 1996 Hulk cartoon."
+  },
+  "leader-1996": {
+   "bio": "The main villain of the 1996 Hulk cartoon."
+  },
+  "spider-man-unlimited": {
+   "bio": "A Spider-Man in a nano suit with a web cape, fighting on Counter-Earth."
+  },
+  "high-evolutionary-unlimited": {
+   "bio": "The scientist who created the Bestial race and rules Counter-Earth."
+  },
+  "john-jameson-unlimited": {
+   "bio": "J. Jonah Jameson's son, a rebel leader on Counter-Earth."
+  },
+  "venom-unlimited": {
+   "bio": "Venom serves the Synoptic in Spider-Man Unlimited."
+  },
+  "carnage-unlimited": {
+   "bio": "Carnage serves the Synoptic in Spider-Man Unlimited."
+  },
+  "naoko-yamada-jones": {
+   "bio": "A doctor on Counter-Earth, mother of the boy Shane."
+  },
+  "karen-omalley": {
+   "bio": "Second-in-command of the rebels, the High Evolutionary's niece."
+  },
+  "x-51-unlimited": {
+   "bio": "An obsolete Machine Man robot who suddenly gains awareness and turns against the High Evolutionary."
+  },
+  "cyclops-evolution": {
+   "bio": "Student-age Cyclops in X-Men: Evolution."
+  },
+  "jean-grey-evolution": {
+   "bio": "Student-age Jean Grey in X-Men: Evolution."
+  },
+  "rogue-evolution": {
+   "bio": "A goth-style Rogue, Mystique's adopted daughter in X-Men: Evolution."
+  },
+  "nightcrawler-evolution": {
+   "bio": "Student-age Nightcrawler in X-Men: Evolution."
+  },
+  "kitty-pryde-evolution": {
+   "bio": "Student-age Shadowcat in X-Men: Evolution."
+  },
+  "spyke-evolution": {
+   "bio": "Storm's nephew, who fires bone spikes, created specially for X-Men: Evolution."
+  },
+  "wolverine-evolution": {
+   "bio": "Wolverine as a martial arts teacher at the Xavier school in X-Men: Evolution."
+  },
+  "x-23-evolution": {
+   "bio": "The first version of X-23, who debuted in X-Men: Evolution."
+  },
+  "professor-x-evolution": {
+   "bio": "Headmaster of the Xavier school in X-Men: Evolution."
+  },
+  "mystique-evolution": {
+   "bio": "A fake principal and leader of the Brotherhood in X-Men: Evolution."
+  },
+  "magneto-evolution": {
+   "bio": "Magneto of X-Men: Evolution."
+  },
+  "spider-man-mtv": {
+   "bio": "The Spider-Man of the 2003 MTV cartoon, based on Spider-Man (2002)."
+  },
+  "mary-jane-mtv": {
+   "bio": "Mary Jane of the 2003 MTV cartoon."
+  },
+  "harry-osborn-mtv": {
+   "bio": "Harry Osborn of the 2003 MTV cartoon."
+  },
+  "indy-daimonji": {
+   "bio": "A young journalist and Peter Parker's girlfriend in the 2003 MTV series."
+  },
+  "j-jonah-jameson-mtv": {
+   "bio": "Owner of the Daily Bugle in the 2003 MTV cartoon."
+  },
+  "spider-man-spectacular": {
+   "bio": "The student Spider-Man of The Spectacular Spider-Man, who has a cameo in Across the Spider-Verse."
+  },
+  "gwen-stacy-spectacular": {
+   "bio": "Gwen Stacy of The Spectacular Spider-Man, Peter's close friend."
+  },
+  "harry-osborn-spectacular": {
+   "bio": "Harry Osborn of The Spectacular Spider-Man."
+  },
+  "mary-jane-spectacular": {
+   "bio": "Mary Jane of The Spectacular Spider-Man."
+  },
+  "norman-osborn-spectacular": {
+   "bio": "Norman Osborn of The Spectacular Spider-Man, the puppet master of the underworld."
+  },
+  "venom-spectacular": {
+   "bio": "Peter's older friend who becomes Venom in The Spectacular Spider-Man."
+  },
+  "doctor-octopus-spectacular": {
+   "bio": "Doctor Octopus of The Spectacular Spider-Man."
+  },
+  "tombstone-spectacular": {
+   "bio": "The underworld boss \"Big Man\" in The Spectacular Spider-Man."
+  },
+  "lizard-spectacular": {
+   "bio": "Peter's teacher and the Lizard in The Spectacular Spider-Man."
+  },
+  "wolverine-watxm": {
+   "bio": "Wolverine as leader of the X-Men in the 2009 cartoon."
+  },
+  "cyclops-watxm": {
+   "bio": "Cyclops, grieving the loss of Jean in the 2009 cartoon."
+  },
+  "emma-frost-watxm": {
+   "bio": "The double-dealing telepath of the 2009 cartoon."
+  },
+  "jean-grey-watxm": {
+   "bio": "An amnesiac Jean Grey who carries the Phoenix in the 2009 cartoon."
+  },
+  "beast-watxm": {
+   "bio": "Beast of the 2009 cartoon."
+  },
+  "rogue-watxm": {
+   "bio": "Rogue of the 2009 cartoon."
+  },
+  "nightcrawler-watxm": {
+   "bio": "Nightcrawler of the 2009 cartoon."
+  },
+  "professor-x-watxm": {
+   "bio": "Xavier, who wakes up in the future twenty years later in the 2009 cartoon."
+  },
+  "magneto-watxm": {
+   "bio": "King of the island of Genosha in the 2009 cartoon."
+  },
+  "iron-man-emh": {
+   "bio": "The founder of the Avengers team in the 2010 cartoon."
+  },
+  "captain-america-emh": {
+   "bio": "Captain America of the 2010 Avengers cartoon."
+  },
+  "thor-emh": {
+   "bio": "Thor of the 2010 Avengers cartoon."
+  },
+  "hulk-emh": {
+   "bio": "Hulk of the 2010 Avengers cartoon."
+  },
+  "ant-man-emh": {
+   "bio": "Hank Pym of the 2010 cartoon, who later becomes Yellowjacket."
+  },
+  "wasp-emh": {
+   "bio": "Janet Van Dyne, a founding member of the Avengers in the 2010 cartoon."
+  },
+  "hawkeye-emh": {
+   "bio": "Hawkeye of the 2010 Avengers cartoon."
+  },
+  "black-panther-emh": {
+   "bio": "T'Challa of the 2010 Avengers cartoon."
+  },
+  "ms-marvel-emh": {
+   "bio": "Carol Danvers of the 2010 Avengers cartoon."
+  },
+  "vision-emh": {
+   "bio": "Vision of the 2010 Avengers cartoon."
+  },
+  "loki-emh": {
+   "bio": "Loki of the 2010 Avengers cartoon."
+  },
+  "spider-man-ultimate": {
+   "name": "Peter Parker / Ultimate Spider-Man (cartoon)",
+   "bio": "The S.H.I.E.L.D. trainee Spider-Man in the Disney XD cartoon from 2012."
+  },
+  "nova-disney-xd": {
+   "bio": "A young hero in a Nova Corps helmet in the Disney XD cartoon."
+  },
+  "white-tiger-disney-xd": {
+   "name": "Ava Ayala / White Tiger (cartoon)",
+   "bio": "A S.H.I.E.L.D. trainee who wears the tiger amulet of her father, Hector Ayala."
+  },
+  "iron-fist-disney-xd": {
+   "name": "Danny Rand / Iron Fist (cartoon)",
+   "bio": "Student-age Iron Fist in the Disney XD cartoon."
+  },
+  "luke-cage-disney-xd": {
+   "name": "Luke Cage / Power Man (cartoon)",
+   "bio": "Student-age Luke Cage in the Disney XD cartoon."
+  },
+  "nick-fury-disney-xd": {
+   "name": "Nick Fury (Disney XD cartoon)",
+   "bio": "Director of S.H.I.E.L.D. in the Disney XD cartoons."
+  },
+  "phil-coulson-disney-xd": {
+   "name": "Phil Coulson (Disney XD cartoon)",
+   "bio": "An agent posing as a high school principal in Ultimate Spider-Man."
+  },
+  "miles-morales-disney-xd": {
+   "bio": "Miles Morales, who moves from another universe into the Disney XD cartoon world."
+  },
+  "doctor-octopus-disney-xd": {
+   "bio": "Peter's longest-running enemy in Ultimate Spider-Man, who finally surrenders."
+  },
+  "green-goblin-disney-xd": {
+   "bio": "Norman Osborn of Ultimate Spider-Man."
+  },
+  "j-jonah-jameson-disney-xd": {
+   "bio": "A media boss who hates Spider-Man in the Disney XD cartoon."
+  },
+  "iron-man-disney-xd": {
+   "name": "Iron Man (Disney XD cartoon)",
+   "bio": "The shared Iron Man of the Disney XD cartoons from 2012."
+  },
+  "captain-america-disney-xd": {
+   "name": "Captain America (Disney XD cartoon)",
+   "bio": "The shared Captain America of the Disney XD cartoons."
+  },
+  "falcon-disney-xd": {
+   "name": "Sam Wilson / Falcon (Disney XD cartoon)",
+   "bio": "The young Falcon, a S.H.I.E.L.D. agent who joins the Avengers in the Disney XD cartoon."
+  },
+  "thor-disney-xd": {
+   "name": "Thor (Disney XD cartoon)",
+   "bio": "The shared Thor of the Disney XD cartoons."
+  },
+  "hulk-disney-xd": {
+   "name": "Hulk (Disney XD cartoon)",
+   "bio": "The shared Hulk of the Disney XD cartoons, who heads the S.M.A.S.H. team.",
+   "origin": "This is the Hulk in Disney XD cartoons such as Avengers Assemble and Hulk and the Agents of S.M.A.S.H. The Hulk is an Avengers member and also forms the S.M.A.S.H. team of gamma characters.",
+   "powers": "Gamma radiation gives the Hulk enormous strength and durability.",
+   "family": "In S.M.A.S.H., he leads She-Hulk, Red Hulk, A-Bomb and Skaar like a family.",
+   "comics": "The Hulk debuted in The Incredible Hulk #1 (1962) by Stan Lee and Jack Kirby."
+  },
+  "black-widow-disney-xd": {
+   "name": "Black Widow (Disney XD cartoon)",
+   "bio": "Natasha Romanoff of Avengers Assemble."
+  },
+  "hawkeye-disney-xd": {
+   "name": "Hawkeye (Disney XD cartoon)",
+   "bio": "Clint Barton of Avengers Assemble."
+  },
+  "black-panther-disney-xd": {
+   "name": "Black Panther (Disney XD cartoon)",
+   "bio": "T'Challa of Avengers Assemble."
+  },
+  "red-skull-disney-xd": {
+   "name": "Red Skull (Disney XD cartoon)",
+   "bio": "The man who forms the Cabal alliance in Avengers Assemble."
+  },
+  "ultron-disney-xd": {
+   "name": "Ultron (Disney XD cartoon)",
+   "bio": "Ultron of Avengers Assemble, who once took over Iron Man's body."
+  },
+  "she-hulk-disney-xd": {
+   "name": "Jennifer Walters / She-Hulk (Disney XD cartoon)",
+   "bio": "She-Hulk of the S.M.A.S.H. team."
+  },
+  "a-bomb-disney-xd": {
+   "bio": "The Hulk's young friend, who has green spiked armor and makes a reality show about the team."
+  },
+  "red-hulk-disney-xd": {
+   "name": "Thaddeus Ross / Red Hulk (Disney XD cartoon)",
+   "bio": "Red Hulk of the S.M.A.S.H. team, who at times replaces the Hulk in the Avengers."
+  },
+  "skaar-disney-xd": {
+   "name": "Skaar (Disney XD cartoon)",
+   "bio": "A wild warrior in the S.M.A.S.H. team, not the Hulk's son as in the MCU version."
+  },
+  "leader-disney-xd": {
+   "name": "Samuel Sterns / Leader (Disney XD cartoon)",
+   "bio": "The main enemy of the S.M.A.S.H. team."
+  },
+  "star-lord-disney-xd": {
+   "name": "Star-Lord (Disney XD cartoon)",
+   "bio": "Peter Quill of the Disney XD cartoon, son of the Spartax king J'son."
+  },
+  "gamora-disney-xd": {
+   "name": "Gamora (Disney XD cartoon)",
+   "bio": "Gamora of the 2015 Guardians of the Galaxy cartoon."
+  },
+  "drax-disney-xd": {
+   "name": "Drax (Disney XD cartoon)",
+   "bio": "Drax of the 2015 Guardians of the Galaxy cartoon."
+  },
+  "rocket-disney-xd": {
+   "name": "Rocket Raccoon (Disney XD cartoon)",
+   "bio": "Rocket of the 2015 Guardians of the Galaxy cartoon."
+  },
+  "groot-disney-xd": {
+   "name": "Groot (Disney XD cartoon)",
+   "bio": "Groot of the 2015 Guardians of the Galaxy cartoon."
+  },
+  "json-spartax": {
+   "bio": "King of the Spartax empire and Star-Lord's birth father in the 2015 cartoon."
+  },
+  "adam-warlock-disney-xd": {
+   "name": "Adam Warlock (Disney XD cartoon)",
+   "bio": "Adam Warlock of the 2015 Guardians of the Galaxy cartoon."
+  },
+  "cosmo-disney-xd": {
+   "name": "Cosmo (Disney XD cartoon)",
+   "bio": "Cosmo the dog of the 2015 Guardians of the Galaxy cartoon."
+  },
+  "spider-man-2017": {
+   "name": "Peter Parker / Spider-Man (2017 cartoon)",
+   "bio": "The Spider-Man of the 2017 cartoon, a student at Horizon High."
+  },
+  "miles-morales-2017": {
+   "name": "Miles Morales (2017 cartoon)",
+   "bio": "Miles Morales of the 2017 Spider-Man cartoon."
+  },
+  "gwen-stacy-2017": {
+   "name": "Gwen Stacy / Ghost-Spider (2017 cartoon)",
+   "bio": "Gwen Stacy of the 2017 Spider-Man cartoon."
+  },
+  "anya-corazon-2017": {
+   "name": "Anya Corazon / Spider-Girl (2017 cartoon)",
+   "bio": "Anya Corazon of the 2017 Spider-Man cartoon."
+  },
+  "harry-osborn-2017": {
+   "name": "Harry Osborn / Hobgoblin (2017 cartoon)",
+   "bio": "Harry Osborn of the 2017 Spider-Man cartoon."
+  },
+  "norman-osborn-2017": {
+   "name": "Norman Osborn / Dark Goblin (2017 cartoon)",
+   "bio": "Norman Osborn of the 2017 Spider-Man cartoon."
+  },
+  "doctor-octopus-2017": {
+   "name": "Otto Octavius (2017 cartoon)",
+   "bio": "The young Otto Octavius of the 2017 cartoon, who once acts as Superior Spider-Man."
+  },
+  "max-modell": {
+   "bio": "Founder of Horizon High."
+  },
+  "venom-2017": {
+   "name": "Venom (2017 cartoon)",
+   "bio": "Venom of the 2017 Spider-Man cartoon."
+  },
+  "hiro-hamada": {
+   "bio": "A robotics prodigy in San Fransokyo, leader of Big Hero 6."
+  },
+  "baymax": {
+   "bio": "A health care robot built by Tadashi Hamada."
+  },
+  "tadashi-hamada": {
+   "bio": "Hiro's older brother and the creator of Baymax."
+  },
+  "go-go-tomago": {
+   "bio": "A Big Hero 6 member who specializes in electromagnetics."
+  },
+  "wasabi": {
+   "bio": "A Big Hero 6 member who specializes in lasers."
+  },
+  "honey-lemon": {
+   "bio": "A Big Hero 6 member who specializes in chemistry."
+  },
+  "fred-big-hero-6": {
+   "bio": "The school mascot and a Big Hero 6 member, a rich kid who loves comics."
+  },
+  "robert-callaghan": {
+   "bio": "A robotics professor, the man behind the Yokai mask in Big Hero 6."
+  },
+  "alistair-krei": {
+   "bio": "CEO of Krei Tech, who tests the teleportation portal."
+  },
+  "aunt-cass": {
+   "bio": "Hiro and Tadashi's aunt and guardian."
+  },
+  "modok-hulu": {
+   "bio": "The failed-dad version of M.O.D.O.K. in Hulu's comedy series."
+  },
+  "jodie-tarleton": {
+   "bio": "M.O.D.O.K.'s wife, a famous lifestyle blogger."
+  },
+  "melissa-tarleton": {
+   "bio": "M.O.D.O.K.'s 17-year-old daughter, who also has a giant floating head."
+  },
+  "lou-tarleton": {
+   "bio": "M.O.D.O.K.'s 12-year-old son."
+  },
+  "monica-rappaccini": {
+   "bio": "A.I.M.'s top scientist and M.O.D.O.K.'s office rival."
+  },
+  "austin-van-der-sleet": {
+   "bio": "A man from the GRUMBL corporation who comes to take over A.I.M."
+  },
+  "super-adaptoid-hulu": {
+   "bio": "A robot who serves the Tarleton family and hates being treated like a servant."
+  },
+  "gary-garoldson": {
+   "bio": "A one-armed A.I.M. soldier, M.O.D.O.K.'s number one fan."
+  },
+  "iron-man-hulu": {
+   "bio": "Tony Stark in Hulu's M.O.D.O.K. series."
+  },
+  "hit-monkey": {
+   "bio": "A Japanese snow monkey who becomes an assassin who kills assassins."
+  },
+  "bryce-fowler": {
+   "bio": "A dead American assassin whose ghost is tied to Monkey and who seeks to make amends."
+  },
+  "haruka-hit-monkey": {
+   "bio": "A Tokyo police officer who fights corruption in Hit-Monkey."
+  },
+  "akiko-yokohama": {
+   "bio": "Shinji Yokohama's niece, who later follows the path of Lady Bullseye."
+  },
+  "shinji-yokohama": {
+   "bio": "A Japanese politician who becomes prime minister in Hit-Monkey."
+  },
+  "ito-hit-monkey": {
+   "bio": "Haruka's partner, the first to believe in Monkey."
+  },
+  "lady-bullseye": {
+   "bio": "A cold-blooded female assassin, Yokohama's bodyguard."
+  },
+  "eunice-hit-monkey": {
+   "bio": "Bryce Fowler's foul-mouthed former manager in season 2."
+  },
+  "iris-mchenry": {
+   "bio": "Bryce Fowler's daughter, who tries not to be like her father."
+  },
+  "moon-girl": {
+   "bio": "A 13-year-old inventor in New York, Devil Dinosaur's best friend."
+  },
+  "devil-dinosaur": {
+   "bio": "A red tyrannosaur from another dimension, Moon Girl's partner."
+  },
+  "casey-calderon": {
+   "bio": "Moon Girl's best friend and manager."
+  },
+  "mimi-lafayette": {
+   "bio": "Lunella's grandmother, once a scientist."
+  },
+  "adria-lafayette": {
+   "bio": "Lunella's mother, a community activist."
+  },
+  "pops-lafayette": {
+   "bio": "Lunella's grandfather and owner of the family roller rink."
+  },
+  "james-lafayette-jr": {
+   "bio": "Lunella's father."
+  },
+  "beyonder-moon-girl": {
+   "bio": "An all-powerful cosmic entity who likes to meddle in Lunella's life."
+  },
+  "aftershock": {
+   "name": "Ms. Dillon / Aftershock",
+   "bio": "A villain who controls electricity, once Lunella's science teacher."
+  },
+  "captain-america-ua": {
+   "bio": "A super soldier frozen since 1945, thawed by S.H.I.E.L.D. to lead the Avengers in the two Ultimate Avengers films."
+  },
+  "iron-man-ua": {
+   "bio": "A billionaire in armor, arrogant but still returns to fight with the Avengers against the Chitauri."
+  },
+  "thor-ua": {
+   "bio": "A man who claims to be a Norse god, who at first refuses S.H.I.E.L.D. to go protest for the environment. Only in Ultimate Avengers 2 is it made clear that he is a real god."
+  },
+  "hulk-ua": {
+   "bio": "A S.H.I.E.L.D. scientist who must take medicine to avoid turning into the Hulk. The Hulk loses control and attacks even the Avengers."
+  },
+  "black-widow-ua": {
+   "bio": "A S.H.I.E.L.D. spy on the Avengers team, who has feelings for Steve Rogers."
+  },
+  "giant-man-ua": {
+   "bio": "A scientist who can grow into a giant, the Wasp's husband. He sacrifices himself destroying the Chitauri mothership in Ultimate Avengers 2."
+  },
+  "wasp-ua": {
+   "bio": "An Avengers member who can shrink, Hank Pym's wife."
+  },
+  "nick-fury-ua": {
+   "bio": "Director of S.H.I.E.L.D., who founds the Avenger project to fight the Chitauri."
+  },
+  "betty-ross-ua": {
+   "bio": "A S.H.I.E.L.D. scientist, the only one who can calm the Hulk."
+  },
+  "herr-kleiser": {
+   "bio": "A Chitauri alien disguised as a Nazi officer, Captain America's enemy since 1945."
+  },
+  "black-panther-ua": {
+   "bio": "The Wakandan prince who takes the throne after his father is killed by the Chitauri, then seeks Captain America to defend the country together."
+  },
+  "iron-man-iim": {
+   "bio": "Tony Stark of the 2007 animated film. The first armor is made when he is captured by the Jade Dragons in China."
+  },
+  "war-machine-iim": {
+   "bio": "Tony Stark's friend, captured with him in China, who helps build the armor."
+  },
+  "mandarin-iim": {
+   "bio": "An ancient tyrant of China, waiting for four rings to come together so he can live again."
+  },
+  "li-mei-iim": {
+   "bio": "A member of the Jade Dragons, the last descendant of the Mandarin. She loves Tony Stark and could become a body for the Mandarin."
+  },
+  "pepper-potts-iim": {
+   "bio": "Tony Stark's secretary, who helps him sneak into the company when S.H.I.E.L.D. is hunting him."
+  },
+  "howard-stark-iim": {
+   "bio": "Tony's father, who disagrees with his son about weapons."
+  },
+  "wong-chu-iim": {
+   "bio": "Leader of the Jade Dragons, who captures Tony Stark to stop the Mandarin's return."
+  },
+  "iron-man-next-avengers": {
+   "bio": "The last surviving Avenger, who raises the children of his teammates killed by Ultron."
+  },
+  "james-rogers-next-avengers": {
+   "bio": "Son of Captain America and Black Widow, leader of the young Avengers."
+  },
+  "torunn": {
+   "bio": "Daughter of Thor and Sif, the strongest of the young Avengers."
+  },
+  "azari": {
+   "bio": "Son of Black Panther and Storm, who can shoot electricity."
+  },
+  "henry-pym-jr": {
+   "bio": "Son of Giant-Man and the Wasp, who can shrink and grow."
+  },
+  "francis-barton": {
+   "bio": "Son of Hawkeye and Mockingbird, who leads a resistance group in Ultra City."
+  },
+  "ultron-next-avengers": {
+   "bio": "The robot who killed the Avengers and rules the world."
+  },
+  "hulk-next-avengers": {
+   "bio": "Banner lives hidden in the desert so that no one is harmed by the Hulk."
+  },
+  "vision-next-avengers": {
+   "bio": "A robot who survives after the Avengers die, and goes looking for Hawkeye's son."
+  },
+  "thor-next-avengers": {
+   "bio": "The future Thor, Torunn's father."
+  },
+  "iron-man-anime": {
+   "bio": "Tony Stark of the Madhouse anime. He goes to Japan to build the Arc Station plant, fights the Zodiac organization, then returns in Rise of Technovore and Avengers Confidential."
+  },
+  "wolverine-anime": {
+   "bio": "Wolverine of the Madhouse anime, present in all four series. He has his own series about rescuing Mariko Yashida."
+  },
+  "ho-yinsen-anime": {
+   "bio": "The man who once saved Tony Stark when he was captured, thought to be dead. He survives, loses his family, then follows Zodiac and pilots the Iron Man Dio armor."
+  },
+  "chika-tanaka": {
+   "bio": "A scientist who works with Tony at Arc Station. At the end of the series she is revealed to be the Zodiac robot Gemini."
+  },
+  "nagato-sakurai": {
+   "bio": "A captain in the Japan Self-Defense Forces, who pilots the Ramon Zero armor. He dies when he discovers the head of Zodiac."
+  },
+  "kuroda-rasetsu": {
+   "bio": "Japan's Minister of Defense, the secret head of Zodiac, who wears the Rasetsu armor."
+  },
+  "nanami-ota": {
+   "bio": "A young reporter who writes about Tony Stark and helps him get his armor back."
+  },
+  "pepper-potts-anime": {
+   "bio": "Tony Stark's assistant in the Madhouse anime."
+  },
+  "mariko-yashida-anime": {
+   "bio": "Logan's lover, forced by her father to marry the yakuza boss Hideki Kurohagi."
+  },
+  "yukio-anime": {
+   "bio": "An assassin who saves Logan's life and then goes with him. She dies after confessing to killing Asano."
+  },
+  "shingen-yashida-anime": {
+   "bio": "Mariko's father, boss of the Kuzuryu crime organization and a supplier to A.I.M."
+  },
+  "hideki-kurohagi": {
+   "bio": "A bloodthirsty yakuza boss who plans to marry Mariko to expand his power."
+  },
+  "kikyo-mikage": {
+   "bio": "The strongest assassin, who values honor. A rival to Wolverine and Blade, then helps both."
+  },
+  "omega-red-anime": {
+   "bio": "An old enemy of Wolverine, brought to Japan by A.I.M."
+  },
+  "cyclops-anime": {
+   "bio": "Leader of the X-Men, still grieving after Jean Grey's death."
+  },
+  "professor-x-anime": {
+   "bio": "The man who gathers the X-Men again to go to Japan, who has a son named Takeo."
+  },
+  "storm-anime": {
+   "bio": "An X-Men member who controls the weather."
+  },
+  "beast-anime": {
+   "bio": "The X-Men's scientist, who makes a vaccine to cure Damon Hall syndrome."
+  },
+  "emma-frost-anime": {
+   "bio": "A former Inner Circle member who joins the X-Men and helps Hisako master her power."
+  },
+  "armor-anime": {
+   "bio": "A Japanese mutant girl captured by the U-Men, who can create a psychic armor."
+  },
+  "mastermind-anime": {
+   "bio": "Leader of the Inner Circle, who uses illusions and poses as the assistant Jun Sanada."
+  },
+  "takeo-sasaki": {
+   "bio": "Son of Xavier and Yui Sasaki, a psychic so strong he threatens the whole Earth."
+  },
+  "yui-sasaki": {
+   "bio": "Xavier's former lover and Takeo's mother, who does research to cure her son."
+  },
+  "blade-anime": {
+   "bio": "A half-human vampire hunter who hunts Deacon Frost across Asia."
+  },
+  "deacon-frost-anime": {
+   "bio": "The vampire who killed Blade's mother, who wants to create vampires who can walk in sunlight."
+  },
+  "makoto-anime": {
+   "bio": "A young vampire hunter who is at first hostile to Blade and then becomes a companion."
+  },
+  "noah-van-helsing-anime": {
+   "bio": "The man who found, raised and helped Blade."
+  },
+  "war-machine-anime": {
+   "bio": "Tony Stark's friend, who nearly dies in Rise of Technovore."
+  },
+  "ezekiel-stane-anime": {
+   "bio": "Obadiah Stane's son, who creates the Technovore to replace humanity."
+  },
+  "punisher-anime": {
+   "bio": "The Punisher, who works with Iron Man and then Black Widow in the two anime films."
+  },
+  "black-widow-anime": {
+   "bio": "A S.H.I.E.L.D. spy, the main character of Avengers Confidential."
+  },
+  "nick-fury-anime": {
+   "bio": "Director of S.H.I.E.L.D. in the two anime films."
+  },
+  "hawkeye-anime": {
+   "bio": "A S.H.I.E.L.D. agent sent to arrest Iron Man in Rise of Technovore."
+  },
+  "elihas-starr-anime": {
+   "bio": "A former S.H.I.E.L.D. agent and Black Widow's old lover, who works for Leviathan."
+  },
+  "orion-anime": {
+   "bio": "Leader of Leviathan in Avengers Confidential."
+  },
+  "amadeus-cho-anime": {
+   "bio": "A young S.H.I.E.L.D. genius who makes a coating that resists mind control."
+  },
+  "hulk-anime": {
+   "bio": "The Hulk appears in the final battle of Avengers Confidential."
+  },
+  "iron-man-heroes-united": {
+   "bio": "Iron Man in the two 3D animated Heroes United films."
+  },
+  "hulk-heroes-united": {
+   "bio": "The Hulk in the two Heroes United films, whose gamma energy is drained by Hydra."
+  },
+  "captain-america-heroes-united": {
+   "bio": "Captain America, captured and brainwashed by the Red Skull in the second Heroes United film."
+  },
+  "zzzax-heroes-united": {
+   "bio": "An energy creature born from Hydra's gamma-draining experiment."
+  },
+  "abomination-heroes-united": {
+   "bio": "Helps Hydra capture the Hulk."
+  },
+  "red-skull-heroes-united": {
+   "bio": "Leader of Hydra, who takes Captain America's blood to create an army of super soldiers."
+  },
+  "taskmaster-heroes-united": {
+   "bio": "A mercenary who captures Captain America and steals Iron Man's Mark VI armor."
+  },
+  "doctor-strange-disney-xd": {
+   "name": "Doctor Strange (Disney XD cartoon)",
+   "bio": "The Sorcerer Supreme in the Disney XD cartoon world."
+  },
+  "nightmare-disney-xd": {
+   "name": "Nightmare (Disney XD cartoon)",
+   "bio": "Lord of the Dream Dimension, who turns fear into monsters."
+  },
+  "man-thing-disney-xd": {
+   "name": "Ted Sallis / Man-Thing (Disney XD cartoon)",
+   "bio": "A member of S.H.I.E.L.D.'s Supernatural Containment Team."
+  },
+  "jasper-sitwell-disney-xd": {
+   "name": "Jasper Sitwell (Disney XD cartoon)",
+   "bio": "A S.H.I.E.L.D. agent who has become a zombie, a member of the Supernatural Containment Team."
+  },
+  "vampire-by-night-disney-xd": {
+   "bio": "A member of S.H.I.E.L.D.'s Supernatural Containment Team."
+  },
+  "warwolf-disney-xd": {
+   "bio": "The werewolf of S.H.I.E.L.D.'s Supernatural Containment Team."
+  },
+  "benito-serrano": {
+   "bio": "A man turned into a Minotaur by Nightmare, who finally joins the Howling Commandos."
+  },
+  "doctor-strange-2007": {
+   "bio": "An arrogant surgeon who ruins his hands in an accident, goes to Tibet to learn magic and becomes the Sorcerer Supreme."
+  },
+  "wong-2007": {
+   "bio": "The man who saves Strange from suicide and leads him to the Ancient One."
+  },
+  "ancient-one-2007": {
+   "bio": "The old Sorcerer Supreme, Strange's teacher, killed by Mordo."
+  },
+  "mordo-2007": {
+   "bio": "The Ancient One's arrogant student, who betrays him to follow Dormammu."
+  },
+  "dormammu-2007": {
+   "bio": "An ancient entity who wants to take Earth through children's dreams."
+  },
+  "gina-atwater": {
+   "bio": "Strange's colleague at the hospital, who cares for the comatose children."
+  },
+  "april-strange": {
+   "bio": "Strange's younger sister, who dies when he operates on her brain tumor himself."
+  },
+  "hulk-hulk-vs": {
+   "bio": "The Hulk of Hulk Vs, who fights Wolverine in Canada and is taken to Asgard by Loki."
+  },
+  "wolverine-hulk-vs": {
+   "bio": "Sent by Department H to hunt the Hulk, then captured by Weapon X."
+  },
+  "deadpool-hulk-vs": {
+   "bio": "A member of Weapon X's Team X, who survives the base explosion."
+  },
+  "sabretooth-hulk-vs": {
+   "bio": "A Team X member, who betrays Thornton to be allowed to kill Wolverine."
+  },
+  "lady-deathstrike-hulk-vs": {
+   "bio": "A Team X member, who kills Thornton with Sabretooth."
+  },
+  "professor-thornton-hulk-vs": {
+   "bio": "Head of Weapon X, the man who bonded adamantium to Wolverine's bones."
+  },
+  "thor-hulk-vs": {
+   "bio": "Thor of Hulk Vs Thor. Thor: Tales of Asgard tells of his youth, before he had the hammer Mjolnir."
+  },
+  "loki-hulk-vs": {
+   "bio": "Thor's adopted brother. In his youth he goes on a quest with Thor; later he brings the Hulk to Asgard to destroy Odin."
+  },
+  "enchantress-hulk-vs": {
+   "bio": "A sorceress who separates Banner from the Hulk for Loki, then betrays Loki to help Thor."
+  },
+  "hela-hulk-vs": {
+   "bio": "Queen of the dead, Loki's daughter in Hulk Vs Thor."
+  },
+  "odin-hulk-vs": {
+   "bio": "King of Asgard, who must sleep for a week every winter to recover."
+  },
+  "sif-hulk-vs": {
+   "bio": "An Asgardian female warrior, Thor's friend."
+  },
+  "fandral-hulk-vs": {
+   "bio": "One of Asgard's Warriors Three."
+  }
+ }
+}

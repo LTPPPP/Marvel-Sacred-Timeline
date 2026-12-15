@@ -4,14 +4,14 @@ Cảm ơn bạn muốn giúp. Dự án cần nhất là **dữ liệu đúng**: 
 
 ## Chuẩn bị
 
-Chỉ cần Node 22 trở lên, không có thư viện nào phải cài.
+Cần Node 20.9 trở lên. Chạy `npm install` một lần.
 
 ```bash
-node --test test.mjs   # kiểm tra logic
-node build.mjs         # kiểm dữ liệu, tạo dist/index.html
+npm test               # kiểm tra logic
+npm run dev            # xem ở http://localhost:3000/vi/
+npm run build          # kiểm dữ liệu, xuất out/
+node i18n.mjs check en # sửa nội dung tiếng Việt thì phải sửa cả bản dịch ở i18n/en/
 ```
-
-Mở `dist/index.html` để xem kết quả.
 
 ## Sửa hoặc thêm dữ liệu
 
@@ -35,7 +35,7 @@ NODE_USE_ENV_PROXY=1 node photos.mjs
 ## Gửi thay đổi
 
 1. Fork repo, tạo nhánh mới từ `main`.
-2. Sửa, chạy `node --test test.mjs` và `node build.mjs` cho tới khi không còn lỗi.
+2. Sửa, chạy `npm test`, `npm run build` và `node i18n.mjs check en` cho tới khi không còn lỗi.
 3. Mở pull request và điền mẫu có sẵn. CI sẽ tự chạy lại hai lệnh trên.
 4. Một commit nên làm một việc; lời commit nói đã đổi gì.
 

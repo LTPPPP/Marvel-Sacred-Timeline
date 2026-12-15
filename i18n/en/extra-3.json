@@ -1,0 +1,974 @@
+{
+ "titles": {
+  "ultimate-avengers": {
+   "setIn": "1945 and the present",
+   "synopsis": "In 1945, Captain America stops a Nazi missile and falls into the sea. Many years later, S.H.I.E.L.D. finds him and thaws him out. Nick Fury puts him in charge of a new team of super heroes to fight the alien Chitauri.",
+   "ending": "The Avengers take down three Chitauri ships. Hulk goes wild and attacks his own teammates, then is calmed by Betty Ross. Banner is locked up for betraying Fury's trust.",
+   "plot": [
+    "In 1945, Steve Rogers leads troops to an island near Norway to destroy a secret Nazi weapon. He meets Herr Kleiser and finds out he is a shape-shifting alien.",
+    "The missile has launched. Rogers climbs onto it and blows it up in mid-air, then falls into the sea. The world thinks he is dead.",
+    "In the present, Nick Fury finds Rogers and thaws him out. A satellite tracking a Chitauri ship is shot down, so Fury starts the Avenger project. Thor refuses to join.",
+    "The first mission fails because everyone acts on their own. Fury fires Hank Pym, and Wasp follows her husband. Tony Stark and even Rogers leave too.",
+    "Bruce Banner injects himself with a serum to become Hulk while keeping his mind. When the Chitauri attack the base in New York, the Avengers return, Thor included, and take down the three ships.",
+    "Hulk loses control, knocks down Giant-Man, breaks Iron Man's armor and even lifts Thor's hammer. The whole team injects Hulk with a sedative, and Betty Ross calms him down."
+   ],
+   "facts": [
+    "The film is loosely based on the first six issues of The Ultimates by Mark Millar and Bryan Hitch.",
+    "It is the first of 8 Marvel Animated Features films released direct to disc by Lionsgate.",
+    "The film premiered at WonderCon on 7 February 2006, two weeks before the disc went on sale."
+   ],
+   "cast": [
+    {
+     "role": "Wakes up after several decades and learns to lead a team that does not listen."
+    },
+    {
+     "role": "Leaves the team after the first failure, then returns just in time for the big battle."
+    },
+    {
+     "role": "Refuses S.H.I.E.L.D. at first, and arrives at the end to help take down the Chitauri ships."
+    },
+    {
+     "role": "Turns himself into Hulk to fight the Chitauri, then turns on the Avengers."
+    },
+    {
+     "role": "Holds the base with Fury while the other members leave."
+    },
+    {
+     "role": "Fired by Fury for being arrogant, and returns to fight at the end of the film."
+    },
+    {
+     "role": "Leaves the team to follow her husband, then returns with him."
+    },
+    {
+     "role": "Forms the Avengers and pushes Banner to make a super-soldier serum."
+    },
+    {
+     "role": "Finds out Banner deceived Fury, and calms Hulk down at the end of the film."
+    },
+    {
+     "role": "Chitauri commander, Captain America's opponent since 1945."
+    }
+   ]
+  },
+  "ultimate-avengers-2": {
+   "setIn": "Present day, after Ultimate Avengers",
+   "synopsis": "The Chitauri attack Wakanda to steal vibranium and kill T'Challa's father, the king. T'Challa becomes Black Panther and goes to the US to find Captain America. The Avengers must go to Africa to stop the Chitauri mother ship.",
+   "ending": "Captain America and Black Panther drown Kleiser in liquid vibranium. Giant-Man sacrifices himself destroying the mother ship, and Banner survives by turning into Hulk at the last moment. The film ends with Steve and Natalia getting back together.",
+   "plot": [
+    "T'Challa returns to Wakanda and finds the Chitauri attacking. Herr Kleiser kills the king to find the vibranium store, which the Chitauri use for their ships and weapons.",
+    "T'Challa takes the throne, becomes Black Panther and looks for Captain America. Thor does not go because he foresaw the Avengers dying. Banner is locked up and interrogated in a cell.",
+    "The Avengers go to Wakanda and are mistakenly attacked by Wakandan soldiers. Wasp is hurt, and Captain America's shield is taken.",
+    "Banner discovers that gamma rays weaken vibranium and sends Betty to Wakanda with a gamma projector. Thor finally comes to help.",
+    "Captain America and Black Panther cannot kill Kleiser because he heals himself, so they drown him in liquid vibranium. Giant-Man and Iron Man use the gamma device to destroy the mother ship's core. Giant-Man dies in Wasp's arms.",
+    "Iron Man almost dies but is saved by Thor's lightning, proving that Thor really is a god. Banner is thought dead from a drug overdose, but he had already turned into Hulk and left."
+   ],
+   "facts": [
+    "Hawkeye, Quicksilver and Scarlet Witch were planned for the second film but do not appear.",
+    "Mark Hamill voices the character Dr. Oiler.",
+    "The two Ultimate Avengers films sold more than 1.5 million discs as of November 2006."
+   ],
+   "cast": [
+    {
+     "role": "Takes the throne after his father is killed and brings the Avengers to defend Wakanda."
+    },
+    {
+     "role": "Loses his shield in Wakanda and takes down Kleiser with Black Panther."
+    },
+    {
+     "role": "Destroys the mother ship's core and nearly dies."
+    },
+    {
+     "role": "Foresees the team's death but comes anyway, and saves Iron Man's life with lightning."
+    },
+    {
+     "role": "Sacrifices himself to destroy the Chitauri mother ship."
+    },
+    {
+     "role": "Is hurt when she arrives in Wakanda and loses her husband in the final battle."
+    },
+    {
+     "role": "Is locked up but finds a way to use gamma rays to weaken vibranium."
+    },
+    {
+     "role": "Fights in Wakanda and rekindles her romance with Steve."
+    },
+    {
+     "role": "Gathers the Avengers to go to Wakanda."
+    },
+    {
+     "role": "Kills the king of Wakanda to take the vibranium, and ends up drowned in liquid metal."
+    }
+   ],
+   "links": [
+    {
+     "why": "Ultimate Avengers tells how the team was formed and how it first fought the Chitauri. Ultimate Avengers 2 continues the war with the Chitauri: Banner is locked up, and Herr Kleiser comes back to attack Wakanda."
+    }
+   ],
+   "note": "The film's own Wikipedia page was merged into the Marvel Animated Features page. The plot and cast were checked against an older version of the page (2014). The older version lists both Jeffrey D. Sams and Dave Fennoy as voicing T'Challa. The table on the Marvel Animated Features page lists only Jeffrey D. Sams. Runtime: the table says 73 min, and the old infobox says 74 min."
+  },
+  "the-invincible-iron-man": {
+   "setIn": "Present day (2007)",
+   "synopsis": "Tony Stark has an ancient city dug up in China, where Mandarin is worshipped. The Jade Dragons group captures him, and he builds his first armor to escape. Tony must win the four rings so Mandarin does not come back to life.",
+   "ending": "Tony beats the dragon and persuades Li Mei to remove the ring, cutting Mandarin off from the world. Li Mei dies in his arms. Tony is cleared of the charges, buys back the company and gives it to his father to run.",
+   "director": "Patrick Archibald, Jay Oliva, Frank Paur (supervising directors)",
+   "plot": [
+    "The Jade Dragons attack Stark's excavation site in China and capture Rhodes. Tony comes to investigate and is captured too, with his heart hurt by shrapnel.",
+    "The leader Wong-Chu forces Tony to build a weapon to flood the ancient city, because if the four rings come together, Mandarin will return to life. Tony and Rhodes build a fake weapon and actually build the armor.",
+    "Li Mei shoots Wong-Chu to save Rhodes. Tony escapes in the armor but Li Mei does not go with him. Back in the US, Tony is wanted by S.H.I.E.L.D. on suspicion of selling weapons to the Jade Dragons.",
+    "Pepper helps Tony sneak into the company. He uses several different suits of armor to fight the four elemental spirits that are searching for the rings, at the bottom of the Atlantic Ocean and inside a volcano.",
+    "Li Mei reveals that her bracelet is the last ring. She is Mandarin's last descendant and can be a body for him.",
+    "Tony defeats the Earth spirit and a giant dragon. Mandarin takes over Li Mei's body, but Tony calls her back to herself and she removes the ring."
+   ],
+   "facts": [
+    "The words \"Iron Man\" are never used in the film. A few characters call Tony the \"Iron Knight\".",
+    "The film is based on the classic Iron Man by Stan Lee and Jack Kirby, not the Ultimate version.",
+    "The film aired in Cartoon Network's Toonami block on 3 March 2007."
+   ],
+   "cast": [
+    {
+     "role": "Builds the armor to escape the Jade Dragons, then goes to win the four rings."
+    },
+    {
+     "role": "Captured along with Tony, and saves him with his medical skills."
+    },
+    {
+     "role": "Shelters Tony but carries the fate of becoming a body for Mandarin."
+    },
+    {
+     "role": "Ancient tyrant waiting for the four rings to return."
+    },
+    {
+     "role": "Forces Tony to build a weapon to destroy the ancient city, and is shot by Li Mei."
+    },
+    {
+     "role": "Helps Tony sneak into the office while S.H.I.E.L.D. is guarding it."
+    },
+    {
+     "role": "Blames Tony for selling weapons, and makes peace with his son at the end of the film."
+    }
+   ],
+   "note": "The film's own Wikipedia page was merged into the Marvel Animated Features page. The plot and cast were checked against an older version of the page (2014)."
+  },
+  "next-avengers-heroes-of-tomorrow": {
+   "setIn": "12 years after the Avengers died",
+   "synopsis": "Ultron has killed the Avengers and taken over the world. Tony Stark raises their four children in a base in the Arctic. When Ultron captures Tony, the kids must go and rescue him themselves.",
+   "ending": "Hulk tears Ultron in half, and Torunn throws the two halves into space. Thor saves his daughter but Torunn chooses to stay on Earth. Tony and the kids become a new Avengers team to free Ultra City.",
+   "plot": [
+    "Before dying, Captain America asks Tony Stark to take the Avengers' children to the secret base in the Arctic. Tony raises James, Torunn, Azari and Pym for 12 years.",
+    "Vision arrives to say he has found Hawkeye's son. James overhears and accidentally activates the Iron Avengers, robots that look like his parents and the others. Ultron defeats them and takes them over.",
+    "Ultron follows the trail, attacks the base and captures Tony. The kids sneak into Ultra City, a city built on the ruins of New York, and meet Francis Barton.",
+    "The group rescues Tony and then looks for Bruce Banner, who is hiding in the desert. Banner refuses to help, so James lures Ultron there to force Banner to become Hulk.",
+    "Hulk defeats the Iron Avengers but is taken down by Ultron. Pym wakes Hulk up again and Hulk tears Ultron in half."
+   ],
+   "facts": [
+    "The film was once titled Teen Avengers, then Avengers Reborn.",
+    "Christopher Yost wrote the screenplay.",
+    "In 2010, Marvel released a comic that continues from the film in Avengers (vol. 4) by Brian Michael Bendis and John Romita Jr."
+   ],
+   "cast": [
+    {
+     "role": "Leads the kids to rescue Tony and comes up with a plan to lure Ultron to Hulk."
+    },
+    {
+     "role": "Throws the two halves of Ultron into space and meets her father again."
+    },
+    {
+     "role": "Fights with electricity, the child of Black Panther and Storm."
+    },
+    {
+     "role": "Wakes Hulk up again in the final battle."
+    },
+    {
+     "role": "Helps the kids break into Ultra City."
+    },
+    {
+     "role": "The adoptive father, captured by Ultron."
+    },
+    {
+     "role": "The one who killed the Avengers and took over the Iron Avengers."
+    },
+    {
+     "role": "Does not want to fight, but is the one who takes down Ultron."
+    },
+    {
+     "role": "Reports that he has found Hawkeye's son."
+    },
+    {
+     "role": "Rescues Torunn in space and invites his child back to Asgard."
+    }
+   ]
+  },
+  "iron-man-rise-of-technovore": {
+   "synopsis": "A stranger attacks Tony Stark's new security satellite, and War Machine appears to have died. Iron Man hides from S.H.I.E.L.D. and teams up with Punisher to find who is behind it. It is Ezekiel Stane, the son of Obadiah Stane.",
+   "ending": "Tony deliberately lets Technovore capture him, then tells War Machine to fire the satellite laser at the reactor in his chest. Technovore is destroyed, and War Machine saves Tony. Ezekiel is held by S.H.I.E.L.D.",
+   "plot": [
+    "While racing War Machine in the Utah desert, Iron Man is ambushed. The stranger wants to destroy Stark's security satellite \"The Howard\". War Machine appears to be dead.",
+    "Tony hides from Nick Fury and S.H.I.E.L.D. to investigate on his own. He traces A.I.M., which is researching half-machine, half-organic weapons.",
+    "In Karachi, Iron Man saves an A.I.M. member from Punisher to question him. The two join forces and find that their enemy is Ezekiel Stane.",
+    "In Shanghai, Ezekiel paralyzes Iron Man with Technovore and tells him the plan to use the satellite to take over every computer. Hawkeye and Black Widow capture both of them.",
+    "On a flying carrier, Technovore takes over the systems and then takes over Ezekiel too. The carrier falls into Shanghai. War Machine wakes up and joins the fight with Iron Man."
+   ],
+   "facts": [
+    "Matthew Mercer voices Tony Stark and Norman Reedus voices Punisher in the English version.",
+    "This film is a sequel to Madhouse's Iron Man anime series.",
+    "The film was released on disc in the US on 16 April 2013, and in Japan on 24 April 2013."
+   ],
+   "cast": [
+    {
+     "actor": "Matthew Mercer (English) / Keiji Fujiwara (Japanese)",
+     "role": "Hides from S.H.I.E.L.D. to avenge War Machine, and ends up making himself a target."
+    },
+    {
+     "actor": "Norman Reedus (English) / Tesshō Genda (Japanese)",
+     "role": "Hunts A.I.M. and helps Iron Man escape S.H.I.E.L.D."
+    },
+    {
+     "actor": "Eric Bauza (English) / Miyu Irino (Japanese)",
+     "role": "Creates Technovore and is taken over by it."
+    },
+    {
+     "actor": "James C. Mathis III (English) / Hiroki Yasumoto (Japanese)",
+     "role": "Thought dead, wakes up to fire the decisive laser shot."
+    },
+    {
+     "actor": "Clare Grant (English) / Miyuki Sawashiro (Japanese)",
+     "role": "Sent to capture Iron Man."
+    },
+    {
+     "actor": "Troy Baker (English) / Shūhei Sakaguchi (Japanese)",
+     "role": "Captures Iron Man and Ezekiel with Black Widow."
+    },
+    {
+     "actor": "John Eric Bentley (English) / Hideaki Tezuka (Japanese)",
+     "role": "Wants to talk to Tony but is avoided by him."
+    },
+    {
+     "actor": "Kate Higgins (English) / Hiroe Oka (Japanese)",
+     "role": "Helps Tony investigate while he is on leave."
+    }
+   ],
+   "links": [
+    {
+     "why": "The Iron Man anime series (2010) is about Tony Stark in Japan and was made by Madhouse. Iron Man: Rise of Technovore is a sequel from the same studio, with the same Japanese voice cast."
+    }
+   ],
+   "note": "16 April 2013 is the US disc release date according to the Marvel Anime page. The infobox of the film's page lists the Japanese date as 24 April 2013. The cast list on Wikipedia is tagged as missing sources."
+  },
+  "avengers-confidential-black-widow-and-punisher": {
+   "synopsis": "Punisher ruins Black Widow's capture of the arms dealer Cain, and he gets away. S.H.I.E.L.D. forces the two to work together to stop the terrorist group Leviathan. Leviathan plans to auction technology stolen from S.H.I.E.L.D., including super soldiers made from Avengers blood.",
+   "ending": "Elihas Starr dies taking a hit for Black Widow. Punisher kills Orion, and Widow lets him go instead of arresting him. In Miami, Punisher finds and kills Cain.",
+   "plot": [
+    "Punisher catches Cain, who has technology stolen from S.H.I.E.L.D. Black Widow rushes in to stop him, and Cain takes the chance to run. Nick Fury promises to free Punisher if he goes with Widow to stop Leviathan.",
+    "In Slovenia, they find a lab that turns agents into super soldiers. Widow meets Elihas Starr again, her former lover thought dead, who now works for Leviathan.",
+    "Amadeus Cho decodes Cain's phone and accidentally triggers a hypnotic light. Punisher is controlled and kills several S.H.I.E.L.D. agents.",
+    "Fury admits that the technology was originally S.H.I.E.L.D.'s and orders Widow to go alone. Widow disobeys, takes Punisher to Hong Kong and then to the auction in Madripoor.",
+    "Hulk and Amadeus join the fight. Elihas turns around and helps Widow get the switch that shuts off the super soldiers. Hawkeye, Iron Man, Thor, War Machine and Captain Marvel arrive too."
+   ],
+   "facts": [
+    "This is the last film Marvel made with Madhouse and Sony Pictures Entertainment Japan after the Marvel Anime line.",
+    "The original story was written by Marjorie Liu.",
+    "Jennifer Carpenter voices Black Widow in the English version."
+   ],
+   "cast": [
+    {
+     "actor": "Jennifer Carpenter (English) / Miyuki Sawashiro (Japanese)",
+     "role": "Chases Leviathan, faces her former lover and disobeys Fury."
+    },
+    {
+     "actor": "Brian Bloom (English) / Tesshō Genda (Japanese)",
+     "role": "Forced to work with Widow, hypnotized, then kills Orion."
+    },
+    {
+     "actor": "Grant George (English) / Hiroki Tōchi (Japanese)",
+     "role": "Creates the super soldier serum, and ends up dying to save Widow."
+    },
+    {
+     "actor": "JB Blanc (English) / Masashi Sugawara (Japanese)",
+     "role": "Leads Leviathan and the auction in Madripoor."
+    },
+    {
+     "actor": "Eric Bauza (English) / Daisuke Namikawa (Japanese)",
+     "role": "Decodes the phone and builds a coating that blocks the hypnotic signal."
+    },
+    {
+     "actor": "John Eric Bentley (English) / Hideaki Tezuka (Japanese)",
+     "role": "Hides the truth about the mind-control technology from Widow."
+    },
+    {
+     "actor": "Fred Tatasciore (English) / Yuichi Karasuma (Japanese)",
+     "role": "Joins the fight in Madripoor, immune to the hypnotic signal."
+    },
+    {
+     "actor": "Matthew Mercer (English) / Keiji Fujiwara (Japanese)",
+     "role": "Arrives to support the final battle."
+    }
+   ],
+   "links": [
+    {
+     "why": "Punisher and Black Widow both appear in Iron Man: Rise of Technovore, where Punisher helps Iron Man and Widow is sent to capture him. Avengers Confidential makes the two the main characters, keeping the Japanese voice cast."
+    }
+   ],
+   "note": "25 March 2014 is the disc release date in North America. In Japan it is 3 September 2014."
+  },
+  "iron-man-and-hulk-heroes-united": {
+   "setIn": "Unknown",
+   "synopsis": "Two Hydra scientists ask Abomination to capture Hulk so they can draw gamma energy into a copy of Tony Stark's reactor. Iron Man comes to investigate, and he and Hulk must face the newly born energy creature Zzzax.",
+   "ending": "Iron Man and Hulk put aside their differences and take down Zzzax together.",
+   "plot": [
+    "Two Hydra scientists use Abomination to capture Hulk. They draw Hulk's gamma energy into a reactor copied from Tony Stark's design.",
+    "Iron Man comes to investigate. The experiment creates Zzzax, an energy creature that keeps growing.",
+    "Iron Man and Hulk argue as they have to fight Zzzax. On the way, they also meet Wendigo and a team of Mandroids."
+   ],
+   "facts": [
+    "This is the first feature-length film Marvel Animation made in 3D graphics for direct release.",
+    "The studio used a technique it named \"2-D wrap\": hand-drawing, then scanning the drawings into a computer to wrap them onto 3D models.",
+    "The film was once set for 23 April 2013, then moved to December."
+   ],
+   "cast": [
+    {
+     "role": "Investigates the copied reactor and has to work with Hulk."
+    },
+    {
+     "role": "Captured by Hydra to draw out his gamma energy."
+    },
+    {
+     "role": "Energy creature born from Hydra's experiment."
+    },
+    {
+     "role": "Helps Hydra capture Hulk."
+    }
+   ],
+   "note": "The film's own Wikipedia page redirects to the general Heroes United page. The sources do not list a director or runtime, so they are left empty. The plot on Wikipedia is only a short summary."
+  },
+  "iron-man-and-captain-america-heroes-united": {
+   "setIn": "Unknown",
+   "synopsis": "Red Skull and Taskmaster break into the flying carrier, steal Iron Man's weapons and capture Captain America. Red Skull takes Cap's blood to create an army of super soldiers. Iron Man must save his friend and stop a missile full of blood from flying to America.",
+   "ending": "Cap jabs his shield into the fuel tank so the missile explodes, destroying the base too. Red Skull and Taskmaster are captured by S.H.I.E.L.D. The three heroes go to eat pie.",
+   "plot": [
+    "Hydra soldiers break into the flying carrier and take the Stark Repulsor Cannon. Taskmaster takes down Captain America and captures him for the base.",
+    "Red Skull draws Cap's blood with a Neurotransducer machine to create super soldiers. Iron Man finds that his Mark VI armor was also stolen, and traces the base to southern Estonia.",
+    "Cap is brainwashed into Captain Hydra, fights Iron Man and opens the way for Taskmaster to control the Mark VI. Iron Man calls Cap back to himself. Taskmaster puts on the Mark VI and calls himself Iron Master.",
+    "In Antarctica, the two find a giant missile holding enough of Cap's blood to turn the American people into Red Skull's soldiers. Super soldiers surround them, and Hulk arrives to help."
+   ],
+   "facts": [
+    "The film was released on Digital HD, On-Demand and Disney Movies Anywhere on 29 July 2014.",
+    "Clancy Brown voices Taskmaster and Liam O'Brien voices Red Skull.",
+    "Both Heroes United films are now on Disney+."
+   ],
+   "cast": [
+    {
+     "role": "Goes to rescue Cap and win back the Mark VI armor."
+    },
+    {
+     "role": "Captured, brainwashed, then destroys Red Skull's missile."
+    },
+    {
+     "role": "Uses Cap's blood to create a super soldier army."
+    },
+    {
+     "role": "Captures Cap, steals the Mark VI armor and plans to betray Red Skull."
+    },
+    {
+     "role": "Arrives to rescue the two when they are surrounded by super soldiers."
+    }
+   ],
+   "links": [
+    {
+     "why": "Iron Man & Hulk: Heroes United is the first film of the Heroes United line. Iron Man & Captain America: Heroes United is the second, keeping Adrian Pasdar and Fred Tatasciore as Iron Man and Hulk."
+    }
+   ],
+   "note": "The film's own Wikipedia page redirects to the general Heroes United page. The sources do not list a director or runtime, so they are left empty."
+  },
+  "hulk-where-monsters-dwell": {
+   "setIn": "Halloween night",
+   "synopsis": "On Halloween night, many teenagers are trapped in dreams and turn into monsters matching their fears. Doctor Strange calls Hulk back to New York to help. The two must enter the Dream Dimension to face Nightmare.",
+   "ending": "Hulk, Strange and the Control Unit beat Nightmare back to his realm. Hulk names the team the Howling Commandos.",
+   "plot": [
+    "Doctor Strange calls Hulk to New York to fight the monsters wrecking the streets. They are teenagers trapped in dreams. Mid-fight, Hulk suddenly turns back into an unconscious Bruce Banner.",
+    "Strange plans to enter the Dream Dimension to find Nightmare. He asks S.H.I.E.L.D.'s Supernatural Control Unit to guard the bodies: zombie Jasper Sitwell, Man-Thing, Vampire by Night and Warwolf.",
+    "In the Dream Dimension, Banner and Hulk split in two. Banner puts on a dream Hulkbuster armor. Strange is captured by Nightmare.",
+    "Hulk and Banner deliberately open a gate back to the real world, which frees Benito Serrano and three teenagers. Benito is still turned into a Minotaur by Nightmare.",
+    "Nightmare spills into New York to spread fear. Hulk, Strange and the whole team, now with Serrano, beat him back to the Dream Dimension."
+   ],
+   "facts": [
+    "The title comes from a Marvel comic series of the 1970s.",
+    "The film is in the same world as Avengers Assemble and Ultimate Spider-Man.",
+    "It is the second film of this animated universe, after Marvel Super Hero Adventures: Frost Fight!."
+   ],
+   "cast": [
+    {
+     "role": "Enters the Dream Dimension with Strange, splits from Banner and founds the Howling Commandos."
+    },
+    {
+     "role": "Calls Hulk to help, then is captured by Nightmare."
+    },
+    {
+     "role": "Turns the kids' fears into monsters."
+    },
+    {
+     "role": "Is turned into a Minotaur, then joins the team."
+    },
+    {
+     "role": "Guards the bodies of Hulk and Strange."
+    },
+    {
+     "role": "S.H.I.E.L.D.'s zombie, chasing the monsters."
+    },
+    {
+     "role": "Member of the Supernatural Control Unit."
+    },
+    {
+     "role": "Werewolf of the Supernatural Control Unit."
+    }
+   ],
+   "links": [
+    {
+     "why": "Avengers Assemble created the Disney XD animated world where Hulk is an Avengers member. Hulk: Where Monsters Dwell takes place in the same animated world as Avengers Assemble and Ultimate Spider-Man."
+    }
+   ],
+   "note": "The plot section on Wikipedia is tagged as needing expansion."
+  },
+  "doctor-strange-the-sorcerer-supreme": {
+   "setIn": "Present day (2007)",
+   "synopsis": "Stephen Strange is a skilled but arrogant surgeon. After a car accident, his hands are ruined. He goes to Tibet to find the Ancient One and learn magic, just as Dormammu uses children's dreams to enter Earth.",
+   "ending": "Strange absorbs Dormammu's magic, and because Dormammu is made of pure magic, he vanishes. Strange becomes the Sorcerer Supreme. Among his new students is a girl named Clea.",
+   "director": "Patrick Archibald, Jay Oliva, Richard Sebast, Frank Paur (supervising directors)",
+   "plot": [
+    "Strange sees Mordo and the sorcerers fighting monsters on the road, then decides it was a hallucination. At the hospital, many children are in comas from nightmares. Touching one, he sees a burning face.",
+    "On the way home, Strange swerves around ghost children and drives off a cliff. His hands are crushed. He spends all his money on treatment and plans to kill himself, but Wong stops him and shows him the way to the Ancient One in Tibet.",
+    "Strange trains hard and faces an old regret: he once operated on his sister April himself and she died on the table. The Ancient One says Mordo will not be the successor, Strange will. Mordo grows hateful.",
+    "At the Sanctum Sanctorum in New York, Strange recognizes the burning face as Dormammu. He wakes the children one by one to block Dormammu's path. Mordo teams up with Dormammu and kills the Ancient One.",
+    "Wong gives Strange the Eye of Agamotto. Dormammu swallows Mordo and takes the Eye. Strange remembers deflecting Mordo's spell and absorbs all of Dormammu's magic."
+   ],
+   "facts": [
+    "The on-screen title is only Doctor Strange.",
+    "The film was nominated for an Annie Award for best home entertainment production in 2007.",
+    "The film sold about half as many discs as each Ultimate Avengers film, so Marvel cut back to one film a year."
+   ],
+   "cast": [
+    {
+     "role": "Loses his hands, learns magic and defeats Dormammu."
+    },
+    {
+     "role": "Saves Strange from suicide, then teaches him directly."
+    },
+    {
+     "role": "Chooses Strange as his successor, and is killed by Mordo."
+    },
+    {
+     "role": "Jealous of Strange, betrays him to follow Dormammu."
+    },
+    {
+     "role": "Uses children's dreams to enter Earth."
+    },
+    {
+     "role": "Cares for the children in comas and helps Strange get to Tibet."
+    },
+    {
+     "role": "The sister Strange always regrets not being able to save."
+    }
+   ],
+   "note": "The film's own Wikipedia page was merged into the Marvel Animated Features page. The plot and cast were checked against an older version of the page (2014)."
+  },
+  "hulk-vs": {
+   "setIn": "Unknown",
+   "synopsis": "Two short films on one disc. In Hulk Vs Wolverine, Wolverine is sent into the Canadian forest to hunt Hulk, then both are captured by Weapon X. In Hulk Vs Thor, Loki separates Hulk from Banner and uses Hulk to attack Asgard while Odin is asleep.",
+   "ending": "Wolverine and Hulk escape the Weapon X base and then rush at each other, and the film cuts off without showing who wins. In Asgard, Hela joins Banner and Hulk back together and returns him to Earth, in exchange for keeping Loki's soul for a while.",
+   "plot": [
+    "Wolverine is sent by Department H to find Hulk, who is wrecking the Canadian wilderness. He finds Bruce Banner, questions him roughly, and Banner turns into Hulk.",
+    "Team X, made up of Deadpool, Omega Red, Lady Deathstrike and Sabretooth, shoots tranquilizers and captures both. Professor Thornton wants to wipe their memories and turn them into weapons, but is killed by Sabretooth and Deathstrike.",
+    "Wolverine stabs Banner so the drug drains out, forcing him to become Hulk. Hulk beats Team X and wrecks the base. After the credits, Deadpool is celebrating surviving when Hulk lands on him.",
+    "In Asgard, Odin sleeps for a week. Loki captures Banner and asks Enchantress to separate Hulk so he can control him. Thor hits Hulk, accidentally cutting off Loki's control too, and nobody can restrain Hulk any more.",
+    "Thor nearly dies. Loki had killed Banner, so Thor and Loki go down to the land of the dead to ask Hela. Hela pulls Hulk down to the land of the dead to join him with Banner again and then sends both back to Earth."
+   ],
+   "credits": [
+    "After Hulk Vs Wolverine: Deadpool survives the explosion, then is landed on by Hulk. The scene does not say which film it comes after."
+   ],
+   "facts": [
+    "Japan's Madhouse studio made the animation.",
+    "The disc was once titled Hulk Smash, planned for October 2008.",
+    "Craig Kyle said Hulk Vs Wolverine is a prequel to the Wolverine and the X-Men series, where the two fight again in episode 7. However, the details in the two conflict in places."
+   ],
+   "cast": [
+    {
+     "role": "Hunted in Canada, then used by Loki as a weapon in Asgard."
+    },
+    {
+     "role": "Hunts Hulk and then has to escape Weapon X with him."
+    },
+    {
+     "role": "Defends Asgard while Odin sleeps, and nearly dies at Hulk's hands."
+    },
+    {
+     "role": "Controls Hulk to attack Asgard and kills Banner."
+    },
+    {
+     "role": "Separates Hulk from Banner, then betrays Loki."
+    },
+    {
+     "role": "Joins Banner and Hulk back together and keeps Loki's soul."
+    },
+    {
+     "role": "The talkative member of Team X."
+    },
+    {
+     "role": "Betrays Thornton so he can kill Wolverine."
+    },
+    {
+     "role": "Kills Thornton with Sabretooth."
+    },
+    {
+     "role": "Wants to turn Wolverine and Hulk into weapons."
+    },
+    {
+     "role": "Sleeps through the whole fight, wakes up and thanks Banner."
+    },
+    {
+     "role": "Guards Odin when Hulk comes."
+    }
+   ],
+   "note": "The film's own Wikipedia page was merged into the Marvel Animated Features page. The plot and cast were checked against an older version (2014). Runtime: the table on the Marvel Animated Features page says 78 min, the old infobox says 82 min, and the old production section says Hulk Vs Wolverine runs 37 min."
+  },
+  "planet-hulk": {
+   "setIn": "Unknown",
+   "synopsis": "The Avengers find Hulk too dangerous and put him on a ship to a peaceful planet. The ship goes off course and crashes on Sakaar. Hulk is taken as a gladiator slave and must fight to win his freedom.",
+   "ending": "Hulk overthrows the Red King, accepts the title Sakaarson and becomes king of Sakaar. He marries Caiera, and the Warbound stand beside him as heroes.",
+   "plot": [
+    "Hulk wakes up on the ship, gets angry and makes the ship crash on Sakaar. Royal soldiers fit an obedience disk on him and lock him up with Korg, Miek, Hiroim, Elloe and others.",
+    "The slaves must win three fights to be free. After the first fight, Hulk rushes at the Red King but is beaten by the general Caiera. The survivors make the Warbound oath.",
+    "Caiera tells how the Red King once saved her homeland from the Spikes, and advises Hulk to escape. Hulk refuses to go with the resistance because he suspects a trap.",
+    "In the final fight, Hulk fights Beta Ray Bill. The Red King demands that the Warbound execute Elloe, and they refuse. Bill wakes up, destroys all the obedience disks in the arena, and the group escapes.",
+    "Caiera finds out the Spikes were created by the Red King. Hulk fakes his death to be brought before the Red King, then knocks him out. The Red King is infected by the Spikes and killed by his own guards."
+   ],
+   "facts": [
+    "The film is based on the comic Planet Hulk (2006-2007) by Greg Pak and Carlo Pagulayan.",
+    "Beta Ray Bill takes Silver Surfer's place as Hulk's opponent in the arena, compared with the original comic.",
+    "The ending does not lead into World War Hulk as in the comic."
+   ],
+   "cast": [
+    {
+     "role": "From slave gladiator to king of Sakaar."
+    },
+    {
+     "role": "The Red King's general, who turns to follow Hulk."
+    },
+    {
+     "role": "The tyrant who wants Hulk dead in the arena."
+    },
+    {
+     "role": "Believes Hulk is the savior Sakaarson."
+    },
+    {
+     "role": "Stone gladiator of the Warbound."
+    },
+    {
+     "role": "Insect gladiator of the Warbound."
+    },
+    {
+     "role": "Nearly executed for ties to the resistance."
+    },
+    {
+     "role": "Forced to fight Hulk, then destroys the obedience disks."
+    },
+    {
+     "role": "Is named in the voice cast list."
+    }
+   ],
+   "note": "The film's own Wikipedia page was merged into the Marvel Animated Features page. The plot and cast were checked against an older version (2019). The Iron Man role is listed in the cast list, and the details of his appearance are inferred from the part where the Avengers send Hulk away."
+  },
+  "thor-tales-of-asgard": {
+   "setIn": "Thor's youth, before Hulk Vs",
+   "synopsis": "Before he has the hammer Mjolnir, young Thor wants to prove himself a warrior. He sneaks out of Asgard with Loki and the Warriors Three to find Surtur's missing sword in Jotunheim. The trip risks restarting the old war between Asgard and Jotunheim.",
+   "ending": "The treasure hunt turns into a danger to all of Asgard. Thor must save Asgard to prove he is worthy of his destiny.",
+   "plot": [
+    "Young Thor longs for adventure. He sneaks off to find Surtur's legendary sword, hidden in Jotunheim.",
+    "With him are Loki, his adopted brother who has just learned magic, and the Warriors Three, Fandral, Hogun and Volstagg, who like to show off more than to meet danger.",
+    "The treasure hunt that seemed harmless turns deadly. Thor must step up to save Asgard from the results of his own trip."
+   ],
+   "facts": [
+    "This is the eighth and final film of the Marvel Animated Features line.",
+    "The film was released on disc in the same month as Marvel Studios' live-action Thor (2011).",
+    "The DVD includes an episode of The Avengers: Earth's Mightiest Heroes titled Thor the Mighty."
+   ],
+   "cast": [
+    {
+     "role": "Young Thor goes looking for Surtur's sword to prove himself."
+    },
+    {
+     "role": "Adopted brother who goes with Thor, his magic still young."
+    },
+    {
+     "role": "Asgardian woman warrior."
+    },
+    {
+     "role": "One of the Warriors Three who goes with Thor."
+    },
+    {
+     "role": "One of the Warriors Three who goes with Thor."
+    },
+    {
+     "role": "One of the Warriors Three who goes with Thor."
+    },
+    {
+     "role": "King of Asgard, Thor's father."
+    },
+    {
+     "role": "Character in the quest."
+    }
+   ],
+   "links": [
+    {
+     "why": "Thor: Tales of Asgard tells of the youth of Thor, Loki and the Warriors Three. Hulk Vs Thor shows these same people many years later, when Loki brings Hulk to Asgard."
+    }
+   ],
+   "note": "The film's own Wikipedia page was merged into the Marvel Animated Features page. Both the old version and the merged one have only a short summary and do not tell the outcome, so the plot and ending are kept general. Algrim's role has no source. The Marvel Animated Features page lists Gary Hartle as supervising director."
+  },
+  "iron-man-anime": {
+   "setIn": "Present day, in Japan",
+   "synopsis": "Tony Stark goes to Japan to build the Arc Station power plant and presents the Iron Man Dio armor to replace himself when he retires. The new armor is taken by the Zodiac organization. Tony must wear his old armor again to fight Zodiac, and finds that the pilot of Iron Man Dio is Ho Yinsen, a friend he thought was dead.",
+   "ending": "The leader of Zodiac is Minister Kuroda in the Rasetsu armor. Chika Tanaka, who turns out to be a Zodiac android, gives her last strength to Iron Man to beat Kuroda and then dies. A few months later Tony finishes Arc Station and goes home.",
+   "runtime": "12 episodes",
+   "plot": [
+    "The Iron Man Dio armor is hacked on its first test flight. Tony puts his old armor on again and beats the Zodiac warrior Scorpio, but the Dio armor disappears.",
+    "In each episode Tony fights a Zodiac android named after a zodiac sign. Captain Nagato Sakurai of the Japan Self-Defense Forces pilots the Ramon Zero armor to help him.",
+    "Episode 4 retells how, five years earlier, Tony was captured and saved by Ho Yinsen. Wolverine drops by to help in one fight. At the end of the episode, Tony sees that the pilot of Iron Man Dio is Yinsen himself.",
+    "Yinsen says he lost his family to terrorism and fell in with Zodiac. He steals Tony's armor and takes over Arc Station. Zodiac abandons Yinsen, and before he dies he advises Tony not to abuse his power.",
+    "Sakurai finds that the Zodiac leader is Minister Kuroda and is killed. Kuroda stages a coup and declares martial law."
+   ],
+   "facts": [
+    "Warren Ellis wrote the story. Madhouse made the animation.",
+    "It is the first of the four Marvel Anime series.",
+    "Adrian Pasdar voices Tony Stark in the English version. He later voiced Iron Man in Heroes United."
+   ],
+   "cast": [
+    {
+     "actor": "Adrian Pasdar (English) / Keiji Fujiwara (Japanese)",
+     "role": "Plans to retire but has to fight Zodiac across Japan."
+    },
+    {
+     "actor": "Kyle Hebert (English) / Hiroaki Hirata (Japanese)",
+     "role": "Old friend who pilots Iron Man Dio for Zodiac."
+    },
+    {
+     "actor": "Laura Bailey (English) / Takako Honda (Japanese)",
+     "role": "Tony's colleague, who turns out to be the android Gemini."
+    },
+    {
+     "actor": "Travis Willingham (English) / Jin Yamanoi (Japanese)",
+     "role": "Pilots Ramon Zero and traces the leader of Zodiac."
+    },
+    {
+     "actor": "Neil Kaplan (English) / Unshō Ishizuka (Japanese)",
+     "role": "Minister of Defense, secret leader of Zodiac."
+    },
+    {
+     "actor": "Eden Riegel (English) / Shizuka Itō (Japanese)",
+     "role": "Reporter who brings the armor to Tony."
+    },
+    {
+     "actor": "Cindy Robinson (English) / Hiroe Oka (Japanese)",
+     "role": "Tony's assistant."
+    },
+    {
+     "actor": "Milo Ventimiglia (English) / Rikiya Koyama (Japanese)",
+     "role": "Helps Iron Man beat the android Taurus in episode 4."
+    }
+   ],
+   "note": "There is no separate Wikipedia page. The Marvel Anime page has its own section for the series. The date listed is the first airing on Animax in Japan. The English version aired on G4 in the US afterward."
+  },
+  "wolverine-anime": {
+   "setIn": "Present day, in Japan and Madripoor",
+   "synopsis": "Mariko Yashida, Logan's lover, is taken back to Tokyo by her father, the boss Shingen Yashida, to marry the yakuza boss Hideki Kurohagi. Logan goes to rescue her and must get past a series of assassins, from Kikyo Mikage to Omega Red.",
+   "ending": "Logan and Yukio kill Shingen, and Yukio dies after confessing to killing Asano. Logan beats Hideki with his own poisoned darts, but Mariko is shot and dies after a last kiss. After the credits, Logan and Kikyo begin their postponed fight.",
+   "runtime": "12 episodes",
+   "plot": [
+    "Logan saves Tesshin Asano from A.I.M. soldiers and learns that Mariko is in Tokyo. He sneaks into the Yashida house, fights Shingen and is drugged by Hideki.",
+    "The assassin Yukio saves Logan and goes with him. The two are treated as Asano's killers, then must face Kikyo Mikage.",
+    "Logan and Yukio stop one of Hideki's shipments, which holds Omega Red. Afterward they learn Shingen has taken Mariko to Madripoor.",
+    "Cyclops flies Logan to Madripoor. Logan meets the girl Min and the teacher Koh, and with them fights the giant statue Vadhaka and then takes the \"Road to Hell\" to the Dragon palace.",
+    "Kikyo keeps his honor and helps Logan beat Vadhaka. Min dies in the fight. Koh sacrifices himself to save Yukio, and Logan crashes the wedding."
+   ],
+   "credits": [
+    "After the last episode: Logan and Kikyo begin the fight that the two had postponed earlier."
+   ],
+   "facts": [
+    "The English version has Milo Ventimiglia voicing Logan.",
+    "Cyclops drops by in episodes 5-6, before the X-Men series in the same line.",
+    "Kikyo Mikage later also appears in the Blade series."
+   ],
+   "cast": [
+    {
+     "actor": "Milo Ventimiglia (English) / Rikiya Koyama (Japanese)",
+     "role": "Gets past a whole criminal organization to save Mariko."
+    },
+    {
+     "actor": "Gwendoline Yeo (English) / Fumiko Orikasa (Japanese)",
+     "role": "Forced to marry Hideki, and dies in Logan's arms."
+    },
+    {
+     "actor": "Kate Higgins (English) / Romi Park (Japanese)",
+     "role": "Saves Logan and goes with him, carrying a guilty secret."
+    },
+    {
+     "actor": "Fred Tatasciore (English) / Hidekatsu Shibata (Japanese)"
+    },
+    {
+     "actor": "Vic Mignogna (English) / Kazuki Yao (Japanese)",
+     "role": "The bloodthirsty groom, the one really behind many of the deaths."
+    },
+    {
+     "actor": "Steve Blum (English) / Masato Hagiwara (Japanese)",
+     "role": "An assassin who becomes an ally out of honor."
+    },
+    {
+     "actor": "JB Blanc (English) / Ryūzaburō Ōtomo (Japanese)",
+     "role": "Old enemy brought in by A.I.M."
+    },
+    {
+     "actor": "Scott Porter (English) / Toshiyuki Morikawa (Japanese)",
+     "role": "Flies Logan and Yukio to Madripoor."
+    }
+   ],
+   "links": [
+    {
+     "why": "Wolverine drops by to help Tony Stark in episode 4 of Iron Man (2010 anime). Wolverine (2011 anime) is a separate series about Logan, still voiced by Milo Ventimiglia in the English version."
+    }
+   ],
+   "note": "There is no separate Wikipedia page. The date listed is the first airing on Animax in Japan. The English version aired on G4 in the US afterward. A few supporting roles in the cast table are tagged as needing better sources."
+  },
+  "x-men-anime": {
+   "setIn": "One year after the death of Jean Grey",
+   "synopsis": "One year after Jean Grey died as Dark Phoenix, the X-Men have broken up. Professor X gathers the team again to go to Japan and find a kidnapped mutant girl, Hisako. They run into the U-Men, who harvest mutants' organs, a strange disease and a new plot by the Inner Circle.",
+   "ending": "Takeo, Xavier's son, loses control and threatens the whole Earth. Hisako, Takeo's only friend, calms him and Takeo passes away peacefully. After the credits, Magneto's plastic prison is broken and he has escaped.",
+   "runtime": "12 episodes",
+   "plot": [
+    "Storm, Wolverine, Beast and then Cyclops follow Professor X to the Tōhoku region to find Hisako Ichiki. They find that the U-Men are taking mutants for their organs.",
+    "The X-Men rescue Hisako, who unleashes a psychic armor. Emma Frost, a former Inner Circle member, joins the team even though Cyclops distrusts her.",
+    "Many mutants get Damon Hall syndrome when they mutate a second time. Beast makes a vaccine. The team stays at the house of Yui Sasaki, Xavier's former lover.",
+    "The assistant Jun Sanada turns out to be Mastermind, leader of the Inner Circle. He once manipulated events around Jean and blamed Emma.",
+    "Yui is holding Takeo, her son with Xavier, a psychic who can bend reality. Mastermind wakes Takeo up to conquer humanity, but is killed by Takeo himself."
+   ],
+   "credits": [
+    "After the last episode: the plastic prison holding Magneto is broken and he has escaped, but nothing follows from it."
+   ],
+   "facts": [
+    "Warren Ellis wrote the screenplay with Mitsutaka Hirota.",
+    "Hisako Ichiki, also known as Armor, is a Japanese character who already existed in the X-Men comics.",
+    "Steve Blum voices Wolverine in this series, unlike Milo Ventimiglia in the Wolverine series."
+   ],
+   "cast": [
+    {
+     "actor": "Scott Porter (English) / Toshiyuki Morikawa (Japanese)",
+     "role": "Leads the team and gets through the pain of losing Jean."
+    },
+    {
+     "actor": "Steve Blum (English) / Rikiya Koyama (Japanese)",
+     "role": "Used by Mastermind with an illusion of Jean to turn on his teammates."
+    },
+    {
+     "actor": "Cam Clarke (English) / Katsunosuke Hori (Japanese)",
+     "role": "Gathers the X-Men again and faces a son he did not know about."
+    },
+    {
+     "actor": "Danielle Nicolet (English) / Aya Hisakawa (Japanese)",
+     "role": "X-Men member who goes to Japan."
+    },
+    {
+     "actor": "Fred Tatasciore (English) / Hideyuki Tanaka (Japanese)",
+     "role": "Makes the vaccine to cure Damon Hall syndrome."
+    },
+    {
+     "actor": "Ali Hillis (English) / Kaori Yamagata (Japanese)",
+     "role": "Leaves the Inner Circle, joins the X-Men and exposes Mastermind."
+    },
+    {
+     "actor": "Stephanie Sheh (English) / Yukari Tamura (Japanese)",
+     "role": "Girl captured by the U-Men, who ends up saving Takeo."
+    },
+    {
+     "actor": "Travis Willingham (English) / Tomokazu Seki, Haruhiko Jō (Japanese)",
+     "role": "Leader of the Inner Circle, disguised as the assistant Jun Sanada."
+    },
+    {
+     "actor": "Steve Staley (English) / Atsushi Abe (Japanese)",
+     "role": "Xavier's son, whose power threatens the planet."
+    },
+    {
+     "actor": "Gwendoline Yeo (English) / Yoshiko Sakakibara (Japanese)",
+     "role": "Takeo's mother, who hires the U-Men to find a cure for her son."
+    }
+   ],
+   "links": [
+    {
+     "why": "In Wolverine (2011 anime), Cyclops flies the X-Men jet carrying Logan to Madripoor. X-Men (2011 anime) puts both on the same X-Men team in Japan."
+    }
+   ],
+   "note": "There is no separate Wikipedia page. The date listed is the first airing on Animax in Japan. The English version aired on G4 in the US afterward."
+  },
+  "blade-anime": {
+   "setIn": "Present day, across Asia",
+   "synopsis": "Blade, a vampire hunter who is half vampire, goes to Japan to hunt Deacon Frost, who killed his mother. The hunt takes him through the Philippines, Sumatra, Madripoor, Vietnam and Cambodia, against the vampire organization Existence as well.",
+   "ending": "Blade beats Frost after Frost transforms himself using Blade's blood. Noah destroys the energy core of the vampire city Armarot. After the credits, Blade in London saves a woman from vampires who worship the Darkhold.",
+   "runtime": "12 episodes",
+   "plot": [
+    "In Japan, Blade realizes Deacon Frost is the one who killed his mother. He kills Hayate, who had been bitten by Frost, and Makoto vows revenge on him.",
+    "Blade travels by train with Noah van Helsing, who raised him. Makoto follows to kill Blade, but ends up saving him from the Mandurugo and gradually becomes a companion.",
+    "Blade follows Frost's trail to the Philippines and Sumatra. In Madripoor, he teams up with Wolverine.",
+    "In Vietnam, Blade fights Kikyo Mikage and learns the last sword stance from his former teacher Tanba, who was turned into a vampire by Frost. Frost captures Blade to study why he can stand sunlight.",
+    "Frost bites Makoto. Blade has to finish her before she turns into a vampire. The final battle breaks out in the vampire city Armarot."
+   ],
+   "credits": [
+    "After the last episode: Blade in London saves a woman from a group of vampires who follow the Darkhold. The scene does not set up any part."
+   ],
+   "facts": [
+    "Kenta Fukasaku, son of the director Kinji Fukasaku, wrote the story.",
+    "Harold Perrineau voices Blade in the English version.",
+    "This is the last of the four Marvel Anime series."
+   ],
+   "cast": [
+    {
+     "actor": "Harold Perrineau (English) / Akio Ōtsuka (Japanese)",
+     "role": "Hunts Deacon Frost across Asia."
+    },
+    {
+     "actor": "JB Blanc (English) / Tsutomu Isobe (Japanese)",
+     "role": "Wants to use Blade's blood to create vampires who can walk in the sun."
+    },
+    {
+     "actor": "Kim Mai Guest (English) / Maaya Sakamoto (Japanese)",
+     "role": "From enemy to companion, bitten by Frost."
+    },
+    {
+     "actor": "Troy Baker (English) / Osamu Saka (Japanese)",
+     "role": "The foster father, who destroys Armarot's energy core."
+    },
+    {
+     "actor": "Steve Blum (English) / Masato Hagiwara (Japanese)",
+     "role": "Fights Blade, then stands beside him in the final battle."
+    },
+    {
+     "actor": "Milo Ventimiglia (English) / Rikiya Koyama (Japanese)",
+     "role": "Teams up with Blade in Madripoor, then goes to look for A.I.M."
+    }
+   ],
+   "links": [
+    {
+     "why": "Kikyo Mikage is Logan's honorable opponent in Wolverine (2011 anime). In Blade (2011 anime), Kikyo fights Blade and then joins his side, and Wolverine also drops by to help."
+    }
+   ],
+   "note": "There is no separate Wikipedia page. The date listed is the first airing on Animax in Japan. The English version aired on G4 in the US afterward. The G4 airing date in the US is not specified."
+  },
+  "the-marvel-super-heroes-1966": {
+   "setIn": "The 1960s",
+   "synopsis": "The first TV series about Marvel characters. Each half-hour episode has three seven-minute segments about one of five heroes: Captain America, Hulk, Iron Man, Thor and Sub-Mariner. The show uses the actual comic book art, with only the lips, eyes or limbs moving.",
+   "ending": "There is no overall ending. Each segment retells separate comic stories of its character, running 65 episodes from September to December 1966.",
+   "director": "Ray Patterson, Grant Simmons, Sid Marcus and many others",
+   "runtime": "65 episodes (195 segments)",
+   "plot": [
+    "The Captain America segment tells Cap's origin, his fight with Red Skull and Baron Zemo, and how Cap is found by the Avengers.",
+    "The Hulk, Iron Man, Thor and Sub-Mariner segments also adapt issues of the 1960s comics, keeping the dialogue and the art of Jack Kirby, Steve Ditko and Don Heck almost unchanged.",
+    "The Avengers appear in several episodes, from the first team to the team with Hawkeye, Quicksilver and Scarlet Witch.",
+    "The early X-Men appear in one Sub-Mariner episode. The episode was originally adapted from a Fantastic Four story, but the producers did not have the Fantastic Four rights, so they replaced them with the X-Men."
+   ],
+   "facts": [
+    "This is the first TV series based on Marvel characters.",
+    "Grantray-Lawrence Animation made the show, with only the Thor segments handed to Paramount Cartoon Studios.",
+    "Grantray-Lawrence once wanted the Fantastic Four but Marvel would not sell the rights. The group later reached screens with Hanna-Barbera in 1967."
+   ],
+   "cast": [
+    {
+     "role": "Main character of the Captain America segment. Cowan is also the narrator."
+    },
+    {
+     "role": "Main character of The Incredible Hulk segment."
+    },
+    {
+     "role": "Main character of the Iron Man segment."
+    },
+    {
+     "role": "Main character of The Mighty Thor segment."
+    },
+    {
+     "role": "Main character of The Sub-Mariner segment."
+    },
+    {
+     "role": "Thor's constant enemy."
+    }
+   ],
+   "note": "The cast list on Wikipedia is tagged as incomplete. Each local station aired it at a different time. The date listed is the premiere date according to Wikipedia."
+  },
+  "fantastic-four-1967": {
+   "setIn": "The 1960s",
+   "synopsis": "The first animated series about the Fantastic Four, made by Hanna-Barbera and aired on Saturday mornings on ABC. The super hero family faces enemies from the comics like Doctor Doom, Mole Man, Galactus and Diablo.",
+   "ending": "There is no overall ending. In the last episode, an impostor poses as a Hollywood director to lure the whole team to an island full of traps, and they get through it.",
+   "runtime": "20 episodes",
+   "plot": [
+    "Each episode is a separate story. Mole Man traps the team on an island and plans to flood the big cities.",
+    "In Transylvania, Ben accidentally frees Diablo and is brainwashed by him, then he and the team lock Diablo up again.",
+    "The episode The Way It All Began retells Reed meeting Victor, the accident that disfigures Victor and the space flight that creates the Fantastic Four.",
+    "The episode Galactus brings Galactus and Silver Surfer to the screen, adapted from the comics of the time."
+   ],
+   "facts": [
+    "Alex Toth designed the characters.",
+    "The show was rerun on ABC three years after new episodes ended.",
+    "The series came about because Hanna-Barbera's agent saw his son reading Fantastic Four comics."
+   ],
+   "cast": [
+    {
+     "role": "Team leader, a scientist."
+    },
+    {
+     "role": "The team's invisible member."
+    },
+    {
+     "role": "The stone member of the team, brainwashed by Diablo in one episode."
+    },
+    {
+     "role": "The team's fiery member."
+    },
+    {
+     "role": "Reed's old enemy from college."
+    },
+    {
+     "role": "The planet eater in the Galactus episode."
+    }
+   ],
+   "note": "Wikipedia does not list a director, so it is left empty. The Human Torch actor's name is given as Jac Flounders in the infobox and Jac Flanders in the cast section."
+  },
+  "the-new-fantastic-four-1978": {
+   "setIn": "The 1970s",
+   "synopsis": "The second Fantastic Four series, made by DePatie-Freleng for NBC. Human Torch is absent because the character rights were at Universal, so the team gets the robot H.E.R.B.I.E. instead. Reed, Sue, Ben and H.E.R.B.I.E. fight Doctor Doom, Magneto, Mole Man and many others.",
+   "ending": "There is no overall ending. In the last episode, Reed finds the Negative Zone and accidentally lets Blastaar into Earth.",
+   "runtime": "13 episodes",
+   "plot": [
+    "An alien ship carrying a giant monster crashes and heads for New York. The team must hold it off before a second ship arrives.",
+    "Magneto challenges Reed for leadership, wins, then makes the team commit crimes under the cover of good deeds.",
+    "The team meets Medusa and the Inhumans in the Alps, fights Mole Man, and is forced by Doctor Doom to travel back in time to find Blackbeard's treasure.",
+    "Doctor Doom blackmails America to be made its leader, and the whole team must stop him."
+   ],
+   "facts": [
+    "H.E.R.B.I.E. was created just for this series, and only then entered the comics.",
+    "Stan Lee wrote most of the scripts.",
+    "Disney has owned the series since 2001, when it bought Fox Kids Worldwide."
+   ],
+   "cast": [
+    {
+     "role": "Team leader, who opens the door to the Negative Zone in the last episode."
+    },
+    {
+     "role": "The team's invisible member."
+    },
+    {
+     "role": "Taken by aliens to compete on the Moon."
+    },
+    {
+     "role": "The robot who replaces Human Torch."
+    },
+    {
+     "role": "Blackmails America to take power."
+    }
+   ],
+   "note": "The on-screen title is The Fantastic Four."
+  }
+ }
+}

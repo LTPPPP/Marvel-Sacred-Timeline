@@ -1,0 +1,638 @@
+{
+ "characters": {
+  "elektra-fox": {
+   "bio": "Sai-wielding assassin played by Jennifer Garner, who returns in The Void in Deadpool & Wolverine.",
+   "origin": "Elektra is the daughter of the billionaire Nikolas Natchios. After her father is killed by Bullseye, she believes Daredevil is the culprit and hunts him, then is gravely wounded by Bullseye. Her own 2005 film shows her being resurrected and becoming a hired assassin.",
+   "powers": "A normal human trained in martial arts from childhood, skilled with a pair of sai. The film Elektra shows her being resurrected by Stick and taught the Kimagure martial art.",
+   "family": "Her father is the billionaire Nikolas Natchios. Her mother was killed when she was young. Matt Murdock is the man she loves.",
+   "comics": "Elektra debuted in Daredevil #168 (1981) by Frank Miller."
+  },
+  "kingpin-fox": {
+   "bio": "Crime boss played by Michael Clarke Duncan."
+  },
+  "bullseye-fox": {
+   "bio": "Irish assassin who never misses a throw."
+  },
+  "foggy-nelson-fox": {
+   "bio": "Matt's partner."
+  },
+  "ben-urich-fox": {
+   "bio": "Journalist investigating Daredevil."
+  },
+  "karen-page-fox": {
+   "bio": "Office secretary for Matt and Foggy."
+  },
+  "stick-fox": {
+   "bio": "Blind leader of the Chaste."
+  },
+  "abby-miller": {
+   "bio": "Girl called the \"Treasure\" of the martial arts world."
+  },
+  "mark-miller": {
+   "bio": "Abby's father."
+  },
+  "kirigi": {
+   "bio": "Top assassin of The Hand."
+  },
+  "typhoid-fox": {
+   "bio": "Female assassin who spreads poison."
+  },
+  "hulk-2003": {
+   "bio": "Ang Lee's Hulk, a story about family trauma."
+  },
+  "betty-ross-2003": {
+   "bio": "Scientist, Bruce's former lover."
+  },
+  "thaddeus-ross-2003": {
+   "bio": "General who hunts the Hulk."
+  },
+  "david-banner": {
+   "bio": "Father who experiments on his own son."
+  },
+  "glenn-talbot-2003": {
+   "bio": "Opportunistic military contractor."
+  },
+  "ghost-rider": {
+   "bio": "Motorcycle stuntman who carries the Spirit of Vengeance.",
+   "origin": "Johnny Blaze is a stunt motorcycle rider. When young, he sells his soul to Mephistopheles to save his father, who has cancer. Many years later, the demon collects his debt and turns him into the Ghost Rider, a hunter of sinful souls.",
+   "powers": "The curse turns him into a flaming skeleton with supernatural strength, a chain of fire and a flaming motorcycle. His Penance Stare makes evildoers feel all the suffering they have caused.",
+   "family": "His father is Barton Blaze. His lover is Roxanne Simpson.",
+   "comics": "Debuted in Marvel Spotlight #5 (1972) by Gary Friedrich, Roy Thomas and Mike Ploog."
+  },
+  "roxanne-simpson": {
+   "bio": "Reporter, Johnny's love."
+  },
+  "blackheart": {
+   "bio": "Mephistopheles's rebellious son."
+  },
+  "mephisto-ghost-rider": {
+   "bio": "Demon who makes the deal that creates the Ghost Rider. Not related to the MCU's Mephisto.",
+   "origin": "Mephistopheles is a devil who specializes in making deals to buy souls. He tricks Johnny Blaze into selling his soul, then turns him into the Ghost Rider. In the second film, he goes by the name Roarke and looks for a child to use as a new body.",
+   "powers": "He has a devil's power, soul contracts and the ability to take human form.",
+   "family": "In the first film, his son is Blackheart. In the second film, the boy Danny is his child with a woman who once made a deal.",
+   "comics": "Mephisto debuted in The Silver Surfer #3 (1968) by Stan Lee and John Buscema."
+  },
+  "caretaker-ghost-rider": {
+   "bio": "The earlier Western Ghost Rider."
+  },
+  "danny-ketch": {
+   "bio": "Boy with demon blood."
+  },
+  "moreau-gr": {
+   "bio": "Warrior monk."
+  },
+  "blackout-gr": {
+   "bio": "Mercenary with the power of decay."
+  },
+  "nadya-ketch": {
+   "bio": "Danny's mother."
+  },
+  "punisher-2004": {
+   "bio": "The Punisher played by Thomas Jane."
+  },
+  "howard-saint": {
+   "bio": "Businessman who launders money in Tampa."
+  },
+  "livia-saint": {
+   "bio": "Howard's wife, who demands brutal revenge."
+  },
+  "quentin-glass": {
+   "bio": "Saint's right-hand man."
+  },
+  "joan-punisher": {
+   "bio": "Wounded neighbor whom Frank protects."
+  },
+  "punisher-war-zone": {
+   "bio": "The Punisher played by Ray Stevenson."
+  },
+  "jigsaw-war-zone": {
+   "bio": "Gangster with a patchwork face."
+  },
+  "loony-bin-jim": {
+   "bio": "Cannibal psychopath, Jigsaw's brother."
+  },
+  "microchip-war-zone": {
+   "bio": "The man who supplies the Punisher with weapons."
+  },
+  "budiansky": {
+   "bio": "FBI agent who hunts the Punisher."
+  },
+  "daredevil": {
+   "bio": "Blind lawyer who protects Hell's Kitchen. The same man from the Netflix series through No Way Home, She-Hulk, Echo and Born Again.",
+   "origin": "Matt Murdock is blinded when chemicals splash his eyes while he is saving an old man. His father, the boxer Jack Murdock, is killed for refusing to throw a fight. Trained by Stick, he is a lawyer by day and Daredevil by night, protecting Hell's Kitchen.",
+   "powers": "The chemicals blind him, but his other senses are heightened beyond normal humans, letting him 'see' the world like radar. Stick taught him martial arts, and he uses a billy club.",
+   "family": "His father is Jack Murdock and his mother is Maggie, a nun. Foggy Nelson and Karen Page are his closest friends. Stick is his teacher.",
+   "comics": "Daredevil debuted in Daredevil #1 (1964) by Stan Lee and Bill Everett."
+  },
+  "kingpin": {
+   "bio": "New York crime boss, Daredevil's rival, who becomes mayor in Born Again.",
+   "origin": "Wilson Fisk is abused by his father as a child and kills him, with his mother helping to hide it. Grown up, he wants to buy all of Hell's Kitchen, level it and rebuild it his way, so he clashes with Matt Murdock both in court and on the streets. Defeated by Daredevil, he goes to Rikers, then becomes an FBI informant to get house arrest and takes the title Kingpin. Later, in Born Again, he becomes mayor of New York.",
+   "powers": "No superpowers. He has a huge frame, physical strength and a mind for organizing crime.",
+   "family": "His wife is Vanessa Marianna-Fisk. His mother was beaten by his father.",
+   "comics": "Debuted in The Amazing Spider-Man #50 (1967) by Stan Lee and John Romita Sr."
+  },
+  "karen-page": {
+   "bio": "Journalist and Matt's partner, the one who understands Frank Castle best.",
+   "origin": "Karen Page is an office worker who discovers wrongdoing at the company Union Allied, then is framed for murder and nearly assassinated. Matt Murdock and Foggy Nelson help her, and she works as their legal assistant. She shoots James Wesley dead in self-defense. After learning Matt's secret identity and after Ben Urich is killed by Fisk, she quits and becomes a reporter.",
+   "powers": "No superpowers. She is an investigative journalist.",
+   "family": "Close to Matt Murdock and Foggy Nelson.",
+   "comics": "Debuted in Daredevil #1 (1964) by Stan Lee and Bill Everett."
+  },
+  "foggy-nelson": {
+   "bio": "Matt's best friend and law partner, killed by Bullseye at the start of Born Again.",
+   "origin": "Franklin 'Foggy' Nelson is Matt's roommate at Columbia law school. The two set up the firm Nelson & Murdock in Hell's Kitchen. Foggy is shot dead by Bullseye at the start of Born Again.",
+   "powers": "A normal human, a lawyer.",
+   "family": "His family works as butchers. Matt Murdock is his best friend, Karen Page is a close friend and Marci Stahl is his lover.",
+   "comics": "Foggy Nelson debuted in Daredevil #1 (1964) by Stan Lee and Bill Everett."
+  },
+  "punisher": {
+   "bio": "Former Marine who punishes criminals after losing his family.",
+   "origin": "Frank Castle is a vigilante who is determined to clean up Hell's Kitchen by any means, including killing, so the press calls him the Punisher. He becomes the Punisher after his wife and children are murdered by criminals. He appears from season 2 of Daredevil, then gets his own series, The Punisher.",
+   "powers": "No superpowers. He uses guns, tactics and close combat.",
+   "family": "His wife is Maria Castle. His two children are Lisa and Frank Jr., both murdered.",
+   "comics": "Debuted in The Amazing Spider-Man #129 (1974) by Gerry Conway, John Romita Sr. and Ross Andru."
+  },
+  "elektra": {
+   "bio": "Matt's former lover, trained as a weapon and resurrected by The Hand.",
+   "origin": "Elektra Natchios is trained by Stick from childhood and is Matt's college love. She is actually the 'Black Sky', the weapon The Hand is seeking. After she dies, she is resurrected by The Hand and loses her memory, then meets Matt again in The Defenders.",
+   "powers": "A master fighter and assassin who uses a pair of sai. As the Black Sky, she is stronger after being resurrected.",
+   "family": "Stick is her trainer. Matt Murdock is the man she loves.",
+   "comics": "Elektra debuted in Daredevil #168 (1981) by Frank Miller."
+  },
+  "bullseye": {
+   "bio": "Former FBI agent who hits anything he throws at, once turned into a fake Daredevil by Fisk.",
+   "origin": "Benjamin 'Dex' Poindexter is an FBI agent with borderline personality disorder. Fisk manipulates him into wearing a Daredevil suit to commit crimes, ruining Matt's reputation. In Born Again, he shoots Foggy Nelson dead.",
+   "powers": "A normal human with near-perfect aim, who can throw any object and hit the target. He also has military and martial arts training.",
+   "comics": "Bullseye debuted in Daredevil #131 (1976) by Marv Wolfman and John Romita Sr. In the comics his real first name is Lester (surname unknown), and Benjamin Poindexter is only an alias."
+  },
+  "claire-temple": {
+   "bio": "Nurse who connects the street-level heroes to one another.",
+   "origin": "Claire Temple is a nurse in Hell's Kitchen who finds the wounded Matt Murdock in a dumpster and treats him. She goes on to help Jessica Jones, Luke Cage and Danny Rand in turn. She is the thread connecting the Defenders heroes.",
+   "powers": "A normal human, a nurse with emergency experience. She learns more martial arts from Colleen Wing.",
+   "family": "Her mother is Soledad Temple. Luke Cage is the man she loves.",
+   "comics": "Claire Temple debuted in Luke Cage, Hero for Hire #2 (1972) by Archie Goodwin, George Tuska and John Romita Sr. In the comics she is a doctor."
+  },
+  "vanessa-fisk": {
+   "bio": "Kingpin's wife, both his weakness and his accomplice.",
+   "origin": "Vanessa Marianna is an art dealer in New York who meets Wilson Fisk when he visits her gallery. She accepts who Fisk really is, marries him and gradually becomes his accomplice. When Fisk is away, she runs his criminal empire herself.",
+   "powers": "A normal human with no superpowers. She is smart, decisive and good at running things.",
+   "family": "She is the wife of Wilson Fisk (Kingpin).",
+   "comics": "Debuted in The Amazing Spider-Man #70 (1969) by Stan Lee and John Romita Sr. In the comics, she objects to her husband's illegal work, while the screen version takes an active part."
+  },
+  "jessica-jones": {
+   "bio": "Super-strong private detective who survived Kilgrave.",
+   "origin": "Jessica Jones is in a car accident as a child that kills her parents and her, but she is revived. She is taken in by Dorothy Walker. Kilgrave once controlled her for eight months and made her kill Reva Connors, Luke Cage's wife. After that she quits being a hero and opens the detective firm Alias Investigations.",
+   "powers": "She has superhuman strength and the ability to fly, from experiments by Karl Malus after the car accident.",
+   "family": "Her adoptive mother is Dorothy Walker and her adoptive sister is Trish Walker. She once had a relationship with Luke Cage.",
+   "comics": "Debuted in Alias #1 (2001) by Brian Michael Bendis and Michael Gaydos."
+  },
+  "kilgrave": {
+   "bio": "Man who can order anyone with his words."
+  },
+  "trish-walker": {
+   "bio": "Jessica's adoptive sister, who goes from hero to killer.",
+   "origin": "Patricia \"Trish\" Walker is a former model and the child star \"Patsy\", now a radio host. She is jealous that Jessica has superpowers and does not use them, so she seeks out Karl Malus, who gave Jessica her powers. In season 3 of Jessica Jones, she becomes the killer vigilante Hellcat and is sent to the Raft prison.",
+   "powers": "Karl Malus's experiments give her superpowers. Before that, she used Simpson's combat-enhancing inhaler.",
+   "family": "Jessica Jones's adoptive sister and close friend. Her mother is Dorothy Walker.",
+   "comics": "Debuted as Patsy Walker in Miss America Magazine #2 (1944) by Stuart Little and Ruth Atkinson. The Hellcat version debuted in The Avengers #144 (1976)."
+  },
+  "luke-cage": {
+   "bio": "Harlem hero with unbreakable skin.",
+   "origin": "Carl Lucas is a former prisoner given superhuman strength and impenetrable skin, who now fights crime as Luke Cage. Jessica Jones meets him while investigating a case. After that he gets his own series in Harlem and investigates The Hand with Danny Rand in The Defenders.",
+   "powers": "He has superhuman strength and impenetrable skin.",
+   "family": "His wife is Reva Connors, killed by Jessica Jones while she was controlled by Kilgrave. His companion is Danny Rand.",
+   "comics": "Debuted in Luke Cage, Hero for Hire #1 (1972) by Archie Goodwin, George Tuska, Roy Thomas and John Romita Sr. In the comics he gets his power from an experiment while wrongly imprisoned."
+  },
+  "malcolm-ducasse": {
+   "bio": "Jessica's neighbor and assistant.",
+   "origin": "Malcolm Ducasse is Jessica Jones's neighbor. He is made a drug addict by Kilgrave, and Jessica helps him get clean. After that he works as a partner at Alias Investigations, and for a time moves to the law firm Hogarth & Associates. At the end of the series, Jessica hands the keys to Alias Investigations to him.",
+   "powers": "No superpowers. He is skilled at investigation.",
+   "family": "Close friend and colleague of Jessica Jones. He once loved Zaya Okonjo and Trish Walker.",
+   "comics": "A new character created by the Jessica Jones series, inspired only by a few characters in the comics."
+  },
+  "jeri-hogarth": {
+   "bio": "Powerful lawyer who appears in several Netflix series.",
+   "origin": "Jeryn \"Jeri\" Hogarth is a powerful lawyer, an ally of Jessica Jones who often hires her to investigate. She is a senior partner of the firm Hogarth, Chao & Benowitz in Manhattan and once interned in the legal department of Rand Enterprises. She appears in Jessica Jones, Daredevil, Iron Fist and The Defenders.",
+   "powers": "No superpowers. She is a lawyer.",
+   "family": "Her ex-wife is Wendy Ross-Hogarth.",
+   "comics": "Based on Jeryn Hogarth, who debuted in Iron Fist #6 (1976) by Chris Claremont and John Byrne. In the comics the character is male, and the series changed the character to female."
+  },
+  "alisa-jones": {
+   "bio": "Jessica's mother, with powers and a rage that is hard to control."
+  },
+  "misty-knight": {
+   "origin": "Mercedes \"Misty\" Knight is a detective at the 29th Precinct in Harlem, partner of Rafael Scarfe, with a strong sense of justice and a determination to learn about Luke Cage. She loses her right arm in a clash with Bakuto. Claire Temple and Colleen Wing help her through it, then Danny Rand and Colleen give her a robotic arm.",
+   "powers": "No superpowers. She can read a crime scene and work out how the case unfolded, and she has the robotic arm.",
+   "family": "Ally of Danny Rand and Colleen Wing.",
+   "comics": "Debuted in Marvel Premiere #21 (1975) by Jenny Blake Isabella and Arvell Jones."
+  },
+  "mariah-dillard": {
+   "bio": "Politician turned crime boss of the Stokes family."
+  },
+  "cottonmouth": {
+   "bio": "Nightclub owner and gun-running boss."
+  },
+  "shades": {
+   "bio": "Behind-the-scenes manipulator at Mariah's side."
+  },
+  "diamondback": {
+   "bio": "Luke's half-brother, who has nursed a grudge since childhood."
+  },
+  "bushmaster": {
+   "bio": "Jamaican boss who wants his family's honor back."
+  },
+  "iron-fist": {
+   "bio": "Billionaire who carries the power of K'un-Lun's dragon Shou-Lao.",
+   "origin": "Danny Rand is a billionaire, a Buddhist monk, co-CEO of Rand Enterprises and a kung fu fighter who can call up the mystical power of the Iron Fist. He teams up with Luke Cage to investigate The Hand in The Defenders. After that, he and Colleen Wing give Misty Knight a robotic arm and help Luke find Bushmaster.",
+   "powers": "He is skilled in kung fu and can call up the mystical power of the Iron Fist.",
+   "family": "An orphan. His companions are Luke Cage and Colleen Wing.",
+   "comics": "Debuted in Marvel Premiere #15 (1974) by Roy Thomas and Gil Kane."
+  },
+  "colleen-wing": {
+   "bio": "Swordswoman formerly of The Hand, who later carries the power of the Iron Fist.",
+   "origin": "Colleen Wing is the owner of a dojo in New York, raised by Bakuto of The Hand. When she learns the truth about The Hand, she turns her back on it and fights beside Danny Rand. At the end of Iron Fist season 2, she receives the power of the Iron Fist.",
+   "powers": "A normal human, a master of the katana and martial arts. Later she has the limbs of the Iron Fist.",
+   "family": "Danny Rand is her lover. Bakuto is her former teacher.",
+   "comics": "Colleen Wing debuted in Marvel Premiere #19 (1974) by Doug Moench and Larry Hama."
+  },
+  "ward-meachum": {
+   "bio": "Director of Rand, who goes from Danny's rival to his friend."
+  },
+  "joy-meachum": {
+   "bio": "Ward's sister, torn between friendship and hatred."
+  },
+  "davos": {
+   "bio": "Danny's brother-in-arms, who believes he is the one worthy of being the Iron Fist."
+  },
+  "harold-meachum": {
+   "bio": "Man resurrected by The Hand, who poisons his own family."
+  },
+  "alexandra-reid": {
+   "bio": "One of the five fingers of The Hand."
+  },
+  "stick": {
+   "bio": "Blind master of the Chaste, teacher of Matt and Elektra.",
+   "origin": "Stick is a mysterious martial arts master over 90 years old and the teacher of Matt Murdock. He is the leader of the organization the Chaste, which is fighting The Hand to stop it from getting the Black Sky.",
+   "powers": "He is a master martial artist despite being blind.",
+   "family": "Teacher of Matt Murdock.",
+   "comics": "Debuted in Daredevil #176 (1981) by Frank Miller."
+  },
+  "micro": {
+   "bio": "Former NSA analyst who helps the Punisher."
+  },
+  "billy-russo": {
+   "bio": "Comrade in arms who betrays Frank."
+  },
+  "dinah-madani": {
+   "bio": "Homeland Security agent, later at the CIA."
+  },
+  "curtis-hoyle": {
+   "bio": "Former medic who runs a veterans' support group.",
+   "origin": "Curtis Hoyle is a former U.S. Navy medic who lost the lower part of his left leg in combat. He runs a therapy group for veterans and is a close friend of Frank Castle.",
+   "powers": "A normal human with medic expertise.",
+   "family": "Frank Castle is his close friend and former comrade."
+  },
+  "amy-bendix": {
+   "bio": "Homeless teenage girl whom Frank protects."
+  },
+  "john-pilgrim": {
+   "bio": "Assassin who tries to leave his past behind for his children."
+  },
+  "edwin-jarvis": {
+   "bio": "Howard Stark's human butler, the inspiration for the A.I. J.A.R.V.I.S. Appears in Avengers: Endgame.",
+   "origin": "Edwin Jarvis is Howard Stark's English butler. He assists Peggy Carter on her secret missions after the war. Tony Stark names the A.I. J.A.R.V.I.S. after him.",
+   "powers": "A normal human, a devoted butler who once served in the British military.",
+   "family": "His wife is Ana Jarvis. Howard Stark is his employer and friend, and Peggy Carter is a close friend.",
+   "comics": "Edwin Jarvis debuted in Tales of Suspense #59 (1964) by Stan Lee and Jack Kirby. In the comics he is the Avengers' butler."
+  },
+  "daniel-sousa": {
+   "bio": "SSR agent who loves Peggy, later saved from death by Coulson's team.",
+   "origin": "Daniel Sousa is a World War II veteran with a leg wound who becomes an SSR agent. He trusts and loves Peggy Carter. In 1955, he is saved from an assassination by Coulson's team and follows them through timelines.",
+   "powers": "A normal human, a trained spy. He walks with a crutch because of a war wound.",
+   "family": "Peggy Carter was once the woman he loved. Later he has feelings for Daisy Johnson."
+  },
+  "jack-thompson": {
+   "bio": "SSR agent who values his reputation."
+  },
+  "dottie-underwood": {
+   "bio": "Soviet female assassin, a forerunner of the Black Widows."
+  },
+  "whitney-frost": {
+   "bio": "Hollywood star and physics genius possessed by Zero Matter."
+  },
+  "melinda-may": {
+   "bio": "Veteran agent nicknamed \"The Cavalry\".",
+   "origin": "Melinda May is a S.H.I.E.L.D. pilot and weapons expert, called \"the Cavalry\" against her wishes after a mission in Bahrain. There, she saved her team by killing an Inhuman girl named Katya Belyakov. She watches Coulson for Nick Fury, then serves as deputy when Coulson leads S.H.I.E.L.D. At the end of the series, she teaches at the Coulson Academy.",
+   "powers": "She is a pilot and weapons expert. In season 7, after being resurrected by Simmons, she has the ability to sense emotions.",
+   "family": "Close to Phil Coulson and in a romantic relationship with him from the middle of season 5. Treats Daisy like family.",
+   "comics": "A character created by the series Agents of S.H.I.E.L.D. (2013), only later brought into the comics."
+  },
+  "quake": {
+   "bio": "Hacker Skye, who turns out to be an Inhuman who creates tremors.",
+   "origin": "Daisy Johnson is born in China, the child of Calvin Johnson and his Inhuman wife Jiaying, but is taken by a S.H.I.E.L.D. agent and grows up as an orphan. As Skye, she becomes a hacktivist and then is recruited into S.H.I.E.L.D. by Coulson. When she accidentally comes into contact with Terrigen Mist, she gains the power to cause earthquakes. Later she forms the Secret Warriors and becomes known to the public as Quake.",
+   "powers": "As an Inhuman, Terrigen Mist awakens her earthquake power. She is also a hacker and an agent trained by Ward and then May.",
+   "family": "Her father is Calvin Johnson and her mother is Jiaying. Her half-sister is Kora. Her lovers are Lincoln Campbell and later Daniel Sousa.",
+   "comics": "Debuted in Secret War #2 (2004) by Brian Michael Bendis and Gabriele Dell'Otto."
+  },
+  "leo-fitz": {
+   "bio": "Engineer of Coulson's team, Simmons's husband.",
+   "origin": "Leo Fitz is a young S.H.I.E.L.D. engineer who meets Jemma Simmons at the S.H.I.E.L.D. Academy and is brought onto the team by Phil Coulson. At the end of season 1, he sacrifices himself to save Simmons when Grant Ward drops them into the sea, and suffers brain damage from lack of oxygen. In the virtual world of the Framework, he becomes \"The Doctor\", Hydra's ruthless second in command. At the end of the series, he retires with Simmons to raise their daughter.",
+   "powers": "No superpowers. He is an engineer and inventor who built many of S.H.I.E.L.D.'s main devices and weapons.",
+   "family": "Husband of Jemma Simmons, father of Alya. Deke Shaw is the grandson of him and Simmons.",
+   "comics": "A character created by the series Agents of S.H.I.E.L.D. (2013), only later brought into the comics."
+  },
+  "jemma-simmons": {
+   "bio": "Biochemist of Coulson's team, Fitz's wife.",
+   "origin": "Jemma Simmons is one of S.H.I.E.L.D.'s top scientists, brought onto Phil Coulson's team together with Leo Fitz. At the end of season 2, she is swallowed by the Kree Monolith and trapped for six months on a desolate planet before Fitz rescues her. From a young scientist, she gradually becomes one of the most veteran agents, including in the field. At the end of the series, she retires with Fitz to raise their daughter Alya.",
+   "powers": "No superpowers. She is a science expert, especially in biology.",
+   "family": "Wife of Leo Fitz, mother of Alya. Deke Shaw is her grandson.",
+   "comics": "A character created by the series Agents of S.H.I.E.L.D. She first entered the main comics in S.H.I.E.L.D. vol. 3 #1 by Mark Waid and Carlos Pacheco."
+  },
+  "grant-ward": {
+   "bio": "Double-crossing Hydra agent, later a host for Hive."
+  },
+  "mack-mackenzie": {
+   "bio": "Mechanic who becomes director of S.H.I.E.L.D.",
+   "origin": "Alphonso \"Mack\" Mackenzie is a S.H.I.E.L.D. mechanic under Robert Gonzales, a founding member of the \"real S.H.I.E.L.D.\" faction and planted in Coulson's team. Controlled by Kree technology for a time, he grows more suspicious of aliens and superpowers, but Coulson persuades him to stay. After Coulson's death, Mack becomes the new director of S.H.I.E.L.D. and still leads the organization from a new Helicarrier after beating the Chronicoms.",
+   "powers": "No superpowers. He is a mechanic and field agent.",
+   "family": "His daughter Hope died right after birth and lives only in the virtual world of the Framework.",
+   "comics": "Inspired by a character who debuted in Nick Fury vs. S.H.I.E.L.D. #3."
+  },
+  "yo-yo-rodriguez": {
+   "bio": "Super-fast Inhuman who returns to her starting spot after one heartbeat.",
+   "origin": "Elena Rodriguez is a Colombian with Inhuman genes, activated after contact with Terrigen crystals. She joins S.H.I.E.L.D. and becomes a core member of Phil Coulson's team. She loses both arms in the fight with the android AIDA and then uses robotic arms.",
+   "powers": "Inhuman genes let her run at super speed, but after each heartbeat she snaps back to where she started. Later she uses robotic arms and learns to overcome that limit.",
+   "family": "She is the lover of Alphonso \"Mack\" Mackenzie.",
+   "comics": "Debuted in The Mighty Avengers #13 (2008) by Brian Michael Bendis and Alex Maleev."
+  },
+  "ghost-rider-robbie-reyes": {
+   "bio": "Mechanic who carries the Spirit of Vengeance and drives a flaming car."
+  },
+  "black-bolt": {
+   "bio": "King of the Inhumans, whose whisper alone is destructive."
+  },
+  "medusa": {
+   "bio": "Inhuman queen who controls her hair."
+  },
+  "karnak": {
+   "bio": "Advisor who sees the flaw in everything."
+  },
+  "gorgon": {
+   "bio": "Hoofed commander of the royal guard."
+  },
+  "crystal-inhumans": {
+   "bio": "Medusa's sister who controls the four elements."
+  },
+  "louise-fisher": {
+   "bio": "Aerospace engineer who believes there is life on the Moon."
+  },
+  "alex-wilder": {
+   "bio": "Mastermind leader of the Runaways."
+  },
+  "nico-minoru": {
+   "bio": "Goth witch of the Runaways."
+  },
+  "karolina-dean": {
+   "bio": "Glowing alien hybrid."
+  },
+  "gert-yorkes": {
+   "bio": "Activist who keeps the dinosaur Old Lace."
+  },
+  "chase-stein": {
+   "bio": "Athlete and inventor."
+  },
+  "molly-hernandez": {
+   "bio": "The super-strong youngest of the group."
+  },
+  "jonah-runaways": {
+   "bio": "Alien who feeds himself on Pride's sacrifices."
+  },
+  "morgan-le-fay": {
+   "bio": "Ancient sorceress who wants to rule the present."
+  },
+  "dagger": {
+   "bio": "Girl who throws knives of light, paired with Cloak.",
+   "origin": "Tandy Bowen grows up in New Orleans. In 2009, the Roxxon rig explosion gives powers to her and Tyrone Johnson. Many years later, the two meet again and fight together.",
+   "powers": "The Roxxon rig explosion gave her light powers: she creates daggers of light and sees other people's hope when she touches them.",
+   "family": "Her mother is Melissa Bowen. Tyrone Johnson is the man she loves.",
+   "comics": "Dagger debuted in Peter Parker, the Spectacular Spider-Man #64 (1982) by Bill Mantlo and Ed Hannigan. In the comics the powers come from an experimental drug."
+  },
+  "cloak": {
+   "bio": "Young man who teleports through darkness, paired with Dagger.",
+   "origin": "Tyrone Johnson grows up in New Orleans. In 2009, on the same night his brother Billy is shot dead by the police, the Roxxon rig explodes and gives powers to him and Tandy Bowen. Many years later, the two meet again and realize their fates are linked.",
+   "powers": "The Roxxon rig explosion gave him darkness powers: teleporting through shadows and sensing other people's fear.",
+   "family": "His brother Billy is dead, and his mother is Adina. Tandy Bowen is the woman he loves.",
+   "comics": "Cloak debuted in Peter Parker, the Spectacular Spider-Man #64 (1982) by Bill Mantlo and Ed Hannigan. In the comics the powers come from an experimental drug."
+  },
+  "mayhem": {
+   "bio": "Detective whose other half is an avenger."
+  },
+  "andre-deschaine": {
+   "bio": "Musician who lives on despair."
+  },
+  "connors-cloak-dagger": {
+   "bio": "Corrupt New Orleans cop."
+  },
+  "adina-johnson": {
+   "bio": "Tyrone's mother."
+  },
+  "daimon-helstrom": {
+   "bio": "Professor of exorcism, the child of a killer."
+  },
+  "ana-helstrom": {
+   "bio": "Daimon's sister, a hunter of evildoers."
+  },
+  "victoria-helstrom": {
+   "bio": "Mother held captive by the demon Kthara."
+  },
+  "gabriella-rosetti": {
+   "bio": "Vatican envoy who changes sides."
+  },
+  "caretaker-helstrom": {
+   "bio": "Keeper of the secret arts, Ana's spiritual father."
+  },
+  "louise-hastings": {
+   "bio": "Director of the psychiatric hospital that holds Victoria."
+  },
+  "papa-helstrom": {
+   "bio": "Murderous father with demon blood."
+  }
+ },
+ "universes": {
+  "earth-10005": {
+   "name": "Fox's X-Men universe",
+   "desc": "Home of the X-Men, Deadpool and Logan. This number is spoken on screen in Deadpool & Wolverine. It contains at least two timelines: the original (the original trilogy, Origins, The Wolverine, the Sentinel future) and the new one that branches off from 1973 (Apocalypse, Dark Phoenix, the bright 2023 ending). Logan's place is still debated. The early X-Men from here are announced to appear in Avengers: Doomsday."
+  },
+  "raimi-verse": {
+   "name": "Sam Raimi's Spider-Man universe",
+   "designation": "Earth-96283 (unofficial on screen)",
+   "desc": "The world of Peter Parker played by Tobey Maguire, home of the Green Goblin, Doctor Octopus and Sandman in No Way Home. The number 96283 is used only among fans, wikis and the press. No film says it. The No Way Home script only calls it the \"Raimi-verse\"."
+  },
+  "webb-verse": {
+   "name": "The Amazing Spider-Man universe",
+   "designation": "Earth-120703 (unofficial on screen)",
+   "desc": "The world of Peter Parker played by Andrew Garfield, home of the Lizard and Electro in No Way Home. The number 120703 is not spoken in any film's story. The No Way Home script calls it the \"Webb-verse\"."
+  },
+  "earth-688": {
+   "name": "Sony's Venom universe",
+   "desc": "Where Eddie Brock and Venom live. Across the Spider-Verse shows the number 688 when the Spot wanders into Mrs. Chen's store. The Venom films themselves do not say any number. Morbius, Madame Web and Kraven are grouped here because they are in the same film series, though there are almost no links between them in the story."
+  },
+  "earth-1610": {
+   "name": "Miles Morales's world",
+   "desc": "Miles's New York, where the original Peter Parker has died. The number is shown in words on screen in Across the Spider-Verse. The comics also use 1610 for the Ultimate universe, but the films are a separate version."
+  },
+  "earth-616b": {
+   "name": "Peter B. Parker's world",
+   "desc": "Home of Peter B. Parker, MJ and baby Mayday in the Spider-Verse series. The letter B is used to tell it apart from Earth-616."
+  },
+  "earth-65": {
+   "name": "Gwen Stacy's world",
+   "desc": "The watercolor world where Gwen is Spider-Woman and her Peter Parker has died. The number is used in Across the Spider-Verse."
+  },
+  "earth-42": {
+   "name": "World with no Spider-Man",
+   "desc": "The spider that bit Miles came from here, so this world has no Spider-Man and the Miles here becomes the Prowler. The number is given by the film Across the Spider-Verse itself."
+  },
+  "earth-50101": {
+   "desc": "The hybrid city of Mumbai and Manhattan of Pavitr Prabhakar, with the number given in Across the Spider-Verse."
+  },
+  "earth-928": {
+   "name": "Nueva York in 2099",
+   "desc": "Home of Miguel O'Hara and the headquarters of the Spider-Society in Across the Spider-Verse."
+  },
+  "spider-verse-others": {
+   "designation": "Many numbers (138, 332, 67, 13122...)",
+   "desc": "A combined entry for the side worlds in the animated series, not a single universe. Spider-Punk (138), Jess Drew (332) and the Lego world (13122) have numbers from Across the Spider-Verse. The numbers for Noir, Ham and Peni come mainly from the comics and the press."
+  },
+  "spider-noir-universe": {
+   "name": "Spider-Noir's 1933 New York",
+   "designation": "No announced number",
+   "desc": "Setting of the live-action Spider-Noir series with Ben Reilly, separate from the animated Spider-Man Noir even though Nicolas Cage is in both."
+  },
+  "fantastic-four-2005-universe": {
+   "name": "Tim Story's Fantastic Four",
+   "designation": "No number on screen",
+   "desc": "The 2005 and 2007 films. Chris Evans's Johnny Storm is taken by the TVA to The Void in Deadpool & Wolverine, but the film does not give this world's number."
+  },
+  "fantastic-four-2015-universe": {
+   "name": "2015 Fantastic Four",
+   "designation": "No number on screen",
+   "desc": "Josh Trank's reboot, not connected to any other universe. The MCU's current Fantastic Four team belongs to Earth-828, which is completely different."
+  },
+  "blade-universe": {
+   "name": "Wesley Snipes's Blade universe",
+   "designation": "No number on screen",
+   "desc": "The 1998-2004 New Line trilogy. This Blade appears in The Void in Deadpool & Wolverine."
+  },
+  "daredevil-fox-universe": {
+   "name": "Fox's Daredevil and Elektra",
+   "designation": "No number on screen",
+   "desc": "The 2003 and 2005 films. Jennifer Garner's Elektra is among the resistance group in The Void."
+  },
+  "hulk-2003-universe": {
+   "name": "Ang Lee's Hulk",
+   "designation": "No number on screen",
+   "desc": "A standalone Universal film, not a prequel to The Incredible Hulk."
+  },
+  "ghost-rider-universe": {
+   "name": "Nicolas Cage's Ghost Rider",
+   "designation": "No number on screen",
+   "desc": "The two Sony films from 2007 and 2012, not yet connected to the MCU."
+  },
+  "punisher-2004-universe": {
+   "designation": "No number on screen",
+   "desc": "Standalone film with Thomas Jane."
+  },
+  "punisher-war-zone-universe": {
+   "designation": "No number on screen",
+   "desc": "Standalone reboot with Ray Stevenson."
+  },
+  "legion-universe": {
+   "name": "Legion's world",
+   "designation": "No number on screen",
+   "desc": "The FX series about Xavier's son, running parallel to the X-Men film series."
+  },
+  "the-gifted-universe": {
+   "name": "The Gifted's world",
+   "designation": "No number on screen",
+   "desc": "An alternate timeline where the X-Men and the Brotherhood have disappeared."
+  },
+  "helstrom-universe": {
+   "name": "Helstrom's world",
+   "designation": "No number on screen",
+   "desc": "A Hulu series that its own producers stated is not part of the MCU."
+  }
+ },
+ "events": {
+  "cuban-missile-crisis-xmen": {
+   "name": "Cuban crisis and the birth of Magneto",
+   "desc": "The early X-Men stop Shaw from starting a nuclear war. Charles is paralyzed, Erik becomes Magneto and the two friends part ways."
+  },
+  "jean-grey-phoenix-original": {
+   "name": "Jean Grey dies and returns as Phoenix (original timeline)",
+   "when": "around 2003-2006",
+   "desc": "Jean sacrifices herself at Alkali Lake, returns as Phoenix, kills Cyclops and Xavier, then is finished off by Logan. All of it is erased from the new timeline."
+  },
+  "sentinel-future": {
+   "name": "Sentinel future",
+   "when": "2023 (original timeline, erased)",
+   "desc": "The Sentinels use Mystique's DNA to nearly wipe out mutants. The remaining X-Men send Logan's consciousness back to 1973 to prevent this future."
+  },
+  "dofp-timeline-rewrite": {
+   "name": "Days of Future Past rewrites the timeline",
+   "desc": "Mystique does not kill Trask, so history turns onto a new branch. From here, the events after 1973 of the original trilogy, Origins and The Wolverine no longer happen as before. Apocalypse and Dark Phoenix belong to the new branch. Only Logan remembers the old timeline."
+  },
+  "apocalypse-awakens": {
+   "name": "Apocalypse awakens",
+   "desc": "The ancient mutant disarms nuclear weapons and ravages the world until the young Jean destroys him."
+  },
+  "phoenix-1992": {
+   "name": "Jean takes the Phoenix (new timeline)",
+   "desc": "The Phoenix story happens again earlier and with a different cause: Raven dies and Jean dissolves into the universe. This conflicts with the 2023 closing scene of Days of Future Past."
+  },
+  "death-of-logan": {
+   "name": "Death of Logan",
+   "desc": "Logan sacrifices himself to save Laura. Deadpool & Wolverine uses this death as the reason Earth-10005 is fading, because it lost its \"anchor being\"."
+  },
+  "deadpool-2-time-fixes": {
+   "name": "Deadpool fixes the past",
+   "when": "around 2018",
+   "desc": "Wade uses Cable's device to save Vanessa and Peter, and also erases the mouth-sewn Deadpool of Origins. The film leaves open how much of this is a joke."
+  },
+  "gwen-stacy-death": {
+   "name": "Gwen Stacy dies",
+   "when": "around 2014",
+   "desc": "Webb's Peter is not in time to catch Gwen. He brings this pain up again and redeems it when he saves MJ in No Way Home."
+  },
+  "venom-mcu-detour": {
+   "name": "Venom strays into the MCU and returns",
+   "when": "end of Let There Be Carnage to start of The Last Dance",
+   "desc": "Doctor Strange's spell pulls Eddie and Venom from Earth-688 into Earth-616. They only have time to ask around at a Mexican bar before being sent back, leaving a piece of symbiote behind in the MCU. The reason they were pulled, even though Eddie does not know Peter, is read as the symbiote sharing memories across universes."
+  },
+  "vulture-displaced": {
+   "name": "Vulture is displaced into the Sony universe",
+   "when": "end of Morbius",
+   "desc": "Adrian Toomes vanishes from the MCU prison and appears in Morbius's world. The mechanism does not match the spell that sends people home in No Way Home, and no film explains it."
+  },
+  "alchemax-collider": {
+   "name": "Alchemax collider explosion",
+   "when": "around 2018",
+   "desc": "Kingpin's machine pulls many Spider-People to one place. Its destruction creates the Spot and leads Miguel to found the Spider-Society to chase down the \"anomalies\"."
+  },
+  "canon-event-chase": {
+   "name": "Miles fights the \"canon event\"",
+   "when": "16 months after the first film",
+   "desc": "Miguel claims that the death of Miles's father must happen to keep the universe stable. Miles runs away and ends up on Earth-42."
+  },
+  "defenders-midland-circle": {
+   "name": "Midland Circle collapses",
+   "when": "between Ant-Man and Civil War (per Disney+)",
+   "desc": "The four Netflix heroes bury The Hand under the building. Matt Murdock is thought dead, which leads to season 3 of Daredevil."
+  },
+  "terrigen-outbreak": {
+   "name": "Terrigen spreads across Earth",
+   "when": "around 2015",
+   "desc": "Terrigen crystals fall into the sea and travel up the food chain, awakening many Inhumans around the world. Only the TV series mention this, and the MCU films do not."
+  }
+ }
+}

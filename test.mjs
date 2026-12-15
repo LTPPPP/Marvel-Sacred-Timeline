@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { norm, prefixDistance, indexDoc, search, prerequisites, findCycle, crossings } from './src/logic.js';
+import { norm, prefixDistance, indexDoc, search, prerequisites, findCycle, crossings } from './lib/logic.js';
 
 test('norm bỏ dấu tiếng Việt và ký tự đặc biệt', () => {
   assert.equal(norm('Đa Vũ Trụ: Thunderbolts*'), 'da vu tru thunderbolts');

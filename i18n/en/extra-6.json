@@ -1,0 +1,327 @@
+{
+ "characters": {
+  "hogun-hulk-vs": {"bio": "One of Asgard's Warriors Three."},
+  "volstagg-hulk-vs": {"bio": "One of Asgard's Warriors Three."},
+  "algrim-hulk-vs": {"bio": "A character on the quest for Thor's sword in Thor: Tales of Asgard."},
+  "hulk-planet-hulk": {"bio": "The Hulk, sent off Earth by the Avengers, lands on Sakaar, becomes a gladiator and then a king."},
+  "caiera": {"bio": "A general of the Red King who turns to follow the Hulk and becomes queen of Sakaar."},
+  "red-king-planet-hulk": {"bio": "The tyrant of Sakaar, who secretly created the Spikes."},
+  "hiroim": {"bio": "A gladiator in the Warbound who believes the Hulk is the Sakaarson."},
+  "korg-planet-hulk": {"bio": "A rock-bodied gladiator in the Warbound."},
+  "miek-planet-hulk": {"bio": "An insect-like gladiator in the Warbound."},
+  "elloe-kaifi": {"bio": "A young Warbound gladiator with ties to the resistance."},
+  "beta-ray-bill-planet-hulk": {"bio": "An alien warrior forced to fight the Hulk in Sakaar's arena."},
+  "iron-man-planet-hulk": {"bio": "Iron Man in the opening of Planet Hulk."},
+  "captain-america-1966": {"bio": "Captain America in The Marvel Super Heroes, adapted from the 1960s comics."},
+  "thor-1966": {"bio": "Thor in The Marvel Super Heroes, living under the identity of Dr. Donald Blake."},
+  "namor-1966": {"bio": "The Sub-Mariner, king of Atlantis, the lead of one segment of The Marvel Super Heroes."},
+  "loki-1966": {"bio": "Thor's enemy in The Marvel Super Heroes."},
+  "mister-fantastic-1967": {"bio": "Leader of the Hanna-Barbera Fantastic Four."},
+  "invisible-woman-1967": {"bio": "A member of the Hanna-Barbera Fantastic Four."},
+  "the-thing-1967": {"bio": "A member of the Hanna-Barbera Fantastic Four."},
+  "human-torch-1967": {"bio": "A member of the Hanna-Barbera Fantastic Four."},
+  "doctor-doom-1967": {"bio": "The Fantastic Four's great enemy in the 1967 series."},
+  "galactus-1967": {"bio": "The planet eater in the Galactus episode of the 1967 series."},
+  "mister-fantastic-1978": {"bio": "Leader of the Fantastic Four in the 1978 series."},
+  "invisible-woman-1978": {"bio": "A member of the Fantastic Four in the 1978 series."},
+  "the-thing-1978": {"bio": "A member of the Fantastic Four in the 1978 series."},
+  "herbie-1978": {"bio": "A robot created for the 1978 series to replace the Human Torch."},
+  "doctor-doom-1978": {"bio": "The Fantastic Four's enemy in the 1978 series."},
+  "spider-woman-1979": {"bio": "An editor at Justice magazine, injected with spider serum by her father as a child."},
+  "jeff-hunt-1979": {"bio": "A photographer at Justice magazine."},
+  "billy-drew-1979": {"bio": "Jessica Drew's teenage nephew."},
+  "spider-man-1979": {"bio": "Spider-Man, who appears as a guest in Spider-Woman."},
+  "kingpin-1979": {"bio": "The crime boss in Spider-Woman."},
+  "silver-surfer-1998": {"bio": "Galactus's herald, who regains his memory and travels the universe in search of Zenn-La."},
+  "galactus-1998": {"bio": "The planet-eating entity, master of the Silver Surfer."},
+  "thanos-1998": {"bio": "A servant of Lady Chaos who wants to take over the universe."},
+  "uatu-1998": {"bio": "The last Watcher, who follows the Silver Surfer's journey."},
+  "shalla-bal-1998": {"bio": "Norrin Radd's love on Zenn-La."},
+  "iron-man-imaa": {"bio": "A teenage Tony Stark, who wears armor to investigate his father's disappearance."},
+  "war-machine-imaa": {"bio": "Tony's close friend, who later becomes War Machine."},
+  "pepper-potts-imaa": {"bio": "Tony's classmate, who helps him and later wears the Rescue armor."},
+  "gene-khan-imaa": {"bio": "Tony's classmate, who secretly hunts the Makluan rings to become the Mandarin."},
+  "obadiah-stane-imaa": {"bio": "The man Tony suspects is behind the crash of the plane carrying Howard Stark."},
+  "howard-stark-imaa": {"bio": "Tony's father, who vanishes after the plane crash but is actually alive and captured."},
+  "justin-hammer-imaa": {"bio": "The man who buys Stark International in season 2."},
+  "mister-fantastic-ffwgh": {"bio": "Leader of the Fantastic Four in the 2006 series."},
+  "invisible-woman-ffwgh": {"bio": "A member of the Fantastic Four in the 2006 series."},
+  "human-torch-ffwgh": {"bio": "A member of the Fantastic Four in the 2006 series."},
+  "the-thing-ffwgh": {"bio": "A member of the Fantastic Four in the 2006 series."},
+  "herbie-ffwgh": {"bio": "The Fantastic Four's robot assistant in the 2006 series."},
+  "doctor-doom-ffwgh": {"bio": "The Fantastic Four's main enemy in the 2006 series."},
+  "alicia-masters-ffwgh": {"bio": "Ben Grimm's girlfriend."}
+ },
+ "universes": {
+  "hulk-tv-universe": {
+   "name": "The Incredible Hulk (1977-1990 TV)",
+   "desc": "The world of The Incredible Hulk series and the three TV films that follow it, where the Hulk once meets Thor and Daredevil. No designation is given on screen."
+  },
+  "spider-man-1977-universe": {
+   "name": "The Amazing Spider-Man (1977 TV)",
+   "desc": "The world of Peter Parker played by Nicholas Hammond, with almost no supervillains from the comics. No designation is given on screen."
+  },
+  "doctor-strange-1978-universe": {
+   "desc": "The world of the Dr. Strange TV film, where Stephen Strange is a psychiatrist. No designation is given on screen."
+  },
+  "captain-america-1979-universe": {
+   "name": "Captain America (1979 TV)",
+   "desc": "The world of the two TV films starring Reb Brown, where Steve Rogers is a modern-day former Marine. No designation is given on screen."
+  },
+  "howard-the-duck-1986-universe": {
+   "desc": "Includes the Earth where Howard lands and Duckworld, the planet of talking ducks. No designation is given on screen."
+  },
+  "punisher-1989-universe": {
+   "desc": "The world of Frank Castle played by Dolph Lundgren. No designation is given on screen."
+  },
+  "captain-america-1990-universe": {
+   "desc": "The world of the Captain America film directed by Albert Pyun, where the Red Skull is Italian. No designation is given on screen."
+  },
+  "fantastic-four-1994-universe": {
+   "name": "The Fantastic Four (1994, unreleased)",
+   "desc": "The world of the Fantastic Four film produced by Roger Corman. No designation is given on screen."
+  },
+  "generation-x-universe": {
+   "desc": "The world of the Generation X TV film, where the genetic mutation is treated as a crime. Not connected to the Fox X-Men film series that began in 2000."
+  },
+  "nick-fury-1998-universe": {
+   "desc": "The world of the TV film with David Hasselhoff as Nick Fury. No designation is given on screen."
+  },
+  "man-thing-2005-universe": {
+   "desc": "The world of the horror film Man-Thing, where Ted Sallis is a Seminole chief. No designation is given on screen."
+  },
+  "japanese-spider-man-universe": {
+   "name": "Toei's Spider-Man (1978)",
+   "desc": "The world of the Japanese series, where Spider-Man pilots the giant robot Leopardon. No designation is given on screen."
+  },
+  "earth-67": {
+   "name": "1967 Spider-Man cartoon world",
+   "desc": "The world of the first Spider-Man cartoon series. The designation Earth-67 is shown on screen in the post-credits scene of Into the Spider-Verse."
+  },
+  "spider-friends-universe": {
+   "desc": "The world of the Spider-Friends team of Spider-Man, Iceman and Firestar, which the X-Men also once visit. No designation is given on screen."
+  },
+  "pryde-of-the-x-men-universe": {
+   "desc": "The world of the 1989 pilot episode, separate from every other X-Men film. No designation is given on screen."
+  },
+  "marvel-action-hour-universe": {
+   "name": "The Marvel Action Hour (1990s cartoons)",
+   "desc": "Where Iron Man, Fantastic Four (1994) and The Incredible Hulk (1996) take place, sharing voice actors and with several crossover episodes. That all three are one continuity is an inference from those episodes and was not officially announced."
+  },
+  "spider-man-unlimited-universe": {
+   "desc": "Includes Earth and Counter-Earth, the twin planet on the far side of the Sun ruled by the High Evolutionary. No designation is given on screen."
+  },
+  "x-men-evolution-universe": {
+   "desc": "A world where most of the X-Men are still high school students in Bayville. No designation is given on screen."
+  },
+  "spider-man-mtv-universe": {
+   "desc": "The world of the 2003 MTV cartoon, originally meant to continue Spider-Man (2002) but contradicted by Spider-Man 2, so it is kept separate. No designation is given on screen."
+  },
+  "spectacular-spider-man-universe": {
+   "desc": "The world of Peter Parker voiced by Josh Keaton, who once contributed a Spider-Person to Across the Spider-Verse. No definite designation is given on screen."
+  },
+  "wolverine-and-the-x-men-universe": {
+   "desc": "A world where Wolverine leads the X-Men after Professor Xavier disappears. No designation is given on screen."
+  },
+  "earths-mightiest-heroes-universe": {
+   "desc": "The world of the 2010-2012 Avengers cartoon series. No designation is given on screen."
+  },
+  "marvel-disney-xd-universe": {
+   "name": "Marvel animated universe on Disney XD",
+   "desc": "Where Ultimate Spider-Man, Avengers Assemble, Hulk and the Agents of S.M.A.S.H., Guardians of the Galaxy and Spider-Man (2017) take place. The shows have crossover episodes, but the 2012 and 2017 Spider-Men have origins that do not match."
+  },
+  "big-hero-6-universe": {
+   "desc": "A world with the city of San Fransokyo, a blend of San Francisco and Tokyo. No designation is given on screen."
+  },
+  "modok-universe": {
+   "desc": "The comedic world of the Tarleton family and the villain organization A.I.M. No designation is given on screen."
+  },
+  "hit-monkey-universe": {
+   "desc": "The world of the assassin monkey and the ghost of Bryce Fowler. No designation is given on screen."
+  },
+  "moon-girl-universe": {
+   "desc": "The world of Lunella Lafayette in the Lower East Side of New York. No designation is given on screen."
+  },
+  "ultimate-avengers-universe": {
+   "name": "Ultimate Avengers (2006 animated film)",
+   "desc": "The world of the two Ultimate Avengers films, adapted from The Ultimates comics. S.H.I.E.L.D. forms the Avengers team to fight the alien Chitauri. The films give no universe designation."
+  },
+  "invincible-iron-man-2007-universe": {
+   "name": "The Invincible Iron Man (2007 animated film)",
+   "desc": "The separate world of the film The Invincible Iron Man, based on the classic Iron Man by Stan Lee and Jack Kirby. Marc Worden voices Tony Stark as in Ultimate Avengers, but the source does not say the two films share a world."
+  },
+  "next-avengers-universe": {
+   "desc": "A future where Ultron has killed the Avengers and rules the world. Tony Stark raises the Avengers' children in a base in the Arctic. The film gives no universe designation."
+  },
+  "marvel-anime-universe": {
+   "desc": "The world of the four anime series Iron Man, Wolverine, X-Men and Blade, and the two films Rise of Technovore and Avengers Confidential. Most of the story takes place in Japan. Wolverine appears in all four series, and Marvel calls the project its own parallel universe. No designation is given."
+  },
+  "heroes-united-universe": {
+   "desc": "The world of the two 3D animated films Iron Man & Hulk: Heroes United and Iron Man & Captain America: Heroes United. The source does not say the two films belong to the world of any other animated series."
+  },
+  "doctor-strange-2007-universe": {
+   "desc": "The world of the 2007 animated film Doctor Strange, separate from the Ultimate Avengers world according to the source. No designation is given."
+  },
+  "hulk-vs-universe": {
+   "desc": "The shared world of Hulk Vs and Thor: Tales of Asgard. Writer Christopher Yost said the two films are in the same continuity as Wolverine and the X-Men and The Avengers: Earth's Mightiest Heroes, but the details do not fully match, so this page keeps it separate. No designation is given."
+  },
+  "planet-hulk-2010-universe": {
+   "name": "Planet Hulk (2010 animated film)",
+   "desc": "The world of the film Planet Hulk, where the Avengers send the Hulk off Earth and he lands on the planet Sakaar. No designation is given."
+  },
+  "marvel-super-heroes-1966-universe": {
+   "name": "The Marvel Super Heroes (1966 cartoon)",
+   "desc": "The world of the first Marvel cartoon series, made of five segments: Captain America, Hulk, Iron Man, Thor and Sub-Mariner. It reuses the original comic art, so it follows the stories of that time closely. No designation is given."
+  },
+  "fantastic-four-1967-universe": {
+   "name": "The Fantastic Four (1967 cartoon)",
+   "desc": "The world of the Fantastic Four series made by Hanna-Barbera. No designation is given."
+  },
+  "new-fantastic-four-1978-universe": {
+   "name": "The New Fantastic Four (1978 cartoon)",
+   "desc": "The world of the 1978 Fantastic Four series, where the robot H.E.R.B.I.E. takes the Human Torch's place. No designation is given."
+  },
+  "spider-woman-1979-universe": {
+   "name": "Spider-Woman (1979 cartoon)",
+   "desc": "The world of the 1979 Spider-Woman series, very different from the original comics in its origin and supporting characters. No designation is given."
+  },
+  "silver-surfer-1998-universe": {
+   "name": "Silver Surfer (1998 cartoon)",
+   "desc": "The world of the 1998 Silver Surfer series, drawn in the style of Jack Kirby. Here the Fantastic Four are not involved in the Galactus story. No designation is given."
+  },
+  "armored-adventures-universe": {
+   "desc": "A world where Tony Stark is still a high school student. Wikipedia states clearly that the series is not related to the 2007 film The Invincible Iron Man. No designation is given."
+  },
+  "fantastic-four-wgh-universe": {
+   "desc": "The world of the 2006 Fantastic Four series, which retells the team's origin in its own way and is not connected to the earlier cartoons. No designation is given."
+  }
+ },
+ "events": {
+  "object-vibranium": {
+   "when": "Object",
+   "desc": "A precious metal from a meteorite that fell on Wakanda, which absorbs impact. Howard Stark used it to make Captain America's shield; Ulysses Klaue stole it; Ultron used it to build Vision's body and lift the city of Sokovia. Wakanda Forever reveals that the undersea kingdom of Talokan has it too."
+  },
+  "object-captain-america-shield": {
+   "name": "Captain America's Shield",
+   "when": "Object",
+   "desc": "Howard Stark made it from vibranium for Steve Rogers. Steve left it behind after the fight with Tony, Tony returned it in Endgame and Thanos split it. The shield the old Steve handed to Sam was given by the government to John Walker, then Sam took it back to become the new Captain America."
+  },
+  "object-mjolnir": {
+   "when": "Object",
+   "desc": "Thor's hammer, which only the worthy can lift. Vision and Steve Rogers both lifted it. Hela crushed it in Ragnarok; Thor borrowed the 2013 version in Endgame; the fragments later reassembled themselves and chose Jane Foster."
+  },
+  "object-stormbreaker": {
+   "when": "Object",
+   "desc": "The axe Eitri forged for Thor to replace Mjolnir and to kill Thanos, with a handle made from Groot's arm. It can also summon the Bifrost bridge, so Gorr wants to steal it in Love and Thunder."
+  },
+  "object-super-soldier-serum": {
+   "name": "Super Soldier Serum",
+   "when": "Object",
+   "desc": "Created by Dr. Erskine to turn ordinary people into super soldiers. He died and the formula was lost, so Hydra, the US military and many others tried to recreate it. The results were Bucky, the Hulk, the Abomination, Isaiah Bradley and the Flag Smashers."
+  },
+  "object-stark-technology": {
+   "name": "Stark Technology",
+   "when": "Object",
+   "desc": "The weapons, armor, AI and drones of Howard and Tony Stark. Many enemies were born from them: Whiplash, Ultron, the Vulture, Mysterio, and even Wanda's original hatred. After Tony's death, Peter Parker, Riri Williams and the old AIs carry on this legacy."
+  },
+  "object-arc-reactor": {
+   "name": "Arc Reactor",
+   "when": "Object",
+   "desc": "A power source invented by Howard Stark and Anton Vanko. Tony miniaturized it in the cave to keep himself alive and then used it to run his armor. The first one, which Pepper kept as a memento, was set afloat at his funeral."
+  },
+  "object-pym-particles": {
+   "name": "Pym Particles",
+   "when": "Object",
+   "desc": "Particles discovered by Hank Pym that shrink or enlarge anything. He hid them from S.H.I.E.L.D., Hydra and the Stark family. In Endgame, the particles take the Avengers down into the Quantum Realm for time travel."
+  },
+  "object-infinity-gauntlet": {
+   "when": "Object",
+   "desc": "The glove that lets Thanos use all six Infinity Stones at once, forged by Eitri under compulsion. The one in Odin's vault is a fake. Tony Stark made another one in Endgame to bring everyone back."
+  },
+  "object-extremis": {
+   "when": "Object",
+   "desc": "Maya Hansen's therapy that lets the body heal itself and generate heat, but those who are not compatible explode. Aldrich Killian turned it into a weapon; years later Gravik put it into the Super-Skrull program."
+  },
+  "concept-quantum-realm": {
+   "name": "Quantum Realm",
+   "when": "Concept",
+   "desc": "A world smaller than the atom, where time passes differently. Janet van Dyne was lost there for 30 years, and Scott Lang was stuck for five years that felt like five hours. This gave the Avengers the idea for time travel, and later the Lang family met Kang down there."
+  },
+  "concept-avengers-initiative": {
+   "name": "Avengers Initiative",
+   "when": "Concept",
+   "desc": "Nick Fury's plan to gather extraordinary people. He came up with it in 1995 after meeting Carol Danvers, named it after her pilot nickname, first mentioned it to Tony Stark, then carried it out when Loki attacked."
+  },
+  "org-hydra": {
+   "when": "Organization",
+   "desc": "The Nazi scientific organization led by the Red Skull. After the war, Arnim Zola secretly rebuilt it inside S.H.I.E.L.D., turned Bucky into an assassin and gave power to Wanda and Pietro. Exposed by Captain America in 2014."
+  },
+  "org-shield": {
+   "when": "Organization",
+   "desc": "The intelligence agency founded by Peggy Carter, Howard Stark and Chester Phillips after World War II, later led by Nick Fury. It assembled the Avengers, kept the Tesseract, and collapsed in 2014 when it was revealed to have been infiltrated by Hydra."
+  },
+  "org-ten-rings": {
+   "when": "Organization",
+   "desc": "Wenwu's thousand-year-old organization, named for the ten mystical rings he wears. One branch kidnapped Tony Stark; the impostor Mandarin borrowed its name; its people asked to buy the Yellowjacket suit. Xialing took over after her father died."
+  },
+  "org-damage-control": {
+   "when": "Organization",
+   "desc": "The American agency set up to clean up after the Battle of New York, in partnership with Tony Stark. Its winning of the contract created the Vulture. Later it switched to hunting people with powers such as Peter Parker and Kamala Khan."
+  },
+  "org-skrull": {
+   "name": "The Skrulls",
+   "when": "Organization",
+   "desc": "A shapeshifting alien race that lost its homeland in the war with the Kree. Talos and Soren befriended Nick Fury and Carol Danvers. The promise to find them a new planet went unfulfilled, which caused a group to rebel."
+  },
+  "org-kree": {
+   "name": "Kree Empire",
+   "when": "Organization",
+   "desc": "A military empire in space, the longtime enemy of the Skrulls. They captured and brainwashed Carol Danvers; Ronan turned against them to follow extremism. Carol's revenge left the planet Hala in decline in The Marvels."
+  },
+  "org-chitauri": {
+   "name": "The Chitauri",
+   "when": "Organization",
+   "desc": "The alien army Thanos gave to Loki to attack New York. The wrecks of their ships and weapons were resold on the black market, which gave the Vulture his start. They return in the final battle of Endgame."
+  },
+  "concept-the-raft": {
+   "when": "Concept",
+   "desc": "A prison in the middle of the sea for people with powers. It once held Wanda, Sam, Clint and Scott after Civil War, then Zemo, Samuel Sterns and even Thaddeus Ross."
+  },
+  "concept-celestials": {
+   "when": "Concept",
+   "desc": "Ancient giant entities who create life. Knowhere is the head of a dead Celestial, Ego is Peter Quill's father, and Tiamut almost emerged from Earth and left behind the source of the metal adamantium."
+  },
+  "concept-anchor-being": {
+   "name": "Anchor being: the one who keeps a universe alive",
+   "when": "Concept",
+   "desc": "According to the TVA, each universe has one person so important that when that person dies, the whole universe slowly fades. On Earth-10005, that person is Logan, so his death in Logan (2017) puts Deadpool's world in danger."
+  },
+  "concept-tva": {
+   "when": "Organization",
+   "desc": "An agency outside time that monitors the timelines. Previously the TVA erased deviating branches to protect He Who Remains; after Loki season 2, they stopped erasing and moved to guarding the multiverse."
+  },
+  "concept-the-void": {
+   "name": "The Void: the dump at the end of time",
+   "when": "Concept",
+   "desc": "A land at the very end of time, where the TVA dumps erased people and things. The cloud monster Alioth eats everything there. Not to be confused with the Void, the dark side of the Sentry in Thunderbolts*."
+  },
+  "concept-darkhold": {
+   "name": "Darkhold: the book of dark magic",
+   "when": "Concept",
+   "desc": "A book of black magic that gives its reader great power but corrupts the mind. Agatha once held it, then Wanda used it to hunt for her children in another universe and finally destroyed every copy. Agents of S.H.I.E.L.D. and Runaways have a version that looks different."
+  },
+  "concept-adamantium": {
+   "name": "Adamantium: the nearly unbreakable metal",
+   "when": "Concept",
+   "desc": "In the X-Men films, adamantium coats Wolverine's bones and claws. On Earth-616, it was found in the petrified body of the Celestial Tiamut, and nations fought over it in Captain America: Brave New World. Adamantium bullets are strong enough to pierce Vision."
+  },
+  "concept-new-avengers": {
+   "when": "Organization",
+   "desc": "A team of Yelena, Bucky, Red Guardian, Ghost, John Walker and Bob (the Sentry). They are people used by Valentina and then targeted for elimination, and jokingly call themselves the Thunderbolts. Valentina introduces them to the press as the New Avengers, which causes a dispute over the name with Sam Wilson's team."
+  },
+  "concept-doctor-doom": {
+   "when": "Concept",
+   "desc": "The great villain at the end of the Multiverse Saga, who wears a metal mask and a green cloak, played by Robert Downey Jr. He is not a variant of Tony Stark. Earlier Fantastic Four films had other Dooms, unrelated to this one."
+  }
+ }
+}
