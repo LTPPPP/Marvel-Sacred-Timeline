@@ -41,3 +41,4 @@ Build sạch, 7/7 test. Xem trên trình duyệt ở 1280px và 390px: không l�
 
 - `.github/workflows/ci.yml` chạy test và build cho mọi push lên `main` và mọi pull request.
 - `.github/workflows/deploy.yml` chỉ chạy tay, đưa lên GitHub Pages kèm đủ ảnh (`MAX_IMG=Infinity`). Pages là công khai: xem lại quyền dùng poster trước khi chạy.
+- Vercel: `vercel.json` chỉ lệnh build (`node build.mjs`) và thư mục xuất (`dist`). Muốn kèm đủ ảnh thì thêm biến môi trường `MAX_IMG=Infinity` trong Vercel.

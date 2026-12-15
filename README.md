@@ -12,6 +12,7 @@ Mở `dist/index.html` là xem được, không cần server. Cách sửa dữ l
 ## CI/CD
 
 - **CI** (`.github/workflows/ci.yml`): mỗi lần push lên `main` hoặc mở pull request, chạy test và build, lưu bản build 7 ngày.
+- **Vercel**: đã có `vercel.json` (build `node build.mjs`, xuất `dist`). Kèm đủ ảnh: đặt biến `MAX_IMG=Infinity` trong Vercel.
 - **Deploy** (`.github/workflows/deploy.yml`): chạy tay để đưa lên GitHub Pages, kèm đủ ảnh (`MAX_IMG=Infinity`). Cần bật Settings > Pages > Source: GitHub Actions. Trang Pages ai cũng xem được.
 
 ## Đóng góp
