@@ -52,6 +52,11 @@ Clean build with TypeScript, 7/7 tests, translation check complete. In the brows
 - A claude.ai artifact can no longer host the site: 3,000+ pages are over the 512-file limit per version.
 - Dependabot updates GitHub Actions and npm monthly (Next and React grouped).
 
+## Background music
+- `scripts/music.ts` searches the iTunes Search API for each released title's soundtrack album. It accepts one only when the name matches the title, the album says it is a soundtrack or score, and it came out within a year of the title. Then it takes the track named after the title, else a main title, theme or suite, else track 1. The result goes in `assets/music.json`, which prepare copies to `public/data/`.
+- `components/MusicPlayer.tsx` sits in the layout, so it keeps playing across page changes and fades between themes. Browsers only allow sound after the visitor's first click or key press.
+- Matching is by name and year only, so check new entries by hand. Set by hand to `null` (wrong album): `spider-man-2017` (matched the video game), `guardians-of-the-galaxy-series` (matched the 2014 film score). The script keeps `null` entries unless run with `--redo`. Older films, One-Shots and specials usually have no album and stay silent.
+
 ## In-film character images and "now"
 - `scripts/faces.ts` (after `images.ts`, before `photos.ts`) finds the Wikipedia page for a character's screen version (titles ending in "(film character)", "(Marvel Cinematic Universe)" and similar). It only accepts a page when its opening names the actor who played the character most, and the image is hosted on en.wikipedia (a film still). A page already used by another character is skipped, so animated variants do not get the live-action still.
 - Character pages no longer use off-screen actor photos. The order is: the in-film image, then the poster of the first released title with that character.

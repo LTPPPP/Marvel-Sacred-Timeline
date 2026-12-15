@@ -2,6 +2,7 @@ import '../globals.css';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
+import MusicPlayer from '@/components/MusicPlayer';
 import { asLang, getDb, LANGS } from '@/lib/db';
 import { t } from '@/lib/strings';
 import { href } from '@/lib/view';
@@ -32,6 +33,7 @@ export default async function Layout({ children, params }: LayoutProps<'/[lang]'
         <Header lang={lang} />
         <main id="main" tabIndex={-1}>{children}</main>
         <footer>{s.footer}</footer>
+        <MusicPlayer lang={lang} />
       </body>
     </html>
   );

@@ -1,6 +1,6 @@
 // Runs before `next build` and `next dev`: checks the data, copies images to public/img,
 // writes the search indexes and the redirect page at the site root.
-import { writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs';
+import { writeFileSync, mkdirSync, cpSync, rmSync, existsSync } from 'node:fs';
 import { getDb, LANGS, BASE } from '../lib/db.ts';
 import { site } from '../lib/site.ts';
 import { t as T } from '../lib/strings.ts';
@@ -44,6 +44,9 @@ for (const lang of LANGS) {
 
 // "/" goes to /vi/ (or /en/ for English browsers). Links from the old single-page site (#phim-x, #nv-x, #vt-x) still land on the right page.
 const OLD = { phim: 'film/', nv: 'character/', vt: 'multiverse/#u-' }, TABS = { 'nhan-vat': 'characters/', 'da-vu-tru': 'multiverse/', 'danh-sach': 'list/' };
+// Theme previews for the music player (scripts/music.ts); the player works without them
+if (existsSync('assets/music.json')) cpSync('assets/music.json', 'public/data/music.json');
+
 writeFileSync('public/index.html', `<!DOCTYPE html><meta charset="utf-8"><link rel="icon" href="${BASE}/icon.svg"><title>Marvel Timeline</title><script>
 var h=location.hash.slice(1),m=h.match(/^(phim|nv|vt)-(.+)$/),l=/^en\\b/.test(navigator.language)?'en':'vi',o=${JSON.stringify(OLD)},t=${JSON.stringify(TABS)};
 location.replace('${BASE}/'+l+'/'+(m?o[m[1]]+m[2]+(m[1]==='vt'?'':'/'):t[h]||''));

@@ -934,38 +934,6 @@
    "src": "https://upload.wikimedia.org/wikipedia/en/1/16/Morgan_le_Fay.jpg",
    "page": "https://en.wikipedia.org/wiki/Morgan_le_Fay_(Marvel_Comics)"
   },
-  "havok": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/9/9f/Havok_%28Alex_Summers%29.png",
-   "page": "https://en.wikipedia.org/wiki/Havok_(character)"
-  },
-  "abomination": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/8/83/Abomination_%28Emil_Blonsky%29.png",
-   "page": "https://en.wikipedia.org/wiki/Abomination_(character)"
-  },
-  "frigga": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/7/7a/Frigga.jpg",
-   "page": "https://en.wikipedia.org/wiki/Frigga_(character)"
-  },
-  "heimdall": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/e/ed/Heimdall_%28Marvel_Comics%29.jpg",
-   "page": "https://en.wikipedia.org/wiki/Heimdall_(character)"
-  },
-  "sif": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/d/d4/Sif_%28Marvel_comics%29_cover.jpg",
-   "page": "https://en.wikipedia.org/wiki/Sif_(character)"
-  },
-  "korg": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/8/87/WRBND_002.jpg",
-   "page": "https://en.wikipedia.org/wiki/Korg_(character)"
-  },
-  "crossbones": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/1/17/Crossbones_%28Marvel_Comics%29.jpeg",
-   "page": "https://en.wikipedia.org/wiki/Crossbones_(character)"
-  },
-  "the-collector": {
-   "src": "https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_119.jpg",
-   "page": "https://en.wikipedia.org/wiki/Collector_(character)"
-  },
   "j-jonah-jameson": {
    "src": "https://upload.wikimedia.org/wikipedia/en/c/c4/J._K._Simmons_as_J._Jonah_Jameson_in_Spider-Man_3.png",
    "page": "https://en.wikipedia.org/wiki/J._Jonah_Jameson_(2002_film_series_character)"
@@ -973,6 +941,66 @@
   "sylvie": {
    "src": "https://upload.wikimedia.org/wikipedia/en/5/50/Sophia_Di_Martino_as_Sylvie.jpeg",
    "page": "https://en.wikipedia.org/wiki/Sylvie_(Marvel_Cinematic_Universe)"
+  },
+  "the-watcher": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/b/b6/Uatu-WhatIf-Poster.jpg",
+   "page": "https://en.wikipedia.org/wiki/Watcher_(Marvel_Cinematic_Universe)"
+  },
+  "shang-chi": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/d/de/Simu_Liu_as_Shang-Chi.jpg",
+   "page": "https://en.wikipedia.org/wiki/Shang-Chi_(Marvel_Cinematic_Universe)"
+  },
+  "storm-97": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/a/a7/Storm%2C_X-Men_%2797_season_1_render.jpg",
+   "page": "https://en.wikipedia.org/wiki/Storm_(X-Men%3A_The_Animated_Series_and_X-Men_'97_character)"
+  },
+  "professor-x": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/9/9e/Charles_Xavier_%28Patrick_Stewart%29.jpg",
+   "page": "https://en.wikipedia.org/wiki/Charles_Xavier_(film_character)"
+  },
+  "magneto": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/f/ff/Magneto_X-Men_Films.webp",
+   "page": "https://en.wikipedia.org/wiki/Magneto_(film_character)"
+  },
+  "mystique": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/6/60/Mystique_%28Rebecca_Romijn%29.jpg",
+   "page": "https://en.wikipedia.org/wiki/Mystique_(film_character)"
+  },
+  "beast": {
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/Kelsey_Grammer_as_Beast_in_X-Men_The_Last_Stand.webp/330px-Kelsey_Grammer_as_Beast_in_X-Men_The_Last_Stand.webp",
+   "page": "https://en.wikipedia.org/wiki/Hank_McCoy_(film_character)"
+  },
+  "deadpool": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/f/fb/Ryan_Reynolds_as_Deadpool_2016.jpg",
+   "page": "https://en.wikipedia.org/wiki/Wade_Wilson_(film_character)"
+  },
+  "spider-man-raimi": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/b/bf/Tobey_Maguire_as_Spider-Man.jpg",
+   "page": "https://en.wikipedia.org/wiki/Peter_Parker_(2002_film_series_character)"
+  },
+  "green-goblin": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/5/52/Green_Goblin_in_Spider-Man_%282002_film%29.png",
+   "page": "https://en.wikipedia.org/wiki/Norman_Osborn_(2002_film_series_character)"
+  },
+  "mary-jane-raimi": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/1/18/Kirsten_Dunst_as_Mary_Jane_Watson.jpg",
+   "page": "https://en.wikipedia.org/wiki/Mary_Jane_Watson_(2002_film_series_character)"
+  },
+  "harry-osborn-raimi": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/2/24/James_Franco_as_Harry_Osborn.jpg",
+   "page": "https://en.wikipedia.org/wiki/Harry_Osborn_(2002_film_series_character)"
+  },
+  "doctor-octopus": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/6/68/Doc-ock-spiderman-promo-2004.jpeg",
+   "page": "https://en.wikipedia.org/wiki/Otto_Octavius_(film_character)"
+  },
+  "blade": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/e/e0/Wesley_Snipes_as_Blade.jpg",
+   "page": "https://en.wikipedia.org/wiki/Blade_(New_Line_franchise_character)"
+  },
+  "dagger": {
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/3/38/Cloak_and_Dagger_MCU.webp/330px-Cloak_and_Dagger_MCU.webp",
+   "page": "https://en.wikipedia.org/wiki/Tyrone_Johnson_and_Tandy_Bowen_(Marvel_Cinematic_Universe)"
   }
  },
  "people": {

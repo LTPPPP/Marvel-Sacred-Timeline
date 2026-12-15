@@ -8,8 +8,9 @@
     "dev": "next dev",
     "build": "next build",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node --test lib/*.test.ts",
+    "test": "node --test lib/*.test.ts scripts/*.test.ts",
     "check:translations": "node scripts/translations.ts check en",
+    "music": "NODE_USE_ENV_PROXY=1 node scripts/music.ts",
     "images": "export NODE_USE_ENV_PROXY=1; node scripts/images.ts && node scripts/faces.ts && node scripts/photos.ts"
   },
   "dependencies": {

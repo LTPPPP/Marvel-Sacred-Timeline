@@ -35,7 +35,7 @@ for (const c of todo) {
     prop: 'pageimages|extracts', piprop: 'thumbnail|name', pithumbsize: '330', pilicense: 'any', exintro: '1', explaintext: '1', exlimit: '6',
   }).catch((e: Error) => (console.error(c.id, e.message), []));
   const p = pages.sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).find((p) =>
-    /\((.*character.*|Marvel Cinematic Universe)\)$/.test(p.title) // a character page, not a film, series or comics page
+    /\((.+ character|Marvel Cinematic Universe)\)$/.test(p.title) // a screen-version page; a bare "(character)" page is the comics one, with comics art
     && names.some((n) => norm(p.title).includes(norm(n.split(' ').pop()!)))
     && norm(p.extract ?? '').includes(surname) // played by the right actor: no Tom Holland still for Raimi's Spider-Man
     && p.thumbnail?.source.includes('/wikipedia/en/') // stills live on en.wikipedia; Commons images are usually cosplay or candid photos

@@ -22,6 +22,7 @@ export interface Universe { id: string; name: string; designation: string | null
 export interface MarvelEvent { id: string; name: string; when: string; order: number; desc: string; titles: string[]; universe: string | null }
 
 export interface Image { src: string; page: string; by?: string; license?: string }
+export interface Music { track: string; artist: string; album: string; preview: string; url: string }
 export interface Images { titles: Record<string, Image>; characters: Record<string, Image>; people: Record<string, Image> }
 export const imageMaps = (im: Images): Record<string, Image>[] => [im.titles, im.characters, im.people];
 

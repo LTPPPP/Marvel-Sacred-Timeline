@@ -31,6 +31,10 @@ Serve `out/` with any static server; opening the files directly does not work.
 | `lib/` | Types, data loading and validation, search logic, UI strings |
 | `scripts/` | `prepare.ts` (runs before every build), image lookup and download, translation tooling |
 
+## Background music
+
+A small player in the bottom-left corner plays each title's main theme on its page, and the Avengers theme elsewhere. You can turn it off, and the site remembers the choice. The audio is Apple's official 30-second iTunes preview, streamed from Apple and linked to Apple Music. Only the links are stored, in `assets/music.json`. Refresh it with `npm run music`. A title with no matching soundtrack album stays silent.
+
 ## Deployment
 
 - **Vercel** picks up Next.js automatically (`vercel.json` pins `framework: nextjs`).
