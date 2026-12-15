@@ -62,3 +62,9 @@ Clean build with TypeScript, 7/7 tests, translation check complete. In the brows
 - Character pages no longer use off-screen actor photos. The order is: the in-film image, then the poster of the first released title with that character.
 - The timeline (sorted by release) has a "Today" marker. The current Phase (that of the latest released MCU title) and the newest title are highlighted. All of it uses the visitor's date.
 - The Multiverse tab has a search box (name, designation, description, titles, characters; no need to type Vietnamese marks) and filters by franchise and kind of universe.
+
+## Character profiles
+All 642 single-title heroes and villains, plus the multi-title variants that lacked one, have `origin`, `powers`, optional `family` and `comics` (Vietnamese in `data/*.json`, English in `locales/en/zz-profiles.json`). Written by agents, then fact-checked in a second pass against each title's Wikipedia plot and cast text and the Marvel Database / Wikipedia for comics debuts; unsupported sentences were cut. 131 profiles say "Chưa xác minh được" / "Not verified" for powers, mostly animated series whose Wikipedia pages only summarise plots. Some "No superpowers" lines for plainly human characters are kept without an explicit source.
+
+## Also this session
+Page transition overlay (`app/[lang]/template.tsx`), Avengers-style icon, branch filter dropdown, flag language menu (`components/LangMenu.tsx`), poster-grid list page, release dates on the timeline (in-story year as a tooltip), and a column footer (`components/Footer.tsx`).

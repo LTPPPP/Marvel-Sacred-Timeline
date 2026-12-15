@@ -34,3 +34,7 @@
 - Searching Wikipedia for a character's image by name picks the wrong person easily. "Spider-Man (film character)" could be Raimi's or Holland's. Require the page opening to name the actor. Animated What If...? variants share the live-action page, so each page is assigned to one character only.
 - Detecting Vietnamese text by letters only Vietnamese uses (ă, ơ, ư, ạ...) misses strings with only acute or grave accents ("Nhánh 2012", "93 phút"). Also count the accents shared with Spanish and French, and keep proper names unchanged in translations.
 - Next.js client components only accept serializable props. Passing a strings table with functions such as `s.moreBranches(n)` fails, so components call `t(lang)` themselves.
+- Several agents hitting Wikipedia at once get HTTP 429 and quietly fall back on memory. Download the source text once (one polite script), then have agents check claims against that local copy.
+- A first-pass writer agent invents plausible details (relatives, debut issues, power origins). A second agent whose only job is to cut unsupported claims against fixed sources caught wrong comics debuts (Knull, Namor, Thor) and wrong plot facts.
+- Wikipedia title lookups can land on the wrong work (the 2003 Daredevil film resolved to the Netflix series); check which page a passage came from before trusting it.
+- Parallel agents sharing `/tmp` overwrite each other's scratch files; give each its own folder.

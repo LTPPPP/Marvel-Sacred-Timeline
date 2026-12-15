@@ -4392,7 +4392,10 @@
    "name": "Ivan Vanko / Whiplash",
    "universe": "earth-616",
    "bio": "Con trai Anton Vanko, người từng cùng Howard Stark phát minh lò phản ứng hồ quang rồi bị trục xuất.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ivan Vanko là con trai của Anton Vanko, người từng cùng Howard Stark phát minh lò phản ứng hồ quang rồi bị trục xuất. Trong Iron Man 2, anh dùng công nghệ đó chế roi điện, rồi điều khiển đội drone của Hammer.",
+   "powers": "Anh là nhà vật lý, chiến đấu bằng roi điện chạy bằng lò phản ứng hồ quang.",
+   "family": "Cha anh là Anton Vanko."
   },
   {
    "id": "justin-hammer",
@@ -4526,14 +4529,20 @@
    "name": "Malekith",
    "universe": "earth-616",
    "bio": "Thủ lĩnh Yêu tinh Bóng tối muốn dùng Aether xóa ánh sáng khỏi vũ trụ.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Malekith là thủ lĩnh của Yêu tinh Bóng tối. Trong Thor: The Dark World, hắn muốn dùng Aether để nhấn chìm vũ trụ vào bóng tối. Christopher Eccleston thủ vai hắn.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "hela",
    "name": "Hela",
    "universe": "earth-616",
    "bio": "Nữ thần Chết, chị cả bị giấu kín của Thor. Chết cùng Asgard trong Ragnarok.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Hela là nữ thần Chết, con cả của Odin và là chị bị giấu kín của Thor. Trong Thor: Ragnarok, cô phá vỡ Mjolnir và chiếm Asgard. Cô chết cùng Asgard khi Ragnarok xảy ra. Cate Blanchett thủ vai cô.",
+   "powers": "Bà là nữ thần Chết với sức mạnh lớn.",
+   "family": "Odin là cha cô. Thor và Loki là hai em của cô.",
+   "comics": "Ra mắt trong Journey into Mystery #102 (1964) của Stan Lee và Jack Kirby."
   },
   {
    "id": "valkyrie",
@@ -4572,14 +4581,18 @@
    "name": "Skurge",
    "universe": "earth-616",
    "bio": "Chiến binh Asgard làm đao phủ cho Hela rồi chuộc lỗi bằng mạng sống.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Skurge là chiến binh Asgard, đao phủ của Hela. Trong Thor: Ragnarok, cuối cùng anh hy sinh mạng sống để cứu dân Asgard. Karl Urban thủ vai anh.",
+   "powers": "Anh là chiến binh Asgard."
   },
   {
    "id": "surtur",
    "name": "Surtur",
    "universe": "earth-616",
    "bio": "Quỷ lửa được tiên tri sẽ hủy diệt Asgard trong Ragnarok.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Surtur là quỷ lửa, được tiên tri sẽ hủy diệt Asgard trong Ragnarok. Clancy Brown lồng tiếng cho nhân vật này trong Thor: Ragnarok.",
+   "powers": "Hắn là quỷ lửa."
   },
   {
    "id": "peggy-carter",
@@ -4664,7 +4677,9 @@
    "name": "Alexander Pierce",
    "universe": "earth-616",
    "bio": "Lãnh đạo S.H.I.E.L.D. kiêm thủ lĩnh Hydra, đứng sau Project Insight.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Alexander Pierce là lãnh đạo cấp cao của S.H.I.E.L.D. và đồng thời là thủ lĩnh ngầm của Hydra. Trong Captain America: The Winter Soldier, ông đứng sau Project Insight. Robert Redford thủ vai ông.",
+   "powers": "Ông là quan chức cấp cao của S.H.I.E.L.D."
   },
   {
    "id": "crossbones",
@@ -4681,7 +4696,9 @@
    "name": "Aldrich Killian",
    "universe": "earth-616",
    "bio": "Người sáng lập A.I.M., phát triển Extremis và dựng lên Mandarin giả.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Aldrich Killian là người sáng lập A.I.M., từng bị Tony bỏ rơi. Trong Iron Man 3, hắn phát triển Extremis và dựng lên Mandarin giả. Guy Pearce thủ vai hắn.",
+   "powers": "Extremis cho hắn khả năng tỏa nhiệt và hồi phục cơ thể."
   },
   {
    "id": "trevor-slattery",
@@ -4843,7 +4860,10 @@
    "name": "Ego",
    "universe": "earth-616",
    "bio": "Celestial dạng hành tinh sống, cha ruột của Peter Quill.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ego là một Celestial có dạng hành tinh sống. Trong Guardians of the Galaxy Vol. 2, ông là cha ruột của Peter Quill. Kurt Russell thủ vai ông.",
+   "powers": "Chưa xác minh được.",
+   "family": "Peter Quill là con của ông."
   },
   {
    "id": "ayesha",
@@ -4960,7 +4980,9 @@
    "name": "Darren Cross / Yellowjacket",
    "universe": "earth-616",
    "bio": "Học trò phản bội của Hank Pym.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Darren Cross là học trò cũ của Hank Pym, người đã phản bội thầy. Trong Ant-Man, anh chế bộ giáp thu nhỏ Yellowjacket để bán cho Hydra. Corey Stoll thủ vai anh.",
+   "powers": "Anh chiến đấu trong bộ giáp Yellowjacket thu nhỏ."
   },
   {
    "id": "luis",
@@ -5017,7 +5039,9 @@
    "name": "Sonny Burch",
    "universe": "earth-616",
    "bio": "Kẻ buôn công nghệ chợ đen ở San Francisco.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Sonny Burch là kẻ buôn công nghệ chợ đen ở San Francisco. Trong Ant-Man and the Wasp, hắn muốn chiếm công nghệ của Pym. Walton Goggins thủ vai hắn.",
+   "powers": "Hắn là kẻ buôn công nghệ chợ đen."
   },
   {
    "id": "black-panther",
@@ -5096,7 +5120,10 @@
    "name": "W'Kabi",
    "universe": "earth-616",
    "bio": "Thủ lĩnh bộ tộc Biên giới, người quay sang ủng hộ Killmonger.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "W'Kabi là thủ lĩnh bộ tộc Biên giới của Wakanda và là bạn của T'Challa. Trong Black Panther, anh ngả theo Killmonger vì Klaue chưa bị trừng trị. Daniel Kaluuya thủ vai anh.",
+   "powers": "Anh phụ trách an ninh của bộ tộc Biên giới.",
+   "family": "Anh là chồng của Okoye."
   },
   {
    "id": "everett-ross",
@@ -5176,7 +5203,9 @@
    "name": "Herman Schultz / Shocker",
    "universe": "earth-616",
    "bio": "Tay chân của Vulture.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Herman Schultz là tay chân của Toomes. Trong Spider-Man: Homecoming, hắn dùng găng xung kích để chiến đấu. Bokeem Woodbine thủ vai hắn.",
+   "powers": "Hắn chiến đấu bằng găng xung kích."
   },
   {
    "id": "mysterio",
@@ -5254,7 +5283,9 @@
    "name": "Kaecilius",
    "universe": "earth-616",
    "bio": "Học trò phản bội Ancient One để theo Dormammu.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Kaecilius là học trò cũ phản bội Ancient One để theo Dormammu. Trong Doctor Strange, hắn phá các thánh đường để triệu Dormammu tới Trái Đất. Mads Mikkelsen thủ vai hắn.",
+   "powers": "Hắn là pháp sư, dùng ma thuật học được từ Ancient One."
   },
   {
    "id": "christine-palmer",
@@ -5294,7 +5325,9 @@
    "name": "Yon-Rogg",
    "universe": "earth-616",
    "bio": "Chỉ huy Starforce Kree đã lừa Carol Danvers.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Yon-Rogg là chỉ huy Starforce của Kree. Trong Captain Marvel, anh giết Mar-Vell và lừa Carol Danvers suốt sáu năm. Jude Law thủ vai anh.",
+   "powers": "Anh là chỉ huy Kree, huấn luyện Vers kiểm soát năng lực."
   },
   {
    "id": "mar-vell",
@@ -5339,14 +5372,21 @@
    "name": "Dormammu",
    "universe": "earth-616",
    "bio": "Thực thể cai trị Chiều không gian Bóng tối, nơi không có thời gian; bị Strange ép rời Trái Đất bằng vòng lặp thời gian.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Dormammu là thực thể cai quản Chiều không gian Bóng tối, nơi không có thời gian. Trong Doctor Strange, Strange mắc kẹt hắn trong vòng lặp thời gian và ép hắn thương lượng, rồi rời khỏi Trái Đất. Benedict Cumberbatch lồng tiếng và diễn xuất cho hắn.",
+   "powers": "Hắn cai quản Chiều không gian Bóng tối.",
+   "comics": "Ra mắt trong Strange Tales #126 (1964) của Stan Lee và Steve Ditko."
   },
   {
    "id": "thanos-2014",
    "name": "Thanos (2014)",
    "universe": "endgame-branch-2014",
    "bio": "Bản Thanos của dòng 2014, chưa có viên đá nào, vượt thời gian tới 2023 và bị Tony Stark xóa sổ.",
-   "variantOf": "thanos"
+   "variantOf": "thanos",
+   "origin": "Thanos 2014 là bản Thanos của dòng thời gian năm 2014, chưa có viên đá nào. Trong Avengers: Endgame, hắn vượt thời gian tới 2023 để cướp đá và tạo lại vũ trụ. Hắn bị Tony Stark xóa sổ. Josh Brolin thủ vai hắn.",
+   "powers": "Chưa xác minh được.",
+   "family": "Nebula là con gái nuôi của hắn.",
+   "comics": "Ra mắt trong The Invincible Iron Man #55 (1973) của Jim Starlin."
   },
   {
    "id": "gamora-2014",

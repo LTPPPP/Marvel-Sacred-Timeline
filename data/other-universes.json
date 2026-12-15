@@ -5142,7 +5142,7 @@
    "group": "Netflix (The Defenders Saga)",
    "universe": "earth-616",
    "setIn": "khoảng 2015-2017",
-   "order": 2015.0,
+   "order": 2015,
    "synopsis": "Luật sư mù Matt Murdock dùng giác quan siêu phàm bảo vệ khu Hell's Kitchen đang tái thiết sau trận New York. Ba mùa xoay quanh cuộc đấu với Wilson Fisk, sự xuất hiện của Punisher và Elektra, và đức tin lung lay của Matt. Matt luôn phải trả lời một câu hỏi: có được phép giết kẻ xấu không.",
    "ending": "Cuối mùa 3, Matt không giết Fisk mà buộc hắn trở lại tù để đổi lấy an toàn cho Vanessa. Matt, Foggy và Karen định mở lại văn phòng; Dex được phẫu thuật cột sống và lộ hình bia ngắm trong mắt.",
    "cast": [
@@ -7085,7 +7085,9 @@
    "name": "Sebastian Shaw",
    "universe": "earth-10005",
    "bio": "Dị nhân hấp thụ năng lượng, trùm Hellfire Club, kẻ tạo nên lòng thù hận của Magneto.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Sebastian Shaw là cựu bác sĩ Đức Quốc xã và là trùm Hellfire Club. Trong X-Men: First Class, ông giết mẹ của Erik và giật dây cuộc khủng hoảng Cuba.",
+   "powers": "Ông là dị nhân hấp thụ năng lượng."
   },
   {
    "id": "moira-mactaggert-fox",
@@ -7103,7 +7105,10 @@
    "name": "Emma Frost",
    "universe": "earth-10005",
    "bio": "Nhà ngoại cảm hóa kim cương của Hellfire Club.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Emma Frost là nhà ngoại cảm của Hellfire Club. Trong X-Men: First Class, cô phục vụ Shaw.",
+   "powers": "Cô là dị nhân ngoại cảm và biến được thân thể thành kim cương.",
+   "comics": "Ra mắt trong The Uncanny X-Men #129 (1980) của Chris Claremont và John Byrne."
   },
   {
    "id": "mariko-yashida",
@@ -7124,14 +7129,20 @@
    "name": "Ichirō Yashida / Silver Samurai",
    "universe": "earth-10005",
    "bio": "Người lính Logan cứu ở Nagasaki, về già muốn cướp sự bất tử của anh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ichirō Yashida là người lính mà Logan cứu ở Nagasaki. Khi về già, ông muốn cướp sự bất tử của Logan. Trong The Wolverine, ông giả chết và dùng giáp adamantium để hút sự bất tử.",
+   "powers": "Ông dùng bộ giáp adamantium tên Silver Samurai.",
+   "family": "Mariko là cháu gái của ông, và Shingen là con trai ông."
   },
   {
    "id": "viper-fox",
    "name": "Dr. Green / Viper",
    "universe": "earth-10005",
    "bio": "Dị nhân dùng nọc độc phục vụ Yashida.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Dr. Green là bác sĩ dị nhân phục vụ Yashida. Trong The Wolverine, cô cấy ký sinh vào Logan để chặn khả năng tự lành.",
+   "powers": "Cô là dị nhân có thể phun chất độc từ miệng.",
+   "comics": "Nhân vật Viper (Madame Hydra) ra mắt trong Captain America #110 (1969) của Jim Steranko."
   },
   {
    "id": "quicksilver-fox",
@@ -7149,7 +7160,9 @@
    "name": "Bolivar Trask",
    "universe": "earth-10005",
    "bio": "Nhà phát minh Sentinel, cái chết của ông ta từng dẫn tới tương lai diệt vong.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Bolivar Trask là nhà chế tạo vũ khí và là cha đẻ của chương trình Sentinel. Trong X-Men: Days of Future Past, cái chết của ông dẫn tới một tương lai bị diệt vong.",
+   "powers": "Ông là nhà thiết kế vũ khí."
   },
   {
    "id": "vanessa-carlysle",
@@ -7167,7 +7180,9 @@
    "name": "Francis Freeman / Ajax",
    "universe": "earth-10005",
    "bio": "Kẻ tra tấn và kích hoạt gen dị nhân của Wade.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Francis Freeman, hay Ajax, điều hành các thí nghiệm biến người thành nô lệ siêu năng lực. Trong Deadpool, anh tra tấn Wade để kích hoạt gen dị nhân của Wade.",
+   "powers": "Anh miễn nhiễm với đau đớn và có sức mạnh, phản xạ được tăng cường."
   },
   {
    "id": "colossus",
@@ -7278,42 +7293,57 @@
    "name": "Donald Pierce",
    "universe": "earth-10005",
    "bio": "Trưởng nhóm Reavers nửa máy của Transigen.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Donald Pierce là trưởng nhóm Reavers nửa máy của Transigen. Trong Logan, anh dẫn lính người máy truy bắt Laura.",
+   "powers": "Anh là người máy kết hợp (cyborg).",
+   "comics": "Ra mắt trong The Uncanny X-Men #132 (1980) của Chris Claremont và John Byrne."
   },
   {
    "id": "zander-rice",
    "name": "Zander Rice",
    "universe": "earth-10005",
    "bio": "Nhà khoa học Transigen tạo ra Laura và X-24.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Zander Rice là nhà khoa học của Transigen. Trong Logan, ông tạo ra Laura và X-24. Ông là người khiến dị nhân ngừng ra đời.",
+   "powers": "Ông là người đứng đầu Transigen."
   },
   {
    "id": "vuk",
    "name": "Vuk",
    "universe": "earth-10005",
    "bio": "Thủ lĩnh chủng tộc D'Bari săn sức mạnh Phoenix.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Vuk là thủ lĩnh chủng tộc D'Bari. Trong Dark Phoenix, cô săn sức mạnh Phoenix và muốn chiếm sức mạnh của Jean.",
+   "powers": "Cô là người ngoài hành tinh có thể đổi hình dạng."
   },
   {
    "id": "dani-moonstar",
    "name": "Danielle Moonstar / Mirage",
    "universe": "earth-10005",
    "bio": "Cô gái Cheyenne hiện hình nỗi sợ của người khác.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Danielle Moonstar là cô gái Cheyenne. Trong The New Mutants, cô biến nỗi sợ của người khác thành ảo ảnh thật. Cô phải chế ngự Gấu Quỷ.",
+   "powers": "Cô là dị nhân biến nỗi sợ của người khác thành hình ảnh thật.",
+   "comics": "Ra mắt trong graphic novel The New Mutants (1982) của Chris Claremont và Bob McLeod."
   },
   {
    "id": "magik",
    "name": "Illyana Rasputin / Magik",
    "universe": "earth-10005",
    "bio": "Phù thủy không gian với thanh Soulsword.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Illyana Rasputin là cô gái gai góc. Trong The New Mutants, cô có thanh kiếm ánh sáng và một chiều không gian riêng.",
+   "powers": "Cô là phù thủy không gian, dùng thanh Soulsword và có chiều không gian riêng.",
+   "comics": "Ra mắt trong Giant-Size X-Men #1 (1975) của Len Wein và Dave Cockrum."
   },
   {
    "id": "wolfsbane",
    "name": "Rahne Sinclair / Wolfsbane",
    "universe": "earth-10005",
    "bio": "Dị nhân hóa sói người Scotland.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Rahne Sinclair là dị nhân người Scotland. Trong The New Mutants, cô hóa sói và yêu Dani.",
+   "powers": "Cô biến thành sói hoặc hình dạng nửa người nửa sói."
   },
   {
    "id": "cannonball",
@@ -7334,14 +7364,20 @@
    "name": "Cecilia Reyes",
    "universe": "earth-10005",
    "bio": "Bác sĩ tạo khiên năng lượng, làm việc cho Essex.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Cecilia Reyes là bác sĩ làm việc cho Essex. Trong The New Mutants, cô giam giữ và đánh giá bọn trẻ.",
+   "powers": "Cô điều khiển được các rào chắn năng lượng plasma.",
+   "comics": "Ra mắt trong X-Men (vol. 2) #65 (1997) của Scott Lobdell và Carlos Pacheco."
   },
   {
    "id": "legion",
    "name": "David Haller / Legion",
    "universe": "legion-universe",
    "bio": "Con trai Charles Xavier, dị nhân có thể bẻ cong thực tại và tâm trí nhiều mảnh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "David Haller là con trai của Charles Xavier. Trong Legion, anh là dị nhân mạnh khủng khiếp với tâm trí nhiều mảnh và dần trở thành kẻ nguy hiểm.",
+   "powers": "Anh là dị nhân có thể bẻ cong thực tại.",
+   "family": "Anh là con trai của Charles Xavier. Amy Haller là chị em nuôi của anh."
   },
   {
    "id": "syd-barrett",
@@ -7355,7 +7391,9 @@
    "name": "Amahl Farouk / Shadow King",
    "universe": "legion-universe",
    "bio": "Ký sinh trùng ngoại cảm sống trong đầu David.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Amahl Farouk là ký sinh trùng ngoại cảm sống trong đầu David từ nhỏ. Trong Legion, Lenny là một hình dạng hắn dùng.",
+   "powers": "Hắn là dị nhân mạnh, sống như ký sinh trùng ngoại cảm trong đầu David."
   },
   {
    "id": "professor-x-legion",
@@ -7369,28 +7407,40 @@
    "name": "Reed Strucker",
    "universe": "the-gifted-universe",
    "bio": "Công tố viên trở thành người che chở dị nhân.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Reed Strucker là công tố viên. Trong The Gifted, ông đổi phe để cứu con và trở thành người che chở dị nhân.",
+   "powers": "Ông là dị nhân có thể tạo ra và điều khiển năng lượng, đồng thời phân rã vật chất.",
+   "family": "Ông là cha của Lauren và Andy, chồng của Caitlin."
   },
   {
    "id": "caitlin-strucker",
    "name": "Caitlin Strucker",
    "universe": "the-gifted-universe",
    "bio": "Y tá, người mẹ giữ gia đình Strucker.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Caitlin Strucker là y tá và là người giữ gia đình Strucker gắn bó. Trong The Gifted, bà chăm lo cho phe dị nhân ngầm.",
+   "powers": "Bà không có năng lực dị nhân. Bà là y tá.",
+   "family": "Bà là mẹ của Lauren và Andy, vợ của Reed."
   },
   {
    "id": "lauren-strucker",
    "name": "Lauren Strucker",
    "universe": "the-gifted-universe",
    "bio": "Dị nhân tạo khiên lực.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Lauren Strucker là con gái của Reed và Caitlin. Trong The Gifted, cô là dị nhân và kết hợp sức mạnh với em trai.",
+   "powers": "Cô là dị nhân tạo khiên lực.",
+   "family": "Cô là con gái của Reed và Caitlin, chị của Andy."
   },
   {
    "id": "andy-strucker",
    "name": "Andy Strucker",
    "universe": "the-gifted-universe",
    "bio": "Dị nhân phá vỡ vật chất, dễ bị phe cực đoan lôi kéo.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Andy Strucker là con trai của Reed và Caitlin. Trong The Gifted, cậu là dị nhân dễ bị phe cực đoan Inner Circle lôi kéo.",
+   "powers": "Cậu là dị nhân phá vỡ vật chất.",
+   "family": "Cậu là con trai của Reed và Caitlin, em của Lauren."
   },
   {
    "id": "polaris",
@@ -7523,7 +7573,10 @@
    "name": "Eddie Brock / Venom (Raimi)",
    "universe": "raimi-verse",
    "bio": "Phóng viên nhận symbiote Peter vứt bỏ, không phải Venom của Tom Hardy.",
-   "variantOf": "venom"
+   "variantOf": "venom",
+   "origin": "Eddie Brock là phóng viên thua cuộc. Trong Spider-Man 3, anh nhận symbiote mà Peter vứt bỏ và thành Venom. Đây không phải Venom của Tom Hardy.",
+   "powers": "Anh có sức mạnh từ symbiote.",
+   "comics": "Symbiote ra mắt trong The Amazing Spider-Man #252, và Venom xuất hiện đầy đủ trong The Amazing Spider-Man #300."
   },
   {
    "id": "gwen-stacy-raimi",
@@ -7609,14 +7662,18 @@
    "name": "Harry Osborn / Green Goblin (Webb)",
    "universe": "webb-verse",
    "bio": "Người thừa kế Oscorp bệnh nặng, kẻ gây ra cái chết của Gwen.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Harry Osborn là người thừa kế Oscorp bệnh nặng và là bạn cũ của Peter. Trong The Amazing Spider-Man 2, anh hóa Green Goblin và gây ra cái chết của Gwen.",
+   "powers": "Anh có sức mạnh nhờ chất độc từ nhện biến đổi."
   },
   {
    "id": "rhino-webb",
    "name": "Aleksei Sytsevich / Rhino (Webb)",
    "universe": "webb-verse",
    "bio": "Tên cướp Nga mặc giáp cơ khí.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Aleksei Sytsevich là tên cướp Nga. Trong The Amazing Spider-Man 2, anh mặc giáp cơ khí hình tê giác ở cuối phim.",
+   "powers": "Anh mặc bộ giáp điện cơ."
   },
   {
    "id": "venom",
@@ -7645,7 +7702,9 @@
    "name": "Carlton Drake / Riot",
    "universe": "earth-688",
    "bio": "Tỷ phú Life Foundation hợp nhất với symbiote thủ lĩnh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Carlton Drake là tỷ phú đứng đầu Life Foundation. Trong Venom (2018), ông thử nghiệm người với symbiote và hòa với symbiote thủ lĩnh Riot.",
+   "powers": "Ông có sức mạnh từ symbiote Riot."
   },
   {
    "id": "dora-skirth",
@@ -7689,7 +7748,9 @@
    "name": "Frances Barrison / Shriek",
    "universe": "earth-688",
    "bio": "Người có tiếng thét siêu âm, tình nhân của Kasady.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Frances Barrison là người yêu của Cletus Kasady. Trong Venom: Let There Be Carnage, cô dùng tiếng thét siêu âm.",
+   "powers": "Cô có tiếng thét siêu âm."
   },
   {
    "id": "patrick-mulligan",
@@ -7706,14 +7767,18 @@
    "name": "Michael Morbius",
    "universe": "earth-688",
    "bio": "Bác sĩ thành ma cà rồng sống vì tự chữa bệnh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Michael Morbius là bác sĩ tự chữa bệnh máu của mình. Trong Morbius, anh thành ma cà rồng sống, cố kìm cơn khát máu và ngăn người bạn đã biến chất.",
+   "powers": "Anh có sức mạnh, tốc độ và khả năng định vị bằng tiếng vang vượt trội."
   },
   {
    "id": "milo-morbius",
    "name": "Lucien / Milo",
    "universe": "earth-688",
    "bio": "Người anh em kết nghĩa và phản chiếu đen tối của Morbius.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Milo, tên thật Lucien, là bạn thuở nhỏ của Morbius. Trong Morbius, anh dùng thuốc để trả đũa đời và giết người bừa bãi.",
+   "powers": "Anh có sức mạnh ma cà rồng nhờ loại thuốc của Morbius."
   },
   {
    "id": "martine-bancroft",
@@ -7741,7 +7806,9 @@
    "name": "Cassandra Webb / Madame Web",
    "universe": "earth-688",
    "bio": "Nhân viên cứu thương nhìn thấy tương lai.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Cassandra Webb là nhân viên cứu thương nhìn thấy tương lai. Trong Madame Web, cô học cách đón nhận khả năng tiên tri để cứu ba cô gái.",
+   "powers": "Cô có khả năng nhìn thấy trước các sự kiện tương lai."
   },
   {
    "id": "julia-cornwall",
@@ -7769,7 +7836,10 @@
    "name": "Ezekiel Sims",
    "universe": "earth-688",
    "bio": "Kẻ cướp nhện hiếm, có sức mạnh nhện và linh cảm về cái chết.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Trong Madame Web, ông giết mẹ của Cassie để cướp con nhện. Sau đó ông truy sát ba cô gái mà ông thấy trước sẽ giết mình.",
+   "powers": "Con nhện cho ông sức mạnh kiểu nhện và linh cảm về cái chết của chính mình.",
+   "comics": "Ra mắt trong The Amazing Spider-Man vol. 2 #30 (2001) của J. Michael Straczynski và John Romita Jr."
   },
   {
    "id": "ben-parker-mw",
@@ -7790,7 +7860,9 @@
    "name": "Rex Strickland",
    "universe": "earth-688",
    "bio": "Chỉ huy quân sự săn symbiote ở Area 51.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Rex Strickland là chỉ huy quân đội làm việc ở Area 51. Trong Venom: The Last Dance, ông dẫn đội săn symbiote và truy đuổi Eddie Brock cùng Venom. Cuối phim, ông hy sinh để tiêu diệt một Xenophage.",
+   "powers": "Không có siêu năng lực. Ông là chỉ huy quân sự."
   },
   {
    "id": "teddy-paine",
@@ -7818,21 +7890,31 @@
    "name": "Knull",
    "universe": "earth-688",
    "bio": "Đấng bóng tối tạo ra symbiote, bị chính chúng giam cầm.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Knull là vị thần bóng tối đã tạo ra loài symbiote. Trong Venom: The Last Dance, chính các symbiote đã giam ông lại. Từ nơi bị giam, ông ra lệnh cho đám Xenophage đi săn Venom.",
+   "powers": "Ông là vị thần bóng tối, ra lệnh từ xa."
   },
   {
    "id": "kraven",
    "name": "Sergei Kravinoff / Kraven",
    "universe": "earth-688",
    "bio": "Thợ săn có giác quan thú dữ, con trai trùm tội phạm Nga.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Sergei Kravinoff là con trai của trùm tội phạm Nga Nikolai Kravinoff. Trong Kraven the Hunter, anh sống sót sau một lần bị sư tử tấn công nhờ một loại huyết thanh. Anh trở thành thợ săn tội phạm và phải đối đầu với cả kẻ thù lẫn di sản của cha.",
+   "powers": "Huyết thanh cho anh giác quan và sức mạnh như thú dữ.",
+   "family": "Anh là con trai của Nikolai và có người anh em cùng cha khác mẹ là Dmitri.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #15 (1964) của Stan Lee và Steve Ditko."
   },
   {
    "id": "nikolai-kravinoff",
    "name": "Nikolai Kravinoff",
    "universe": "earth-688",
    "bio": "Trùm ma túy tàn nhẫn, cha của Sergei và Dmitri.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Nikolai Kravinoff là trùm ma túy tàn nhẫn gốc Nga. Trong Kraven the Hunter, ông dùng các con trai như quân cờ trong công việc của mình.",
+   "powers": "Không có siêu năng lực. Ông có quyền lực nhờ thế lực tội phạm.",
+   "family": "Ông là cha của Sergei và Dmitri.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #294 (1987) của J. M. DeMatteis và Mike Zeck."
   },
   {
    "id": "chameleon-sony",
@@ -7853,14 +7935,20 @@
    "name": "Aleksei Sytsevich / Rhino (Sony)",
    "universe": "earth-688",
    "bio": "Trùm tội phạm hóa da tê giác nhờ thí nghiệm.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Aleksei Sytsevich là một trùm tội phạm đối địch với nhà Kravinoff. Trong Kraven the Hunter, sau một thí nghiệm, da của ông biến thành lớp giáp như da tê giác.",
+   "powers": "Một thí nghiệm cho ông sức mạnh và hình dạng của tê giác.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #41 (1966) của Stan Lee và John Romita Sr."
   },
   {
    "id": "the-foreigner",
    "name": "The Foreigner",
    "universe": "earth-688",
    "bio": "Sát thủ dùng thôi miên làm rối cảm nhận thời gian.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "The Foreigner là một sát thủ do Rhino thuê. Trong Kraven the Hunter, hắn đi săn Kraven.",
+   "powers": "Hắn dùng thôi miên để làm rối cảm nhận thời gian của đối thủ.",
+   "comics": "Ra mắt trong Peter Parker, the Spectacular Spider-Man #115 (1986) của Peter David và Mark Beachum."
   },
   {
    "id": "miles-morales",
@@ -7900,7 +7988,9 @@
    "name": "Olivia Octavius / Doc Ock",
    "universe": "earth-1610",
    "bio": "Nhà khoa học của Alchemax.",
-   "variantOf": "doctor-octopus"
+   "variantOf": "doctor-octopus",
+   "origin": "Olivia Octavius là nhà khoa học của Alchemax. Trong Spider-Man: Into the Spider-Verse, bà điều hành máy gia tốc hạt cho Kingpin và trở thành Doc Ock.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "jefferson-davis",
@@ -8024,7 +8114,10 @@
    "name": "Ben Reilly / The Spider",
    "universe": "spider-noir-universe",
    "bio": "Thám tử tư già và cựu người hùng của New York thập niên 1930, bản người đóng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ben Reilly là một thám tử tư đã lớn tuổi ở New York thập niên 1930. Trong Spider-Noir, ông từng là người hùng The Spider của thành phố. Ông buộc phải mặc lại bộ đồ này một lần nữa.",
+   "powers": "Ông là siêu anh hùng The Spider của New York thập niên 1930.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #149 (1975) của Gerry Conway và Ross Andru. (nhân vật Ben Reilly trong truyện)"
   },
   {
    "id": "robbie-robertson-noir",
@@ -8052,21 +8145,32 @@
    "name": "Finbar Byrne / Silvermane",
    "universe": "spider-noir-universe",
    "bio": "Trùm mafia gốc Ireland.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Finbar Byrne là trùm mafia gốc Ireland. Trong Spider-Noir, ông là trùm tội phạm của thành phố.",
+   "powers": "Không có siêu năng lực.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #73 (1969) của Stan Lee, John Romita Sr. và John Buscema. (nhân vật Silvermane gốc truyện)"
   },
   {
    "id": "sandman-noir",
    "name": "Flint Marko / Sandman (Noir)",
    "universe": "spider-noir-universe",
    "bio": "Vệ sĩ hóa cát, người tình của Cat.",
-   "variantOf": "sandman"
+   "variantOf": "sandman",
+   "origin": "Flint Marko là vệ sĩ trong thế giới ngầm New York. Trong Spider-Noir, cơ thể anh hóa thành cát. Ben nhường lại thuốc giải cho anh.",
+   "powers": "Cơ thể anh có thể biến thành cát.",
+   "family": "Anh là người tình của Cat.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #4 (1963) của Stan Lee và Steve Ditko. (nhân vật Sandman gốc truyện)"
   },
   {
    "id": "tombstone-noir",
    "name": "Lonnie Lincoln / Tombstone",
    "universe": "spider-noir-universe",
    "bio": "Tay chân da cứng như đá của Silvermane, bạn của Marko.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Lonnie Lincoln là tay chân của Silvermane ở thế giới ngầm New York. Trong Spider-Noir, anh là bạn của Marko.",
+   "powers": "Da của anh cứng như đá.",
+   "family": "Anh là bạn của Flint Marko.",
+   "comics": "Ra mắt trong Web of Spider-Man #36 (1988) của Gerry Conway và Alex Saviuk."
   },
   {
    "id": "mister-fantastic-2005",
@@ -8146,35 +8250,53 @@
    "name": "Reed Richards (2015)",
    "universe": "fantastic-four-2015-universe",
    "bio": "Thiên tài trẻ của bản khởi động lại.",
-   "variantOf": "mister-fantastic"
+   "variantOf": "mister-fantastic",
+   "origin": "Reed Richards là thiên tài trẻ của Fantastic Four (2015). Anh bỏ trốn vì mặc cảm sau vụ tai nạn ở Planet Zero. Sau đó anh quay lại để dẫn dắt cả nhóm.",
+   "powers": "Cơ thể anh có thể kéo giãn như cao su.",
+   "family": "Anh là bạn thuở nhỏ của Ben Grimm. Franklin Storm là người đưa anh vào nghiên cứu, và Sue và Johnny là đồng đội của anh."
   },
   {
    "id": "invisible-woman-2015",
    "name": "Sue Storm (2015)",
    "universe": "fantastic-four-2015-universe",
    "bio": "Nhà nghiên cứu, con nuôi của Franklin Storm.",
-   "variantOf": "invisible-woman"
+   "variantOf": "invisible-woman",
+   "origin": "Sue Storm là nhà nghiên cứu, con nuôi của Franklin Storm. Trong Fantastic Four (2015), cô bị biến đổi khi cùng nhóm trở về từ Planet Zero.",
+   "powers": "Cô có thể tàng hình và tạo ra trường lực.",
+   "family": "Cô là con nuôi của Franklin Storm và là chị của Johnny Storm.",
+   "comics": "Ra mắt trong Fantastic Four #1 (1961) của Stan Lee và Jack Kirby."
   },
   {
    "id": "human-torch-2015",
    "name": "Johnny Storm (2015)",
    "universe": "fantastic-four-2015-universe",
    "bio": "Thợ máy nóng nảy, em của Sue.",
-   "variantOf": "human-torch"
+   "variantOf": "human-torch",
+   "origin": "Johnny Storm là con trai của Franklin Storm. Trong Fantastic Four (2015), anh bốc đồng và muốn dùng sức mạnh cho quân đội.",
+   "powers": "Anh có thể bao trùm cơ thể trong lửa và bay.",
+   "family": "Anh là con trai của Franklin Storm và là em của Sue Storm.",
+   "comics": "Ra mắt trong Fantastic Four #1 (1961) của Stan Lee và Jack Kirby."
   },
   {
    "id": "the-thing-2015",
    "name": "Ben Grimm (2015)",
    "universe": "fantastic-four-2015-universe",
    "bio": "Bạn thân từ nhỏ của Reed.",
-   "variantOf": "the-thing"
+   "variantOf": "the-thing",
+   "origin": "Ben Grimm là bạn thuở nhỏ của Reed Richards. Trong Fantastic Four (2015), anh bị biến thành vũ khí quân sự và oán trách bạn.",
+   "powers": "Cơ thể anh có lớp da như đá, cho anh sức mạnh lớn và độ bền cao.",
+   "family": "Anh là bạn thuở nhỏ của Reed Richards.",
+   "comics": "Ra mắt trong Fantastic Four #1 (1961) của Stan Lee và Jack Kirby."
   },
   {
    "id": "doctor-doom-2015",
    "name": "Victor von Doom (2015)",
    "universe": "fantastic-four-2015-universe",
    "bio": "Lập trình viên bất mãn hợp nhất với Planet Zero.",
-   "variantOf": "doctor-doom"
+   "variantOf": "doctor-doom",
+   "origin": "Victor von Doom là một lập trình viên bất mãn. Trong Fantastic Four (2015), anh bị bỏ lại ở Planet Zero. Anh trở về với sức mạnh mới và muốn hủy diệt Trái Đất.",
+   "powers": "Anh có sức mạnh tâm linh, điều khiển vật bằng ý nghĩ.",
+   "comics": "Ra mắt trong Fantastic Four #5 (1962) của Stan Lee và Jack Kirby."
   },
   {
    "id": "franklin-storm",
@@ -8210,7 +8332,11 @@
    "name": "Deacon Frost",
    "universe": "blade-universe",
    "bio": "Ma cà rồng phản loạn muốn thành thần máu.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Deacon Frost là một ma cà rồng trẻ và đầy tham vọng. Trong Blade, hắn là kẻ đã cắn mẹ Blade. Hắn muốn tự biến mình thành thần máu.",
+   "powers": "Hắn dùng một nghi lễ để có thêm sức mạnh.",
+   "family": "Hắn là kẻ đã cắn mẹ của Blade.",
+   "comics": "Ra mắt trong Tomb of Dracula #13 (1973) của Marv Wolfman và Gene Colan."
   },
   {
    "id": "karen-jenson",
@@ -8224,14 +8350,19 @@
    "name": "Quinn",
    "universe": "blade-universe",
    "bio": "Tay sai mọc lại tay chân của Frost.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Quinn là tay sai lì lợm của Deacon Frost. Trong Blade, hắn theo Frost chống lại Blade.",
+   "powers": "Hắn là ma cà rồng, sống sót sau vết thương có thể giết ma cà rồng yếu hơn và mọc lại tay chân."
   },
   {
    "id": "nomak",
    "name": "Jared Nomak",
    "universe": "blade-universe",
    "bio": "Reaper đầu tiên, vừa là quái vật vừa là nạn nhân.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jared Nomak là Reaper đầu tiên, con trai bị ruồng bỏ của Damaskinos. Trong Blade II, anh là một kẻ ăn máu cả ma cà rồng lẫn người.",
+   "powers": "Anh là người mang virus Reaper đầu tiên.",
+   "family": "Anh là con trai của Eli Damaskinos."
   },
   {
    "id": "nyssa-damaskinos",
@@ -8245,21 +8376,28 @@
    "name": "Eli Damaskinos",
    "universe": "blade-universe",
    "bio": "Chúa tể ma cà rồng già muốn giống loài hoàn hảo.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Eli Damaskinos là chúa tể ma cà rồng. Trong Blade II, ông tạo ra những Reaper.",
+   "powers": "Ông là ma cà rồng cổ xưa.",
+   "family": "Ông là cha của Jared Nomak."
   },
   {
    "id": "scud",
    "name": "Scud",
    "universe": "blade-universe",
    "bio": "Thợ máy hai mặt.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Scud là thợ máy trẻ chế vũ khí cho Blade. Trong Blade II, hóa ra anh là nội gián.",
+   "powers": "Không có siêu năng lực. Anh là thợ máy và người chế vũ khí."
   },
   {
    "id": "reinhardt-blade",
    "name": "Dieter Reinhardt",
    "universe": "blade-universe",
    "bio": "Sát thủ của Bloodpack.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Dieter Reinhardt là thành viên Bloodpack, nhóm ma cà rồng tinh nhuệ. Trong Blade II, hắn luôn muốn giết Blade.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "hannibal-king",
@@ -8280,21 +8418,28 @@
    "name": "Drake / Dracula",
    "universe": "blade-universe",
    "bio": "Ma cà rồng đầu tiên.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Drake là ma cà rồng đầu tiên, còn được gọi là Dracula. Trong Blade: Trinity, hắn coi thường cả hậu duệ lẫn loài người.",
+   "powers": "Hắn là ma cà rồng đầu tiên nên có thể sống sót dưới ánh nắng."
   },
   {
    "id": "danica-talos",
    "name": "Danica Talos",
    "universe": "blade-universe",
    "bio": "Thủ lĩnh ma cà rồng đánh thức Drake.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Danica Talos là thủ lĩnh ma cà rồng. Trong Blade: Trinity, cô hồi sinh Drake và gài bẫy Blade.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "daredevil-fox",
    "name": "Matt Murdock / Daredevil (2003)",
    "universe": "daredevil-fox-universe",
    "bio": "Luật sư mù do Ben Affleck đóng; Deadpool & Wolverine nhắc rằng anh đã chết.",
-   "variantOf": "daredevil"
+   "variantOf": "daredevil",
+   "origin": "Matt Murdock là luật sư mù. Trong Daredevil (2003), anh là người hùng Daredevil. Anh phải học cách không giết người.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Ra mắt trong Daredevil #1 (1964) của Stan Lee và Bill Everett."
   },
   {
    "id": "elektra-fox",
@@ -8312,14 +8457,20 @@
    "name": "Wilson Fisk / Kingpin (2003)",
    "universe": "daredevil-fox-universe",
    "bio": "Trùm tội phạm do Michael Clarke Duncan đóng.",
-   "variantOf": "kingpin"
+   "variantOf": "kingpin",
+   "origin": "Wilson Fisk là trùm tội phạm. Trong Daredevil (2003), hắn là kẻ giết cha Matt và đứng sau mọi chuyện.",
+   "powers": "Không có siêu năng lực.",
+   "family": "Hắn là kẻ đã giết cha của Matt Murdock.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #50 (1967) của Stan Lee và John Romita Sr."
   },
   {
    "id": "bullseye-fox",
    "name": "Bullseye (2003)",
    "universe": "daredevil-fox-universe",
    "bio": "Sát thủ Ireland không bao giờ ném trượt.",
-   "variantOf": "bullseye"
+   "variantOf": "bullseye",
+   "origin": "Bullseye là sát thủ. Trong Daredevil (2003), hắn ném gì cũng trúng.",
+   "powers": "Hắn ném gì cũng trúng, không bao giờ trượt."
   },
   {
    "id": "foggy-nelson-fox",
@@ -8368,21 +8519,31 @@
    "name": "Kirigi",
    "universe": "daredevil-fox-universe",
    "bio": "Sát thủ hàng đầu của The Hand.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Kirigi là sát thủ của The Hand. Trong Elektra, hắn đi săn Elektra cùng đồng bọn.",
+   "powers": "Hắn là sát thủ có tốc độ siêu nhanh.",
+   "comics": "Ra mắt trong Daredevil #174 (1981) của Frank Miller."
   },
   {
    "id": "typhoid-fox",
    "name": "Typhoid",
    "universe": "daredevil-fox-universe",
    "bio": "Nữ sát thủ gieo độc.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Typhoid là nữ sát thủ của The Hand. Trong Elektra, cô đi săn Elektra cùng đồng bọn.",
+   "powers": "Nụ hôn của cô mang độc và có thể giết chết người.",
+   "comics": "Ra mắt trong Daredevil #254 (1988) của Ann Nocenti và John Romita Jr. (nhân vật Typhoid Mary)"
   },
   {
    "id": "hulk-2003",
    "name": "Bruce Banner / Hulk (2003)",
    "universe": "hulk-2003-universe",
    "bio": "Hulk của Lý An, câu chuyện về sang chấn gia đình.",
-   "variantOf": "hulk"
+   "variantOf": "hulk",
+   "origin": "Bruce Banner là nhà khoa học. Trong Hulk (2003), anh đối mặt với ký ức bị chôn vùi và con quái vật trong mình.",
+   "powers": "Một tai nạn phóng xạ gamma khiến anh hóa thành Hulk khi căng thẳng hoặc bị kích động mạnh.",
+   "family": "Cha anh là David Banner. Bạn gái anh là Betty Ross, con gái của tướng Thaddeus Ross.",
+   "comics": "Ra mắt trong The Incredible Hulk #1 (1962) của Stan Lee và Jack Kirby."
   },
   {
    "id": "betty-ross-2003",
@@ -8396,21 +8557,31 @@
    "name": "Thaddeus Ross (2003)",
    "universe": "hulk-2003-universe",
    "bio": "Tướng quân săn Hulk.",
-   "variantOf": "thaddeus-ross"
+   "variantOf": "thaddeus-ross",
+   "origin": "Thaddeus Ross là tướng quân đội. Trong Hulk (2003), ông truy bắt Hulk.",
+   "powers": "Không có siêu năng lực. Ông là tướng quân đội.",
+   "family": "Ông là cha của Betty Ross.",
+   "comics": "Ra mắt trong The Incredible Hulk #1 (1962) của Stan Lee và Jack Kirby."
   },
   {
    "id": "david-banner",
    "name": "David Banner",
    "universe": "hulk-2003-universe",
    "bio": "Người cha thí nghiệm lên chính con mình.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "David Banner là cha của Bruce Banner. Trong Hulk (2003), ông là nhà khoa học điên loạn muốn đoạt sức mạnh của con trai.",
+   "powers": "Ông tự thí nghiệm lên mình và có thể hấp thụ đặc tính của mọi thứ ông chạm vào.",
+   "family": "Ông là cha của Bruce Banner."
   },
   {
    "id": "glenn-talbot-2003",
    "name": "Glenn Talbot (2003)",
    "universe": "hulk-2003-universe",
    "bio": "Nhà thầu quân sự cơ hội.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Glenn Talbot là nhà thầu quân sự. Trong Hulk (2003), anh muốn bán DNA của Bruce.",
+   "powers": "Không có siêu năng lực. Anh là nhà thầu quân sự.",
+   "comics": "Ra mắt trong Tales to Astonish #61 (1964) của Stan Lee và Steve Ditko. (nhân vật Glenn Talbot gốc truyện)"
   },
   {
    "id": "ghost-rider",
@@ -8435,7 +8606,11 @@
    "name": "Blackheart",
    "universe": "ghost-rider-universe",
    "bio": "Con trai phản nghịch của Mephistopheles.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Blackheart là con trai của Mephistopheles. Trong Ghost Rider (2007), hắn muốn chiếm bản giao kèo nghìn linh hồn.",
+   "powers": "Hắn là quỷ. Nhờ bản giao kèo, hắn hấp thụ nghìn linh hồn.",
+   "family": "Hắn là con trai của Mephistopheles.",
+   "comics": "Ra mắt trong Daredevil #270 (1989) của Ann Nocenti và John Romita Jr."
   },
   {
    "id": "mephisto-ghost-rider",
@@ -8474,7 +8649,9 @@
    "name": "Ray Carrigan / Blackout",
    "universe": "ghost-rider-universe",
    "bio": "Lính đánh thuê có sức mạnh làm mục rữa.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ray Carrigan là người được quỷ cho sức mạnh làm mục rữa mọi thứ. Trong Ghost Rider: Spirit of Vengeance, hắn xuất hiện với tên Blackout.",
+   "powers": "Quỷ ban cho hắn sức mạnh khiến mọi thứ hắn chạm vào bị mục rữa."
   },
   {
    "id": "nadya-ketch",
@@ -8488,28 +8665,40 @@
    "name": "Frank Castle / Punisher (2004)",
    "universe": "punisher-2004-universe",
    "bio": "Punisher do Thomas Jane đóng.",
-   "variantOf": "punisher"
+   "variantOf": "punisher",
+   "origin": "Frank Castle là chồng và cha. Trong The Punisher (2004), gia đình anh bị giết và anh trở thành Punisher.",
+   "powers": "Không có siêu năng lực.",
+   "family": "Gia đình anh bị giết theo lệnh của Howard Saint.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #129 (1974) của Gerry Conway, Ross Andru và John Romita Sr."
   },
   {
    "id": "howard-saint",
    "name": "Howard Saint",
    "universe": "punisher-2004-universe",
    "bio": "Doanh nhân rửa tiền ở Tampa.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Howard Saint là trùm rửa tiền ở Tampa. Trong The Punisher (2004), ông ra lệnh giết cả nhà Castle.",
+   "powers": "Không có siêu năng lực. Ông là trùm tội phạm.",
+   "family": "Ông là chồng của Livia Saint."
   },
   {
    "id": "livia-saint",
    "name": "Livia Saint",
    "universe": "punisher-2004-universe",
    "bio": "Vợ Howard, người đòi trả thù tàn khốc.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Livia Saint là vợ của Howard Saint. Trong The Punisher (2004), bà là người đòi giết cả gia đình Frank.",
+   "powers": "Không có siêu năng lực.",
+   "family": "Bà là vợ của Howard Saint."
   },
   {
    "id": "quentin-glass",
    "name": "Quentin Glass",
    "universe": "punisher-2004-universe",
    "bio": "Cánh tay phải của Saint.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Quentin Glass là cánh tay phải của Howard Saint. Trong The Punisher (2004), Frank ly gián anh với Saint.",
+   "powers": "Không có siêu năng lực."
   },
   {
    "id": "joan-punisher",
@@ -8523,21 +8712,31 @@
    "name": "Frank Castle / Punisher (War Zone)",
    "universe": "punisher-war-zone-universe",
    "bio": "Punisher do Ray Stevenson đóng.",
-   "variantOf": "punisher"
+   "variantOf": "punisher",
+   "origin": "Frank Castle là cựu lính. Trong Punisher: War Zone, anh day dứt vì đã giết nhầm một người tốt.",
+   "powers": "Không có siêu năng lực. Anh là cựu quân nhân.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #129 (1974) của Gerry Conway, Ross Andru và John Romita Sr."
   },
   {
    "id": "jigsaw-war-zone",
    "name": "Billy Russoti / Jigsaw",
    "universe": "punisher-war-zone-universe",
    "bio": "Găngxtơ mặt ghép mảnh.",
-   "variantOf": "billy-russo"
+   "variantOf": "billy-russo",
+   "origin": "Billy Russoti là một tên cướp ám ảnh vẻ ngoài. Trong Punisher: War Zone, Frank đẩy hắn vào máy nghiền kính và hắn trở thành Jigsaw.",
+   "powers": "Không có siêu năng lực. Mặt hắn bị hủy dung.",
+   "family": "Hắn là anh của James Russoti, hay gọi là Loony Bin Jim.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #161 (1976) của Len Wein và Ross Andru. (nhân vật Billy Russo)"
   },
   {
    "id": "loony-bin-jim",
    "name": "James Russoti / Loony Bin Jim",
    "universe": "punisher-war-zone-universe",
    "bio": "Kẻ tâm thần ăn thịt người, em Jigsaw.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "James Russoti là em trai điên loạn của Jigsaw. Trong Punisher: War Zone, hắn cùng anh chống lại Frank.",
+   "powers": "Không có siêu năng lực. Hắn là kẻ điên loạn, ăn thịt người.",
+   "family": "Hắn là em trai của Billy Russoti (Jigsaw)."
   },
   {
    "id": "microchip-war-zone",
@@ -8667,7 +8866,10 @@
    "name": "Kevin Thompson / Kilgrave",
    "universe": "earth-616",
    "bio": "Kẻ ra lệnh được cho bất cứ ai bằng lời nói.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Kevin Thompson là kẻ điều khiển tâm trí, được gọi là Kilgrave. Trong Jessica Jones, hắn ám ảnh Jessica và bắt cô làm theo ý mình.",
+   "powers": "Hắn bắt người khác làm theo lời mình bằng giọng nói. Hắn có sức mạnh này do bị thí nghiệm khi còn nhỏ.",
+   "comics": "Ra mắt trong Daredevil #4 (1964) của Stan Lee và Joe Orlando. (nhân vật Purple Man)"
   },
   {
    "id": "trish-walker",
@@ -8718,7 +8920,10 @@
    "name": "Alisa Jones",
    "universe": "earth-616",
    "bio": "Mẹ của Jessica, có sức mạnh và cơn giận khó kiểm soát.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Alisa Jones là mẹ của Jessica Jones. Trong Jessica Jones, bà còn sống và có sức mạnh mất kiểm soát ở mùa 2.",
+   "powers": "Bà có sức mạnh lớn nhưng không kiểm soát được.",
+   "family": "Bà là mẹ của Jessica Jones."
   },
   {
    "id": "misty-knight",
@@ -8736,35 +8941,52 @@
    "name": "Mariah Dillard",
    "universe": "earth-616",
    "bio": "Chính trị gia hóa trùm tội phạm nhà Stokes.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Mariah Dillard là nghị viên ở Harlem. Trong Luke Cage, bà trở thành trùm tội phạm của Harlem.",
+   "powers": "Không có siêu năng lực. Bà dùng chính trị và tội phạm để có quyền lực.",
+   "family": "Cornell Stokes là anh họ của bà. Bà có con gái là Tilda.",
+   "comics": "Ra mắt trong Hero for Hire #5 (1973) của Steve Englehart và George Tuska. (nhân vật Black Mariah)"
   },
   {
    "id": "cottonmouth",
    "name": "Cornell Stokes / Cottonmouth",
    "universe": "earth-616",
    "bio": "Chủ hộp đêm và trùm buôn súng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Cornell Stokes là chủ câu lạc bộ Harlem's Paradise. Trong Luke Cage, anh là trùm tội phạm và bị Mariah giết.",
+   "powers": "Không có siêu năng lực. Anh là trùm tội phạm buôn súng.",
+   "family": "Anh là anh họ của Mariah Dillard.",
+   "comics": "Ra mắt trong Power Man #19 (1974) của Len Wein và George Tuska."
   },
   {
    "id": "shades",
    "name": "Hernan Alvarez / Shades",
    "universe": "earth-616",
    "bio": "Kẻ ngầm giật dây bên cạnh Mariah.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Hernan Alvarez, biệt danh Shades, là tay chân mưu mô của Mariah. Trong Luke Cage, anh làm việc cho bà.",
+   "powers": "Không có siêu năng lực. Anh là tay chân khôn khéo, thao túng."
   },
   {
    "id": "diamondback",
    "name": "Willis Stryker / Diamondback",
    "universe": "earth-616",
    "bio": "Anh em cùng cha với Luke, nuôi mối hận từ bé.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Willis Stryker là anh cùng cha khác mẹ của Luke Cage. Trong Luke Cage, anh đến trả thù Luke.",
+   "powers": "Không có siêu năng lực. Anh là kẻ buôn vũ khí.",
+   "family": "Anh là anh cùng cha khác mẹ của Luke Cage.",
+   "comics": "Ra mắt trong Hero for Hire #1 (1972) của Archie Goodwin và George Tuska."
   },
   {
    "id": "bushmaster",
    "name": "John McIver / Bushmaster",
    "universe": "earth-616",
    "bio": "Trùm Jamaica đòi lại danh dự cho gia đình.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "John McIver là đối thủ gốc Jamaica của nhà Stokes. Trong Luke Cage, anh có mối thù với họ.",
+   "powers": "Anh dùng phép thuật dân gian để có sức mạnh gần ngang Luke Cage.",
+   "comics": "Ra mắt trong Iron Fist #15 (1977) của Chris Claremont và John Byrne."
   },
   {
    "id": "iron-fist",
@@ -8807,21 +9029,30 @@
    "name": "Davos",
    "universe": "earth-616",
    "bio": "Huynh đệ của Danny, tin mình mới xứng là Iron Fist.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Davos là huynh đệ của Danny Rand ở K'un-Lun. Trong Iron Fist, anh muốn cướp lấy sức mạnh Iron Fist.",
+   "powers": "Không có siêu năng lực. Anh là võ sĩ giỏi.",
+   "comics": "Ra mắt trong Iron Fist #1 (1975) của Chris Claremont và John Byrne. (nhân vật Steel Serpent)"
   },
   {
    "id": "harold-meachum",
    "name": "Harold Meachum",
    "universe": "earth-616",
    "bio": "Kẻ được The Hand hồi sinh, đầu độc gia đình mình.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Harold Meachum là doanh nhân giả chết. Trong Iron Fist, ông gây ra cái chết của cha mẹ Danny Rand.",
+   "powers": "Không có siêu năng lực. Ông là lãnh đạo doanh nghiệp tàn nhẫn.",
+   "family": "Ông là cha của Ward và Joy Meachum.",
+   "comics": "Ra mắt trong Marvel Premiere #15 (1974) của Roy Thomas và Gil Kane."
   },
   {
    "id": "alexandra-reid",
    "name": "Alexandra Reid",
    "universe": "earth-616",
    "bio": "Một trong năm ngón tay của The Hand.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Alexandra Reid là thủ lĩnh của The Hand. Trong The Defenders, bà muốn sống mãi.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "stick",
@@ -8846,7 +9077,10 @@
    "name": "Billy Russo / Jigsaw",
    "universe": "earth-616",
    "bio": "Bạn chiến đấu phản bội Frank.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Billy Russo là bạn chiến đấu cũ của Frank Castle. Trong The Punisher, anh phản bội Frank và bị hủy dung thành Jigsaw.",
+   "powers": "Không có siêu năng lực.",
+   "comics": "Ra mắt trong The Amazing Spider-Man #161 (1976) của Len Wein và Ross Andru."
   },
   {
    "id": "dinah-madani",
@@ -8877,7 +9111,9 @@
    "name": "John Pilgrim",
    "universe": "earth-616",
    "bio": "Sát thủ cố rời bỏ quá khứ vì các con.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "John Pilgrim là sát thủ mộ đạo. Trong The Punisher, anh bị ép săn Amy.",
+   "powers": "Không có siêu năng lực. Anh có kỹ năng bạo lực từ cuộc sống trước đây."
   },
   {
    "id": "edwin-jarvis",
@@ -8912,14 +9148,19 @@
    "name": "Dottie Underwood",
    "universe": "earth-616",
    "bio": "Nữ sát thủ Liên Xô, tiền thân của các Black Widow.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Dottie Underwood là sát thủ xuất thân từ chương trình tiền thân của Black Widow.",
+   "powers": "Không có siêu năng lực. Cô chiến đấu theo phong cách nhào lộn, lấy cảm hứng từ Black Widow."
   },
   {
    "id": "whitney-frost",
    "name": "Whitney Frost / Madame Masque",
    "universe": "earth-616",
    "bio": "Ngôi sao Hollywood và thiên tài vật lý bị Zero Matter nhập.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Whitney Frost là minh tinh thiên tài. Trong Agent Carter, cô bị Zero Matter nuốt dần ở mùa 2.",
+   "powers": "Zero Matter nhập vào cô và nuốt dần cô.",
+   "comics": "Ra mắt trong Tales of Suspense #97 (1968) của Stan Lee và Gene Colan. (nhân vật Madame Masque)"
   },
   {
    "id": "melinda-may",
@@ -8970,7 +9211,9 @@
    "name": "Grant Ward / Hive",
    "universe": "earth-616",
    "bio": "Đặc vụ hai mang của Hydra, sau thành vật chủ cho Hive.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Grant Ward là đồng đội trong Agents of S.H.I.E.L.D. Hóa ra anh là Hydra. Sau đó Hive chiếm lấy cơ thể anh.",
+   "powers": "Không có siêu năng lực. Khi Hive chiếm xác, hắn dùng cơ thể anh."
   },
   {
    "id": "mack-mackenzie",
@@ -9006,21 +9249,33 @@
    "name": "Black Bolt",
    "universe": "earth-616",
    "bio": "Vua Inhuman, chỉ một tiếng thì thầm cũng hủy diệt.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Black Bolt là vị vua của Inhumans. Trong Inhumans, ông im lặng vì lời nói có thể san phẳng thành phố.",
+   "powers": "Giọng nói của ông có thể gây hủy diệt chỉ với một tiếng thì thầm, nên ông không nói.",
+   "family": "Medusa là vợ ông, và Maximus là em trai ông.",
+   "comics": "Ra mắt trong Fantastic Four #45 (1965) của Stan Lee và Jack Kirby."
   },
   {
    "id": "medusa",
    "name": "Medusa",
    "universe": "earth-616",
    "bio": "Hoàng hậu Inhuman điều khiển mái tóc.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Medusa là hoàng hậu của Inhumans. Trong Inhumans, bà bị cắt mất mái tóc siêu năng lực.",
+   "powers": "Bà điều khiển và cử động được mái tóc của mình, như một cánh tay thêm.",
+   "family": "Black Bolt là chồng bà.",
+   "comics": "Ra mắt trong Fantastic Four #36 (1965) của Stan Lee và Jack Kirby."
   },
   {
    "id": "maximus-inhumans",
    "name": "Maximus",
    "universe": "earth-616",
    "bio": "Em trai Black Bolt khao khát ngai vàng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Maximus là em trai của Black Bolt và không có năng lực. Trong Inhumans, anh làm đảo chính.",
+   "powers": "Không có siêu năng lực. Anh làm đảo chính để giành quyền lực.",
+   "family": "Anh là em trai của Black Bolt.",
+   "comics": "Ra mắt trong Fantastic Four #47 (1966) của Stan Lee và Jack Kirby."
   },
   {
    "id": "karnak",
@@ -9055,56 +9310,83 @@
    "name": "Alex Wilder",
    "universe": "earth-616",
    "bio": "Thủ lĩnh trí tuệ của Runaways.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Alex Wilder là bộ óc của nhóm bạn trong Runaways. Anh cùng các bạn đứng lên chống lại cha mẹ mình. Phim cho thấy trong tương lai anh có bóng tối phản bội.",
+   "powers": "Không có siêu năng lực. Anh là bộ óc của nhóm.",
+   "family": "Anh là con trai của Catherine và Geoffrey Wilder, hai người trong nhóm Pride.",
+   "comics": "Ra mắt trong Runaways #1 (2003) của Brian K. Vaughan và Adrian Alphona."
   },
   {
    "id": "nico-minoru",
    "name": "Nico Minoru",
    "universe": "earth-616",
    "bio": "Phù thủy gothic của Runaways.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Nico Minoru là một phù thủy trong Runaways. Cô cùng các bạn bỏ trốn khỏi cha mẹ thuộc nhóm Pride.",
+   "powers": "Cô là phù thủy, dùng cây trượng Staff of One để làm phép.",
+   "family": "Cô là con gái của Tina và Robert Minoru. Cô yêu Karolina Dean.",
+   "comics": "Ra mắt trong Runaways #1 (2003) của Brian K. Vaughan và Adrian Alphona."
   },
   {
    "id": "karolina-dean",
    "name": "Karolina Dean",
    "universe": "earth-616",
    "bio": "Con lai người ngoài hành tinh phát sáng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Karolina Dean là con lai người ngoài hành tinh trong Runaways. Cô cùng các bạn bỏ trốn khỏi cha mẹ thuộc nhóm Pride.",
+   "powers": "Là con lai người ngoài hành tinh, cô có thể bay, phát sáng bảy sắc cầu vồng và bắn tia sáng.",
+   "family": "Cô là con gái của Leslie và Frank Dean. Cô yêu Nico Minoru.",
+   "comics": "Ra mắt trong Runaways #1 (2003) của Brian K. Vaughan và Adrian Alphona."
   },
   {
    "id": "gert-yorkes",
    "name": "Gert Yorkes",
    "universe": "earth-616",
    "bio": "Nhà hoạt động nuôi khủng long Old Lace.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Gert Yorkes là thành viên của nhóm Runaways. Trong phim, cô có liên kết với con khủng long Old Lace. Cô từng chết ở trận cuối.",
+   "powers": "Cô có liên kết tâm linh với khủng long Old Lace.",
+   "family": "Cô là con gái của Dale và Stacey Yorkes.",
+   "comics": "Ra mắt trong Runaways #1 (2003) của Brian K. Vaughan và Adrian Alphona."
   },
   {
    "id": "chase-stein",
    "name": "Chase Stein",
    "universe": "earth-616",
    "bio": "Vận động viên kiêm nhà phát minh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Chase Stein là thành viên của nhóm Runaways. Trong phim, anh chế găng tay năng lượng và cỗ máy thời gian.",
+   "powers": "Không có siêu năng lực. Anh là thợ chế tạo, dùng găng tay năng lượng mình làm.",
+   "family": "Anh là con trai của Janet và Victor Stein.",
+   "comics": "Ra mắt trong Runaways #1 (2003) của Brian K. Vaughan và Adrian Alphona."
   },
   {
    "id": "molly-hernandez",
    "name": "Molly Hernandez",
    "universe": "earth-616",
    "bio": "Em út siêu khỏe của nhóm.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Molly Hernandez là em út của nhóm Runaways. Cô có siêu sức mạnh.",
+   "powers": "Cô có sức mạnh siêu phàm và không thể bị thương.",
+   "comics": "Ra mắt trong Runaways #1 (2003) của Brian K. Vaughan và Adrian Alphona. (nhân vật Molly Hayes)"
   },
   {
    "id": "jonah-runaways",
    "name": "Jonah",
    "universe": "earth-616",
    "bio": "Người ngoài hành tinh nuôi sống mình bằng vật tế của Pride.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jonah là kẻ ngoài hành tinh đứng sau nhóm Pride. Trong Runaways, ông là người đỡ đầu của Pride.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "morgan-le-fay",
    "name": "Morgan le Fay",
    "universe": "earth-616",
    "bio": "Phù thủy cổ xưa muốn thống trị hiện tại.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Morgan le Fay là phù thủy từ Dark Dimension. Trong Runaways, bà xuất hiện ở mùa 3.",
+   "powers": "Bà là phù thủy quyền năng từ Dark Dimension."
   },
   {
    "id": "dagger",
@@ -9140,14 +9422,18 @@
    "name": "Andre Deschaine / D'Spayre",
    "universe": "earth-616",
    "bio": "Nhạc công sống bằng tuyệt vọng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Andre Deschaine là nhạc công. Trong Cloak & Dagger, anh sống bằng tuyệt vọng của nạn nhân và có tên D'Spayre.",
+   "powers": "Anh sống bằng nỗi tuyệt vọng của người khác."
   },
   {
    "id": "connors-cloak-dagger",
    "name": "James Connors",
    "universe": "earth-616",
    "bio": "Cảnh sát bẩn của New Orleans.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "James Connors là cảnh sát tham nhũng. Trong Cloak & Dagger, ông giết anh trai Tyrone.",
+   "powers": "Không có siêu năng lực. Ông là cảnh sát tham nhũng."
   },
   {
    "id": "adina-johnson",
@@ -9161,21 +9447,31 @@
    "name": "Daimon Helstrom",
    "universe": "helstrom-universe",
    "bio": "Giáo sư trừ quỷ, con của kẻ giết người.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Daimon Helstrom là giáo sư đạo đức kiêm người trừ quỷ. Trong Helstrom, có lúc anh bị quỷ chiếm xác.",
+   "powers": "Chưa xác minh được.",
+   "family": "Anh là con của Marduk và Victoria Helstrom, và là anh trai của Ana.",
+   "comics": "Ra mắt trong Ghost Rider #1 (1973) của Gary Friedrich và Tom Sutton."
   },
   {
    "id": "ana-helstrom",
    "name": "Ana Helstrom",
    "universe": "helstrom-universe",
    "bio": "Em gái Daimon, người săn kẻ ác.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ana Helstrom là chủ nhà đấu giá, săn kẻ ác. Trong Helstrom, cô hận cả cha lẫn mẹ.",
+   "powers": "Chưa xác minh được.",
+   "family": "Cô là con của Marduk và Victoria Helstrom, và là em gái của Daimon."
   },
   {
    "id": "victoria-helstrom",
    "name": "Victoria Helstrom",
    "universe": "helstrom-universe",
    "bio": "Người mẹ bị quỷ Kthara chiếm giữ.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Victoria Helstrom là mẹ của Daimon và Ana. Trong Helstrom, bà bị quỷ nhập suốt hai mươi năm.",
+   "powers": "Bà bị quỷ Kthara chiếm giữ.",
+   "family": "Bà là mẹ của Daimon và Ana."
   },
   {
    "id": "gabriella-rosetti",
@@ -9203,7 +9499,11 @@
    "name": "Marduk Helstrom / Papa",
    "universe": "helstrom-universe",
    "bio": "Người cha sát nhân có dòng máu quỷ.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Marduk Helstrom, hay Papa, là người cha sát nhân. Trong Helstrom, ông trở lại ở cảnh cuối.",
+   "powers": "Ông có dòng máu quỷ.",
+   "family": "Ông là cha của Daimon và Ana.",
+   "comics": "Ra mắt trong Marvel Spotlight #13 (1974) của Mike Friedrich và Herb Trimpe. (nhân vật Marduk Kurios)"
   }
  ],
  "universes": [

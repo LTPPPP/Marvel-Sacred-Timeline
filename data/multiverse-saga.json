@@ -1699,7 +1699,7 @@
    "group": "MCU",
    "universe": "earth-616",
    "setIn": "Sau No Way Home (cuối 2024 – đầu 2025)",
-   "order": 2025.0,
+   "order": 2025,
    "synopsis": "America Chavez có khả năng mở cổng giữa các vũ trụ và đang bị săn đuổi. Doctor Strange nhờ Wanda giúp, rồi nhận ra chính cô là kẻ săn: bị Darkhold tha hóa, cô muốn cướp sức mạnh của America để tới vũ trụ nơi Billy và Tommy có thật. Strange và America chạy trốn qua nhiều thực tại, trong đó có Earth-838 của hội Illuminati.",
    "ending": "Thấy hai cậu con khiếp sợ mình, Wanda tỉnh ngộ, hủy mọi bản Darkhold trong đa vũ trụ và vùi mình dưới núi Wundagore. Strange mọc con mắt thứ ba. Mid-credit: Clea xuất hiện, nói anh đã gây ra một incursion và kéo anh vào Dark Dimension.",
    "cast": [
@@ -5656,7 +5656,7 @@
    "group": "MCU",
    "universe": "earth-616",
    "setIn": "1260 TCN – 1896",
-   "order": -1260.0,
+   "order": -1260,
    "synopsis": "Bốn câu chuyện hoạt hình trải nhiều thế kỷ về Hatut Zaraze, những điệp viên Wakanda đi thu hồi hiện vật vibranium thất lạc. Từ đảo Crete và thành Troy tới Trung Hoa và Ethiopia, mỗi nhiệm vụ đặt ra câu hỏi Wakanda nên giấu mình tới mức nào.",
    "ending": "Một Black Panther từ 500 năm sau về năm 1896 cảnh báo rằng sự cô lập sẽ khiến Wakanda diệt vong. Hoàng tử Tafari đành trả chiếc rìu về chỗ cũ để nó vào bảo tàng, nơi Killmonger sẽ lấy nó sau này.",
    "cast": [
@@ -6452,7 +6452,7 @@
    "group": "X-Men (series)",
    "universe": "earth-92131",
    "setIn": "Cuối thập niên 1990",
-   "order": 1997.0,
+   "order": 1997,
    "synopsis": "Tiếp nối loạt hoạt hình X-Men thập niên 1990: sau khi Charles Xavier rời Trái Đất, Magneto tiếp quản trường và đội X-Men. Mùa 1 đối đầu Bastion và chương trình Sentinel mới. Mùa 2 (7–8/2026) tìm cách đưa nhóm bị phân tán trong thời gian trở về và ngăn Apocalypse.",
    "ending": "Mùa 2: Rogue mượn sức của Celestial Eson để giải thoát Gambit và nhốt ý thức Apocalypse vào tinh thể; Nightcrawler hiến mạng để cô được sống. Mid-credit: Mystique giết Valerie Cooper và giả dạng bà, còn Graydon Creed đắc cử tổng thống.",
    "cast": [
@@ -8115,7 +8115,9 @@
    "name": "Vision (Westview)",
    "universe": "earth-616",
    "bio": "Vision do phép thuật của Wanda tạo ra trong Hex, mang tình cảm của Vision đã chết. Tan biến khi Hex khép lại.",
-   "variantOf": "vision"
+   "variantOf": "vision",
+   "origin": "Vision này do phép thuật của Wanda tạo ra trong Hex ở WandaVision, mang tình cảm của Vision đã chết. Anh dần nhận ra thị trấn bị điều khiển và không thể sống ngoài Hex. Anh tan biến khi Hex khép lại. Paul Bettany thủ vai anh.",
+   "powers": "Anh tồn tại nhờ phép thuật của Wanda."
   },
   {
    "id": "white-vision",
@@ -8154,7 +8156,9 @@
    "name": "Tyler Hayward",
    "universe": "earth-616",
    "bio": "Quyền giám đốc S.W.O.R.D. âm thầm biến xác Vision thành vũ khí.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Tyler Hayward là quyền giám đốc S.W.O.R.D. Trong WandaVision, ông nói dối về xác Vision, âm thầm biến nó thành vũ khí và tìm cách hạ Wanda. Josh Stamberg thủ vai ông.",
+   "powers": "Ông là quyền giám đốc S.W.O.R.D."
   },
   {
    "id": "billy-maximoff",
@@ -8202,7 +8206,9 @@
    "name": "Karli Morgenthau",
    "universe": "earth-616",
    "bio": "Thủ lĩnh Flag Smashers, nhóm siêu chiến binh đấu tranh cho người bị di dời sau Blip.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Karli Morgenthau là thủ lĩnh trẻ của Flag Smashers, nhóm đấu tranh cho người bị di dời sau Blip. Trong The Falcon and the Winter Soldier, cô đi từ lý tưởng sang bạo lực. Erin Kellyman thủ vai cô.",
+   "powers": "Cô được tăng cường bằng bản tái tạo của huyết thanh siêu chiến binh."
   },
   {
    "id": "isaiah-bradley",
@@ -8355,7 +8361,9 @@
    "name": "Hunter X-5 / Brad Wolfe",
    "universe": "tva",
    "bio": "Lính săn TVA bỏ việc để làm minh tinh, rồi ngả theo Ravonna.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Hunter X-5 là lính săn của TVA. Trong Loki mùa 2, anh bỏ TVA để làm ngôi sao điện ảnh Brad Wolfe năm 1977, rồi ngả theo Ravonna. Rafael Casal thủ vai anh.",
+   "powers": "Anh là lính săn của TVA."
   },
   {
    "id": "yelena-belova",
@@ -8402,7 +8410,10 @@
    "name": "Dreykov",
    "universe": "earth-616",
    "bio": "Kẻ điều hành Red Room và điều khiển tâm trí các Widow.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Dreykov là ông trùm của Red Room. Trong Black Widow, hắn điều khiển tâm trí các Widow trên khắp thế giới. Ray Winstone thủ vai hắn.",
+   "powers": "Chưa xác minh được.",
+   "family": "Con gái hắn là Antonia."
   },
   {
    "id": "rick-mason",
@@ -8452,7 +8463,10 @@
    "name": "T'Challa / Star-Lord",
    "universe": "what-if-multiverse",
    "bio": "T'Challa được Ravagers nuôi lớn, cảm hóa cả những kẻ ác trong thiên hà.",
-   "variantOf": "black-panther"
+   "variantOf": "black-panther",
+   "origin": "T'Challa Star-Lord là T'Challa trong một vũ trụ của What If...?, được Ravagers nuôi lớn. Trong What If...? mùa 1, anh thuyết phục cả Thanos từ bỏ kế hoạch. Chadwick Boseman lồng tiếng cho anh.",
+   "powers": "Chưa xác minh được.",
+   "family": "Yondu nuôi anh lớn."
   },
   {
    "id": "infinity-ultron",
@@ -8469,35 +8483,47 @@
    "name": "Erik Killmonger (What If)",
    "universe": "what-if-multiverse",
    "bio": "Killmonger cứu Tony Stark để lợi dụng anh, rồi chiếm danh Black Panther.",
-   "variantOf": "killmonger"
+   "variantOf": "killmonger",
+   "origin": "Erik Killmonger trong What If...? mùa 1 cứu Tony Stark để lợi dụng anh. Sau đó hắn phản bội, giết T'Challa và đoạt danh Black Panther. Michael B. Jordan lồng tiếng cho hắn.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "party-thor",
    "name": "Party Thor",
    "universe": "what-if-multiverse",
    "bio": "Thor lớn lên không có Loki, ham vui và vô tư.",
-   "variantOf": "thor"
+   "variantOf": "thor",
+   "origin": "Party Thor là Thor trong một vũ trụ của What If...? mùa 1. Anh lớn lên không có Loki, chỉ mê tiệc tùng. Chris Hemsworth lồng tiếng cho anh.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "nebula-nova",
    "name": "Nebula (Nova Corps)",
    "universe": "what-if-multiverse",
    "bio": "Nebula gia nhập cảnh sát Nova ở Xandar.",
-   "variantOf": "nebula"
+   "variantOf": "nebula",
+   "origin": "Nebula trong What If...? mùa 2 gia nhập cảnh sát Nova Corps ở Xandar. Cô điều tra cái chết của Yondu. Karen Gillan lồng tiếng cho cô.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Ra mắt trong The Avengers #257 (1985) của Roger Stern và John Buscema."
   },
   {
    "id": "hela-what-if",
    "name": "Hela (What If)",
    "universe": "what-if-multiverse",
    "bio": "Hela bị Odin đày xuống Trái Đất, học được lòng trắc ẩn ở Ta Lo.",
-   "variantOf": "hela"
+   "variantOf": "hela",
+   "origin": "Hela trong What If...? mùa 2 bị Odin đày xuống Trung Hoa cổ. Cô học võ ở Ta Lo, học được lòng trắc ẩn và gặp Wenwu. Cate Blanchett lồng tiếng cho cô.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Ra mắt trong Journey into Mystery #102 (1964) của Stan Lee và Jack Kirby."
   },
   {
    "id": "happy-hogan-what-if",
    "name": "Happy Hogan (What If)",
    "universe": "what-if-multiverse",
    "bio": "Happy bị tiêm nhầm máu Hulk khi giữ tháp Avengers trong đêm Giáng sinh.",
-   "variantOf": "happy-hogan"
+   "variantOf": "happy-hogan",
+   "origin": "Happy Hogan trong What If...? mùa 2 canh giữ tháp Avengers vào đêm Giáng sinh. Anh bị tiêm nhầm máu Hulk. Jon Favreau lồng tiếng cho anh.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "kahhori",
@@ -8514,21 +8540,28 @@
    "name": "Storm, Nữ thần Sấm",
    "universe": "what-if-multiverse",
    "bio": "Ororo Munroe cầm búa Mjolnir, đồng đội của Captain Carter.",
-   "variantOf": "storm"
+   "variantOf": "storm",
+   "origin": "Storm là Ororo Munroe tới từ một vũ trụ khác, đồng đội của Captain Carter trong What If...? mùa 3. Cô cầm búa Mjolnir. Alison Sealy-Smith lồng tiếng cho cô.",
+   "powers": "Cô cầm búa Mjolnir."
   },
   {
    "id": "byrdie",
    "name": "Byrdie",
    "universe": "what-if-multiverse",
    "bio": "Con gái của Howard the Duck và Darcy Lewis trong một nhánh đa vũ trụ.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Byrdie là con gái của Howard the Duck và Darcy Lewis trong một nhánh đa vũ trụ của What If...? mùa 3. Natasha Lyonne lồng tiếng cho cô.",
+   "powers": "Cô có sức mạnh vũ trụ.",
+   "family": "Cha cô là Howard the Duck, mẹ cô là Darcy Lewis."
   },
   {
    "id": "the-eminence",
    "name": "The Eminence",
    "universe": "what-if-multiverse",
    "bio": "Watcher đã chiêu mộ Uatu rồi đưa ông ra xét xử.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "The Eminence là thủ lĩnh các Watcher trong What If...? mùa 3. Ông chiêu mộ Uatu rồi đưa ông ra xét xử và đòi xóa ông. Jason Isaacs lồng tiếng cho ông.",
+   "powers": "Ông là một Watcher."
   },
   {
    "id": "shang-chi",
@@ -8553,14 +8586,20 @@
    "name": "Xu Wenwu",
    "universe": "earth-616",
    "bio": "Thủ lĩnh nghìn tuổi của Ten Rings, “Mandarin” thật mà Trevor Slattery từng mạo danh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Xu Wenwu là thủ lĩnh nghìn tuổi của Ten Rings, và là Mandarin thật mà Trevor Slattery từng mạo danh. Trong Shang-Chi and the Legend of the Ten Rings, giọng giả của vợ ông lừa ông mở phong ấn. Tony Leung thủ vai ông.",
+   "powers": "Mười chiếc vòng cho ông sức mạnh lớn và giúp ông sống rất lâu.",
+   "family": "Ying Li là vợ ông. Shang-Chi và Xialing là con của ông."
   },
   {
    "id": "xialing",
    "name": "Xu Xialing",
    "universe": "earth-616",
    "bio": "Em gái Shang-Chi, người nắm quyền Ten Rings sau khi cha mất.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Xu Xialing là em gái của Shang-Chi. Trong Shang-Chi and the Legend of the Ten Rings, cô bị cha bỏ mặc, tự dựng đấu trường ngầm rồi kế nghiệp Ten Rings. Meng'er Zhang thủ vai cô.",
+   "powers": "Cô tự dựng đấu trường ngầm của riêng mình.",
+   "family": "Wenwu là cha cô. Shang-Chi là anh của cô."
   },
   {
    "id": "ying-nan",
@@ -8574,21 +8613,28 @@
    "name": "Razor Fist",
    "universe": "earth-616",
    "bio": "Chiến binh Ten Rings với lưỡi dao gắn ở tay.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Razor Fist là chiến binh Ten Rings với lưỡi dao gắn ở tay. Trong Shang-Chi and the Legend of the Ten Rings, hắn là tay chân của Wenwu. Florian Munteanu thủ vai hắn.",
+   "powers": "Hắn có lưỡi dao thay bàn tay phải."
   },
   {
    "id": "sersi",
    "name": "Sersi",
    "universe": "earth-616",
    "bio": "Eternal biến đổi vật chất, người hóa đá Celestial Tiamut để cứu Trái Đất.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Sersi là Eternal, người thay Ajak làm thủ lĩnh nhóm. Trong Eternals, cô biến Celestial Tiamut thành đá cẩm thạch để cứu Trái Đất. Gemma Chan thủ vai cô.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Cô có thể biến đổi vật chất.",
+   "family": "Ikaris và Dane Whitman là hai người yêu của cô."
   },
   {
    "id": "ikaris",
    "name": "Ikaris",
    "universe": "earth-616",
    "bio": "Eternal mạnh nhất, trung thành với Arishem tới mức phản lại đồng đội.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ikaris là Eternal mạnh nhất, trung thành với Arishem tới mức phản lại đồng đội. Trong Eternals, anh giết Ajak để bảo vệ kế hoạch của Arishem. Richard Madden thủ vai anh.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Anh có thể bay và bắn tia năng lượng từ mắt."
   },
   {
    "id": "ajak",
@@ -8602,7 +8648,10 @@
    "name": "Thena",
    "universe": "earth-616",
    "bio": "Nữ chiến binh Eternal mang gánh nặng của ký ức các hành tinh đã mất.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Thena là nữ chiến binh Eternal, mang gánh nặng của ký ức các hành tinh đã mất. Trong Eternals, cô mắc chứng loạn ký ức và trả thù cho Gilgamesh. Angelina Jolie thủ vai cô.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Cô tạo ra vũ khí từ năng lượng vũ trụ.",
+   "family": "Gilgamesh chăm sóc cô."
   },
   {
    "id": "kingo",
@@ -8616,35 +8665,48 @@
    "name": "Phastos",
    "universe": "earth-616",
    "bio": "Eternal phát minh công nghệ, có chồng con là người phàm.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Phastos là Eternal phát minh công nghệ, có chồng con là người phàm. Trong Eternals, anh tạo thiết bị nối sức mạnh cả nhóm. Brian Tyree Henry thủ vai anh.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Anh là nhà phát minh, chế ra công nghệ từ năng lượng vũ trụ.",
+   "family": "Chồng anh là Ben và con trai là Jack."
   },
   {
    "id": "druig",
    "name": "Druig",
    "universe": "earth-616",
    "bio": "Eternal điều khiển tâm trí, bất mãn vì không được can thiệp.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Druig là Eternal điều khiển tâm trí, bất mãn vì không được can thiệp vào chuyện loài người. Trong Eternals, anh cố ru ngủ Tiamut. Barry Keoghan thủ vai anh.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Anh có thể điều khiển tâm trí người khác."
   },
   {
    "id": "makkari",
    "name": "Makkari",
    "universe": "earth-616",
    "bio": "Eternal siêu tốc và là người khiếm thính.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Makkari là Eternal siêu tốc và là người khiếm thính. Trong Eternals, cô đánh nhau với Ikaris. Lauren Ridloff thủ vai cô.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Cô có tốc độ siêu nhanh."
   },
   {
    "id": "sprite",
    "name": "Sprite",
    "universe": "earth-616",
    "bio": "Eternal tạo ảo ảnh, được biến thành người thường để có thể lớn lên.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Sprite là Eternal tạo ảo ảnh, mãi mang thân trẻ con. Trong Eternals, cô theo Ikaris, rồi được Sersi biến thành người thường để có thể lớn lên. Lia McHugh thủ vai cô.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Cô có thể tạo ra ảo ảnh."
   },
   {
    "id": "gilgamesh",
    "name": "Gilgamesh",
    "universe": "earth-616",
    "bio": "Eternal sức mạnh, người chăm sóc Thena.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Gilgamesh là Eternal sức mạnh, người chăm sóc Thena. Trong Eternals, Deviant Kro giết anh. Don Lee thủ vai anh.",
+   "powers": "Là Eternal, một chủng tộc bất tử do các Celestial tạo ra. Anh có sức mạnh rất lớn.",
+   "family": "Anh chăm sóc Thena.",
+   "comics": "Ra mắt trong The Eternals #13 (1977) của Jack Kirby."
   },
   {
    "id": "dane-whitman",
@@ -8687,7 +8749,10 @@
    "name": "Eleanor Bishop",
    "universe": "earth-616",
    "bio": "Mẹ của Kate, dính vào nợ nần và tội ác của Fisk.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Eleanor Bishop là mẹ của Kate. Trong Hawkeye, bà dính vào nợ nần và tội ác của Fisk, làm việc cho hắn và giết Armand Duquesne. Vera Farmiga thủ vai bà.",
+   "powers": "Bà là nữ doanh nhân, điều hành Bishop Security.",
+   "family": "Kate Bishop là con gái bà. Bà đính hôn với Jack Duquesne."
   },
   {
    "id": "swordsman",
@@ -8705,7 +8770,9 @@
    "name": "Kazi Kazimierczak",
    "universe": "earth-616",
    "bio": "Cánh tay phải của Maya trong Tracksuit Mafia.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Kazi Kazimierczak là cánh tay phải của Maya trong Tracksuit Mafia. Trong Hawkeye, thực ra anh nhận lệnh của Fisk. Fra Fee thủ vai anh.",
+   "powers": "Anh là lính đánh thuê của Tracksuit Mafia."
   },
   {
    "id": "laura-barton",
@@ -8722,21 +8789,30 @@
    "name": "Marc Spector / Steven Grant / Moon Knight",
    "universe": "earth-616",
    "bio": "Cựu lính đánh thuê có nhiều nhân cách, người đại diện của thần mặt trăng Khonshu.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Marc Spector là cựu lính đánh thuê có nhiều nhân cách và là người đại diện của thần mặt trăng Khonshu. Trong Moon Knight, anh chia sẻ cơ thể với Steven Grant và Jake Lockley. Anh chặn Ammit, rồi cắt hợp đồng với Khonshu. Oscar Isaac thủ vai anh.",
+   "powers": "Chưa xác minh được.",
+   "family": "Layla El-Faouly là vợ anh.",
+   "comics": "Ra mắt trong Werewolf by Night #32 (1975) của Doug Moench và Don Perlin."
   },
   {
    "id": "layla-el-faouly",
    "name": "Layla El-Faouly",
    "universe": "earth-616",
    "bio": "Nhà khảo cổ, vợ Marc, người đại diện của nữ thần Taweret.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Layla El-Faouly là nhà khảo cổ và là vợ của Marc. Trong Moon Knight, cô trở thành người đại diện của nữ thần Taweret và thành siêu anh hùng. May Calamawy thủ vai cô.",
+   "powers": "Cô có sức mạnh của người đại diện Taweret.",
+   "family": "Marc Spector là chồng cô."
   },
   {
    "id": "arthur-harrow",
    "name": "Arthur Harrow",
    "universe": "earth-616",
    "bio": "Cựu đại diện của Khonshu trở thành thủ lĩnh giáo phái thờ Ammit.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Arthur Harrow là cựu đại diện của Khonshu và là thủ lĩnh giáo phái thờ Ammit. Trong Moon Knight, ông lập giáo phái để giải phóng Ammit. Ethan Hawke thủ vai ông.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "khonshu",
@@ -8750,7 +8826,9 @@
    "name": "Ammit",
    "universe": "earth-616",
    "bio": "Nữ thần Ai Cập trừng phạt con người trước khi họ phạm tội.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ammit là nữ thần Ai Cập có đầu cá sấu, trừng phạt con người trước khi họ phạm tội. Trong Moon Knight, bà muốn phán xét linh hồn từ trước. Saba Mubarak lồng tiếng cho bà.",
+   "powers": "Bà là nữ thần có sức mạnh phán xét linh hồn."
   },
   {
    "id": "taweret",
@@ -8764,7 +8842,10 @@
    "name": "America Chavez",
    "universe": "earth-616",
    "bio": "Cô gái có thể mở cổng giữa các vũ trụ và không có biến thể nào khác. Nay học ở Kamar-Taj.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "America Chavez là cô gái có thể mở cổng giữa các vũ trụ. Trong Doctor Strange in the Multiverse of Madness, cô là người duy nhất đi được giữa các vũ trụ và học cách làm chủ sức mạnh ở Kamar-Taj. Xochitl Gomez thủ vai cô.",
+   "powers": "Cô mở cổng để đi giữa các vũ trụ.",
+   "comics": "Ra mắt trong Vengeance #1 (2011) của Joe Casey và Nick Dragotta."
   },
   {
    "id": "christine-palmer-838",
@@ -8778,7 +8859,10 @@
    "name": "Karl Mordo (Earth-838)",
    "universe": "earth-838",
    "bio": "Sorcerer Supreme của Earth-838, thành viên Illuminati.",
-   "variantOf": "mordo"
+   "variantOf": "mordo",
+   "origin": "Karl Mordo của Earth-838 là Sorcerer Supreme và thành viên Illuminati. Trong Doctor Strange in the Multiverse of Madness, ông đánh thuốc Strange và đem anh ra xét xử. Chiwetel Ejiofor thủ vai ông.",
+   "powers": "Ông là Sorcerer Supreme của Earth-838.",
+   "comics": "Ra mắt trong Strange Tales #111 (1963) của Stan Lee và Steve Ditko."
   },
   {
    "id": "professor-x-838",
@@ -8820,7 +8904,9 @@
    "name": "Sinister Strange",
    "universe": "incursion-strange-universe",
    "bio": "Strange bị Darkhold ăn mòn, sống một mình trong vũ trụ tan vỡ vì incursion.",
-   "variantOf": "doctor-strange"
+   "variantOf": "doctor-strange",
+   "origin": "Sinister Strange là Stephen Strange bị Darkhold ăn mòn. Trong Doctor Strange in the Multiverse of Madness, anh sống một mình trong vũ trụ tan vỡ vì incursion. Benedict Cumberbatch thủ vai anh.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "ms-marvel",
@@ -8872,7 +8958,9 @@
    "name": "Najma",
    "universe": "earth-616",
    "bio": "Thủ lĩnh nhóm Clandestine bị đày khỏi chiều không gian Noor.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Najma là thủ lĩnh nhóm Clandestine, bị đày khỏi chiều không gian Noor. Trong Ms. Marvel, cô muốn dùng vòng để phá màn ngăn với Noor. Nimra Bucha thủ vai cô.",
+   "powers": "Cô thuộc nhóm Clandestine đến từ chiều không gian Noor."
   },
   {
    "id": "kamran",
@@ -8902,21 +8990,30 @@
    "name": "Jane Foster / Mighty Thor",
    "universe": "earth-616",
    "bio": "Jane Foster trong giai đoạn cầm Mjolnir. Đây là cùng một người với Jane Foster, tách mục riêng vì danh hiệu Mighty Thor.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jane Foster được Mjolnir chọn. Trong Thor: Love and Thunder, cô thành Mighty Thor, mỗi lần biến hình lại rút ngắn sự sống của cô. Natalie Portman thủ vai cô.",
+   "powers": "Cô cầm búa Mjolnir.",
+   "family": "Thor là người yêu cũ của cô."
   },
   {
    "id": "gorr",
    "name": "Gorr the God Butcher",
    "universe": "earth-616",
    "bio": "Người cha mất con vì sự thờ ơ của thần linh, dùng Necrosword giết thần.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Gorr là một người cha mất con vì sự thờ ơ của các vị thần. Trong Thor: Love and Thunder, ông đi khắp vũ trụ để giết thần. Cuối cùng ông chọn con gái thay vì trả thù.",
+   "powers": "Ông dùng thanh Necrosword, vũ khí cho ông sức mạnh để giết thần.",
+   "family": "Con gái của Gorr là Love; cái chết của cô khiến ông đi giết thần.",
+   "comics": "Ra mắt trong Thor: God of Thunder #2 (2013) của Jason Aaron và Esad Ribić."
   },
   {
    "id": "zeus",
    "name": "Zeus",
    "universe": "earth-616",
    "bio": "Vua các thần ở Omnipotence City, kẻ thù mới của Thor.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Zeus là vua các vị thần ở Omnipotence City. Trong Thor: Love and Thunder, ông từ chối giúp các thần khác chống lại Gorr. Thor sau đó cướp tia sét của ông.",
+   "powers": "Ông là một vị thần và dùng tia sét làm vũ khí."
   },
   {
    "id": "love",
@@ -8939,14 +9036,21 @@
    "name": "Jennifer Walters / She-Hulk",
    "universe": "earth-616",
    "bio": "Luật sư mang sức mạnh Hulk, em họ của Bruce Banner.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jennifer Walters là luật sư và là em họ của Bruce Banner. Trong She-Hulk: Attorney at Law, cô vừa làm luật sư vừa học cách chấp nhận cả hai con người của mình.",
+   "powers": "Cô có sức mạnh kiểu Hulk sau khi bị nhiễm chéo máu của Bruce Banner.",
+   "family": "Jen là em họ của Bruce Banner.",
+   "comics": "Ra mắt trong The Savage She-Hulk #1 (1979) của Stan Lee và John Buscema."
   },
   {
    "id": "titania",
    "name": "Titania",
    "universe": "earth-616",
    "bio": "Người nổi tiếng có siêu sức mạnh, đối thủ của She-Hulk.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Titania là người nổi tiếng trên mạng và có siêu sức mạnh. Trong She-Hulk: Attorney at Law, cô tranh giành cái tên She-Hulk với Jen.",
+   "powers": "Cô có sức mạnh thể chất vượt trội.",
+   "comics": "Ra mắt trong Secret Wars #3 (1984) của Jim Shooter và Mike Zeck."
   },
   {
    "id": "nikki-ramos",
@@ -8960,7 +9064,9 @@
    "name": "Todd Phelps / HulkKing",
    "universe": "earth-616",
    "bio": "Tỷ phú lập diễn đàn thù ghét Intelligencia để chống She-Hulk.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Todd Phelps là tỷ phú lập diễn đàn thù ghét Intelligencia. Trong She-Hulk: Attorney at Law, anh dùng nhóm này để chống She-Hulk. Anh còn đánh cắp máu của Jen.",
+   "powers": "Anh là một tỷ phú."
   },
   {
    "id": "skaar",
@@ -8974,14 +9080,21 @@
    "name": "Jack Russell / Werewolf by Night",
    "universe": "earth-616",
    "bio": "Người sói giấu mình giữa giới thợ săn quái vật.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jack Russell là người sói. Trong Werewolf by Night, anh giả làm thợ săn để cứu một người bạn. Sau đó anh bị ép lộ hình sói.",
+   "powers": "Anh hóa thành người sói.",
+   "comics": "Ra mắt trong Marvel Spotlight #2 (1972)."
   },
   {
    "id": "elsa-bloodstone",
    "name": "Elsa Bloodstone",
    "universe": "earth-616",
    "bio": "Người thừa kế viên Bloodstone, từ bỏ truyền thống săn quái vật của gia đình.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Elsa Bloodstone là người thừa kế viên Bloodstone. Trong Werewolf by Night, cô trở về đòi viên đá này. Cô từ bỏ truyền thống săn quái vật mù quáng của gia đình.",
+   "powers": "Cô là một chiến binh giỏi.",
+   "family": "Elsa là con gái của Ulysses Bloodstone và là con riêng của Verussa.",
+   "comics": "Ra mắt trong Bloodstone #1 (2001) của Dan Abnett, Andy Lanning và Michael Lopez."
   },
   {
    "id": "man-thing",
@@ -8995,14 +9108,19 @@
    "name": "Verussa Bloodstone",
    "universe": "earth-616",
    "bio": "Góa phụ của Ulysses, chủ trì cuộc săn.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Verussa Bloodstone là góa phụ của Ulysses Bloodstone. Trong Werewolf by Night, bà chủ trì cuộc săn quái vật. Bà cũng tra tấn Jack.",
+   "powers": "Bà dùng viên Bloodstone để khiến Jack hóa người sói và khuất phục anh.",
+   "family": "Bà là góa phụ của Ulysses và mẹ kế của Elsa."
   },
   {
    "id": "jovan",
    "name": "Jovan",
    "universe": "earth-616",
    "bio": "Thợ săn quái vật tranh viên Bloodstone.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jovan là một thợ săn quái vật tranh viên Bloodstone. Trong Werewolf by Night, anh bị Elsa hạ trong mê cung.",
+   "powers": "Anh là thợ săn quái vật."
   },
   {
    "id": "namor",
@@ -9089,14 +9207,19 @@
    "name": "Kang the Conqueror",
    "universe": "quantum-realm",
    "bio": "Kẻ chinh phục nhiều dòng thời gian, bị các biến thể của chính mình đày xuống Lượng tử giới.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Kang là một biến thể của Kang the Conqueror, bị các biến thể khác của chính mình đày xuống Lượng tử giới. Trong Ant-Man and the Wasp: Quantumania, anh muốn trốn ra và trả thù.",
+   "powers": "Anh là kẻ thù du hành thời gian, xuyên đa vũ trụ.",
+   "comics": "Ra mắt trong Fantastic Four #19 (1963) dưới tên Rama-Tut, rồi thành Kang trong The Avengers #8 (1964), của Stan Lee và Jack Kirby."
   },
   {
    "id": "modok",
    "name": "Darren Cross / M.O.D.O.K.",
    "universe": "earth-616",
    "bio": "Darren Cross (Yellowjacket) sống sót méo mó sau Ant-Man, được Kang chế lại. Cùng một người, tách mục theo hình dạng mới.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Darren Cross từng là Yellowjacket. Trong Ant-Man and the Wasp: Quantumania, anh sống sót trong hình hài méo mó và được Kang chế lại thành M.O.D.O.K. Cuối cùng anh quay lại chống Kang.",
+   "powers": "Anh là người đột biến, được tăng cường bằng máy móc, với cái đầu quá khổ."
   },
   {
    "id": "jentorra",
@@ -9110,7 +9233,9 @@
    "name": "Krylar",
    "universe": "quantum-realm",
    "bio": "Quý tộc Lượng tử giới theo Kang.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Krylar là quý tộc Lượng tử giới theo Kang. Trong Ant-Man and the Wasp: Quantumania, anh là đồng minh cũ của Janet và bán đứng cô cho Kang.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "immortus",
@@ -9124,7 +9249,9 @@
    "name": "The High Evolutionary",
    "universe": "earth-616",
    "bio": "Nhà khoa học tạo ra Rocket và nhiều chủng loài để theo đuổi xã hội hoàn hảo.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "The High Evolutionary là nhà khoa học tạo ra Rocket và nhiều chủng loài khác để theo đuổi một xã hội hoàn hảo. Trong Guardians of the Galaxy Vol. 3, ông muốn lấy lại bộ não của Rocket.",
+   "powers": "Ông thí nghiệm trên sinh vật để cải tạo chúng."
   },
   {
    "id": "adam-warlock",
@@ -9145,14 +9272,19 @@
    "name": "Gravik",
    "universe": "earth-616",
    "bio": "Thủ lĩnh Skrull nổi loạn muốn chiếm Trái Đất.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Gravik là thủ lĩnh Skrull nổi loạn. Khi còn nhỏ, Fury đã tuyển dụng cậu. Trong Secret Invasion, anh lãnh đạo cuộc xâm lăng Trái Đất.",
+   "powers": "Anh là Skrull nên biến đổi được hình dạng."
   },
   {
    "id": "giah",
    "name": "G'iah",
    "universe": "earth-616",
    "bio": "Con gái Talos, Super-Skrull mang năng lực của nhiều anh hùng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "G'iah là con gái của Talos. Trong Secret Invasion, cô đổi phe và trở thành Super-Skrull mang năng lực của nhiều anh hùng.",
+   "powers": "Cô là Skrull biến đổi được hình dạng, và có thêm năng lực của nhiều anh hùng.",
+   "family": "Cô là con gái của Talos."
   },
   {
    "id": "sonya-falsworth",
@@ -9166,7 +9298,9 @@
    "name": "Raava",
    "universe": "earth-616",
    "bio": "Skrull giả dạng James Rhodes trong Nhà Trắng.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Raava là Skrull đội lốt James Rhodes. Trong Secret Invasion, cô đứng cạnh tổng thống Mỹ trong Nhà Trắng.",
+   "powers": "Cô là Skrull nên biến đổi được hình dạng."
   },
   {
    "id": "varra",
@@ -9180,7 +9314,9 @@
    "name": "Dar-Benn",
    "universe": "earth-616",
    "bio": "Lãnh đạo Kree muốn cứu Hala bằng cách cướp tài nguyên nơi khác.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Dar-Benn là lãnh đạo Kree muốn cứu Hala. Trong The Marvels, cô cướp không khí, nước và ánh sáng của các thế giới mà Carol yêu quý.",
+   "powers": "Cô là người Kree, dùng một chiếc Quantum Band để mở đường nhảy giữa các nơi."
   },
   {
    "id": "prince-yan",
@@ -9236,21 +9372,30 @@
    "name": "Logan / Wolverine (áo vàng)",
    "universe": "worst-wolverine-universe",
    "bio": "Wolverine bị coi là tệ nhất đa vũ trụ vì bỏ mặc X-Men chết. Nay sống ở Earth-10005 cùng Deadpool và Laura.",
-   "variantOf": "wolverine-fox"
+   "variantOf": "wolverine-fox",
+   "origin": "Logan này là biến thể bị coi là Wolverine tệ nhất đa vũ trụ vì bỏ mặc X-Men chết. Trong Deadpool & Wolverine, anh mặc áo vàng để nhớ đồng đội đã chết. Anh tìm được cơ hội chuộc lỗi cùng Deadpool.",
+   "powers": "Anh có khả năng hồi phục và móng vuốt thu vào được.",
+   "comics": "Ra mắt trong The Incredible Hulk #180 (1974)."
   },
   {
    "id": "cassandra-nova",
    "name": "Cassandra Nova",
    "universe": "the-void",
    "bio": "Em gái song sinh của Charles Xavier, kẻ thống trị Void.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Cassandra Nova là em gái song sinh của Charles Xavier. Trong Deadpool & Wolverine, cô là kẻ thống trị Void. Cô muốn dùng Time Ripper để xóa mọi dòng thời gian.",
+   "powers": "Cô là dị nhân có sức mạnh tâm linh và ngoại cảm.",
+   "family": "Cô là em gái song sinh của Charles Xavier.",
+   "comics": "Ra mắt trong New X-Men #114 (2001) của Grant Morrison và Frank Quitely."
   },
   {
    "id": "mr-paradox",
    "name": "Mr. Paradox",
    "universe": "tva",
    "bio": "Nhân viên TVA muốn xóa sớm các dòng thời gian sắp chết.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Mr. Paradox là nhân viên TVA. Trong Deadpool & Wolverine, ông muốn xóa sớm các dòng thời gian sắp chết. Ông lén đẩy nhanh cái chết của Earth-10005.",
+   "powers": "Ông làm việc cho TVA, tổ chức theo dõi Dòng thời gian Thiêng liêng và đa vũ trụ, và có thể đưa người vào Void."
   },
   {
    "id": "gambit",
@@ -9277,7 +9422,10 @@
    "name": "Rio Vidal / Death",
    "universe": "earth-616",
    "bio": "Hiện thân của Cái Chết, người yêu cũ của Agatha.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Rio Vidal là người yêu cũ của Agatha và thật ra là Death. Trong Agatha All Along, cô đòi mạng Billy.",
+   "powers": "Cô là hiện thân của Cái Chết.",
+   "comics": "Nhân vật Death ra mắt trong Captain Marvel #26 (1973) của Mike Friedrich và Jim Starlin."
   },
   {
    "id": "lilia-calderu",
@@ -9424,7 +9572,9 @@
    "name": "Seth Voelker / Sidewinder",
    "universe": "earth-616",
    "bio": "Thủ lĩnh nhóm lính đánh thuê Serpent.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Seth Voelker là Sidewinder, thủ lĩnh nhóm lính đánh thuê Serpent. Trong Captain America: Brave New World, anh làm việc cho Sterns.",
+   "powers": "Anh là lính đánh thuê và thủ lĩnh nhóm Serpent."
   },
   {
    "id": "heather-glenn",
@@ -9442,14 +9592,19 @@
    "name": "Bastian Cooper / Muse",
    "universe": "earth-616",
    "bio": "Kẻ giết người hàng loạt vẽ tranh bằng máu.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Bastian Cooper là kẻ giết người hàng loạt vẽ tranh bằng máu nạn nhân. Anh xuất hiện trong Daredevil: Born Again mùa 1 với tên Muse.",
+   "powers": "Anh là kẻ giết người hàng loạt đeo mặt nạ, tạo ra nghệ thuật bằng máu nạn nhân."
   },
   {
    "id": "white-tiger",
    "name": "Hector Ayala / White Tiger",
    "universe": "earth-616",
    "bio": "Người hùng mang bùa sức mạnh, bị cảnh sát tha hóa sát hại.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Hector Ayala là người hùng mang bùa sức mạnh White Tiger. Trong Daredevil: Born Again mùa 1, Matt bào chữa cho anh và anh được trắng án. Sau đó cảnh sát bắn chết anh.",
+   "powers": "Sức mạnh tăng cường của anh đến từ một chiếc bùa huyền bí.",
+   "comics": "Ra mắt trong The Deadly Hands of Kung Fu #19 (1975) của Bill Mantlo và George Pérez."
   },
   {
    "id": "white-tiger-angela",
@@ -9512,7 +9667,10 @@
    "name": "Parker Robbins / The Hood",
    "universe": "earth-616",
    "bio": "Trùm trộm Chicago có sức mạnh từ áo choàng của Mephisto.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Parker Robbins là trùm trộm ở Chicago. Trong Ironheart, anh dẫn một băng trộm. Chiếc áo choàng của Mephisto cho anh sức mạnh nhưng cũng ăn mòn anh.",
+   "powers": "Anh có sức mạnh từ chiếc áo choàng của Mephisto.",
+   "comics": "Ra mắt trong The Hood #1 (2002) của Brian K. Vaughan, Kyle Hotz và Eric Powell."
   },
   {
    "id": "natalie-washington",
@@ -9526,7 +9684,10 @@
    "name": "Mephisto",
    "universe": "earth-616",
    "bio": "Quỷ từ chiều không gian khác, ban điều ước để đổi lấy linh hồn.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Mephisto là quỷ đến từ chiều không gian khác, ban điều ước để đổi lấy linh hồn. Trong Ironheart, ông trao chiếc áo choàng cho Parker rồi dụ Riri.",
+   "powers": "Ông là quỷ đến từ chiều không gian khác, rất mạnh và ban điều ước.",
+   "comics": "Ra mắt trong Silver Surfer #3 (1968) của Stan Lee và John Buscema."
   },
   {
    "id": "zeke-stane",
@@ -9561,7 +9722,10 @@
    "name": "John",
    "universe": "earth-616",
    "bio": "Anh họ và tay dao của Parker Robbins.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "John là anh họ và tay dao của Parker Robbins. Trong Ironheart, anh bị bỏ mặc trong vụ trộm thứ ba.",
+   "powers": "Anh là thành viên cầm dao trong băng của Parker.",
+   "family": "John là anh họ của Parker Robbins."
   },
   {
    "id": "mister-fantastic",
@@ -9612,14 +9776,19 @@
    "name": "Galactus",
    "universe": "earth-828",
    "bio": "Thực thể sống sót từ vũ trụ trước, kẻ nuốt các hành tinh.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Galactus là thực thể sống sót từ vũ trụ trước, chuyên nuốt các hành tinh. Trong The Fantastic Four: First Steps, ông muốn Franklin gánh cơn đói thay mình.",
+   "powers": "Ông là thực thể vũ trụ nuốt hành tinh.",
+   "comics": "Ra mắt trong Fantastic Four #48 (1966) của Stan Lee và Jack Kirby."
   },
   {
    "id": "silver-surfer",
    "name": "Shalla-Bal / Silver Surfer",
    "universe": "earth-828",
    "bio": "Sứ giả của Galactus, người từng đổi tự do để cứu hành tinh Zenn-La.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Shalla-Bal là sứ giả của Galactus. Cô nhận vai này để cứu hành tinh quê nhà. Trong The Fantastic Four: First Steps, cuối cùng cô chống lại chủ của mình.",
+   "powers": "Cơ thể cô phủ một lớp \"polymer không gian\" có vẻ ngoài kim loại, và cô du hành trong vũ trụ trên một phương tiện giống ván lướt."
   },
   {
    "id": "franklin-richards",
@@ -9666,28 +9835,36 @@
    "name": "Noni",
    "universe": "earth-616",
    "bio": "Cựu Dora Milaje năm 1260 TCN được giao nhiệm vụ cho Hatut Zaraze.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Noni là cựu Dora Milaje năm 1260 TCN. Trong Eyes of Wakanda, cô được giao nhiệm vụ cho Hatut Zaraze. Cô săn kẻ phản bội ở Crete.",
+   "powers": "Cô là cựu thành viên Dora Milaje, lực lượng đặc nhiệm toàn nữ của Wakanda."
   },
   {
    "id": "nkati",
    "name": "Nkati / The Lion",
    "universe": "earth-616",
    "bio": "Cựu chiến binh Wakanda nổi loạn ở Địa Trung Hải.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Nkati, hay The Lion, là cựu chiến binh Wakanda nổi loạn ở Địa Trung Hải. Trong Eyes of Wakanda, anh dùng công nghệ để lập vương quốc riêng.",
+   "powers": "Anh dùng công nghệ tiên tiến đánh cắp từ Wakanda để lập vương quốc riêng."
   },
   {
    "id": "bkai",
    "name": "B'Kai / Memnon",
    "universe": "earth-616",
    "bio": "Điệp viên Wakanda sống giữa quân Hy Lạp.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "B'Kai là điệp viên Wakanda sống giữa quân Hy Lạp. Trong Eyes of Wakanda, anh trà trộn với tên Memnon ở thành Troy.",
+   "powers": "Anh là điệp viên Hatut Zaraze hoạt động bí mật."
   },
   {
    "id": "basha",
    "name": "Basha",
    "universe": "earth-616",
    "bio": "Điệp viên Wakanda năm 1400.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Basha là điệp viên Wakanda năm 1400. Trong Eyes of Wakanda, anh lấy một hiện vật ở K'un-Lun và kéo theo rắc rối về Wakanda.",
+   "powers": "Anh là thành viên Hatut Zaraze."
   },
   {
    "id": "iron-fist-jorani",
@@ -9701,7 +9878,9 @@
    "name": "Tafari",
    "universe": "earth-616",
    "bio": "Hoàng tử Wakanda năm 1896.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Tafari là hoàng tử Wakanda năm 1896. Trong Eyes of Wakanda, nhiệm vụ đầu tiên của anh diễn ra trong trận Adwa.",
+   "powers": "Chưa xác minh được."
   },
   {
    "id": "kuda",
@@ -9722,42 +9901,55 @@
    "name": "Kamala Khan (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Kamala lớn lên trong ngày tận thế zombie, nhân vật chính của Marvel Zombies.",
-   "variantOf": "ms-marvel"
+   "variantOf": "ms-marvel",
+   "origin": "Kamala Khan lớn lên giữa ngày tận thế zombie và là nhân vật chính của Marvel Zombies. Cô là người mang hy vọng cuối cùng và đưa thiết bị lên vũ trụ. Sau đó Wanda lừa cô.",
+   "powers": "Cô đeo một chiếc vòng ma thuật giúp cô điều khiển năng lượng vũ trụ và tạo ra các khối ánh sáng cứng."
   },
   {
    "id": "scarlet-witch-zombies",
    "name": "Wanda Maximoff / Queen of the Dead",
    "universe": "zombie-universe",
    "bio": "Wanda hóa zombie nhưng giữ được trí khôn, cai trị xác sống.",
-   "variantOf": "scarlet-witch"
+   "variantOf": "scarlet-witch",
+   "origin": "Wanda Maximoff hóa zombie nhưng giữ được trí khôn, nên cô cai trị xác sống. Trong Marvel Zombies, cô là Nữ hoàng xác sống và tìm cách chiếm năng lượng của các Infinity Stones.",
+   "powers": "Cô điều khiển được phép thuật hỗn loạn, dùng thần giao cách cảm và thuật điều khiển vật bằng ý nghĩ, và thay đổi thực tại."
   },
   {
    "id": "blade-knight",
    "name": "Eric Brooks / Blade Knight",
    "universe": "zombie-universe",
    "bio": "Blade trở thành đại diện của Khonshu trong vũ trụ zombie.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Eric Brooks là Blade, đại diện của Khonshu trong vũ trụ zombie. Trong Marvel Zombies, anh bảo vệ Kamala tới cùng.",
+   "powers": "Anh mang sức mạnh của Khonshu."
   },
   {
    "id": "yelena-belova-zombies",
    "name": "Yelena Belova (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Yelena sống sót cùng Alexei và Melina ở Ohio.",
-   "variantOf": "yelena-belova"
+   "variantOf": "yelena-belova",
+   "origin": "Yelena Belova sống sót cùng Alexei và Melina ở Ohio. Trong Marvel Zombies, cô hy sinh để cả nhóm thoát khỏi The Raft đang chìm.",
+   "powers": "Cô là gián điệp và sát thủ rất giỏi, được huấn luyện ở Red Room thành một Black Widow.",
+   "family": "Cô sống cùng Alexei và Melina."
   },
   {
    "id": "red-guardian-zombies",
    "name": "Red Guardian (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Alexei của vũ trụ zombie.",
-   "variantOf": "red-guardian"
+   "variantOf": "red-guardian",
+   "origin": "Alexei Shostakov là Red Guardian của vũ trụ zombie. Trong Marvel Zombies, anh ăn phải thức ăn nhiễm bệnh ở New Asgard.",
+   "powers": "Anh là siêu chiến binh Liên Xô."
   },
   {
    "id": "shang-chi-zombies",
    "name": "Shang-Chi (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Shang-Chi dùng mười chiếc vòng kìm vết cắn zombie.",
-   "variantOf": "shang-chi"
+   "variantOf": "shang-chi",
+   "origin": "Shang-Chi dùng mười chiếc vòng để kìm vết cắn zombie. Trong Marvel Zombies, anh ngăn vết cắn lan ra người.",
+   "powers": "Anh là võ sĩ rất giỏi và dùng Mười chiếc vòng huyền bí."
   },
   {
    "id": "katy-chen-zombies",
@@ -9771,14 +9963,18 @@
    "name": "Riri Williams (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Riri cùng Kamala sống sót ở New York.",
-   "variantOf": "ironheart"
+   "variantOf": "ironheart",
+   "origin": "Riri Williams sống sót ở New York cùng Kamala. Trong Marvel Zombies, cô bị cắn khi cứu Kamala, rồi nói cho Kamala biết thực tại là giả.",
+   "powers": "Cô là nhà phát minh thiên tài, đã chế tạo một bộ giáp."
   },
   {
    "id": "kate-bishop-zombies",
    "name": "Kate Bishop (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Kate của vũ trụ zombie.",
-   "variantOf": "kate-bishop"
+   "variantOf": "kate-bishop",
+   "origin": "Kate Bishop là Kate của vũ trụ zombie. Trong Marvel Zombies, cô bị Carol Danvers xác sống giết ở tập đầu.",
+   "powers": "Cô là cung thủ bậc thầy."
   },
   {
    "id": "spider-man-zombies",
@@ -9794,21 +9990,28 @@
    "name": "Helmut Zemo (Marvel Zombies)",
    "universe": "zombie-universe",
    "bio": "Zemo cai quản nơi trú ẩn The Raft.",
-   "variantOf": "baron-zemo"
+   "variantOf": "baron-zemo",
+   "origin": "Helmut Zemo cai quản nơi trú ẩn The Raft trong vũ trụ zombie. Trong Marvel Zombies, ông định hiến tế nhóm của Kamala.",
+   "powers": "Ông là nam tước Sokovia và là kẻ khủng bố."
   },
   {
    "id": "infinity-hulk",
    "name": "Bruce Banner / Infinity Hulk",
    "universe": "zombie-universe",
    "bio": "Banner hấp thụ năng lượng Infinity Stones để giữ Trái Đất khỏi bị hủy.",
-   "variantOf": "hulk"
+   "variantOf": "hulk",
+   "origin": "Bruce Banner hấp thụ năng lượng của các Infinity Stones để giữ Trái Đất khỏi bị hủy diệt. Trong Marvel Zombies, anh trở thành Infinity Hulk.",
+   "powers": "Anh hấp thụ năng lượng của các Infinity Stones."
   },
   {
    "id": "wonder-man",
    "name": "Simon Williams / Wonder Man",
    "universe": "earth-616",
    "bio": "Diễn viên Hollywood che giấu sức mạnh ion.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Simon Williams là diễn viên Hollywood. Trong Wonder Man, anh giấu sức mạnh ion để giữ giấc mơ diễn xuất.",
+   "powers": "Anh có sức mạnh ion mà anh phải che giấu.",
+   "comics": "Ra mắt trong The Avengers #9 (1964) của Stan Lee, Don Heck và Jack Kirby."
   },
   {
    "id": "doorman",
@@ -9857,7 +10060,10 @@
    "name": "Ma Gnucci",
    "universe": "earth-616",
    "bio": "Bà trùm gia đình tội phạm Gnucci, kẻ thù của Punisher.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Ma Gnucci là bà trùm gia đình tội phạm Gnucci. Trong The Punisher: One Last Kill, bà trả thù cho chồng và ba con trai bị Frank giết.",
+   "powers": "Bà là người đứng đầu gia đình tội phạm Gnucci.",
+   "family": "Chồng và ba con trai của bà bị Frank giết."
   },
   {
    "id": "lisa-castle",
@@ -9888,7 +10094,9 @@
    "name": "Bill Metzger",
    "universe": "earth-616",
    "bio": "Giám đốc Damage Control thí nghiệm trên người siêu phàm.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Bill Metzger là giám đốc Damage Control. Trong Spider-Man: Brand New Day, ông thí nghiệm trên người siêu phàm và gây ra cái chết của Sara.",
+   "powers": "Ông là giám đốc Department of Damage Control."
   },
   {
    "id": "jean-dewolff",
@@ -9912,7 +10120,10 @@
    "name": "Jo Carrington / Jocasta",
    "universe": "earth-616",
    "bio": "Người máy mang ý thức một nhà khoa học đã mất, kẻ giết người Butcherbird.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Jo Carrington là nhà khoa học đã mất, ý thức của cô nằm trong một người máy. Trong VisionQuest, người máy này là kẻ giết người Butcherbird. Nó giết các đồng nghiệp cũ để mở kho nanobot.",
+   "powers": "Cô là người máy mang ý thức của nhà khoa học Jo Carrington.",
+   "comics": "Nhân vật Jocasta ra mắt trong The Avengers #162 (1977) của Jim Shooter và George Pérez."
   },
   {
    "id": "paladin",
@@ -9926,7 +10137,10 @@
    "name": "Virgil Horton",
    "universe": "earth-616",
    "bio": "Cháu của Phineas Horton, người của S.W.O.R.D. từng phục dựng Vision.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Virgil Horton là người treo thưởng cho đầu Vision và là chồng cũ của Carrington. Trong VisionQuest, ông muốn chuyển ý thức vào Vision.",
+   "powers": "Ông là người của S.W.O.R.D. từng phục dựng Vision.",
+   "family": "Ông là cháu của Phineas Horton và chồng cũ của Carrington."
   },
   {
    "id": "lisa-molinari",
@@ -9951,21 +10165,30 @@
    "name": "Scott Summers / Cyclops (MCU)",
    "universe": "earth-616",
    "bio": "Cyclops phiên bản mới của Marvel Studios, ra mắt năm 2028.",
-   "variantOf": "cyclops"
+   "variantOf": "cyclops",
+   "origin": "Scott Summers là Cyclops phiên bản mới của Marvel Studios, trong phim X-Men dự kiến ra mắt năm 2028. Marvel đã công bố Kit Connor vào vai này.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Ra mắt trong The X-Men #1 (1963) của Stan Lee và Jack Kirby."
   },
   {
    "id": "storm-mcu",
    "name": "Ororo Munroe / Storm (MCU)",
    "universe": "earth-616",
    "bio": "Storm phiên bản mới của Marvel Studios, ra mắt năm 2028.",
-   "variantOf": "storm"
+   "variantOf": "storm",
+   "origin": "Ororo Munroe là Storm phiên bản mới của Marvel Studios, trong phim X-Men dự kiến ra mắt năm 2028. Marvel đã công bố Maya Boyd vào vai này.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Ra mắt trong Giant-Size X-Men #1 (1975) của Len Wein và Dave Cockrum."
   },
   {
    "id": "rogue-mcu",
    "name": "Rogue (MCU)",
    "universe": "earth-616",
    "bio": "Rogue phiên bản mới của Marvel Studios, ra mắt năm 2028.",
-   "variantOf": "rogue"
+   "variantOf": "rogue",
+   "origin": "Rogue là phiên bản mới của Marvel Studios, trong phim X-Men dự kiến ra mắt năm 2028. Marvel đã công bố Inde Navarrette vào vai này.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Ra mắt trong The Avengers Annual #10 (1981)."
   },
   {
    "id": "emma-frost-mcu",
@@ -9986,7 +10209,10 @@
    "name": "Mister Sinister (MCU)",
    "universe": "earth-616",
    "bio": "Phản diện đã công bố của phim X-Men năm 2028.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Mister Sinister là phản diện đã công bố của phim X-Men năm 2028 của Marvel Studios. Marvel đã công bố Adam Driver vào vai này.",
+   "powers": "Chưa xác minh được.",
+   "comics": "Được nhắc tới lần đầu trong The Uncanny X-Men #212 (1986) và xuất hiện đầy đủ trong The Uncanny X-Men #221 của Chris Claremont và Marc Silvestri."
   },
   {
    "id": "ghost-rider-mcu",
@@ -10102,7 +10328,10 @@
    "name": "Bastion (X-Men '97)",
    "universe": "earth-92131",
    "bio": "Sinh thể lai người máy do Nimrod tạo ra, phản diện mùa 1.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "Bastion là sinh thể lai người máy do Nimrod tạo ra và là phản diện của mùa 1 X-Men '97. Anh dựng chương trình Prime Sentinel nhằm diệt mutant.",
+   "powers": "Anh là sinh thể lai giữa người và máy.",
+   "comics": "Ra mắt trong X-Men (vol. 2) #52 (1996) và xuất hiện đầy đủ trong The Uncanny X-Men #333 (1996) của Scott Lobdell và Pascual Ferry."
   }
  ],
  "universes": [
