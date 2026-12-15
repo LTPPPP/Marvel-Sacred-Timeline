@@ -1,0 +1,30 @@
+name: Sửa dữ liệu
+description: Thông tin phim, nhân vật, vũ trụ hay liên kết bị sai hoặc thiếu
+labels: [data]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Trang hoặc mục bị sai
+      placeholder: "#phim-iron-man hoặc nhân vật Wolverine"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: Đang ghi gì, đúng phải là gì
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Nguồn
+      description: Đường dẫn tới nguồn đáng tin (trang chính thức, Wikipedia, phỏng vấn). Không có nguồn thì chưa sửa được.
+    validations:
+      required: true
+  - type: checkboxes
+    id: spoiler
+    attributes:
+      label: Lộ nội dung
+      options:
+        - label: Issue này có nội dung lộ tình tiết phim (đã ghi cảnh báo ở tiêu đề)

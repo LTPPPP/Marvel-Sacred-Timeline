@@ -66,7 +66,8 @@ for (const m of Object.values(db.images)) for (const [k, v] of Object.entries(m)
   if (existsSync(`assets/img/${photoName(v.src)}`)) { v.src = `img/${photoName(v.src)}`; local++; } else delete m[k];
 }
 // shortcut: một bản artifact chứa tối đa 512 tệp, nên chỉ kèm poster, ảnh nhân vật và ảnh diễn viên đóng nhiều phim nhất; muốn đủ ảnh thì gộp ảnh thành ít tệp hơn
-const MAX_IMG = 500, credits = new Map();
+// Host không giới hạn số tệp (GitHub Pages) thì chạy MAX_IMG=Infinity node build.mjs
+const MAX_IMG = Number(process.env.MAX_IMG ?? 500), credits = new Map();
 for (const t of db.titles) for (const m of t.cast) { const k = actorKey(m.actor); credits.set(k, (credits.get(k) ?? 0) + 1); }
 const room = MAX_IMG - Object.keys(db.images.titles).length - Object.keys(db.images.characters).length;
 const keep = new Set(Object.keys(db.images.people).sort((a, b) => (credits.get(b) ?? 0) - (credits.get(a) ?? 0) || a.localeCompare(b)).slice(0, Math.max(room, 0)));

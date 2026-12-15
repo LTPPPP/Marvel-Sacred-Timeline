@@ -1,0 +1,16 @@
+name: Đề xuất tính năng
+description: Ý tưởng làm trang dễ dùng hơn
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Bạn đang gặp khó ở đâu?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Bạn muốn nó hoạt động thế nào?
+    validations:
+      required: true

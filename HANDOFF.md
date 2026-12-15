@@ -36,3 +36,8 @@ Build sạch, 7/7 test. Xem trên trình duyệt ở 1280px và 390px: không l�
 1. **Sau 18/12/2026:** cập nhật `avengers-doomsday` (đổi `status` sang `released`, thêm `ending`, sửa `cast`, `links`). Build sẽ tự cảnh báo khi ngày đã qua.
 2. Thêm `source` cho các link `must`.
 3. Chọn host tĩnh và deploy `dist/`.
+
+## CI/CD
+
+- `.github/workflows/ci.yml` chạy test và build cho mọi push lên `main` và mọi pull request.
+- `.github/workflows/deploy.yml` chỉ chạy tay, đưa lên GitHub Pages kèm đủ ảnh (`MAX_IMG=Infinity`). Pages là công khai: xem lại quyền dùng poster trước khi chạy.

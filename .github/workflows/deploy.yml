@@ -1,0 +1,45 @@
+name: Deploy GitHub Pages
+
+# Chỉ chạy tay (tab Actions > Deploy GitHub Pages > Run workflow).
+# Trang Pages ai cũng xem được, kể cả khi repo riêng tư, mà poster phim là ảnh có bản quyền:
+# xem lại quyền dùng ảnh trước khi bấm chạy.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test test.mjs
+      - name: Build kèm đủ ảnh
+        run: node build.mjs
+        env:
+          MAX_IMG: Infinity
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist/
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
