@@ -6,6 +6,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { indexDoc, search, type Field, type IndexDoc } from '@/lib/logic';
 import { t as T } from '@/lib/strings';
 import { href } from '@/lib/view';
+import LangMenu from '@/components/LangMenu';
 
 export interface SearchDoc { href: string; text: string; sub: string }
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
@@ -15,7 +16,6 @@ export default function Header({ lang }: { lang: string }) {
   const [q, setQ] = useState(''), [index, setIndex] = useState<IndexDoc<SearchDoc>[] | null>(null), [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const tab = /\/characters?\//.test(path) ? 'characters' : /\/multiverse\//.test(path) ? 'multiverse' : /\/(film|list)\//.test(path) || path === href(lang) ? 'time' : '';
-  const other = lang === 'vi' ? 'en' : 'vi';
   const load = () => {
     if (!index) fetch(`${BASE}/data/search-${lang}.json`).then((r) => r.json() as Promise<[SearchDoc, Field[]][]>)
       .then((docs) => setIndex(docs.map(([doc, fields]) => indexDoc(doc, fields))));
@@ -43,8 +43,7 @@ export default function Header({ lang }: { lang: string }) {
         <Link href={href(lang, 'characters')} aria-current={current('characters')}>{s.navChars}</Link>
         <Link href={href(lang, 'multiverse')} aria-current={current('multiverse')}>{s.navMulti}</Link>
       </nav>
-      {/* A full page load on purpose: each language is its own root layout */}
-      <a className="lang" href={`${BASE}${path.replace(/^\/(vi|en)\//, `/${other}/`)}`} hrefLang={other} aria-label={s.switchLabel}>{s.switchLang}</a>
+      <LangMenu lang={lang} path={path} label={s.langLabel} />
       <div className="find" ref={box} onKeyDown={keys}>
         <input type="search" placeholder={s.searchPh} aria-label={s.searchLabel} autoComplete="off" aria-controls="hits" value={q}
           onFocus={() => { load(); setOpen(true); }} onChange={(e) => { setQ(e.target.value); setOpen(true); load(); }} />

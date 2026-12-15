@@ -168,7 +168,8 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
                   <span>
                     {t.id === latest?.id ? <strong>{s.latest}</strong> : null}
                     {ph ? <em>P{ph}</em> : null}
-                    {t.poster ? <img className="poster" src={t.poster} alt="" loading="lazy" decoding="async" /> : <i />}
+                    {/* No poster on Wikipedia: a released title gets a title card, an upcoming one an empty frame */}
+                    {t.poster ? <img className="poster" src={t.poster} alt="" loading="lazy" decoding="async" /> : <i className={t.status === 'released' ? 'card' : ''}>{t.status === 'released' ? t.title : null}</i>}
                     <b>{t.title}</b><small>{fmtDate(lang, t.release)}</small>
                   </span>
                 </Link>,

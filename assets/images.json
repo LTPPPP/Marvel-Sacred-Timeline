@@ -703,6 +703,18 @@
   "helstrom": {
    "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b5/Helstrom_%28TV_series%29_logo.jpeg/330px-Helstrom_%28TV_series%29_logo.jpeg",
    "page": "https://en.wikipedia.org/wiki/Helstrom_(TV_series)"
+  },
+  "wonder-man": {
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bd/Wonder_Man_%28TV_series%29_logo.png/330px-Wonder_Man_%28TV_series%29_logo.png",
+   "page": "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)"
+  },
+  "the-gifted": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/9/90/The_Gifted_season_1.jpg",
+   "page": "https://en.wikipedia.org/wiki/The_Gifted_season_1"
+  },
+  "spider-woman-1979": {
+   "src": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1d/Spider-Woman_%28TV_series%29.png/330px-Spider-Woman_%28TV_series%29.png",
+   "page": "https://en.wikipedia.org/wiki/Spider-Woman_(TV_series)"
   }
  },
  "characters": {
