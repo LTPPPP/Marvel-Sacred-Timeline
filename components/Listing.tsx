@@ -7,8 +7,8 @@ import { t as T } from '@/lib/strings';
 export interface ListItem { id: string; order: number | null; release: string | null; node: ReactNode }
 
 export default function Listing({ lang, items }: { lang: string; items: ListItem[] }) {
-  const s = T(lang), [sort, setSort] = useState<Sort>('story');
-  useEffect(() => setSort(store.get('sort', 'story') as Sort), []);
+  const s = T(lang), [sort, setSort] = useState<Sort>('release');
+  useEffect(() => setSort(store.get('sort', 'release') as Sort), []);
   return (
     <>
       <p><select aria-label={s.sortLabel} value={sort} onChange={(e) => { setSort(e.target.value as Sort); store.set('sort', e.target.value); }}>

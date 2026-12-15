@@ -14,13 +14,13 @@ const smooth = (x: number) => x * x * (3 - 2 * x);
 
 export default function Timeline({ lang, titles, uniNames, groups }: { lang: string; titles: TimelineTitle[]; uniNames: Record<string, string>; groups: string[] }) {
   const s = T(lang), color = colorOf(groups);
-  const [sort, setSort] = useState<Sort>('story');
+  const [sort, setSort] = useState<Sort>('release');
   const [lane, setLane] = useState(ui.lane);
   const [hidden, setHidden] = useState(new Set<string>());
   const [today, setToday] = useState<string | null>(null);
   const scroller = useRef<HTMLDivElement>(null), pick = useRef<HTMLDetailsElement>(null);
   // Read the saved choice and today's date after mount, so the static HTML matches during hydration
-  useEffect(() => { setSort(store.get('sort', 'story') as Sort); setToday(new Date().toLocaleDateString('sv')); }, []);
+  useEffect(() => { setSort(store.get('sort', 'release') as Sort); setToday(new Date().toLocaleDateString('sv')); }, []);
   useEffect(() => { ui.lane = lane; setHidden(new Set(JSON.parse(store.get(`an:${lane}`, '[]')) as string[])); }, [lane]);
 
   const v = useMemo(() => {
@@ -162,13 +162,14 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
               if (yr !== '') prev = yr;
               const px = v.x.get(t.id)!, g = v.segOf.get(t.id) ?? v.main0, ph = PHASE(t);
               return [
-                tick ? <div key={`y${t.id}`} className="tick" style={{ left: px }}>{yr}</div> : null,
-                <Link key={t.id} className={`node ${t.status} ${t.id === latest?.id ? 'latest' : ''}`} href={href(lang, 'film', t.id)} style={{ left: px, top: v.yOf(g), '--c': v.tint(v.keyOf(t)) } as CSSProperties} draggable={false}>
+                // Story order marks in-universe years, so say so; titles below always show the real release date
+                tick ? <div key={`y${t.id}`} className="tick" style={{ left: px }}>{yr}{sort === 'story' ? <small>{s.inStory}</small> : null}</div> : null,
+                <Link key={t.id} className={`node ${t.status} ${t.id === latest?.id ? 'latest' : ''}`} href={href(lang, 'film', t.id)} title={sort === 'story' && t.setIn ? `${s.setInLabel}: ${t.setIn}` : undefined} style={{ left: px, top: v.yOf(g), '--c': v.tint(v.keyOf(t)) } as CSSProperties} draggable={false}>
                   <span>
                     {t.id === latest?.id ? <strong>{s.latest}</strong> : null}
                     {ph ? <em>P{ph}</em> : null}
                     {t.poster ? <img className="poster" src={t.poster} alt="" loading="lazy" decoding="async" /> : <i />}
-                    <b>{t.title}</b><small>{sort === 'story' ? t.setIn ?? s.unknownYear : fmtDate(lang, t.release)}</small>
+                    <b>{t.title}</b><small>{fmtDate(lang, t.release)}</small>
                   </span>
                 </Link>,
               ];
