@@ -14,7 +14,7 @@
     "images": "export NODE_USE_ENV_PROXY=1; node scripts/images.ts && node scripts/faces.ts && node scripts/photos.ts"
   },
   "dependencies": {
-    "next": "16.5.1",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
