@@ -73,6 +73,8 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
   const nowPhase = today ? PHASE(newest(titles.filter((t) => aired(t) && PHASE(t))) ?? {}) : null;
   const cut = today ? v.list.findIndex((t) => !aired(t)) : -1;
   const nowX = sort === 'release' && cut > 0 ? v.x.get(v.list[cut].id)! - STEP / 2 : null;
+  // Story order: titles with no known in-story year sit together at the end
+  const lost = sort === 'story' ? v.list.find((t) => t.order === null) : undefined;
   const key = lane + sort;
 
   useEffect(() => {
@@ -158,6 +160,7 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
                 <b>Phase {r.ph}{r.ph === nowPhase ? ` · ${s.current}` : ''}</b><small>{r.saga ?? ''}</small>
               </div>
             ))}
+            {lost ? <div className="phase" style={{ left: v.x.get(lost.id)! - STEP / 2, right: 0 }}><b>{s.unknownYear}</b></div> : null}
             {nowX ? <div className="today" style={{ left: nowX }}><b>{s.today}</b></div> : null}
             <svg width={v.width} height={v.H} aria-hidden="true">
               {v.rows.map((g) => <line key={g.k} x1="0" x2={v.width} y1={v.yOf(g)} y2={v.yOf(g)} stroke={v.tint(g.k)} strokeWidth="1" opacity=".22" strokeDasharray="2 8" />)}
@@ -170,13 +173,13 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
               ))}
             </svg>
             {v.list.map((t) => {
-              const yr = sort === 'story' ? (t.order === null ? '?' : t.setIn && !/^\d{4}/.test(t.setIn) ? '' : t.order < 0 ? `${-Math.floor(t.order)} ${s.bc}` : Math.floor(t.order)) : year(t, s.noDate);
+              const yr = sort === 'story' ? (t.order === null || (t.setIn && !/^\d{4}/.test(t.setIn) && !t.setIn.includes(`${Math.floor(t.order)}`)) ? '' : t.order < 0 ? `${-Math.floor(t.order)} ${s.bc}` : Math.floor(t.order)) : year(t, s.noDate);
               const tick = yr !== '' && yr !== prev;
               if (yr !== '') prev = yr;
               const px = v.x.get(t.id)!, g = v.segOf.get(t.id) ?? v.main0, ph = PHASE(t);
               return [
                 // Story order marks in-universe years, so say so; titles below always show the real release date
-                tick ? <div key={`y${t.id}`} className="tick" style={{ left: px }}>{yr}{sort === 'story' ? <small>{s.inStory}</small> : null}</div> : null,
+                tick ? <div key={`y${t.id}`} className={`tick ${sort}`} style={{ left: px }}>{yr}{sort === 'story' ? <small>{s.inStory}</small> : null}</div> : null,
                 <Link key={t.id} id={`t-${t.id}`} className={`node ${t.status} ${t.id === latest?.id ? 'latest' : ''}`} href={href(lang, 'film', t.id)} title={sort === 'story' && t.setIn ? `${s.setInLabel}: ${t.setIn}` : undefined} style={{ left: px, top: v.yOf(g), '--c': v.tint(v.keyOf(t)) } as CSSProperties} draggable={false}>
                   <span>
                     {t.id === latest?.id ? <strong>{s.latest}</strong> : null}
