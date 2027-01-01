@@ -68,6 +68,8 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
   const aired = (t: TimelineTitle) => today && t.release && t.release <= today;
   const newest = (l: TimelineTitle[]) => l.reduce<TimelineTitle | null>((a, t) => (!a || t.release! > a.release! ? t : a), null);
   const latest = today ? newest(titles.filter(aired)) : null;
+  // The one shown in this view: another franchise jumps to its own latest title
+  const current = today ? newest(v.list.filter(aired)) : null;
   const nowPhase = today ? PHASE(newest(titles.filter((t) => aired(t) && PHASE(t))) ?? {}) : null;
   const cut = today ? v.list.findIndex((t) => !aired(t)) : -1;
   const nowX = sort === 'release' && cut > 0 ? v.x.get(v.list[cut].id)! - STEP / 2 : null;
@@ -119,6 +121,11 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
     next.has(k) ? next.delete(k) : next.add(k);
     store.set(`an:${lane}`, JSON.stringify([...next])); setHidden(next);
   };
+  const goNow = () => {
+    const node = document.getElementById(`t-${current?.id}`);
+    node?.scrollIntoView({ block: 'center', inline: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    node?.focus({ preventScroll: true });
+  };
   let prev: string | number | undefined;
   return (
     <>
@@ -139,6 +146,7 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
             </div>
           </details>
         ) : null}
+        <button type="button" className="gonow" onClick={goNow} disabled={!current} title={current?.title}>{s.goNow}</button>
         <Link className="aslist" href={href(lang, 'list')}>{s.asList}</Link>
       </div>
       <div className={`stage ${v.all ? 'all' : ''}`} style={{ '--ph': `${v.PH}px` } as CSSProperties}>
@@ -169,7 +177,7 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
               return [
                 // Story order marks in-universe years, so say so; titles below always show the real release date
                 tick ? <div key={`y${t.id}`} className="tick" style={{ left: px }}>{yr}{sort === 'story' ? <small>{s.inStory}</small> : null}</div> : null,
-                <Link key={t.id} className={`node ${t.status} ${t.id === latest?.id ? 'latest' : ''}`} href={href(lang, 'film', t.id)} title={sort === 'story' && t.setIn ? `${s.setInLabel}: ${t.setIn}` : undefined} style={{ left: px, top: v.yOf(g), '--c': v.tint(v.keyOf(t)) } as CSSProperties} draggable={false}>
+                <Link key={t.id} id={`t-${t.id}`} className={`node ${t.status} ${t.id === latest?.id ? 'latest' : ''}`} href={href(lang, 'film', t.id)} title={sort === 'story' && t.setIn ? `${s.setInLabel}: ${t.setIn}` : undefined} style={{ left: px, top: v.yOf(g), '--c': v.tint(v.keyOf(t)) } as CSSProperties} draggable={false}>
                   <span>
                     {t.id === latest?.id ? <strong>{s.latest}</strong> : null}
                     {ph ? <em>P{ph}</em> : null}

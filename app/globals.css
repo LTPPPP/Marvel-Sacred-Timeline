@@ -17,7 +17,7 @@ nav{display:flex}nav a{display:grid;place-items:center;min-height:44px;padding:0
 #hits{position:absolute;inset:48px 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;max-height:60vh;overflow:auto}
 #hits a{display:block;padding:10px 14px;color:var(--ink);text-decoration:none}#hits a:hover,#hits a:focus{background:#1b2850}#hits p{padding:12px 14px;margin:0}
 .bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px max(16px,2vw)}
-.bar>select,.pick>summary{min-height:40px;font-size:15px;padding:0 12px}.bar .aslist{margin-left:auto;font-size:15px}
+.bar>select,.pick>summary{min-height:40px;font-size:15px;padding:0 12px}.bar .aslist{margin-left:auto;font-size:15px}.gonow{min-height:40px;font-size:15px;border-color:var(--tva);color:var(--tva);font-weight:600}
 /* Branch toggles live in a dropdown panel so the bar stays one line */
 .pick{position:relative}.pick>summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:var(--panel);white-space:nowrap}
 .pick>summary::-webkit-details-marker{display:none}.pick>summary::before{content:none}.pick>summary::after{content:'';width:7px;height:7px;border:solid var(--dim);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}

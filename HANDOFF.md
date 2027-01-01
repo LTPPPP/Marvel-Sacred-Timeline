@@ -31,7 +31,7 @@ The root `/` is `public/index.html`, written by prepare. It redirects to `/vi/` 
 | `docs/RESEARCH.md`, `docs/research/` | Technical report and paper notes |
 
 ## Checked
-Clean build with TypeScript, 7/7 tests, translation check complete. In the browser: old hash redirect, film page canvas and branch links, the timeline's "now" markers, the language switch, no console errors. Earlier checks at 1280px and 375px: no horizontal overflow.
+Clean build with TypeScript, 10/10 tests, translation check complete. 2027-01-01: release dates of 193 titles and runtimes of 97 films match Wikipedia; the timeline's "Now showing" button centres the latest released title of the current view. In the browser: old hash redirect, film page canvas and branch links, the timeline's "now" markers, the language switch, no console errors. Earlier checks at 1280px and 375px: no horizontal overflow.
 
 ## Not checked or weak
 - Most content is only checked against Wikipedia. Some minor details in `plot` and `facts` come from knowledge of the films, without their own source.
