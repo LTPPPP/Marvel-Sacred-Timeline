@@ -328,7 +328,9 @@
     "Sam lures Ross to the row of cherry trees, reminding him of walks with his daughter Betty until he turns back into a human. Ross resigns and goes to The Raft; Betty visits. Isaiah is cleared, the treaty is passed, and Sam invites Joaquin into the Avengers."
    ],
    "credits": [
-    "Post-credit: in prison, Sterns tells Sam that there are other worlds and that they are coming. This line foreshadows the multiverse crisis in Avengers: Doomsday."
+    {
+     "text": "In prison, Sterns tells Sam that there are other worlds and that they are coming. This line foreshadows the multiverse crisis in Avengers: Doomsday."
+    }
    ],
    "facts": [
     "Harrison Ford replaced William Hurt, who played Ross from 2008 and died in 2022. Hurt knew about and was excited by the plan to turn Ross into Red Hulk.",
@@ -432,7 +434,9 @@
     "Fisk strangles Police Commissioner Gallo, declares martial law and locks up dissenters. Matt gathers the decent cops and his friends at Josie's bar to resist."
    ],
    "credits": [
-    "Mid-credit: Frank Castle tricks a guard to escape from his cell in Red Hook. This scene paves the way for The Punisher: One Last Kill."
+    {
+     "text": "Frank Castle tricks a guard to escape from his cell in Red Hook. This scene paves the way for The Punisher: One Last Kill."
+    }
    ],
    "facts": [
     "The series was remade midway: the old crew was replaced in 2023, six episodes already shot were kept almost intact and three new episodes were added to connect with the Netflix version.",
@@ -519,8 +523,12 @@
     "They plan to arrest Valentina, but she brings them out in front of the press and introduces them as the New Avengers. Yelena whispers that from now on she is in their hands."
    ],
    "credits": [
-    "Mid-credit: Alexei tries to lure a customer in a supermarket into buying a cereal box printed with the New Avengers but fails. A comic scene, it does not preview any film.",
-    "Post-credit, 14 months later: the New Avengers discuss Sam Wilson suing them for using the Avengers name, when a ship with the number 4 from another universe flies in. This scene leads directly into Avengers: Doomsday and introduces the Fantastic Four."
+    {
+     "text": "Alexei tries to lure a customer in a supermarket into buying a cereal box printed with the New Avengers but fails. A comic scene, it does not preview any film."
+    },
+    {
+     "text": "14 months later: the New Avengers discuss Sam Wilson suing them for using the Avengers name, when a ship with the number 4 from another universe flies in. This scene leads directly into Avengers: Doomsday and introduces the Fantastic Four."
+    }
    ],
    "facts": [
     "The asterisk in the title foreshadows the renaming: the end credits change it to The New Avengers.",
@@ -605,7 +613,9 @@
     "Mephisto offers Riri a deal. She accepts, Natalie lives again in flesh and blood, and black streaks spread on Riri's arm."
    ],
    "credits": [
-    "Mid-credit: Parker, having lost his cloak, goes to Zelma Stanton's shop to ask for help with magic. No film has been announced to follow this scene."
+    {
+     "text": "Parker, having lost his cloak, goes to Zelma Stanton's shop to ask for help with magic. No film has been announced to follow this scene."
+    }
    ],
    "facts": [
     "This is the first time Mephisto truly appears in the MCU, after years of audience guessing since WandaVision.",
@@ -677,8 +687,12 @@
     "Sue dies of exhaustion. Franklin touches his mother and she lives again. The world celebrates the fifth year of the four."
    ],
    "credits": [
-    "Mid-credit, four years later: Sue goes to get a book, and returns to see a figure in a green cloak holding a metal mask beside Franklin. It is Doctor Doom, the villain of Avengers: Doomsday.",
-    "Post-credit: the opening of the animated show The Fantastic Four: Power Hour, played in their world. Just for fun, it does not preview any film."
+    {
+     "text": "Four years later: Sue goes to get a book, and returns to see a figure in a green cloak holding a metal mask beside Franklin. It is Doctor Doom, the villain of Avengers: Doomsday."
+    },
+    {
+     "text": "The opening of the animated show The Fantastic Four: Power Hour, played in their world. Just for fun, it does not preview any film."
+    }
    ],
    "facts": [
     "The number 828 comes from the birth date of the artist Jack Kirby, co-creator of the Fantastic Four: 28/8/1917.",

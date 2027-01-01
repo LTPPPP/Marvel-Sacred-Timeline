@@ -7,7 +7,7 @@ Read `docs/data-brief.md` first to understand the schema and the rules (verify, 
     "<existing film id>": {
       "director": "Director's name (series: showrunner/head writer)", "runtime": "126 phút | 6 tập",
       "plot": ["...", "..."],      // detailed events, 5-9 paragraphs, 1-3 sentences each, in film order, using the exact character names; WITH spoilers. Unreleased film: []
-      "credits": ["..."],          // each mid/post-credit scene, 1-2 sentences each, saying clearly which film it foreshadows; [] if none
+      "credits": [{"when": "mid|post|note", "text": "..."}], // one entry per scene, 1-2 sentences, saying which film it foreshadows; note = not a scene, not counted; [] only if a source says there are none, null if not verified
       "facts": ["..."],            // 2-5 interesting, verifiable facts that help explain the links (objects, easter eggs, recasting, timeline markers)
       "links": [ ... ],            // ALL links of the film: old links rewritten + new missing links. Replaces the old array.
       "castAdd": [ ... ],          // add missing characters (exact cast schema); total cast about 10-20 for big films, everyone with a real role

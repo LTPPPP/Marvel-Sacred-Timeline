@@ -41,6 +41,7 @@ function base(): Db {
     need((t.universe && universes.has(t.universe)) || (t.universe === null && t.status === 'upcoming'), `${t.id}: unknown universe "${t.universe}"`);
     need(t.title && t.synopsis && t.group, `${t.id}: missing title, synopsis or group`);
     need(t.order === null || Number.isFinite(t.order), `${t.id}: order "${t.order}"`);
+    need(t.credits === null || Array.isArray(t.credits) && t.credits.every((c) => oneOf(c.when, 'mid|post|note') && c.text), `${t.id}: credits`);
     need(t.sources?.length && t.sources.every((s) => s.startsWith('https://')), `${t.id}: needs https sources`);
     for (const m of t.cast) {
       need(characters.has(m.c), `${t.id}: unknown character "${m.c}"`);

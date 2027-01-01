@@ -919,7 +919,9 @@
     "Baymax is damaged and pushes Hiro out with a rocket fist."
    ],
    "credits": [
-    "Post-credits: Fred discovers that his father was once a superhero; his father is voiced by Stan Lee."
+    {
+     "text": "Fred discovers that his father was once a superhero; his father is voiced by Stan Lee."
+    }
    ],
    "facts": [
     "This is the first Disney animated film to use Marvel characters, and it won the Oscar for Best Animated Feature.",

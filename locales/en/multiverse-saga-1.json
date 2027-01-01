@@ -82,10 +82,18 @@
     "Wanda uses an ancient language to disable Agatha, then traps her in the role of Agnes. She says goodbye to Vision and her sons, removes the Hex, frees the residents and goes into hiding."
    ],
    "credits": [
-    "Episode 7: Monica finds Agatha's lair in the basement and is caught by “Pietro.”",
-    "Episode 8: Hayward activates White Vision, and Vision's original body is reassembled and is a pure white.",
-    "Episode 9 (mid-credit): a Skrull posing as an FBI agent tells Monica that a friend of her mother's wants to meet her in space. This scene paves the way for The Marvels.",
-    "Episode 9 (post-credit): Wanda hides in the mountains, and while her spirit leaves her body to study the Darkhold, she hears her sons crying for help. This leads straight into Doctor Strange in the Multiverse of Madness."
+    {
+     "text": "Episode 7: Monica finds Agatha's lair in the basement and is caught by “Pietro.”"
+    },
+    {
+     "text": "Episode 8: Hayward activates White Vision, and Vision's original body is reassembled and is a pure white."
+    },
+    {
+     "text": "Episode 9 (mid-credit): a Skrull posing as an FBI agent tells Monica that a friend of her mother's wants to meet her in space. This scene paves the way for The Marvels."
+    },
+    {
+     "text": "Episode 9 (post-credit): Wanda hides in the mountains, and while her spirit leaves her body to study the Darkhold, she hears her sons crying for help. This leads straight into Doctor Strange in the Multiverse of Madness."
+    }
    ],
    "facts": [
     "Each commercial break mentions one of Wanda's wounds: the Stark toaster, the Strücker watch, Hydra soak, Lagos paper towels.",
@@ -180,8 +188,12 @@
     "Sharon, who is the Power Broker, shoots Batroc and Karli dead. Sam persuades the leaders to postpone the deportation of refugees and has a memorial for Isaiah built in the museum. Walker becomes U.S. Agent, and Bucky confesses his sins to the people he once harmed."
    ],
    "credits": [
-    "Episode 5: John Walker welds a new shield for himself from scrap metal and his medals.",
-    "Episode 6: Sharon Carter is pardoned, returns to the CIA and then phones an unseen person, promising to sell government secrets and weapons."
+    {
+     "text": "Episode 5: John Walker welds a new shield for himself from scrap metal and his medals."
+    },
+    {
+     "text": "Episode 6: Sharon Carter is pardoned, returns to the CIA and then phones an unseen person, promising to sell government secrets and weapons."
+    }
    ],
    "facts": [
     "Valentina Allegra de Fontaine debuts in the MCU in episode 5. According to Kevin Feige, her debut was originally meant to be the Black Widow post-credit scene, but the release schedule was shuffled because of the pandemic.",
@@ -269,8 +281,12 @@
     "Loki begs her to stop, but Sylvie kisses him, pushes him back to the TVA and kills He Who Remains. The timeline bursts into countless branches. At the TVA, Mobius does not recognize Loki, and the Time-Keepers statues have become a statue of a single man."
    ],
    "credits": [
-    "Episode 4: Loki wakes up after being “pruned” and finds himself surrounded by other Lokis, including an alligator.",
-    "Episode 6: Loki's file is stamped “Loki will return in season 2.”"
+    {
+     "text": "Episode 4: Loki wakes up after being “pruned” and finds himself surrounded by other Lokis, including an alligator."
+    },
+    {
+     "text": "Episode 6: Loki's file is stamped “Loki will return in season 2.”"
+    }
    ],
    "facts": [
     "The phrase “glorious purpose” is Loki's own boast in The Avengers (2012); the series makes it the title of the first episode and of the season 2 finale.",
@@ -344,7 +360,9 @@
     "The base explodes and falls, and Yelena destroys Dreykov's plane and kills him. Natasha frees Antonia from the control, hands over the rest of the antidote so that Yelena and her “parents” can rescue the other Widows, then sets off to rescue the imprisoned Avengers."
    ],
    "credits": [
-    "Post-credit (after Endgame): Yelena visits Natasha's grave. Valentina Allegra de Fontaine arrives to give her a new target, Clint Barton, whom she says is to blame for Natasha's death. This scene leads to Hawkeye."
+    {
+     "text": "Post-credit (after Endgame): Yelena visits Natasha's grave. Valentina Allegra de Fontaine arrives to give her a new target, Clint Barton, whom she says is to blame for Natasha's death. This scene leads to Hawkeye."
+    }
    ],
    "facts": [
     "The multi-pocket vest Natasha wears in Infinity War is a gift from Yelena.",
@@ -445,7 +463,9 @@
     "Episode 9: The Watcher breaks his vow and assembles the Guardians of the Multiverse from the earlier episodes. The arrow containing Zola brings down Ultron, then Zola and Killmonger fight over the stones and are locked forever in a space guarded by Strange Supreme."
    ],
    "credits": [
-    "Episode 9: Captain Carter and Natasha, in Peggy's world, find the Hydra Stomper armor with someone inside. This story continues in episode 5 of season 2."
+    {
+     "text": "Episode 9: Captain Carter and Natasha, in Peggy's world, find the Hydra Stomper armor with someone inside. This story continues in episode 5 of season 2."
+    }
    ],
    "facts": [
     "This is one of Chadwick Boseman's last roles: he recorded T'Challa's voice before he died in August 2020.",
@@ -541,8 +561,12 @@
     "Shang-Chi, Xialing, Katy and the dragon destroy the Dweller-in-Darkness. Back in San Francisco, the two friends are telling their story when Wong opens a portal and invites them to follow."
    ],
    "credits": [
-    "Mid-credit: Wong, Bruce Banner and Carol Danvers examine the ten rings. No one knows their origin, but they are sending a signal to somewhere.",
-    "Post-credit: Xialing promises to disband the Ten Rings but instead sits in the leader's seat and lets women train too."
+    {
+     "text": "Wong, Bruce Banner and Carol Danvers examine the ten rings. No one knows their origin, but they are sending a signal to somewhere."
+    },
+    {
+     "text": "Xialing promises to disband the Ten Rings but instead sits in the leader's seat and lets women train too."
+    }
    ],
    "facts": [
     "The underground fight between Wong and Abomination was added to pave the way for She-Hulk: Attorney at Law.",
@@ -633,8 +657,12 @@
     "Dane is about to tell his family secret when Arishem takes Sersi, Phastos and Kingo away, announcing that he will view their memories to decide whether humanity deserves to live."
    ],
    "credits": [
-    "Mid-credit: Eros, Thanos's brother, and Pip the Troll teleport onto the ship of Thena, Makkari and Druig, offering to help find their captured friends.",
-    "Post-credit: Dane Whitman opens the family chest and is about to take up the Ebony Blade sword when a voice asks whether he is ready. It is Blade's voice."
+    {
+     "text": "Eros, Thanos's brother, and Pip the Troll teleport onto the ship of Thena, Makkari and Druig, offering to help find their captured friends."
+    },
+    {
+     "text": "Dane Whitman opens the family chest and is about to take up the Ebony Blade sword when a voice asks whether he is ready. It is Blade's voice."
+    }
    ],
    "facts": [
     "The voice in the post-credit scene is Mahershala Ali, the MCU Blade's only appearance until then; the standalone film about the character was canceled.",
@@ -716,7 +744,9 @@
     "Eleanor is arrested for killing Armand and blaming Jack. Maya kills Kazi and then points a gun at Fisk; the screen cuts away before the bang. Clint takes Kate back to the farm, returns the watch to Laura and burns the Ronin suit."
    ],
    "credits": [
-    "Episode 6: the full “Save the City” number from Rogers: The Musical, retelling the Battle of New York in song and dance."
+    {
+     "text": "Episode 6: the full “Save the City” number from Rogers: The Musical, retelling the Battle of New York in song and dance."
+    }
    ],
    "facts": [
     "The watch everyone is hunting belongs to Laura Barton, a former S.H.I.E.L.D. agent; on the back is the number 19, the code name of Mockingbird in the comics.",

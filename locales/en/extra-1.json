@@ -122,7 +122,9 @@
     "The phone rings again. Howard Stark tells Flynn to inform Peggy that she will co-run S.H.I.E.L.D."
    ],
    "credits": [
-    "Mid-credits: Dum Dum Dugan sits by a pool with Howard Stark, marveling at two women in bikinis, which have just been invented."
+    {
+     "text": "Dum Dum Dugan sits by a pool with Howard Stark, marveling at two women in bikinis, which have just been invented."
+    }
    ],
    "facts": [
     "The warm reception of the One-Shot led ABC to order the Agent Carter series.",

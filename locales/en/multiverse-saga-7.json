@@ -38,10 +38,10 @@
    "comics": "Created by Stan Lee and Jack Kirby for the animated series The New Fantastic Four (1978), and brought into the comics in Fantastic Four #209 (1979)."
   },
   "doctor-doom": {
-   "bio": "Ruler of Latveria, both a scientist and a sorcerer. The main villain of Doomsday and Secret Wars.",
-   "origin": "On Earth-828, Victor von Doom is Reed Richards' old college friend and now rules the country of Latveria. He first appears in the mid-credits scene of The Fantastic Four: First Steps, next to baby Franklin.",
+   "bio": "Ruler of Latveria, both a scientist and a sorcerer. He brings down the multiverse in Doomsday and becomes God Emperor of Battleworld.",
+   "origin": "On Earth-828, Victor von Doom is Reed Richards' old college friend and now rules the country of Latveria. He first appears in the mid-credits scene of The Fantastic Four: First Steps, next to baby Franklin. After losing his wife and son, he tears the World Heart out of Loki to bring down the multiverse, then rebuilds reality to his own design in Avengers: Doomsday.",
    "powers": "He combines science, armor technology and magic.",
-   "family": "He was once a close friend of Reed Richards in college.",
+   "family": "His wife Valeria and son Malachi both died in an accident. He was once a close friend of Reed Richards in college.",
    "comics": "Debuted in The Fantastic Four #5 (1962) by Stan Lee and Jack Kirby."
   },
   "noni": {
@@ -264,6 +264,52 @@
   },
   "bastion-97": {
    "bio": "A human-machine hybrid created by Nimrod, the villain of season 1."
+  },
+  "iron-man-1438": {
+   "bio": "A variant of Tony Stark who survived the destruction of Earth-1438.",
+   "origin": "This Stark escapes the incursion that destroys Earth-1438 in a Stark Solutions spaceship. At the end of Avengers: Doomsday, his ship crashes on Doom's new world."
+  },
+  "spider-man-1127": {
+   "bio": "The Spider-Man who protects Earth-1127, played by Tobey Maguire.",
+   "origin": "This Peter Parker gained his abilities from a radioactive spider's bite. In Avengers: Doomsday he stops Logan and Wade Wilson from planting an antimatter bomb, but Magneto detonates it and destroys his universe. Whether he is the same Peter as in Sam Raimi's three films is not verified.",
+   "powers": "Spider-like abilities from a radioactive spider bite."
+  },
+  "valeria-von-doom": {
+   "bio": "Victor von Doom's wife.",
+   "origin": "Valeria died with her son Malachi in an accident on Earth-828. Doom blames it on Steve Rogers and Peggy Carter's arrival in his world.",
+   "family": "Her husband is Victor von Doom; her son is Malachi."
+  },
+  "malachi-von-doom": {
+   "bio": "Son of Victor von Doom and Valeria.",
+   "origin": "The deaths of Malachi and his mother are why Doom wants to rewrite reality. The character is named after the son of rapper MF Doom.",
+   "family": "His father is Victor von Doom; his mother is Valeria."
+  },
+  "haazareth": {
+   "bio": "Three masked witches in Doctor Doom's coven.",
+   "origin": "Haazareth Emerald, Amethyst and Heliodor serve Doom. In Avengers: Doomsday, Doom's witches overpower the heroes holding the last two worlds apart. Their home universe is not verified; they are listed with Doom.",
+   "powers": "Magic."
+  },
+  "asha-yfn": {
+   "bio": "An Oscorp intern from Wakanda who later joins Harry's W.E.B."
+  },
+  "bulldozer-yfn": {
+   "bio": "A member of the 110th Street gang."
+  },
+  "lizard-yfn": {
+   "bio": "This timeline's Lizard, announced to debut in season 2."
+  },
+  "rhino-yfn": {
+   "bio": "This timeline's Rhino, announced to debut in season 2."
+  },
+  "shocker-yfn": {
+   "bio": "This timeline's Shocker, announced to debut in season 2."
+  },
+  "electro-yfn": {
+   "bio": "This timeline's Electro, announced to debut in season 2."
+  },
+  "james-rogers": {
+   "origin": "James lives with his parents on Earth-828. In Avengers: Doomsday, Doom abducts him and Peggy, then sacrifices him to complete his ritual.",
+   "family": "His father is Steve Rogers; his mother is Peggy Carter."
   }
  },
  "universes": {
@@ -304,7 +350,7 @@
   },
   "earth-828": {
    "name": "The Fantastic Four's universe",
-   "desc": "An Earth with a retro-futuristic 1960s style, where the Fantastic Four are the only superheroes and which is also Doctor Doom's home. The number comes from the August 28 birthday of the artist Jack Kirby."
+   "desc": "An Earth with a retro-futuristic 1960s style, where the Fantastic Four are the only superheroes and which is also Doctor Doom's home. The number comes from the August 28 birthday of the artist Jack Kirby. It collides with Earth-616 and is destroyed at the end of Avengers: Doomsday."
   },
   "binary-universe": {
    "name": "The universe with X-Men in The Marvels",
@@ -317,7 +363,7 @@
    "desc": "A universe where the X-Men were killed by humans while Logan was out drinking. This Logan later moved to live on Earth-10005."
   },
   "earth-1127": {
-   "desc": "The universe that the TVA sees colliding with Earth-10005 in the mid-credits scene of Avengers Endgame: Encore. The two sides bombard each other to survive."
+   "desc": "The universe that the TVA sees colliding with Earth-10005 in the mid-credits scene of Avengers Endgame: Encore. The two sides bombard each other to survive. In Avengers: Doomsday it is protected by a version of Peter Parker and is destroyed when Magneto detonates an antimatter bomb."
   },
   "what-if-multiverse": {
    "name": "The universes in What If...?",
@@ -337,6 +383,12 @@
   "earth-92131": {
    "name": "The X-Men '97 universe",
    "desc": "The world of X-Men: The Animated Series (1992–1997) and X-Men ’97. The number comes from the comics and Marvel reference books, and is not said on screen. Not part of the Sacred Timeline."
+  },
+  "earth-1438": {
+   "desc": "Home of another version of Tony Stark. This universe is destroyed in an incursion; Stark escapes in a Stark Solutions spaceship and crashes on Battleworld at the end of Avengers: Doomsday."
+  },
+  "battleworld": {
+   "desc": "A patchwork world Doctor Doom builds after the last universes collide. Its people are those he collected, given new lives and memories. Doom rules it as God Emperor."
   }
  },
  "events": {
@@ -430,6 +482,10 @@
   "spider-paradox": {
    "name": "The loop that created Spider-Man",
    "desc": "A spider carrying Peter's own blood falls through a portal into the past and bites him. This universe's Spider-Man is the cause of himself."
+  },
+  "battleworld-created": {
+   "name": "The multiverse falls and Battleworld is created",
+   "desc": "Earth-616 and Earth-828, the last two universes, collide. Doom uses Loki's World Heart to build a new world from the beings he captured, and rules it."
   }
  }
 }

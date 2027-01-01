@@ -90,7 +90,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/X-Men_(film)"
+    "https://en.wikipedia.org/wiki/X-Men_(film)",
+    "https://www.mediastinger.com/?s=X-Men"
    ],
    "note": "Phim không nêu năm cụ thể; 2000 là ước theo năm phát hành.",
    "director": "Bryan Singer",
@@ -227,7 +228,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/X2_(film)"
+    "https://en.wikipedia.org/wiki/X2_(film)",
+    "https://www.mediastinger.com/?s=X-Men"
    ],
    "note": "Năm trong truyện là ước lượng, phim không nêu rõ.",
    "director": "Bryan Singer",
@@ -404,7 +406,10 @@
     "Beast thành đại sứ tại Liên Hợp Quốc, Storm làm hiệu trưởng. Ở San Francisco, Magneto vẫn làm quân cờ kim loại khẽ rung."
    ],
    "credits": [
-    "Sau credit, bác sĩ Moira MacTaggert thăm một bệnh nhân hôn mê và nghe ông ta chào bằng giọng của Xavier. Cảnh này hé lộ ý thức Xavier còn sống, mở đường cho việc ông xuất hiện ở The Wolverine."
+    {
+     "when": "post",
+     "text": "Sau credit, bác sĩ Moira MacTaggert thăm một bệnh nhân hôn mê và nghe ông ta chào bằng giọng của Xavier. Cảnh này hé lộ ý thức Xavier còn sống, mở đường cho việc ông xuất hiện ở The Wolverine."
+    }
    ],
    "facts": [
     "Days of Future Past xóa các sự kiện của The Last Stand khỏi dòng thời gian mới: ở năm 2023 sau khi lịch sử đổi, Jean và Scott đều sống.",
@@ -531,9 +536,18 @@
     "Stryker bắn hai viên đạn adamantium vào đầu Logan. Anh sống nhưng quên hết, không nhận ra xác Kayla."
    ],
    "credits": [
-    "Giữa credit, Stryker bị quân cảnh giữ lại để thẩm vấn về cái chết của tướng Munson, người ông ta đã giết.",
-    "Sau credit bản chiếu rạp, Logan uống rượu ở Nhật và nói mình uống để nhớ lại. Cảnh này gợi trước bối cảnh Nhật của The Wolverine.",
-    "Sau credit bản đĩa, bàn tay Weapon XI bò ra chạm vào cái đầu vẫn còn sống."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Stryker bị quân cảnh giữ lại để thẩm vấn về cái chết của tướng Munson, người ông ta đã giết."
+    },
+    {
+     "when": "post",
+     "text": "Sau credit bản chiếu rạp, Logan uống rượu ở Nhật và nói mình uống để nhớ lại. Cảnh này gợi trước bối cảnh Nhật của The Wolverine."
+    },
+    {
+     "when": "post",
+     "text": "Sau credit bản đĩa, bàn tay Weapon XI bò ra chạm vào cái đầu vẫn còn sống."
+    }
    ],
    "facts": [
     "Deadpool bị khâu miệng bị khán giả chê. Deadpool (2016) giễu bản này, còn cảnh giữa credit của Deadpool 2 cho Wade quay về quá khứ bắn chết nó.",
@@ -652,7 +666,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/X-Men:_First_Class",
-    "https://www.denofgeek.com/movies/explaining-the-x-men-movie-timelines"
+    "https://www.denofgeek.com/movies/explaining-the-x-men-movie-timelines",
+    "https://mediastinger.com/x-men-first-class-2011-extra-animations-during-the-credits/"
    ],
    "note": "Mâu thuẫn: phim 2000 nói Charles gặp Erik năm 17 tuổi; The Last Stand và Origins cho Charles còn đi lại được sau 1962; Moira là bác sĩ Scotland ở The Last Stand nhưng là đặc vụ CIA ở đây.",
    "director": "Matthew Vaughn",
@@ -788,7 +803,10 @@
     "Mariko đâm ông nội bằng mảnh vuốt gãy, Logan mọc lại vuốt xương và ném ông ta xuống vực. Anh từ biệt Jean trong mơ, còn Mariko tiếp quản tập đoàn."
    ],
    "credits": [
-    "Giữa credit, hai năm sau, Logan gặp Magneto và Xavier ở sân bay. Họ cảnh báo loài người đang làm một vũ khí diệt dị nhân, chính là Sentinel của Days of Future Past."
+    {
+     "when": "mid",
+     "text": "Giữa credit, hai năm sau, Logan gặp Magneto và Xavier ở sân bay. Họ cảnh báo loài người đang làm một vũ khí diệt dị nhân, chính là Sentinel của Days of Future Past."
+    }
    ],
    "facts": [
     "Cảnh giữa credit do Simon Kinberg viết và đoàn phim Days of Future Past quay; James Mangold vẫn là người đạo diễn cảnh đó.",
@@ -982,7 +1000,10 @@
     "Logan tỉnh ở 2023 mới, nơi trường đông vui và Jean, Scott, Rogue đều sống. Ở 1973, Mystique giả làm Stryker vớt anh khỏi sông."
    ],
    "credits": [
-    "Sau credit, đám đông Ai Cập cổ tung hô En Sabah Nur khi hắn dùng ý nghĩ dựng kim tự tháp, bốn Kỵ sĩ đứng xa quan sát. Hắn là phản diện của X-Men: Apocalypse."
+    {
+     "when": "post",
+     "text": "Sau credit, đám đông Ai Cập cổ tung hô En Sabah Nur khi hắn dùng ý nghĩ dựng kim tự tháp, bốn Kỵ sĩ đứng xa quan sát. Hắn là phản diện của X-Men: Apocalypse."
+    }
    ],
    "facts": [
     "Chuyến đi của Logan chia loạt Fox thành hai dòng thời gian: các phim đặt sau 1973 như The Last Stand bị viết lại, còn First Class vẫn giữ.",
@@ -1093,8 +1114,10 @@
     "Vanessa giận anh vì bỏ đi, rồi nhìn thấy gương mặt thật và chấp nhận."
    ],
    "credits": [
-    "Sau credit, Deadpool mặc áo choàng tắm nhại cảnh cuối Ferris Bueller's Day Off và đuổi khán giả về.",
-    "Anh quay lại báo Cable sẽ có mặt ở phần sau, tức Deadpool 2, và đùa về việc chọn diễn viên."
+    {
+     "when": "post",
+     "text": "Sau credit, Deadpool mặc áo choàng tắm nhại cảnh cuối Ferris Bueller's Day Off và đuổi khán giả về. Anh quay lại báo Cable sẽ có mặt ở phần sau, tức Deadpool 2, và đùa về việc chọn diễn viên."
+    }
    ],
    "facts": [
     "Ryan Reynolds từng đóng Wade Wilson bị khâu miệng trong X-Men Origins: Wolverine. Deadpool giễu bản đó và cả Green Lantern, một vai khác của anh.",
@@ -1258,7 +1281,10 @@
     "Erik và Jean dựng lại trường. Raven và Hank huấn luyện đội X-Men mới; Quicksilver chưa dám nói với Erik rằng mình là con ông."
    ],
    "credits": [
-    "Sau credit, người của tập đoàn Essex tới căn cứ của Stryker lấy máu Weapon X. Biên kịch Simon Kinberg nói cảnh này có liên hệ với Logan; The New Mutants cũng dùng lại tập đoàn Essex."
+    {
+     "when": "post",
+     "text": "Sau credit, người của tập đoàn Essex tới căn cứ của Stryker lấy máu Weapon X. Biên kịch Simon Kinberg nói cảnh này có liên hệ với Logan; The New Mutants cũng dùng lại tập đoàn Essex."
+    }
    ],
    "facts": [
     "Charles mất tóc khi Apocalypse bắt đầu chiếm thân xác ông, giải thích vẻ ngoài của Xavier ở các phim sau.",
@@ -1377,7 +1403,8 @@
    "sources": [
     "https://en.wikipedia.org/wiki/Logan_(film)",
     "https://www.denofgeek.com/movies/explaining-the-x-men-movie-timelines",
-    "https://www.slashfilm.com/1626342/deadpool-and-wolverine-timeline-explained-fox-x-men-characters"
+    "https://www.slashfilm.com/1626342/deadpool-and-wolverine-timeline-explained-fox-x-men-characters",
+    "https://www.mediastinger.com/?s=Logan"
    ],
    "note": "Tranh cãi lớn: Hugh Jackman từng nói phim ở \"một vũ trụ hơi khác\", còn James Mangold nói nó diễn ra sau mốc kết của Days of Future Past. Deadpool & Wolverine sau đó coi cái chết này thuộc Earth-10005.",
    "director": "James Mangold",
@@ -1548,8 +1575,10 @@
     "Cable dùng lượt du hành cuối cùng quay ngược vài phút, gài đồng xu của Vanessa trước ngực Wade để chặn viên đạn. Dopinder lái xe tông chết gã hiệu trưởng."
    ],
    "credits": [
-    "Giữa credit, Negasonic và Yukio sửa máy thời gian của Cable. Wade quay về cứu Vanessa, rồi cứu Peter của X-Force.",
-    "Anh tiếp tục bắn chết bản Wade bị khâu miệng trong X-Men Origins: Wolverine, và bắn Ryan Reynolds khi anh vừa đọc xong kịch bản Green Lantern."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Negasonic và Yukio sửa máy thời gian của Cable. Wade quay về cứu Vanessa, rồi cứu Peter của X-Force. Anh tiếp tục bắn chết bản Wade bị khâu miệng trong X-Men Origins: Wolverine, và bắn Ryan Reynolds khi anh vừa đọc xong kịch bản Green Lantern."
+    }
    ],
    "facts": [
     "Juggernaut do chính Ryan Reynolds lồng tiếng, giọng được chỉnh trầm xuống.",
@@ -1656,7 +1685,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Dark_Phoenix_(film)",
-    "https://www.denofgeek.com/movies/explaining-the-x-men-movie-timelines"
+    "https://www.denofgeek.com/movies/explaining-the-x-men-movie-timelines",
+    "https://aftercredits.com/?s=X-Men"
    ],
    "note": "Lỗ hổng lớn nhất của dòng mới: Jean biến mất và Raven chết năm 1992, trong khi cảnh kết Days of Future Past cho thấy Jean sống khỏe ở trường năm 2023. Không phim nào giải thích.",
    "director": "Simon Kinberg",
@@ -1745,7 +1775,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/The_New_Mutants_(film)"
+    "https://en.wikipedia.org/wiki/The_New_Mutants_(film)",
+    "https://mediastinger.com/the-new-mutants-2019-after-the-credits/"
    ],
    "note": "Vị trí trong dòng thời gian X-Men không được nói rõ; mối nối Essex mờ nhạt vì phim bị dời lịch và cắt sửa nhiều lần.",
    "director": "Josh Boone",
@@ -1889,7 +1920,7 @@
     "Mùa 3: David lập một giáo phái và tìm được Switch, cô gái du hành thời gian, để sửa quá khứ. Những lần quay ngược đánh thức quỷ thời gian, Lenny tự sát vì thất vọng với anh.",
     "Mùa 3: David gặp cha mẹ Charles và Gabrielle Xavier lúc mình còn sơ sinh, định giết Farouk thời trẻ. Charles chọn giảng hòa với Farouk của tương lai; dòng thời gian đổi, David và Syd cũ tan biến với hy vọng bản mới sẽ sống tốt hơn."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Syd Barrett mang tên thành viên sáng lập ban nhạc Pink Floyd, nguồn cảm hứng âm nhạc của series.",
     "Charles Xavier ở đây do Harry Lloyd đóng, ở một vũ trụ song song với các phim X-Men.",
@@ -2019,7 +2050,7 @@
     "Mùa 2: Turner gia nhập nhóm thù ghét dị nhân Purifiers và tấn công cộng đồng Morlocks dưới cống, nơi Blink bị bắn và rơi vào cổng dịch chuyển của mình.",
     "Mùa 2: Polaris và Andy bỏ Inner Circle trở về. Reed để Reeva kích thích năng lực của mình rồi nổ tung cùng bà ta; nhiều tuần sau Blink bước ra từ một cánh cổng và mời cả nhóm đi theo."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "X-Men và Brotherhood đã biến mất sau một thảm họa gọi là 7/15; trước đó họ lập nên Mutant Underground và Hellfire Club mới.",
     "Polaris được ám chỉ là con của Magneto qua tấm huy chương và năng lực từ trường. Series không gọi thẳng tên ông.",
@@ -2098,7 +2129,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)"
+    "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+    "https://mediastinger.com/spider-man-2002-extras-during-the-credits/"
    ],
    "note": null,
    "director": "Sam Raimi",
@@ -2211,7 +2243,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Spider-Man_2"
+    "https://en.wikipedia.org/wiki/Spider-Man_2",
+    "https://mediastinger.com/spider-man-2-2004-extras-during-the-credits/"
    ],
    "note": null,
    "director": "Sam Raimi",
@@ -2336,7 +2369,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Spider-Man_3"
+    "https://en.wikipedia.org/wiki/Spider-Man_3",
+    "https://www.mediastinger.com/?s=Spider-Man"
    ],
    "note": "Venom (Eddie Brock của Topher Grace) không liên quan tới Venom của Tom Hardy.",
    "director": "Sam Raimi",
@@ -2458,7 +2492,10 @@
     "Connors trở lại làm người và cứu Peter khỏi ngã. Đại úy Stacy chết vì vết thương, xin Peter tránh xa Gwen; Peter hứa nhưng để lộ rằng mình sẽ không giữ lời."
    ],
    "credits": [
-    "Giữa credit, một người đàn ông trong bóng tối hỏi Connors trong trại giam đã nói với Peter sự thật về cha cậu chưa. Ông ta là Gustav Fiers, kẻ trở lại trong The Amazing Spider-Man 2."
+    {
+     "when": "mid",
+     "text": "Giữa credit, một người đàn ông trong bóng tối hỏi Connors trong trại giam đã nói với Peter sự thật về cha cậu chưa. Ông ta là Gustav Fiers, kẻ trở lại trong The Amazing Spider-Man 2."
+    }
    ],
    "facts": [
     "Khác bản Sam Raimi, Peter ở đây tự chế máy bắn tơ từ loại sợi của Oscorp.",
@@ -2585,7 +2622,10 @@
     "Peter bỏ làm Spider-Man năm tháng. Harry sai Gustav Fiers trang bị cho Sytsevich bộ giáp Rhino; xem lại bài diễn văn của Gwen, Peter trở lại đối mặt với hắn."
    ],
    "credits": [
-    "Giữa credit là một đoạn của X-Men: Days of Future Past, do thỏa thuận giữa đạo diễn Marc Webb và hãng Fox. Cảnh này không nối hai câu chuyện với nhau."
+    {
+     "when": "mid",
+     "text": "Giữa credit là một đoạn của X-Men: Days of Future Past, do thỏa thuận giữa đạo diễn Marc Webb và hãng Fox. Cảnh này không nối hai câu chuyện với nhau."
+    }
    ],
    "facts": [
     "Phim gài sẵn nhóm Sinister Six, nhưng cả phần 3 lẫn phim riêng của nhóm đều bị hủy.",
@@ -2681,8 +2721,14 @@
     "Venom chém thủng tàu khiến Riot và Drake nổ tung. Eddie giấu Anne việc Venom còn sống; hai kẻ thỏa thuận chỉ ăn người xấu."
    ],
    "credits": [
-    "Giữa credit, Eddie phỏng vấn kẻ giết người hàng loạt Cletus Kasady trong tù, và hắn hứa sẽ có \"carnage\". Hắn là phản diện của Venom: Let There Be Carnage.",
-    "Sau credit là một đoạn phim Into the Spider-Verse, khi đó sắp ra rạp."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Eddie phỏng vấn kẻ giết người hàng loạt Cletus Kasady trong tù, và hắn hứa sẽ có \"carnage\". Hắn là phản diện của Venom: Let There Be Carnage."
+    },
+    {
+     "when": "post",
+     "text": "Sau credit là một đoạn phim Into the Spider-Verse, khi đó sắp ra rạp."
+    }
    ],
    "facts": [
     "Venom bản này không có biểu tượng nhện vì chưa từng gặp Spider-Man, khác với Venom trong Spider-Man 3.",
@@ -2791,7 +2837,10 @@
     "Eddie và Venom trốn tới một bãi biển."
    ],
    "credits": [
-    "Giữa credit, Venom định cho Eddie xem kiến thức của symbiote thì một luồng sáng đưa họ sang phòng khác. Tivi chiếu J. Jonah Jameson công bố Peter Parker là Spider-Man: họ đã sang MCU, dẫn vào No Way Home."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Venom định cho Eddie xem kiến thức của symbiote thì một luồng sáng đưa họ sang phòng khác. Tivi chiếu J. Jonah Jameson công bố Peter Parker là Spider-Man: họ đã sang MCU, dẫn vào No Way Home."
+    }
    ],
    "facts": [
     "Cảnh giữa credit do Jon Watts, đạo diễn No Way Home, chỉ đạo.",
@@ -2890,8 +2939,14 @@
     "Martine mở mắt: một giọt máu của Michael đã rơi vào miệng cô."
    ],
    "credits": [
-    "Giữa credit, Adrian Toomes của MCU bỗng xuất hiện trong một xà lim ở vũ trụ này, hậu quả của câu thần chú trong No Way Home.",
-    "Ở cảnh giữa credit thứ hai, Toomes mặc bộ cánh tới gặp Morbius, cho rằng Spider-Man có liên quan và rủ anh lập nhóm. Chưa có phim nào kể tiếp chuyện này."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Adrian Toomes của MCU bỗng xuất hiện trong một xà lim ở vũ trụ này, hậu quả của câu thần chú trong No Way Home."
+    },
+    {
+     "when": "mid",
+     "text": "Ở cảnh giữa credit thứ hai, Toomes mặc bộ cánh tới gặp Morbius, cho rằng Spider-Man có liên quan và rủ anh lập nhóm. Chưa có phim nào kể tiếp chuyện này."
+    }
    ],
    "facts": [
     "Câu thần chú của No Way Home đưa khách lạ trở về vũ trụ của họ. Vì sao Toomes lại bị đẩy đi khỏi MCU thì chưa phim nào giải thích.",
@@ -2983,7 +3038,8 @@
    "links": [],
    "sources": [
     "https://en.wikipedia.org/wiki/Madame_Web_(film)",
-    "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+    "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe",
+    "https://www.mediastinger.com/?s=Madame+Web"
    ],
    "note": "Phim không gọi tên Peter và không nối trực tiếp với Venom hay Morbius; xếp vào Earth-688 chỉ vì cùng loạt phim Sony.",
    "director": "S. J. Clarkson",
@@ -3113,8 +3169,14 @@
     "Eddie được xóa tội với điều kiện giữ im lặng. Anh một mình tới ngắm Tượng Nữ thần Tự do, nơi Venom luôn muốn đến."
    ],
    "credits": [
-    "Giữa credit, Knull tuyên bố vũ trụ không còn an toàn khi Venom đã chết. Hắn được gài làm mối đe dọa về sau.",
-    "Sau credit, người pha rượu ở Mexico bước ra khỏi Area 51 đổ nát, gần đó một con gián bò cạnh lọ mẫu symbiote vỡ. Cảnh này ngỏ ý Venom chưa mất hẳn."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Knull tuyên bố vũ trụ không còn an toàn khi Venom đã chết. Hắn được gài làm mối đe dọa về sau."
+    },
+    {
+     "when": "post",
+     "text": "Sau credit, người pha rượu ở Mexico bước ra khỏi Area 51 đổ nát, gần đó một con gián bò cạnh lọ mẫu symbiote vỡ. Cảnh này ngỏ ý Venom chưa mất hẳn."
+    }
    ],
    "facts": [
     "Cristo Fernández đóng người pha rượu cả ở đây lẫn cảnh sau credit của No Way Home.",
@@ -3177,7 +3239,8 @@
    "links": [],
    "sources": [
     "https://en.wikipedia.org/wiki/Kraven_the_Hunter_(film)",
-    "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe"
+    "https://en.wikipedia.org/wiki/Sony%27s_Spider-Man_Universe",
+    "https://www.mediastinger.com/?s=Kraven"
    ],
    "note": "Không có mối nối trực tiếp nào trong cốt truyện với Venom, Morbius hay Madame Web; năm trong truyện là ước lượng.",
    "director": "J. C. Chandor",
@@ -3330,7 +3393,10 @@
     "Miles đưa từng người về, đánh bại Kingpin và phá máy. Jefferson công nhận Spider-Man mới, và Gwen gọi cho Miles qua khe nứt vũ trụ."
    ],
    "credits": [
-    "Sau credit, Miguel O'Hara thử thiết bị nhảy vũ trụ và tới Earth-67, tức phim hoạt hình năm 1967, rồi cãi nhau với Spider-Man ở đó. Ông trở lại làm người đứng đầu Hội Người Nhện trong Across the Spider-Verse."
+    {
+     "when": "post",
+     "text": "Sau credit, Miguel O'Hara thử thiết bị nhảy vũ trụ và tới Earth-67, tức phim hoạt hình năm 1967, rồi cãi nhau với Spider-Man ở đó. Ông trở lại làm người đứng đầu Hội Người Nhện trong Across the Spider-Verse."
+    }
    ],
    "facts": [
     "Con số 42 xuất hiện khắp phim, kể cả trên con nhện. Across the Spider-Verse giải thích: nó đến từ Earth-42.",
@@ -3520,7 +3586,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse"
+    "https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse",
+    "https://mediastinger.com/spider-man-across-the-spider-verse-2023-after-the-credits/"
    ],
    "note": "Câu về Earth-199999 là trò đùa; đồng đạo diễn Kemp Powers nói đây không phải mối nối thật với MCU. Phim không xác nhận Prowler của Donald Glover đúng là nhân vật trong Homecoming.",
    "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
@@ -3535,7 +3602,12 @@
     "Miles trốn về nhờ cỗ máy của hội. Gwen bị đuổi về Earth-65 và làm hòa với cha, người đã bỏ ngành nên thoát khỏi sự kiện chuẩn.",
     "Miles nhận ra mình đang ở Earth-42: cha cậu đã chết, chú Aaron còn sống, và Prowler chính là Miles của thế giới đó. Gwen lập đội đi tìm cậu."
    ],
-   "credits": [],
+   "credits": [
+    {
+     "when": "note",
+     "text": "Không có cảnh credit. Chỉ có hoạt họa trong phần chữ và dòng báo Miles Morales sẽ trở lại trong Beyond the Spider-Verse."
+    }
+   ],
    "facts": [
     "Miguel nhắc tới Doctor Strange và cậu nhóc ở Earth-199999, tức các sự kiện của No Way Home.",
     "Donald Glover đóng một Aaron Davis người thật mặc đồ Prowler, nối tiếp vai nhỏ của anh trong Homecoming.",
@@ -3677,7 +3749,7 @@
    "director": "Bob Persichetti, Justin K. Thompson",
    "runtime": "Chưa công bố",
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Câu chuyện bắt đầu ngay sau Across the Spider-Verse.",
     "Phim từng định ra rạp tháng 3/2024, bị hoãn vì đình công của diễn viên và kịch bản viết lại, nay ấn định ngày 18/6/2027.",
@@ -3799,7 +3871,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Spider-Noir_(TV_series)"
+    "https://en.wikipedia.org/wiki/Spider-Noir_(TV_series)",
+    "https://www.comicbasics.com/spider-noir-has-no-post-credits-scene-but-the-future-of-ben-reilly-is-more-exciting-than-any-bonus-clip/"
    ],
    "note": "Chiếu trên MGM+ 25/5/2026, Prime Video 27/5/2026. Bị hủy tháng 9/2026 sau một mùa. Nhân vật tên Ben Reilly chứ không phải Peter Parker.",
    "director": "Oren Uziel, Steve Lightfoot (showrunner)",
@@ -3893,7 +3966,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)"
+    "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)",
+    "https://www.mediastinger.com/?s=Fantastic+Four"
    ],
    "note": null,
    "director": "Tim Story",
@@ -4015,7 +4089,10 @@
     "Surfer hồi sinh Sue rồi bay vào Galactus, gây vụ nổ nuốt cả hai. Reed và Sue cưới ở Nhật và quyết định tiếp tục làm người hùng."
    ],
    "credits": [
-    "Giữa credit, Surfer trôi trong vũ trụ, mở mắt và tấm ván bay về phía anh. Cảnh này để ngỏ một phim riêng về Surfer, nhưng phim đó không được làm."
+    {
+     "when": "mid",
+     "text": "Giữa credit, Surfer trôi trong vũ trụ, mở mắt và tấm ván bay về phía anh. Cảnh này để ngỏ một phim riêng về Surfer, nhưng phim đó không được làm."
+    }
    ],
    "facts": [
     "Galactus ở đây là một đám mây khổng lồ. Bản hình người, đúng truyện tranh hơn, xuất hiện trong The Fantastic Four: First Steps.",
@@ -4083,7 +4160,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)"
+    "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)",
+    "https://www.mediastinger.com/?s=Fantastic+Four"
    ],
    "note": "Vũ trụ riêng, không nối với bản 2005 hay MCU.",
    "director": "Josh Trank",
@@ -4176,7 +4254,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/Blade_(1998_film)"
+    "https://en.wikipedia.org/wiki/Blade_(1998_film)",
+    "https://www.mediastinger.com/?s=Blade"
    ],
    "note": null,
    "director": "Stephen Norrington",
@@ -4296,7 +4375,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Blade_II"
+    "https://en.wikipedia.org/wiki/Blade_II",
+    "https://mediastinger.com/blade-ii-2002-extra-during-the-credits/"
    ],
    "note": null,
    "director": "Guillermo del Toro",
@@ -4409,7 +4489,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Blade:_Trinity"
+    "https://en.wikipedia.org/wiki/Blade:_Trinity",
+    "https://mediastinger.com/blade-trinity-2004-extras-during-and-after-the-credits/"
    ],
    "note": "Bản chiếu rạp và bản mở rộng có kết khác nhau về việc Blade nằm ở nhà xác. Trò đùa giữa Snipes và Reynolds trong Deadpool & Wolverine liên hệ tới phim này.",
    "director": "David S. Goyer",
@@ -4424,7 +4505,16 @@
     "Blade và Abigail đột kích. Trong trận đấu, Blade đâm Drake bằng mũi tên Daystar và virus giết mọi ma cà rồng ở đó.",
     "Drake khen Blade đấu đẹp, cảnh báo anh rồi sẽ khát máu, và hóa thành hình Blade để FBI nhận nhầm xác. Blade tiếp tục cuộc chiến."
    ],
-   "credits": [],
+   "credits": [
+    {
+     "when": "note",
+     "text": "Trong lúc chạy chữ: các đoạn cắt lại từ chính phim, không phải cảnh mới."
+    },
+    {
+     "when": "post",
+     "text": "Blade lái xe phóng đi."
+    }
+   ],
    "facts": [
     "Ryan Reynolds đóng Hannibal King 20 năm trước khi gặp lại Wesley Snipes trong Deadpool & Wolverine.",
     "Có ba kết phim: bản rạp, bản mở rộng cho Blade bật dậy tấn công nhân viên nhà xác, và một bản cho Nightstalkers đi săn người sói ở sòng bạc.",
@@ -4531,7 +4621,10 @@
     "Matt tìm thấy mặt dây chuyền chữ nổi của Elektra trên mái nhà, dấu hiệu cô có thể còn sống."
    ],
    "credits": [
-    "Trong phần credit, Bullseye băng bó khắp người vẫn phóng kim tiêm trúng một con ruồi, cho thấy tài ném của hắn còn nguyên."
+    {
+     "when": "mid",
+     "text": "Trong phần credit, Bullseye băng bó khắp người vẫn phóng kim tiêm trúng một con ruồi, cho thấy tài ném của hắn còn nguyên."
+    }
    ],
    "facts": [
     "Bản đạo diễn ra năm 2004 dài hơn khoảng 30 phút, có thêm một vụ án của Matt và được đánh giá cao hơn bản rạp.",
@@ -4639,7 +4732,7 @@
     "Elektra thách Kirigi đấu tại nhà cũ và nhận ra hắn là kẻ giết mẹ mình. Cô giết hắn, nhưng Typhoid giết Abby.",
     "Elektra buông bỏ cơn giận và hồi sinh được cô bé. Cô từ biệt hai cha con; Stick công nhận cô đã tìm ra con đường."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Ben Affleck có quay một cảnh trong vai Matt Murdock nhưng bị cắt, chỉ còn trong phần phụ của đĩa.",
     "Will Yun Lee đóng Kirigi và tám năm sau đóng Harada trong The Wolverine.",
@@ -4713,7 +4806,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Hulk_(film)"
+    "https://en.wikipedia.org/wiki/Hulk_(film)",
+    "https://mediastinger.com/hulk-2003-extra-images-during-the-credits/"
    ],
    "note": "Không thuộc MCU dù The Incredible Hulk (2008) mở đầu ở Brazil khiến nhiều người tưởng là phần tiếp.",
    "director": "Ang Lee",
@@ -4810,7 +4904,7 @@
     "Blackheart nuốt ngàn linh hồn. Johnny bắn hắn, rồi dùng Penance Stare thiêu tất cả linh hồn trong người hắn.",
     "Mephistopheles muốn lấy lại lời nguyền, nhưng Johnny giữ nó để chống ông ta và từ biệt Roxanne."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Penance Stare bắt nạn nhân cảm nhận mọi đau đớn mình từng gây ra. Vì Blackheart không có linh hồn, chiêu này chỉ có tác dụng sau khi hắn nuốt khế ước.",
     "Sam Elliott đóng Caretaker, bốn năm trước đó đóng tướng Ross trong Hulk (2003).",
@@ -4884,7 +4978,8 @@
     }
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Ghost_Rider:_Spirit_of_Vengeance"
+    "https://en.wikipedia.org/wiki/Ghost_Rider:_Spirit_of_Vengeance",
+    "https://www.mediastinger.com/?s=Ghost+Rider"
    ],
    "note": "Chiếu thử một đêm 11/12/2011, ra rạp rộng 17/2/2012. Chi tiết nguồn gốc không khớp hoàn toàn phần đầu.",
    "director": "Mark Neveldine, Brian Taylor",
@@ -5009,7 +5104,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)"
+    "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)",
+    "https://mediastinger.com/the-punisher-2004-extras-during-the-credits/"
    ],
    "note": null,
    "director": "Jonathan Hensleigh",
@@ -5109,7 +5205,8 @@
    ],
    "links": [],
    "sources": [
-    "https://en.wikipedia.org/wiki/Punisher:_War_Zone"
+    "https://en.wikipedia.org/wiki/Punisher:_War_Zone",
+    "https://www.mediastinger.com/?s=Punisher"
    ],
    "note": "Khởi động lại, không phải phần tiếp của bản 2004.",
    "director": "Lexi Alexander",
@@ -5278,7 +5375,7 @@
     "Mùa 3: Matt sống sót sau vụ sập Midland Circle, được nữ tu Maggie chăm sóc và mất niềm tin. Fisk ra tù bằng cách khai cho FBI, dùng đặc vụ Dex mặc đồ Daredevil giết người để bôi nhọ anh.",
     "Mùa 3: Matt biết Maggie là mẹ mình. Đặc vụ Nadeem để lại đoạn ghi hình tố cáo Fisk trước khi bị giết; trong trận ba bên, Matt không giết Fisk mà đổi im lặng về Vanessa lấy an toàn cho bạn bè. Dex bị gãy cột sống và được phẫu thuật."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Mùa 2 diễn ra trước The Defenders, mùa 3 diễn ra sau. Muốn hiểu vì sao Matt bị tưởng là chết thì cần xem The Defenders ở giữa.",
     "Trận New York của The Avengers được gọi là \"the incident\" và là lý do giá đất Hell's Kitchen rẻ để Fisk thâu tóm.",
@@ -5414,7 +5511,7 @@
     "Mùa 3: Trish thành người hùng đeo mặt nạ và tạm làm hòa với Jessica để bắt Sallinger, sát nhân hàng loạt không có năng lực gì. Hắn giết mẹ Trish là Dorothy.",
     "Mùa 3: Trish lần lượt giết một cảnh sát tha hóa, một nhà thầu và cả Sallinger đang bị áp giải. Luke Cage kể mình từng phải đưa anh trai vào nhà tù Raft; Jessica đánh bại Trish, giao cô cho cảnh sát rồi bỏ ý định rời New York."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Luke Cage của Mike Colter ra mắt ở đây, gần một năm trước series riêng.",
     "Kilgrave chết ở mùa 1 nhưng vẫn hiện ra như ảo giác ở mùa 2 và giọng nói ở tập cuối series.",
@@ -5569,7 +5666,7 @@
     "Mùa 2: Misty Knight đeo tay máy do Danny Rand tặng, Danny sang giúp Luke vài trận. Mariah tàn sát một nhà hàng Jamaica, khiến tình nhân Shades ra đầu thú.",
     "Mùa 2: Con gái Tilda đầu độc Mariah trong tù. Bà để lại câu lạc bộ cho Luke; anh nhận nó và tự coi mình là cảnh sát trưởng của Harlem, còn Misty lo anh sẽ thành trùm mới."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Mỗi tập mùa 1 lấy tên một bài hát của nhóm Gang Starr, và câu lạc bộ có nghệ sĩ thật biểu diễn.",
     "Luke được minh oan giữa hai mùa nhờ hồ sơ cảnh sát giấu trong tiệm cắt tóc; Foggy Nelson là luật sư của anh.",
@@ -5693,7 +5790,7 @@
     "Mùa 2: Danny bị gãy chân, được Colleen và Misty giúp. Sát thủ Mary Walker, người có nhiều nhân cách, đổi phe liên tục.",
     "Mùa 2: Colleen nhận sức mạnh thay Danny và hạ Davos. Danny cùng Ward đi tìm Orson Randall; vài tháng sau anh bắn được năng lượng Iron Fist qua hai khẩu súng."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Nắm đấm Iron Fist là thứ The Hand cần trong The Defenders để mở cánh cửa dưới New York.",
     "Claire Temple học võ ở võ đường của Colleen và theo hai người sang Trung Quốc ở mùa 1.",
@@ -5874,7 +5971,10 @@
     "Mọi người để tang Matt, nhưng anh tỉnh dậy trong một tu viện bên một nữ tu."
    ],
    "credits": [
-    "Sau tập cuối, Netflix chiếu đoạn giới thiệu The Punisher, series về Frank Castle ra mắt ba tháng sau."
+    {
+     "when": "post",
+     "text": "Sau tập cuối, Netflix chiếu đoạn giới thiệu The Punisher, series về Frank Castle ra mắt ba tháng sau."
+    }
    ],
    "facts": [
     "Nữ tu ở cảnh cuối là Maggie, người mà mùa 3 Daredevil tiết lộ là mẹ của Matt.",
@@ -6005,7 +6105,7 @@
     "Mùa 2: Russo mất trí nhớ, lập băng cựu binh và yêu bác sĩ tâm lý Krista Dumont, người che giấu hắn.",
     "Mùa 2: Frank bắn chết Russo, tha Pilgrim vì hai đứa con và buộc nhà Schultz trả giá. Anh gửi Amy đi Florida và ba tháng sau lại xả súng vào bọn tội phạm."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Frank của Jon Bernthal ra mắt ở mùa 2 Daredevil, nơi công chúng tin anh đã chết.",
     "Russo mang tên Jigsaw trong truyện tranh. Mùa 2 để mặt hắn đầy sẹo chứ không ghép chắp như bản phim Punisher: War Zone.",
@@ -6147,7 +6247,7 @@
     "Mùa 2: Frost giết chồng, chiếm quyền Hội đồng Chín người và bắn vợ của Jarvis là Ana. Thompson chơi trò hai mặt giữa cô và SSR.",
     "Mùa 2: Nhóm của Peggy mở khe nứt, dùng pháo gamma rút Zero Matter khỏi Frost, khiến cô ta hóa điên. Peggy ở lại với Sousa; Thompson bị bắn và hồ sơ về Peggy bị lấy đi."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Cuối mùa 1, Fennhoff ở chung buồng giam với Arnim Zola. Kỹ thuật tẩy não của hắn gợi ý nguồn gốc Winter Soldier.",
     "Trường đào tạo bé gái thành sát thủ của Dottie là tiền thân của Red Room, nơi luyện Black Widow.",
@@ -6377,7 +6477,7 @@
     "Mùa 7: Đội cùng một Coulson người máy đuổi Chronicom qua các năm 1931, 1955, 1973 và 1983, và cứu Daniel Sousa khỏi cái chết định sẵn.",
     "Mùa 7: Nathaniel Malick cướp sức mạnh của Kora, em gái Daisy. May và Kora dạy Chronicom biết đồng cảm, Daisy diệt Nathaniel; cả đội về dòng thời gian gốc và mỗi người đi một ngả."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đa số tập có một đoạn ngắn ở cuối giống cảnh sau credit; tập 2 có Nick Fury của Samuel L. Jackson.",
     "Tập 16-17 mùa 1 diễn ra cùng lúc với The Winter Soldier, nên xem phim đó trước khi qua tập 17 để không bị lộ bất ngờ về Hydra.",
@@ -6490,7 +6590,7 @@
     "Hoàng tộc trở về thương lượng. Maximus nuốt lời, còn Karnak dùng DNA của Auran hồi sinh Gorgon.",
     "Maximus gài máy để Attilan sụp đổ nếu hắn chết. Black Bolt sơ tán dân xuống Trái Đất, biết hắn từng giả mạo lá thư khiến cha mẹ họ chết, rồi nhốt hắn lại một mình dưới hầm."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Inhumans từng là một phim điện ảnh trong lịch Giai đoạn 3 của MCU, bị gỡ khỏi lịch năm 2016 rồi làm thành series.",
     "Hai tập đầu được chiếu ở rạp IMAX trước khi lên truyền hình.",
@@ -6650,7 +6750,7 @@
     "Mùa 3: Cả nhóm cứu bạn và trừ khử gia đình Jonah. Phù thủy Morgan le Fay dụ Nico bằng phép thuật rồi lan bùa chú qua điện thoại; Cloak và Dagger tới giúp nhóm thoát khỏi Dark Dimension.",
     "Mùa 3: Họ đẩy Morgan đi nhưng Gert chết. Ba năm sau, Chase tương lai đưa họ về quá khứ cứu cô và ngăn Alex của năm 2028; Alex hiện tại giấu bức thư bảo mình phải giết Nico."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Tandy và Tyrone của Cloak & Dagger xuất hiện hai tập mùa 3, sau khi series của họ kết thúc.",
     "Cuốn Darkhold mà Morgan dùng cũng có mặt trong mùa 4 Agents of S.H.I.E.L.D.",
@@ -6782,7 +6882,10 @@
     "Mùa 2: Connors khai ra mọi chuyện rồi bị Adina, mẹ của Tyrone, giết để trả thù cho con trai cả. Tyrone được minh oan, và hai người lên xe rời thành phố để giúp người khác."
    ],
    "credits": [
-    "Sau credit tập cuối mùa 1, O'Reilly trồi lên khỏi mặt nước với đôi mắt đổi khác, báo trước Mayhem của mùa 2."
+    {
+     "when": "post",
+     "text": "Sau credit tập cuối mùa 1, O'Reilly trồi lên khỏi mặt nước với đôi mắt đổi khác, báo trước Mayhem của mùa 2."
+    }
    ],
    "facts": [
     "Roxxon là tập đoàn xuất hiện rải rác trong MCU, từ Iron Man, Agent Carter tới Loki.",
@@ -6882,7 +6985,7 @@
     "Ana, Victoria và Yen ghép lại con dao diệt quỷ. Ana tách Basar khỏi Daimon rồi thiêu hắn.",
     "Gabriella sinh một bé gái, bỏ Giáo hội theo The Blood; gia đình Helstrom nuôi đứa bé. Một tháng sau, đứa trẻ đã lớn vọt được một người đàn ông xưng là Papa đón đi và gọi là Lily."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Trong truyện tranh, hai anh em là con của quỷ Satan, mang tên Son of Satan và Satana. Series đổi cha họ thành sát nhân mang sức mạnh quỷ.",
     "Helstrom là series cuối của Marvel Television trước khi hãng này nhập vào Marvel Studios. Nhà sản xuất nói nó không gắn với MCU.",
@@ -9512,7 +9615,7 @@
    "name": "Vũ trụ X-Men của Fox",
    "designation": "Earth-10005",
    "official": true,
-   "desc": "Nhà của X-Men, Deadpool và Logan. Con số này được nói trên màn ảnh trong Deadpool & Wolverine. Bên trong có ít nhất hai dòng thời gian: dòng gốc (bộ ba đầu, Origins, The Wolverine, tương lai Sentinel) và dòng mới rẽ ra từ 1973 (Apocalypse, Dark Phoenix, kết thúc 2023 tươi sáng). Vị trí của Logan vẫn gây tranh cãi. X-Men đời đầu từ đây được công bố có mặt trong Avengers: Doomsday.",
+   "desc": "Nhà của X-Men, Deadpool và Logan. Con số này được nói trên màn ảnh trong Deadpool & Wolverine. Bên trong có ít nhất hai dòng thời gian: dòng gốc (bộ ba đầu, Origins, The Wolverine, tương lai Sentinel) và dòng mới rẽ ra từ 1973 (Apocalypse, Dark Phoenix, kết thúc 2023 tươi sáng). Vị trí của Logan vẫn gây tranh cãi. Doctor Doom phá hủy vũ trụ này trong Avengers: Doomsday.",
    "source": "https://www.inverse.com/entertainment/deadpool-and-wolverine-earth-10005-x-men-explained"
   },
   {

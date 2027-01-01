@@ -392,7 +392,9 @@
     "Everyone mourns Matt, but he wakes up in a convent next to a nun."
    ],
    "credits": [
-    "After the final episode, Netflix shows a trailer for The Punisher, the series about Frank Castle that debuted three months later."
+    {
+     "text": "After the final episode, Netflix shows a trailer for The Punisher, the series about Frank Castle that debuted three months later."
+    }
    ],
    "facts": [
     "The nun in the last scene is Maggie, whom Daredevil season 3 reveals to be Matt's mother.",
@@ -875,7 +877,9 @@
     "Season 2: Connors confesses everything, then is killed by Adina, Tyrone's mother, to avenge her eldest son. Tyrone is cleared, and the two get in a car and leave the city to help others."
    ],
    "credits": [
-    "After the credits of the season 1 finale, O'Reilly rises from the water with changed eyes, foreshadowing Mayhem in season 2."
+    {
+     "text": "After the credits of the season 1 finale, O'Reilly rises from the water with changed eyes, foreshadowing Mayhem in season 2."
+    }
    ],
    "facts": [
     "Roxxon is a corporation that appears throughout the MCU, from Iron Man and Agent Carter to Loki.",

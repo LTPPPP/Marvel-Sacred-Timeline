@@ -6,7 +6,7 @@ import { norm } from '@/lib/logic';
 import { sortTitles, store, href, type Sort } from '@/lib/view';
 import { t as T, groupName, fmtDate } from '@/lib/strings';
 
-export interface ListItem { id: string; title: string; type: string; group: string; color: string; order: number | null; release: string | null; status: string; phase: number | null; setIn: string | null; poster: string | null }
+export interface ListItem { id: string; title: string; type: string; group: string; color: string; order: number | null; release: string | null; status: string; phase: number | null; setIn: string | null; scenes: number; poster: string | null }
 
 export default function Listing({ lang, items, groups }: { lang: string; items: ListItem[]; groups: string[] }) {
   const s = T(lang), [sort, setSort] = useState<Sort>('release');
@@ -38,6 +38,7 @@ export default function Listing({ lang, items, groups }: { lang: string; items: 
               {x.phase ? <em>P{x.phase}</em> : null}
               <b>{x.title}</b>
               <small>{s.type[x.type as keyof typeof s.type]} · {fmtDate(lang, x.release)}</small>
+              {x.scenes ? <small>{s.sceneShort(x.scenes)}</small> : null}
             </Link>
           </li>
         ))}

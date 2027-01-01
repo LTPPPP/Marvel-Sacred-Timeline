@@ -723,60 +723,6 @@
    ],
    "runtime": "145 min"
   },
-  "avengers-doomsday": {
-   "setIn": "2028 (14 months after Thunderbolts*)",
-   "cast": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    {
-     "actor": "Tenoch Huerta Mejía"
-    },
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-   ],
-   "director": "Anthony and Joe Russo",
-   "runtime": "150 min"
-  },
-  "avengers-secret-wars": {
-   "director": "Anthony and Joe Russo"
-  },
-  "your-friendly-neighborhood-spider-man-s2": {
-   "title": "Your Friendly Neighborhood Spider-Man – Season 2"
-  },
   "daredevil-born-again-s3": {
    "title": "Daredevil: Born Again – Season 3",
    "cast": [
@@ -952,7 +898,12 @@
    "runtime": "117 min"
   },
   "across-the-spider-verse": {
-   "runtime": "140 min"
+   "runtime": "140 min",
+   "credits": [
+    {
+     "text": "No credit scene. Only animation during the credits and a line saying Miles Morales will return in Beyond the Spider-Verse."
+    }
+   ]
   },
   "fantastic-four-2005": {
    "runtime": "106 min"
@@ -970,7 +921,15 @@
    "runtime": "117 min"
   },
   "blade-trinity": {
-   "runtime": "113 min"
+   "runtime": "113 min",
+   "credits": [
+    {
+     "text": "During the credits: clips recut from the film itself, not a new scene."
+    },
+    {
+     "text": "Blade speeds off in his car."
+    }
+   ]
   },
   "daredevil-2003": {
    "runtime": "103 min"

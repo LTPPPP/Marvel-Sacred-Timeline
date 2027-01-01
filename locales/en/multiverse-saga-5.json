@@ -326,9 +326,15 @@
     "Apocalypse revives Gambit as a servant, then takes over his body. Rogue asks for a Celestial's power to save Gambit and locks Apocalypse in a crystal. Nightcrawler quietly trades his life for hers."
    ],
    "credits": [
-    "Season 1, mid-credits of the last episode: Apocalypse finds Gambit's card on Genosha, foreshadowing his revival in season 2.",
-    "Season 2, mid-credits of episode 4: Wolverine receives the Weapon X files from Captain America and Black Widow, leading into the mission in episode 5.",
-    "Season 2, mid-credits of the last episode: Mystique shoots Valerie Cooper and impersonates her, while Graydon Creed is elected president of the US. The scene points toward season 3."
+    {
+     "text": "Season 1, mid-credits of the last episode: Apocalypse finds Gambit's card on Genosha, foreshadowing his revival in season 2."
+    },
+    {
+     "text": "Season 2, mid-credits of episode 4: Wolverine receives the Weapon X files from Captain America and Black Widow, leading into the mission in episode 5."
+    },
+    {
+     "text": "Season 2, mid-credits of the last episode: Mystique shoots Valerie Cooper and impersonates her, while Graydon Creed is elected president of the US. The scene points toward season 3."
+    }
    ],
    "facts": [
     "The show continues the 1992 to 1997 X-Men animated series and brings back many original voices such as Cal Dodd and Lenore Zann.",
@@ -435,9 +441,15 @@
     "Peter is saved, Jean leaves the city and Damage Control is investigated. He promises to stop carrying everything alone and starts getting to know Ned again."
    ],
    "credits": [
-    "Post-credits of the theatrical cut: Ned's Spidey Tracker app reports that Spider-Man is off Earth. The film does not say where this scene leads.",
-    "Mid-credits of the extended cut (December 4, 2026): Metzger escapes New York, carrying Peter's suppressor chip. It is unclear which film this foreshadows.",
-    "Post-credits of the extended cut: Doctor Strange steps out of a mirror, warning that the multiverse is collapsing and someone is hunting people strong enough to stop him. The scene leads straight into Avengers: Doomsday."
+    {
+     "text": "Post-credits of the theatrical cut: Ned's Spidey Tracker app reports that Spider-Man is off Earth. The film does not say where this scene leads."
+    },
+    {
+     "text": "Mid-credits of the extended cut (December 4, 2026): Metzger escapes New York, carrying Peter's suppressor chip. It is unclear which film this foreshadows."
+    },
+    {
+     "text": "Post-credits of the extended cut: Doctor Strange steps out of a mirror, warning that the multiverse is collapsing and someone is hunting people strong enough to stop him. The scene leads straight into Avengers: Doomsday."
+    }
    ],
    "facts": [
     "Sadie Sink kept the role of Jean Grey secret for many months; this is the first time Jean Grey appears in the MCU main line.",
@@ -550,8 +562,12 @@
     "Vision traps Ultron in a sitcom and talks with him about the pain of losing loved ones until he stops. Billy arrives, the two brothers save Vision, and all three father and sons go back to Eastview."
    ],
    "credits": [
-    "Mid-credits 1: Ultron secretly keeps Jocasta's data drive, leaving open the chance of her return. No film has been announced to follow it.",
-    "Mid-credits 2: a hooded figure wakes Wanda under Mount Wundagore to take her power. The crew confirmed it is Doctor Doom, foreshadowing Avengers: Doomsday."
+    {
+     "text": "Ultron secretly keeps Jocasta's data drive, leaving open the chance of her return. No film has been announced to follow it."
+    },
+    {
+     "text": "A hooded figure wakes Wanda under Mount Wundagore to take her power. The crew confirmed it is Doctor Doom, foreshadowing Avengers: Doomsday."
+    }
    ],
    "facts": [
     "This is the last part of the trilogy that began with WandaVision and Agatha All Along.",
@@ -564,25 +580,25 @@
    "synopsis": "The multiverse is collapsing and worlds are crashing into each other. Heroes from three universes are forced to meet: the Avengers, Wakanda and New Avengers of Earth-616, the Fantastic Four of Earth-828 and the X-Men of Earth-10005. Their common opponent is Doctor Doom.",
    "cast": [
     {
-     "role": "Ruler of Latveria on Earth-828, both a scientific genius and a sorcerer."
+     "role": "Pretends to help Reed but is the one bringing down the multiverse, then becomes God Emperor of a new world."
     },
     {
-     "role": "Steve Rogers returns after his life with Peggy."
+     "role": "Lives with Peggy on Earth-828 and brokers peace between universes. Doom forces him to fight as a gladiator at the end."
     },
     {
-     "role": "Back in his warrior style, bringing his adopted daughter Love."
+     "role": "Searches for Loki, gains the Odinforce and nearly beats Doom before being killed."
     },
     {
-     "role": "Captain America of the new Avengers team he formed."
+     "role": "Captain America, leading the Avengers of Earth-616."
     },
     {
-     "role": "A New Avengers member, called the film's anchor by Kevin Feige."
+     "role": "Leads the New Avengers, the rivals of Sam's team."
     },
     {
-     "role": "Once Doom's close friend in college on Earth-828."
+     "role": "Devises the plasma cannon plan and wrongly trusts his old friend Doom. Serves Doom at the end."
     },
     {
-     "role": "More wary of Doom than her husband."
+     "role": "Destroys the Earth-616 cannon with Namor. Serves Doom at the end."
     },
     {
      "role": "Black Panther, leading the Wakandan side."
@@ -591,13 +607,13 @@
      "role": "The Avenger who carries ten rings."
     },
     {
-     "role": "The keeper of the multiverse at the end of time."
+     "role": "Held the multiverse together at the end of time; Doom tore out his World Heart and he died."
     },
     {
-     "role": "The founder of the X-Men of Earth-10005."
+     "role": "Founder of the X-Men of Earth-10005. Patrick Stewart's final role."
     },
     {
-     "role": "Stands with the X-Men of Earth-10005."
+     "role": "Detonates the antimatter bomb that destroys Earth-1127."
     },
     {
      "role": "Johnny Storm, who leaves Earth-828 with the Fantastic Four."
@@ -606,19 +622,20 @@
      "role": "Ben Grimm, a Fantastic Four member."
     },
     {
-     "role": "Reed and Sue's son, who was sought out by Doom."
+     "role": "Reed and Sue's superpowered son."
     },
     {
-     "role": "The Fantastic Four family's household robot."
+     "role": "The Fantastic Four family's household robot.",
+     "actor": "Matthew Wood (voice)"
     },
     {
-     "role": "Scott Lang, one of the returning Avengers."
+     "role": "Sacrifices himself to destroy the cannon on Earth-828."
     },
     {
      "role": "Scott's daughter, who has her own superhero suit."
     },
     {
-     "role": "Bucky Barnes, a New Avengers member and an old friend of Sam's."
+     "role": "Bucky Barnes, the de facto leader of the New Avengers."
     },
     {
      "role": "Alexei, a New Avengers member."
@@ -639,7 +656,8 @@
      "role": "King of Wakanda, fighting alongside Shuri."
     },
     {
-     "role": "King of Talokan, an ally of Wakanda."
+     "role": "Destroys the cannon on Earth-616 with Sue Storm.",
+     "actor": "Tenoch Huerta Mejía"
     },
     {
      "role": "A Talokan warrior who follows Namor."
@@ -648,7 +666,7 @@
      "role": "A Talokan warrior who follows Namor."
     },
     {
-     "role": "Captain of the X-Men of Earth-10005."
+     "role": "Leader of the X-Men of Earth-10005; sacrifices himself so the others can escape."
     },
     {
      "role": "A member of the X-Men of Earth-10005."
@@ -660,7 +678,7 @@
      "role": "A shape-shifting mutant who travels with the X-Men."
     },
     {
-     "role": "A mutant who throws energy-charged cards, returned from the Void."
+     "role": "A mutant who throws energy-charged cards, a member of the X-Men of Earth-10005."
     },
     {
      "role": "The archer who inherits Hawkeye's role."
@@ -669,16 +687,65 @@
      "role": "Kamala Khan, the young hero of Jersey City."
     },
     {
-     "role": "Steve Rogers' wife in the life he chose."
+     "role": "Steve's wife, abducted by Doom along with their son."
     },
     {
-     "role": "Steve and Peggy's son."
+     "role": "Steve and Peggy's son, sacrificed by Doom in his ritual."
     },
     {
      "role": "Thor's adopted daughter."
     },
     {
      "role": "A TVA member and Loki's friend."
+    },
+    {
+     "role": "A member of the X-Men of Earth-10005, sent to Earth-1127 with the bomb. Sources do not say which Logan this is."
+    },
+    {
+     "role": "A member of the X-Men of Earth-10005 who joins Logan on the bomb mission."
+    },
+    {
+     "role": "The protector of Earth-1127; stops Logan and Wade but still loses his universe."
+    },
+    {
+     "role": "Held captive by Doom, who has claimed her magic."
+    },
+    {
+     "role": "Crash-lands on Doom's new world in the film's last scene."
+    },
+    {
+     "role": "Doom's three witches, who overpower the heroes on Earth-616."
+    },
+    {
+     "role": "Doom's late wife."
+    },
+    {
+     "role": "Doom's late son."
+    },
+    {
+     "role": "Answers Thor's prayer and grants him the Odinforce.",
+     "actor": "Anthony Hopkins (voice)"
+    },
+    {
+     "role": "The returning U.S. congressman."
+    },
+    {
+     "role": "Seen in Doom's collection; the actor is uncredited."
+    },
+    {
+     "role": "Seen in Doom's collection; the actor is uncredited."
+    },
+    {
+     "role": "Seen in Doom's collection; the actor is uncredited."
+    },
+    {
+     "role": "Seen in Doom's collection; the actor is uncredited."
+    },
+    {
+     "role": "Seen in Doom's collection; the actor is uncredited."
+    },
+    {
+     "role": "Seen in Doom's collection; the actor is uncredited."
     }
    ],
    "links": [
@@ -737,29 +804,54 @@
      "why": "The Falcon and the Winter Soldier tells how Sam, Bucky and John Walker dispute the Captain America legacy. In Avengers: Doomsday, the three are on two different teams but must face the same enemy."
     }
    ],
-   "note": "Not widely released yet (US theatrical release December 18, 2026, premiere December 14). Only official information is used, with no leaked content. Robert Downey Jr. plays Doom, and Kevin Feige says Doom is not a variant of Tony Stark.",
+   "note": "The plot follows Wikipedia. Sources describe the credit scene's setting differently: some say Greenland, others only a Savage Land-like place.",
    "facts": [
-    "Kevin Feige confirmed that Robert Downey Jr.'s Doctor Doom is not a variant of Tony Stark.",
+    "Kevin Feige confirmed that Robert Downey Jr.'s Doctor Doom is not a variant of Tony Stark. Downey also plays a Stark from Earth-1438.",
     "The film replaces the earlier plan called Avengers: The Kang Dynasty.",
-    "The cast was announced in a livestream of more than five hours, with names revealed one by one on each chair.",
-    "The direct sequel is Avengers: Secret Wars, planned for theaters in December 2027."
+    "This is Patrick Stewart's final on-screen performance; he died in October 2026.",
+    "Joseph Culp, who played Doctor Doom in the unreleased 1994 Fantastic Four film, plays a congressional aide.",
+    "Mark Ruffalo, Benedict Cumberbatch, Benedict Wong, Brie Larson, Teyonah Parris and Tom Holland appear uncredited in Doom's collection.",
+    "The post-credits scene was first exclusive to Infinity Vision showings. After a backlash, all showings have had it since December 21, 2026.",
+    "The direct sequel is Avengers: Secret Wars, planned for December 17, 2027."
+   ],
+   "setIn": "2028 (14 months after Thunderbolts*)",
+   "director": "Anthony and Joe Russo",
+   "runtime": "150 min",
+   "ending": "The last two universes collide. Doom uses the World Heart and sacrifices James to complete his ritual, creating a new world filled with his captives, who get different lives and memories. He rules as God Emperor, served by the Fantastic Four. Steve Rogers still remembers his old life and is forced to fight as a gladiator. A small spacecraft crash-lands, carrying a Tony Stark from Earth-1438.",
+   "plot": [
+    "Universes collide one after another. The X-Men's Earth-10005 and Earth-1127, protected by a version of Peter Parker, go to war. Scott Summers sends Logan and Wade Wilson with an antimatter bomb; Peter stops them, but Magneto detonates it and wipes out Earth-1127.",
+    "Only three universes remain: 10005, 828 and 616. On Earth-828, Reed Richards asks Doctor Doom to help set up a plasma cannon on each Earth to keep them from colliding.",
+    "They find Steve Rogers and Peggy Carter living on Earth-828, moved there by a version of Loki to escape the TVA. Steve leaves his wife and son James behind and goes with Reed and Doom to win over Sam Wilson's Avengers and Yelena's New Avengers.",
+    "Three groups plant the cannons. The surviving X-Men of Earth-10005 agree to help after a skirmish. Meanwhile Thor and Steve reach the end of time and find Loki dead, his World Heart gone and the TVA in ruins.",
+    "Doom turns out to be behind the collapse. His wife and son died in an accident seemingly caused by Steve and Peggy's arrival on Earth-828, and he plans a ritual to rewrite reality.",
+    "Exposed, Doom seizes two cannons and aims them at Earth-10005. Sue Storm and Namor destroy the one on Earth-616; Scott Lang sacrifices himself to destroy the one on Earth-828. Doom unleashes Sentinels that kill several X-Men, then destroys Earth-10005. Scott Summers sacrifices himself so the others can escape.",
+    "Doom abducts Peggy and James. One group tries to delay the final incursion on Earth-616 while the other storms Doom's fortress to take back the World Heart. There Doom holds many beings he has collected, including Wanda, whose magic he has claimed.",
+    "Thor prays to his father and is granted the Odinforce. He nearly wins, but hesitates when he unmasks Doom and sees a face like Tony Stark's, and is killed. Steve can no longer wield Mjolnir. On Earth-616, the Haazareth witches overpower the other group."
+   ],
+   "credits": [
+    {
+     "text": "Midway through the credits there is a photo and text tribute to Patrick Stewart, not a story scene."
+    },
+    {
+     "text": "Red Hulks ride dinosaurs on Battleworld, teasing Avengers: Secret Wars. First shown only in Infinity Vision screenings, in all showings since December 21, 2026."
+    }
    ]
   },
   "avengers-secret-wars": {
-   "setIn": "Not announced",
-   "synopsis": "The direct sequel to Avengers: Doomsday and the film that closes the Multiverse Saga. The Russo brothers direct again, and Robert Downey Jr. returns as Doctor Doom. The story has not been announced; filming began in late 2026.",
+   "setIn": "Battleworld, after Avengers: Doomsday",
+   "synopsis": "After the multiverse falls, Doctor Doom rules Battleworld as God Emperor: a patchwork planet filled with beings he collected from everywhere. Steve Rogers, one of the few who still remember their old life, fights as a gladiator called Nomad. The film follows directly from Avengers: Doomsday and closes the Multiverse Saga.",
    "cast": [
     {
-     "role": "Returns after Doomsday; details not announced."
+     "role": "God Emperor Doom, who created and rules Battleworld."
     },
     {
-     "role": "In the cast list; details not announced."
+     "role": "A gladiator called Nomad in the realm of Helios, who keeps memories of his former life."
     },
     {
      "role": "Sam Wilson is in the cast list."
     },
     {
-     "role": "Reed Richards is in the cast list."
+     "role": "A high-ranking official in Doom's court on Battleworld."
     },
     {
      "role": "In the cast list."
@@ -780,13 +872,13 @@
      "role": "In the cast list."
     },
     {
-     "role": "Sue Storm of Earth-828; role details not announced."
+     "role": "A high-ranking official in Doom's court on Battleworld; wears a black costume similar to the Malice persona from the comics."
     },
     {
-     "role": "Ben Grimm of Earth-828; role details not announced."
+     "role": "A high-ranking official in Doom's court on Battleworld; his rock is now black with a lava-like glow."
     },
     {
-     "role": "Johnny Storm of Earth-828; role details not announced."
+     "role": "A high-ranking official in Doom's court on Battleworld; his body is covered by dark flames."
     },
     {
      "role": "The holder of the ten rings; role details not announced."
@@ -796,6 +888,12 @@
     },
     {
      "role": "Named in the cast; role details not announced."
+    },
+    {
+     "role": "The Stark of Earth-1438, who crashed on Battleworld at the end of Doomsday; expected to return."
+    },
+    {
+     "role": "In the cast list; role details not announced."
     }
    ],
    "links": [
@@ -820,18 +918,21 @@
    ],
    "note": "Not released. The hero/villain classification follows only the characters' previously known roles.",
    "facts": [
-    "This is the film that closes the Multiverse Saga, planned for theaters on December 17, 2027.",
+    "This film closes the Multiverse Saga and is the 40th MCU film, planned for December 17, 2027.",
+    "Some scenes were shot alongside Doomsday; main filming is scheduled for January to April 2027 at Pinewood (England) and in Spain.",
+    "Written by Michael Waldron, Stephen McFeely, Chris McKenna and Erik Sommers.",
     "Kevin Feige says the story will reset the Marvel world into a tidier timeline, opening the way for a new X-Men team.",
     "The title and idea come from the Secret Wars comic (2015), in which universes collide until only one patchwork world remains.",
     "Noah Jupe has been announced to take part but his role has not been revealed."
-   ]
+   ],
+   "director": "Anthony and Joe Russo"
   },
   "your-friendly-neighborhood-spider-man-s2": {
    "setIn": "Another timeline",
-   "synopsis": "Peter Parker keeps being Spider-Man in the timeline where Norman Osborn was once his sponsor. Season two has ten episodes, centered on the increasingly tense standoff between Peter and Norman and Harry. The symbiote that creates Venom, along with Gwen Stacy and many new villains, enters the story.",
+   "synopsis": "Peter Parker starts his sophomore year and bonds with the Venom symbiote. At the same time Lonnie, Harry, Nico and Gwen each go through a transformation of their own. Season two has ten episodes, in the timeline where Norman Osborn was once Peter's sponsor.",
    "cast": [
     {
-     "role": "Keeps being Spider-Man after the rift with Norman."
+     "role": "Starts his sophomore year and bonds with the Venom symbiote."
     },
     {
      "role": "Peter's main counterweight in the new season."
@@ -862,6 +963,27 @@
     },
     {
      "role": "One of the villains returning from season one."
+    },
+    {
+     "role": "Peter's classmate and childhood crush, Lonnie's ex-girlfriend."
+    },
+    {
+     "role": "A former Oscorp intern now at W.E.B."
+    },
+    {
+     "role": "A member of the 110th Street gang."
+    },
+    {
+     "role": "A new villain of season two; voice actor not announced."
+    },
+    {
+     "role": "A new villain of season two; voice actor not announced."
+    },
+    {
+     "role": "A new villain of season two; voice actor not announced."
+    },
+    {
+     "role": "A new villain of season two; voice actor not announced."
     }
    ],
    "links": [
@@ -875,11 +997,13 @@
    "note": "Not released; hero/villain roles are inferred from season 1. The in-story timing has not been announced, so the order number is only an estimate.",
    "runtime": "10 episodes",
    "facts": [
-    "Premieres January 13, 2027; a third season has also been confirmed.",
+    "Premieres January 13, 2027; seasons three and four are in development.",
     "Josh Keaton, who voiced Peter's father in season one, now also voices Eddie Brock.",
     "Daredevil will change into his familiar red suit.",
-    "The announced villains include Venom, Lizard, Rhino, Shocker, Electro, Chameleon and Scorpion."
-   ]
+    "Lizard, Rhino, Shocker and Electro are introduced in this season.",
+    "Christopher Daniel Barnes and Miki Yamashita also join the voice cast; their roles are not announced."
+   ],
+   "title": "Your Friendly Neighborhood Spider-Man – Season 2"
   },
   "daredevil-born-again-s3": {
    "setIn": "About six months after season 2",
@@ -1039,6 +1163,37 @@
     "Planned for theaters on July 28, 2028, filming in New York in 2027.",
     "Marvel took back the rights to make Ghost Rider films from Sony in 2013.",
     "Shawn Levy is the director of Deadpool & Wolverine."
+   ]
+  },
+  "marvel-zombies-the-fist-of-khonshu": {
+   "setIn": "Not announced",
+   "synopsis": "A two-episode special continuing Marvel Zombies, planned for around Halloween 2028 on Disney+. The story has not been announced.",
+   "links": [
+    {
+     "why": "Marvel Zombies: The Winter Soldier is the earlier of three specials continuing Marvel Zombies. Marvel Zombies: The Fist of Khonshu comes next in the announced schedule."
+    }
+   ],
+   "note": "Announced in October 2026; no exact date or voice cast yet, so these are left empty.",
+   "director": "Jennifer Muro (head writer)",
+   "runtime": "2 episodes",
+   "facts": [
+    "Planned for around Halloween 2028, part of Phase Seven.",
+    "In Marvel Zombies, the Fist of Khonshu is Eric Brooks (Blade Knight). Whether he leads this special is not verified."
+   ]
+  },
+  "marvel-zombies-the-last-guardian": {
+   "setIn": "Not announced",
+   "synopsis": "A two-episode special continuing Marvel Zombies, planned for around Halloween 2029 on Disney+. The story has not been announced.",
+   "links": [
+    {
+     "why": "Marvel Zombies: The Fist of Khonshu is the earlier of three specials continuing Marvel Zombies. Marvel Zombies: The Last Guardian comes next in the announced schedule."
+    }
+   ],
+   "note": "Announced in October 2026; no exact date or voice cast yet, so these are left empty.",
+   "director": "Jennifer Muro (head writer)",
+   "runtime": "2 episodes",
+   "facts": [
+    "Planned for around Halloween 2029, part of Phase Seven."
    ]
   }
  }

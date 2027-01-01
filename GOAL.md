@@ -13,6 +13,7 @@ A Vietnamese (and English) website that shows how Marvel films and series connec
 - [x] Spoilers: plot, ending and post-credit scenes are always folded and marked
 - [x] Clear link sentences: name both titles and say what in the earlier one leads to what in the later one
 - [x] Richer data: plots, post-credit scenes, trivia, objects and organisations, older films, animation, One-Shots
+- [x] Credit scenes: how many, mid or post, and a folded summary for each title; "not verified" shown where no source was found
 - [x] Images: posters and character or actor images, with credits
 - [x] Technical research report covering the 17 required sections: `docs/RESEARCH.md`
 - [x] GOAL.md, lessons.md and HANDOFF.md kept up to date

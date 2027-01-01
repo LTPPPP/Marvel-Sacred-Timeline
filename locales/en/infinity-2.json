@@ -81,7 +81,9 @@
     "Quill gives Yondu a fake orb and hands the real stone to the Nova Corps. He learns he is only half human. The Guardians set off with a branch of Groot that has just sprouted."
    ],
    "credits": [
-    "After-credit: the Collector sits drinking among the rubble, next to the dog Cosmo and Howard the Duck. Cosmo later joins the Guardians."
+    {
+     "text": "The Collector sits drinking among the rubble, next to the dog Cosmo and Howard the Duck. Cosmo later joins the Guardians."
+    }
    ],
    "facts": [
     "Josh Brolin plays Thanos for the first time, replacing Damion Poitier from The Avengers.",
@@ -160,11 +162,21 @@
     "Nebula leaves to find and kill Thanos. Ravager groups arrive and fire fireworks to send off Yondu, acknowledging him as one of their own."
    ],
    "credits": [
-    "Kraglin practices using Yondu's whistle-controlled arrow and accidentally hits Drax.",
-    "Stakar Ogord meets the former Ravager captains again, a lineup taken from the original Guardians team in the comics.",
-    "Ayesha creates a new being in a cocoon and calls it Adam. This is Adam Warlock of Guardians of the Galaxy Vol. 3.",
-    "Groot is now a grumpy teenager, matching his look in Infinity War.",
-    "Final scene: Stan Lee's character tells stories to the Watchers, who then leave him behind."
+    {
+     "text": "Kraglin practices using Yondu's whistle-controlled arrow and accidentally hits Drax."
+    },
+    {
+     "text": "Stakar Ogord meets the former Ravager captains again, a lineup taken from the original Guardians team in the comics."
+    },
+    {
+     "text": "Ayesha creates a new being in a cocoon and calls it Adam. This is Adam Warlock of Guardians of the Galaxy Vol. 3."
+    },
+    {
+     "text": "Groot is now a grumpy teenager, matching his look in Infinity War."
+    },
+    {
+     "text": "Final scene: Stan Lee's character tells stories to the Watchers, who then leave him behind."
+    }
    ],
    "facts": [
     "The scene of Stan Lee sitting with the Watchers jokingly confirms a fan theory: he is the same person in all his appearances. He mentions working as a FedEx delivery man in Civil War, even though Vol. 2 happens earlier. James Gunn admitted this is a timeline mistake.",
@@ -281,7 +293,9 @@
     "Tony and Thor blow up the city before it falls. Hulk leaves on a Quinjet. Vision destroys Ultron's last body. Steve and Natasha train the new team: Rhodes, Sam, Vision, and Wanda."
    ],
    "credits": [
-    "Mid-credit: Thanos puts on the Infinity Gauntlet and says he will do it himself. This is a foreshadowing of Infinity War. The film has no after-credit scene."
+    {
+     "text": "Thanos puts on the Infinity Gauntlet and says he will do it himself. This is a foreshadowing of Infinity War. The film has no after-credit scene."
+    }
    ],
    "facts": [
     "Vision can lift Mjolnir, while Steve only makes the hammer budge at the party. By Endgame, Steve really wields the hammer in battle.",
@@ -370,8 +384,12 @@
     "Hearing his child call, Scott escapes by himself. Officer Paxton, Maggie's fiance, clears his record. Hank begins to hope Janet is alive, and Luis reports that Falcon is looking for Scott."
    ],
    "credits": [
-    "Mid-credit: Hank shows Hope the new Wasp suit that he and Janet once left unfinished. She will wear it in Ant-Man and the Wasp.",
-    "After-credit: Steve and Sam have caught Bucky and cannot ask Tony because of the 'accords'. Sam says he knows someone. This scene is cut from Captain America: Civil War."
+    {
+     "text": "Hank shows Hope the new Wasp suit that he and Janet once left unfinished. She will wear it in Ant-Man and the Wasp."
+    },
+    {
+     "text": "Steve and Sam have caught Bucky and cannot ask Tony because of the 'accords'. Sam says he knows someone. This scene is cut from Captain America: Civil War."
+    }
    ],
    "facts": [
     "Among the buyers of the Yellowjacket are people from the Ten Rings, the same organization that kidnapped Tony in Iron Man.",
@@ -488,8 +506,12 @@
     "Steve writes Tony a letter of apology with a phone, promising to come when called, then rescues his teammates from the Raft."
    ],
    "credits": [
-    "Mid-credit: Bucky chooses cryo-sleep in Wakanda until the trigger words in his head can be removed. This scene leads into Black Panther.",
-    "After-credit: Peter Parker tinkers with Tony's new web shooters and sees a Spider-Man signal projected on the ceiling. This scene leads into Spider-Man: Homecoming."
+    {
+     "text": "Bucky chooses cryo-sleep in Wakanda until the trigger words in his head can be removed. This scene leads into Black Panther."
+    },
+    {
+     "text": "Peter Parker tinkers with Tony's new web shooters and sees a Spider-Man signal projected on the ceiling. This scene leads into Spider-Man: Homecoming."
+    }
    ],
    "facts": [
     "The memory-projection technology Tony demonstrates at MIT was made by Quentin Beck. His resentment over that turns Beck into Mysterio in Spider-Man: Far From Home.",
@@ -557,8 +579,12 @@
     "Mordo leaves because he cannot accept the rule-breaking. Wong says the Eye of Agamotto holds an Infinity Stone. Strange goes to live in the New York Sanctum."
    ],
    "credits": [
-    "Mid-credit: Strange pours Thor a beer and promises to help find Odin so Loki can also leave Earth. This scene belongs to Thor: Ragnarok.",
-    "After-credit: Mordo finds Pangborn, strips all his magic so he is paralyzed again, and says the world has too many sorcerers. The Mordo whom Strange meets again in Multiverse of Madness is from another universe, not the Mordo of this scene."
+    {
+     "text": "Strange pours Thor a beer and promises to help find Odin so Loki can also leave Earth. This scene belongs to Thor: Ragnarok."
+    },
+    {
+     "text": "Mordo finds Pangborn, strips all his magic so he is paralyzed again, and says the world has too many sorcerers. The Mordo whom Strange meets again in Multiverse of Madness is from another universe, not the Mordo of this scene."
+    }
    ],
    "facts": [
     "The mid-credit scene was written and shot by Taika Waititi for Thor: Ragnarok, then moved here.",
@@ -661,8 +687,12 @@
     "Liz moves away. Tony invites Peter to be an Avenger, but he chooses to stay and help his neighborhood. Tony returns the suit, and Aunt May opens the door of the room just as he is wearing it."
    ],
    "credits": [
-    "Mid-credit: in prison, Mac Gargan asks Toomes whether he knows who Spider-Man is. Toomes denies it. Gargan returns in the Scorpion armor in Spider-Man: Brand New Day (2026).",
-    "After-credit: Captain America in an educational film talks about patience, teasing the audience members sitting through the credits."
+    {
+     "text": "In prison, Mac Gargan asks Toomes whether he knows who Spider-Man is. Toomes denies it. Gargan returns in the Scorpion armor in Spider-Man: Brand New Day (2026)."
+    },
+    {
+     "text": "Captain America in an educational film talks about patience, teasing the audience members sitting through the credits."
+    }
    ],
    "facts": [
     "The words '8 years later' at the start of the film are a mistake. The book An Official Timeline (2023) confirms the film takes place in 2016, about four years after the Battle of New York.",
@@ -758,8 +788,12 @@
     "Since only Ragnarok can defeat Hela, Thor lets Loki place the crown in the flames. Surtur is reborn and destroys Asgard along with Hela. Thor becomes king on the refugee ship heading for Earth."
    ],
    "credits": [
-    "Mid-credit: the Asgardians' ship is blocked by a giant warship. It is Thanos's ship, and Infinity War opens right after this moment.",
-    "After-credit: the Grandmaster is surrounded by the rebelling people of Sakaar and declares the revolution a 'draw'."
+    {
+     "text": "The Asgardians' ship is blocked by a giant warship. It is Thanos's ship, and Infinity War opens right after this moment."
+    },
+    {
+     "text": "The Grandmaster is surrounded by the rebelling people of Sakaar and declares the revolution a 'draw'."
+    }
    ],
    "facts": [
     "Hela knocks over the Infinity Gauntlet in the vault and calls it a fake, explaining why the gauntlet has been there since Thor (2011).",
@@ -842,8 +876,12 @@
     "T'Challa opens Wakanda's first community center in the very building where N'Jobu died."
    ],
    "credits": [
-    "Mid-credit: T'Challa speaks before the United Nations, declaring that Wakanda will share its knowledge with the world. This decision is the source of conflict in Wakanda Forever.",
-    "After-credit: Bucky wakes up in Wakanda, his brainwashing treated by Shuri. The children call him White Wolf. He returns to fight in Infinity War."
+    {
+     "text": "T'Challa speaks before the United Nations, declaring that Wakanda will share its knowledge with the world. This decision is the source of conflict in Wakanda Forever."
+    },
+    {
+     "text": "Bucky wakes up in Wakanda, his brainwashing treated by Shuri. The children call him White Wolf. He returns to fight in Infinity War."
+    }
    ],
    "facts": [
     "Killmonger burned all the heart-shaped herbs. That is why in Wakanda Forever, Shuri cannot save T'Challa in time and has to recreate the herb herself.",

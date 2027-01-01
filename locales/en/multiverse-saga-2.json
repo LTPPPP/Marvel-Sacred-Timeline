@@ -116,7 +116,9 @@
     "Everyone goes back to their own universe. Peter goes to see MJ but cannot bear to drag her back into danger. He rents a room, sews himself a new suit and keeps being Spider-Man alone."
    ],
    "credits": [
-    "Mid-credit: Eddie Brock and Venom sit in a bar in Mexico hearing about Thanos, then are sent back to their old universe by Strange's spell. A piece of symbiote is left behind on the counter.",
+    {
+     "text": "Eddie Brock and Venom sit in a bar in Mexico hearing about Thanos, then are sent back to their old universe by Strange's spell. A piece of symbiote is left behind on the counter."
+    },
     null
    ],
    "facts": [
@@ -181,7 +183,9 @@
     "Ammit is sealed into Harrow's body. Marc refuses to kill him and demands that Khonshu set him free; he and Steven wake up in the London apartment."
    ],
    "credits": [
-    "Episode 6: Harrow is helped out of the psychiatric hospital into a limousine. Khonshu introduces the driver as Jake Lockley, a third personality that Marc and Steven do not know about; Jake shoots Harrow dead."
+    {
+     "text": "Episode 6: Harrow is helped out of the psychiatric hospital into a limousine. Khonshu introduces the driver as Jake Lockley, a third personality that Marc and Steven do not know about; Jake shoots Harrow dead."
+    }
    ],
    "facts": [
     "Jake Lockley was planted from the start: the times when Marc and Steven both lost their memory, and the second sarcophagus rattling in the hospital in the realm of the dead.",
@@ -303,8 +307,12 @@
     "Strange says goodbye to Christine, Kamar-Taj is rebuilt and America joins to study. Walking down the street, he collapses as a third eye opens on his forehead."
    ],
    "credits": [
-    "Mid-credit: Clea stops Strange on the street, tells him he has caused an incursion that must be fixed, then walks into the Dark Dimension with him.",
-    "Post-credit: the bakery vendor Pizza Poppa, whom Strange enchanted to punch himself for three weeks, finally runs out of the spell and cheers that it is all over."
+    {
+     "text": "Clea stops Strange on the street, tells him he has caused an incursion that must be fixed, then walks into the Dark Dimension with him."
+    },
+    {
+     "text": "The bakery vendor Pizza Poppa, whom Strange enchanted to punch himself for three weeks, finally runs out of the spell and cheers that it is all over."
+    }
    ],
    "facts": [
     "The film calls the MCU's main universe Earth-616, following the numbering used by Christine on Earth-838.",
@@ -390,8 +398,12 @@
     "Kamala, her family and friends block the Damage Control soldiers at the school so that Kamran can escape to Pakistan. The whole neighborhood steps up to shield her. Her father says her name means “wondrous,” and she becomes Ms. Marvel. Bruno reports that her genes have a “mutation.”"
    ],
    "credits": [
-    "Episode 1: Damage Control agents Cleary and Deever watch the footage from AvengerCon and decide to hunt the girl in it.",
-    "Episode 6: the bangle lights up, Kamala is thrown into a closet and Carol Danvers steps out in her place, staring in confusion at a room plastered with pictures of herself. This scene leads straight into The Marvels."
+    {
+     "text": "Episode 1: Damage Control agents Cleary and Deever watch the footage from AvengerCon and decide to hunt the girl in it."
+    },
+    {
+     "text": "Episode 6: the bangle lights up, Kamala is thrown into a closet and Carol Danvers steps out in her place, staring in confusion at a room plastered with pictures of herself. This scene leads straight into The Marvels."
+    }
    ],
    "facts": [
     "When Bruno says the word “mutation,” the background music plays a few notes of X-Men: The Animated Series. Iman Vellani confirms Kamala is the first mutant named in the MCU.",
@@ -480,8 +492,12 @@
     "Thor raises Love, and the two go off saving people; he wields Mjolnir, and she wields Stormbreaker."
    ],
    "credits": [
-    "Mid-credit: Zeus is still alive, angry that humans have forgotten the gods, and sends his son Hercules to kill Thor.",
-    "Post-credit: Jane arrives in Valhalla, is welcomed by Heimdall and thanked for taking care of his son."
+    {
+     "text": "Zeus is still alive, angry that humans have forgotten the gods, and sends his son Hercules to kill Thor."
+    },
+    {
+     "text": "Jane arrives in Valhalla, is welcomed by Heimdall and thanked for taking care of his son."
+    }
    ],
    "facts": [
     "Love is played by India Rose, Chris Hemsworth's real daughter.",
@@ -626,11 +642,21 @@
     "Todd is arrested, Blonsky goes back to prison for violating his parole conditions and Matt comes to eat with Jen's family. Bruce returns from Sakaar and introduces his son Skaar."
    ],
    "credits": [
-    "Episode 1: Jen pretends to be drunk to get Bruce to tell stories about Steve Rogers's private life.",
-    "Episode 2: Jen's father takes advantage of She-Hulk to carry water and hang a TV.",
-    "Episode 3: She-Hulk dances with Megan Thee Stallion, who has just become her client.",
-    "Episode 4: Wong and Madisynn sit watching TV, talking about drinks.",
-    "Episode 9: Wong opens a portal taking Blonsky from prison to Kamar-Taj."
+    {
+     "text": "Episode 1: Jen pretends to be drunk to get Bruce to tell stories about Steve Rogers's private life."
+    },
+    {
+     "text": "Episode 2: Jen's father takes advantage of She-Hulk to carry water and hang a TV."
+    },
+    {
+     "text": "Episode 3: She-Hulk dances with Megan Thee Stallion, who has just become her client."
+    },
+    {
+     "text": "Episode 4: Wong and Madisynn sit watching TV, talking about drinks."
+    },
+    {
+     "text": "Episode 9: Wong opens a portal taking Blonsky from prison to Kamar-Taj."
+    }
    ],
    "facts": [
     "K.E.V.I.N. is a joke about Marvel Studios president Kevin Feige. Feige was asked to voice it but declined.",
@@ -770,7 +796,9 @@
     "M'Baku comes to challenge for the throne. Riri goes back to MIT and has to leave the armor behind, and Okoye frees Ross. Shuri goes to Haiti to burn her mourning clothes and finally allows herself to cry for her brother."
    ],
    "credits": [
-    "Mid-credit: Nakia introduces Shuri to the boy Toussaint, her and T'Challa's secret son. His Wakandan name is also T'Challa."
+    {
+     "text": "Nakia introduces Shuri to the boy Toussaint, her and T'Challa's secret son. His Wakandan name is also T'Challa."
+    }
    ],
    "facts": [
     "The script was rewritten after Chadwick Boseman died in August 2020; Marvel chose not to recast T'Challa.",

@@ -23,7 +23,7 @@
     "Ross đòi đuổi Stark ra ngoài. Stark bèn mua luôn quán bar và cho lên lịch phá dỡ.",
     "Hôm sau, Coulson báo với Sitwell rằng kế hoạch đã thành: Blonsky vẫn ở trong tù."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Cảnh Stark gặp Ross lấy lại từ đoạn cuối The Incredible Hulk. Robert Downey Jr., William Hurt và Tim Roth chỉ xuất hiện qua cảnh quay cũ.",
     "The Consultant ra mắt kèm đĩa Blu-ray của Thor ngày 13/9/2011.",
@@ -102,7 +102,7 @@
     "Anh đề nghị nộp luôn khẩu súng. Nhân lúc giao súng, anh đánh lạc hướng và quật ngã cả hai.",
     "Anh bình thản trả tiền và dặn người bán hàng đừng nhắc tới mình với cảnh sát."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Ra mắt kèm Blu-ray Captain America: The First Avenger ngày 25/10/2011.",
     "Phim được làm để cho thấy Coulson không chỉ là một viên chức phiền phức."
@@ -157,7 +157,7 @@
     "Sitwell lần ra họ ở một phòng trọ. Cuộc giằng co phá nát căn phòng và thiêu rụi số tiền cướp được.",
     "Thấy Bennie làm khẩu súng hoạt động được, Sitwell mời cả hai vào làm cho S.H.I.E.L.D."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Sau khi xem Item 47, lãnh đạo Disney bật đèn xanh cho series Agents of S.H.I.E.L.D.",
     "Titus Welliver đóng lại vai Felix Blake trong Agents of S.H.I.E.L.D.",
@@ -232,7 +232,10 @@
     "Điện thoại lại reo. Howard Stark bảo Flynn báo cho Peggy rằng cô sẽ cùng điều hành S.H.I.E.L.D."
    ],
    "credits": [
-    "Giữa credit: Dum Dum Dugan ngồi bên bể bơi với Howard Stark, trầm trồ trước hai cô gái mặc bikini, thứ vừa được phát minh."
+    {
+     "when": "mid",
+     "text": "Giữa credit: Dum Dum Dugan ngồi bên bể bơi với Howard Stark, trầm trồ trước hai cô gái mặc bikini, thứ vừa được phát minh."
+    }
    ],
    "facts": [
     "Đón nhận tốt của One-Shot khiến ABC đặt làm series Agent Carter.",
@@ -307,7 +310,7 @@
     "Norriss kể lịch sử của Mandarin và thú nhận mình là thành viên Ten Rings. Hắn rút súng bắn chết lính gác và Herman.",
     "Hắn phá ngục để đưa Slattery tới gặp thủ lĩnh thật. Slattery vẫn chưa hiểu mình gặp rắc rối lớn tới đâu."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Drew Pearce vừa viết vừa đạo diễn; ông là đồng biên kịch của Iron Man 3.",
     "Sam Rockwell quay phần của mình ở Canada, vào vai Justin Hammer lần đầu kể từ Iron Man 2."
@@ -386,7 +389,7 @@
     "Anh gặp Bruce Banner ở quán cà phê. Banner nhận điện thoại của Stark, nhưng Stark không hỏi gì tới Thor.",
     "Thor quyết định lập đội riêng với Darryl."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim quay một tháng trước Thor: Ragnarok và cho khán giả nếm trước giọng hài của Taika Waititi.",
     "Disney+ đổi tên thành Team Thor: Part 1 khi đưa lên tháng 1/2022, lúc Marvel xếp cả ba phim vào One-Shot."
@@ -452,7 +455,7 @@
     "Darryl khuyên Thor đi tìm việc. Thor cười và đề nghị hai người thuê một người hầu.",
     "Phim chiếu thêm cảnh Thor thăm lớp mẫu giáo, rồi kết bằng lời khen dành cho Darryl."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Ra mắt kèm bản phát hành tại nhà của Doctor Strange tháng 2/2017."
    ],
@@ -505,7 +508,7 @@
     "Ông quay video thứ hai có khách mời ca nhạc, nhờ bạn bè Darryl giúp và làm tan chảy một người khi không vừa ý.",
     "Darryl lo mình là người tiếp theo và nói rằng anh nhớ Thor."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Jeff Goldblum quay Team Darryl ngoài các cảnh của Thor: Ragnarok, vẫn do Taika Waititi đạo diễn."
    ],
@@ -565,7 +568,7 @@
     "Yo-Yo chặn được Ramon nhưng bị bắt. Hắn đang bán vũ khí cho nhóm khủng bố Watchdogs.",
     "Daisy tới cứu. Yo-Yo tha mạng Ramon, nhưng vũ khí phát nổ và giết hắn."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Cả sáu tập ra mắt cùng ngày trên ABC.com và giành một giải Webby."
    ],
@@ -668,7 +671,7 @@
     "Từ đó, mỗi tập Banner tới một nơi mới với tên giả, làm việc vặt và giúp người gặp nạn.",
     "Cơn giận lại gọi Hulk ra, McGee lại tới, và Banner lại một mình lên đường."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Hai phim mở màn chiếu tháng 11/1977; loạt tập hằng tuần bắt đầu từ tháng 3/1978.",
     "Lou Ferrigno đóng Hulk bằng người thật. Sau này anh đóng cameo trong Hulk (2003) và lồng tiếng Hulk trong phim hoạt hình 1996.",
@@ -736,7 +739,7 @@
     "Banner tự tay phá cỗ máy. Hulk, Blake và Thor cùng đánh vào sào huyệt và cứu Maggie.",
     "Jack McGee lại tới gần. Banner chia tay Maggie, còn Blake và Thor học được cách sống chung."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là lần đầu một siêu anh hùng Marvel khác bước vào thế giới của series Hulk.",
     "Đây là lần cuối Jack Colvin đóng Jack McGee."
@@ -816,7 +819,7 @@
     "Fisk giăng bẫy bằng đèn và loa cực lớn, đánh Daredevil gần chết. Hulk tới cứu; Murdock sờ mặt người khổng lồ và biết đó là Banner.",
     "Banner chữa trị cho Murdock và giúp ông lấy lại niềm tin. Hai người đột nhập tòa tháp của Fisk, cứu Ellie và làm các trùm tội phạm bỏ chạy."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Dù tên phim có chữ \"phiên tòa\", Hulk không thật sự ra tòa ngoài cảnh mơ.",
     "Phim được dùng để thử nghiệm một series Daredevil, nhưng series không được làm."
@@ -896,7 +899,7 @@
     "Hai người yêu nhau và định bỏ trốn. Nhưng vợ chồng Pratt bị bắt cóc, nên họ quay lại sân bay để cứu.",
     "Hulk leo lên máy bay của Bella. Cô bắn trúng bình xăng và máy bay nổ; Hulk rơi xuống đất và chết trong hình dạng Banner."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Từng có kịch bản phim tiếp theo làm Hulk sống lại, nhưng bị hủy."
    ],
@@ -980,7 +983,7 @@
     "Mùa 2 thêm Julie Masters, nhiếp ảnh gia đối thủ cạnh tranh với Peter.",
     "Trong hai tập cuối, Peter sang Hồng Kông giúp một quan chức Trung Quốc bị vu là gián điệp thời chiến."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là series truyền hình người đóng đầu tiên dành riêng cho Spider-Man ở Mỹ.",
     "Phim mở màn và hai cặp tập được chiếu rạp ở nước ngoài thành ba phim."
@@ -1047,7 +1050,7 @@
     "Le Fay kéo Strange sang cõi quỷ và dụ anh tháo nhẫn. Anh từ chối, đánh bại bà ta và cứu Lindmer.",
     "Strange nhận sức mạnh của Lindmer để bảo vệ loài người. Wong nhắc anh rằng có sức mạnh chưa có nghĩa là có khôn ngoan."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim được làm để thử nghiệm một series cho CBS, nhưng đài không đặt làm tiếp.",
     "Stan Lee làm cố vấn cho phim."
@@ -1113,7 +1116,7 @@
     "Họ phát hiện tên trùm muốn phá hủy một khu dân cư bằng bom neutron.",
     "Steve chặn xe tải và thả khí thải vào thùng xe, rồi mới biết kíp nổ gắn với nhịp tim của tên trùm. Anh và Mills phải hồi sức cho hắn để gỡ bom."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Steve trong phim chạy mô tô và là họa sĩ, hai chi tiết sau này ảnh hưởng ngược lại truyện tranh."
    ],
@@ -1172,7 +1175,7 @@
     "Steve tìm ra và đối mặt với Miguel. Hắn ném chai hóa chất lên không, Steve ném khiên chặn lại.",
     "Chất lỏng văng vào cả hai. Steve chỉ già thêm một tháng, còn Miguel chết già."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Christopher Lee đóng tướng Miguel.",
     "Phim chiếu hai phần trong hai tối liền trên CBS, 23 và 24/11/1979."
@@ -1245,7 +1248,7 @@
     "Takuya chiến đấu bí mật, đánh lính Ninder và quái vật máy mỗi tập.",
     "Khi quái vật phóng to, anh biến Marveller thành robot Leopardon để kết liễu chúng."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Ý tưởng robot khổng lồ của series được Toei dùng lại cho dòng phim Super Sentai.",
     "Takuya sau này xuất hiện trong truyện tranh Spider-Verse và Spider-Geddon.",
@@ -1319,7 +1322,7 @@
     "Howard và Phil dùng máy bay siêu nhẹ đuổi theo. Súng phân rã đẩy con quỷ khỏi Jenning và nó hiện nguyên hình.",
     "Howard bắn tan con quỷ, rồi phá cỗ máy dù đó là đường về nhà duy nhất."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là phim chiếu rạp đầu tiên từ nhân vật Marvel kể từ loạt phim Captain America năm 1944.",
     "George Lucas là giám đốc sản xuất điều hành.",
@@ -1381,7 +1384,7 @@
     "Đồng nghiệp cũ Jake Berkowitz gặp lại anh trong tù. Franco cướp anh ra để cùng cứu con trai mình là Tommy.",
     "Hai kẻ thù đánh vào trụ sở Yakuza và giết Tanaka. Franco phản bội và bị Castle giết trước mặt Tommy."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Trang phục trong phim không có hình đầu lâu trên ngực; đầu lâu chỉ khắc trên dao.",
     "Phim chiếu rạp ở nhiều nước nhưng ở Mỹ chỉ phát hành thẳng ra băng video."
@@ -1460,7 +1463,7 @@
     "Steve được tìm thấy và tỉnh lại. Người yêu cũ Bernice đã già; con gái Red Skull là Valentina giết bà khi truy lùng anh.",
     "Steve cùng Sharon, con gái Bernice, tìm ra quá khứ của Red Skull. Cuộn băng ghi âm cái chết của gia đình hắn khiến hắn chùn tay ở lâu đài, và Steve kết liễu hắn."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Matt Salinger là con trai của nhà văn J. D. Salinger.",
     "Ở Mỹ phim ra thẳng băng video tháng 7/1992."
@@ -1545,7 +1548,7 @@
     "Doom dùng kim cương làm pháo laser nhắm New York. Bốn người mặc đồng phục và tấn công lâu đài của hắn.",
     "Reed hạ Doom, Johnny bay kịp chặn tia laser, Ben cứu Alicia."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim do Roger Corman sản xuất với kinh phí thấp để hãng Constantin giữ bản quyền Fantastic Four.",
     "Phim chưa từng ra rạp; người hâm mộ chỉ xem được bản sao lậu từ năm 1994.",
@@ -1624,7 +1627,7 @@
     "Tresh muốn lấy chất trong não đột biến để có năng lực tâm linh. Jubilee chống lại được, còn Skin bị hắn dụ.",
     "Emma và Banshee dẫn nhóm non nớt đi cứu Skin. Cả nhóm lần đầu phối hợp và nhốt Tresh trong cõi mơ."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là phim người đóng đầu tiên lấy từ thương hiệu X-Men, bốn năm trước X-Men (2000).",
     "Phim được làm để thử nghiệm một series cho đài Fox, nhưng series không được làm."
@@ -1703,7 +1706,7 @@
     "Valentina đi tìm xe chở virus ở Manhattan, Fury cùng Pierce và Kate Neville tới căn cứ Hydra ở quần đảo Aleut.",
     "Fury bị bắt nhưng trốn thoát nhờ thuốc nổ giấu trong mắt giả. Viper tưởng bắn chết anh, nhưng đó là robot. Neville đọc trí óc cô ta để lấy mã dừng."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Biên kịch David S. Goyer sau đó viết cả ba phim Blade.",
     "Phim được làm để thử nghiệm một series cho đài Fox."
@@ -1782,7 +1785,7 @@
     "Viên đạn trong xác cảnh sát trưởng cũ cho thấy Schist là kẻ giết người. Ông ta cũng giết Sallis và chôn trong đầm; đất thiêng biến Sallis thành Man-Thing.",
     "Ở tháp khoan, Schist bắn Laroque và Williams. Man-Thing bơm dầu đầy người Schist, còn Williams và Teri thoát thân."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Các nhân vật Mike Ploog, Steve Gerber và Val Mayerick mang tên những tác giả truyện tranh Man-Thing.",
     "Phim định chiếu rạp ở Mỹ nhưng cuối cùng ra mắt trên kênh Sci Fi."
@@ -1854,7 +1857,7 @@
     "Marcus điều hành dự án Aurora, bề ngoài là vắc xin giúp ma cà rồng không sợ nắng, bạc và tỏi.",
     "Thật ra hắn biến nó thành virus giết giới thuần chủng và tha những kẻ từng là người. Blade giúp hắn thả virus ở tập cuối."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Sticky Fingaz thay Wesley Snipes vào vai Blade.",
     "David S. Goyer viết cả ba phim Blade và cùng Geoff Johns viết tập mở màn."
@@ -1939,7 +1942,7 @@
     "Một vụ nổi tiếng là khi tên trộm Charles Cameo hóa trang thành Spider-Man, khiến hai Người Nhện chỉ tay vào nhau.",
     "Mùa 2 và 3 cắt giảm chi phí, thay ác nhân quen thuộc bằng quái vật phép thuật và dùng lại nhiều cảnh cũ."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Bài hát chủ đề \"Spider-Man, Spider-Man, does whatever a spider can\" trở thành biểu tượng của nhân vật.",
     "Cảnh hai Spider-Man chỉ vào nhau thành meme, rồi được nhại ở cảnh sau credit của Into the Spider-Verse."
@@ -2011,7 +2014,7 @@
     "Mùa 2 kể nguồn gốc của từng người, trong đó Iceman và Firestar từng được X-Men dạy dỗ.",
     "Trong tập cuối, Lightwave, em gái cùng mẹ khác cha của Iceman, bị điều khiển tâm trí. Cả nhóm lên tàu vũ trụ cứu cô."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Firestar được tạo ra cho phim vì không dùng được Human Torch do vướng bản quyền. Tới năm 1985 cô mới vào mạch truyện tranh chính."
    ],
@@ -2082,7 +2085,7 @@
     "Kitty chui qua sàn làm Magneto bắn hỏng máy. Nightcrawler dùng thân mình nối mạch để sao chổi đâm vào Asteroid M.",
     "Cả đội tưởng Nightcrawler đã chết, nhưng anh trốn an toàn trong tủ đồ trên máy bay."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim định mở đầu một series nhưng Marvel gặp khó khăn tài chính; ba năm sau họ làm lại từ đầu với X-Men: The Animated Series.",
     "Trò chơi điện tử X-Men nổi tiếng của Konami dựa trên phim."
@@ -2167,7 +2170,7 @@
     "Các mùa sau kể về Proteus, Apocalypse phá trục thời gian và cuộc xâm lăng của Phalanx, nơi Magneto tạm về phe X-Men.",
     "Tập cuối, Henry Gyrich bắn Xavier giữa hội nghị hòa bình. Magneto đã gom quân đánh loài người, nhưng dừng lại khi biết Xavier sắp chết."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "X-Men '97 tiếp nối thẳng từ tập cuối, với nhiều diễn viên cũ trở lại.",
     "Nhạc chủ đề của phim vang lên khi giáo sư Xavier xuất hiện trong Doctor Strange in the Multiverse of Madness.",
@@ -2291,7 +2294,7 @@
     "The Beyonder đưa Peter tới một hành tinh để dẫn dắt anh hùng trong Secret Wars, có cả Iron Man, Captain America, Storm và Fantastic Four.",
     "Cuối cùng anh chỉ huy nhóm Người Nhện từ nhiều vũ trụ để cứu đa vũ trụ khỏi Spider-Carnage, một Peter bị Carnage chiếm. Anh còn tới một thế giới nơi mình chỉ là truyện và gặp Stan Lee."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Kết phim là một trong những lần đầu nhiều Người Nhện từ các vũ trụ gặp nhau trên màn ảnh, trước Into the Spider-Verse hai mươi năm.",
     "Peter và Mary Jane xuất hiện trong mùa 1 X-Men '97."
@@ -2394,7 +2397,7 @@
     "Mùa 2, Stark bị tên lửa làm bị thương và phải đeo tấm giáp trên ngực để sống. Anh giả chết để lừa Justin Hammer mà không báo cho đồng đội, khiến Force Works tan rã.",
     "Mandarin lần lượt tìm lại từng chiếc nhẫn ở cuối các tập, dẫn tới trận cuối."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim chiếu liền với Fantastic Four trong khung giờ The Marvel Action Hour, có Stan Lee giới thiệu.",
     "Robert Hays đóng lại Iron Man trong The Incredible Hulk (1996)."
@@ -2472,7 +2475,7 @@
     "Mùa 2 có Inhumans, Black Panther, Daredevil, Hulk và Thor góp mặt.",
     "Doom có lại sức mạnh vũ trụ ở tập cuối, và nhóm phải cùng nhiều anh hùng tìm cách chặn hắn."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Mùa 2 đổi hẳn hãng vẽ và giọng phim vì mùa 1 bị chê.",
     "Chuck McCann và Beau Weaver đóng lại The Thing và Mister Fantastic trong The Incredible Hulk (1996)."
@@ -2550,7 +2553,7 @@
     "Doctor Doom làm Jennifer Walters trọng thương. Banner truyền máu cứu cô và cô thành She-Hulk, thích thú với hình dạng mới.",
     "Mùa 2 tươi sáng hơn: She-Hulk thành nhân vật chính thứ hai, và một Hulk xám xảo quyệt tranh quyền với Hulk xanh."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Lou Ferrigno, người đóng Hulk trong series 1977, lồng tiếng Hulk.",
     "Đài UPN đổi tên mùa 2 thành The Incredible Hulk and She-Hulk để thu hút khán giả nữ."
@@ -2642,7 +2645,7 @@
     "Anh gặp Green Goblin là người tốt, còn Vulture cũng là anh hùng. Karen O'Malley hóa ra là cháu gái của High Evolutionary.",
     "Venom và Carnage phục vụ Synoptic, trí tuệ chung của symbiote, và cuối cùng thả chúng ra khắp hành tinh."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim làm ra như phần nối sau Spider-Man: The Animated Series, nhưng hai bên không khớp mạch truyện.",
     "Spider-Man của phim có mặt trong hội Người Nhện ở Across the Spider-Verse."
@@ -2733,7 +2736,7 @@
     "Mùa 4: Apocalypse biến Xavier, Storm, Magneto và Mystique thành bốn Kỵ sĩ, muốn biến cả loài người thành đột biến.",
     "Các nhóm cũ hợp sức, Rogue hút sức mạnh của Leech để vô hiệu hóa Apocalypse."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "X-23 được tạo ra cho phim, rồi mới sang truyện tranh và sau đó xuất hiện trong Logan.",
     "Mùa 5 nếu được làm sẽ kể chuyện Dark Phoenix."
@@ -2835,7 +2838,7 @@
     "Peter đấu Electro, Kraven và nhiều kẻ khác; Harry dần bớt thù Spider-Man.",
     "Cặp song sinh ngoại cảm Gaines cho Peter thấy ảo ảnh Mary Jane bị giết, rồi lừa anh gây ra tai nạn của Indy."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim được làm như phần nối sau Spider-Man (2002), nhưng Spider-Man 2 kể khác nên nó thành vũ trụ riêng."
    ],
@@ -2908,7 +2911,7 @@
     "Mùa 2: Norman tỏ ra là người thầy tốt của Peter. Cuộc chiến ba phe giữa Tombstone, Silvermane và Master Planner, tức Doctor Octopus, nổ ra.",
     "Peter phân vân giữa Gwen và Liz Allan, rồi đối mặt Green Goblin trong trận cuối."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim dự kiến 65 tập nhưng dừng ở mùa 2 sau khi Disney mua Marvel.",
     "Josh Keaton đóng lại vai Spider-Man trong Across the Spider-Verse."
@@ -2999,7 +3002,7 @@
     "Sự thật lộ ra: vụ nổ là do Phoenix trong Jean bùng phát khi Emma cùng hội Inner Circle tấn công tâm trí cô.",
     "Emma tưởng hội muốn diệt Phoenix, nhưng họ muốn chiếm lấy nó. Cô quay lại chống họ và hy sinh."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là lần thứ tư các X-Men lên phim hoạt hình.",
     "Mùa 2 về thời đại của Apocalypse đã được gợi ra ở cảnh cuối nhưng không được làm."
@@ -3090,7 +3093,7 @@
     "Mùa 2: người Skrull thay thế Captain America và xâm lăng Trái Đất. Iron Man cùng Thor tìm được Steve thật và lật ngược thế cờ.",
     "Vision và Ms. Marvel gia nhập. Người Kree muốn phá Mặt Trời, rồi Galactus tới với bốn sứ giả."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim mở đường trước The Avengers (2012): hình mẫu một đội Avengers cùng hành động xuất hiện trên truyền hình hai năm trước đó.",
     "Surtur được gài cho một cốt truyện Ragnarök ở mùa 3, nhưng phim bị thay bằng Avengers Assemble."
@@ -3192,7 +3195,7 @@
     "Mùa 4: Scarlet Spider gia nhập rồi bị lộ là bản sao do Doctor Octopus tạo. Peter và Miles đi gom mảnh vỡ của Siege Perilous; Miles ở lại thế giới của Peter.",
     "Trong trận cuối, Norman Osborn đã hoàn lương giúp Peter lấy lại sức mạnh."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Peter thường nói chuyện thẳng với khán giả.",
     "J. K. Simmons lồng tiếng Jameson, vai ông từng đóng trong loạt phim Spider-Man của Sam Raimi; Clark Gregg lồng tiếng Phil Coulson.",
@@ -3295,7 +3298,7 @@
     "Mùa 4: một đội Avengers mới đi cứu người cũ bị phân tán qua thời gian. The Beyonder ghép các mảnh thế giới thành Battleworld và Loki phản bội.",
     "Mùa 5: Black Panther bị nghi giết Captain America khi truy tìm chiếc Vương miện chứa ký ức người chết. Anh cùng Shuri và Klaw lật mặt kẻ chủ mưu."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim được làm để tận dụng thành công của The Avengers (2012) và thay cho Earth's Mightiest Heroes."
    ],
@@ -3403,7 +3406,7 @@
     "Sau khi được minh oan, nhóm đuổi theo Leader về quá khứ.",
     "Người Kree tấn công để trả thù việc Ronan bị giam."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim chiếu cùng khung Marvel Universe với Ultimate Spider-Man và Avengers Assemble."
    ],
@@ -3488,7 +3491,7 @@
     "Mùa 3: bị Collector gài bẫy, nhóm thành tội phạm chạy trốn, có lúc tới Trái Đất và gặp Spider-Man.",
     "Họ phát hiện người máy Darkhawk đã thay thế các lãnh đạo thiên hà theo lệnh của Serpent."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim không thuộc MCU dù dùng cùng đội hình với phim Guardians of the Galaxy (2014).",
     "Seth Green là diễn viên duy nhất từ phim MCU trở lại, tiếp tục lồng tiếng Howard the Duck."
@@ -3586,7 +3589,7 @@
     "Vulture lộ ra là Goblin King, thủ lĩnh một giáo phái.",
     "Mùa 3: Venom gọi loài Klyntar tới. Nhóm cùng nhiều anh hùng chặn chúng và minh oan cho thầy Modell."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim thay thế Ultimate Spider-Man với lai lịch mới cho Peter.",
     "Josh Keaton, giọng của The Spectacular Spider-Man, lồng tiếng Norman Osborn."
@@ -3692,7 +3695,10 @@
     "Baymax bị hỏng và đẩy Hiro ra ngoài bằng nắm đấm tên lửa."
    ],
    "credits": [
-    "Sau credit: Fred phát hiện cha mình từng là siêu anh hùng; cha cậu do Stan Lee lồng tiếng."
+    {
+     "when": "post",
+     "text": "Sau credit: Fred phát hiện cha mình từng là siêu anh hùng; cha cậu do Stan Lee lồng tiếng."
+    }
    ],
    "facts": [
     "Đây là phim hoạt hình Disney đầu tiên dùng nhân vật Marvel, và giành giải Oscar Phim hoạt hình xuất sắc nhất.",
@@ -3790,7 +3796,7 @@
     "Bản thân thời trẻ, tự xưng The Anomaly, lao tới từ quá khứ vì tức giận thấy mình thành kẻ thất bại.",
     "Trong lễ trưởng thành của Lou, The Anomaly giết cả nhà vì tin rằng chỉ có vậy M.O.D.O.K. mới thống trị được thế giới."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim làm bằng kỹ thuật tĩnh vật (stop-motion) của hãng Stoopid Buddy Stoodios.",
     "M.O.D.O.K. và Hit-Monkey vốn nằm trong nhóm series dẫn tới The Offenders, kế hoạch sau đó bị hủy.",
@@ -3882,7 +3888,7 @@
     "Tân thủ tướng Yokohama thú nhận dính tới vụ ám sát. Bryce khuyên Monkey đừng giết, và nhờ việc tốt ấy anh siêu thoát; nhưng Yokohama cướp súng nên Monkey buộc phải bắn.",
     "Mùa 2: Quỷ dữ gửi Bryce trở lại để ép Monkey giết thêm người. Ở New York họ gặp người đại diện cũ Eunice và con gái Bryce là Iris."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Monkey không nói tiếng người; Fred Tatasciore chỉ lồng tiếng kêu.",
     "Mùa 2 do 20th Television Animation sản xuất sau khi Marvel Television đóng cửa."
@@ -3973,7 +3979,7 @@
     "Mẹ cấm cô làm siêu anh hùng, rồi dần chấp nhận.",
     "Tập cuối, Decoy trộm máy nhân bản của S.H.I.E.L.D. và bắt Maria Hill. Lunella cùng những ác nhân đã hoàn lương cứu khu phố."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Laurence Fishburne là giám đốc sản xuất và lồng tiếng Beyonder.",
     "Một tập về vận động viên chuyển giới tên Brooklyn bị giữ lại không phát sóng."
@@ -4061,7 +4067,7 @@
     "Trong phòng, bóng đen mắt vàng ám cậu. Cậu đánh lại, nó biến thành nhện khổng lồ rồi thành cả bầy nhện nhỏ.",
     "Miles co người sợ hãi cho tới khi ảo giác tan. Cậu mở cửa và rủ cha đi dạo."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim ra mắt ở liên hoan phim Annecy tháng 6/2023, rồi lên YouTube ngày 27/3/2024 kèm hoạt động gây quỹ cho quỹ Kevin Love về sức khỏe tinh thần."
    ],
@@ -4122,7 +4128,7 @@
     "Bruce Banner tự tiêm huyết thanh để thành Hulk mà vẫn giữ trí khôn. Khi Chitauri tấn công căn cứ ở New York, các Avengers quay lại, có cả Thor, và hạ ba con tàu.",
     "Hulk mất kiểm soát, đánh ngã Giant-Man, phá giáp Iron Man và nhấc được cả búa của Thor. Cả đội tiêm thuốc cho Hulk, Betty Ross làm hắn dịu lại."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim dựa lỏng trên sáu số đầu của The Ultimates do Mark Millar và Bryan Hitch thực hiện.",
     "Đây là phim đầu tiên trong loạt 8 phim Marvel Animated Features do Lionsgate phát hành thẳng ra đĩa.",
@@ -4221,7 +4227,7 @@
     "Captain America và Black Panther không giết được Kleiser vì hắn tự hồi phục, nên dìm hắn trong vibranium lỏng. Giant-Man và Iron Man dùng máy gamma phá lõi tàu mẹ. Giant-Man chết trong tay Wasp.",
     "Iron Man suýt chết thì được sét của Thor cứu, chứng tỏ Thor đúng là thần. Banner tưởng đã chết vì quá liều thuốc, hóa ra đã kịp biến thành Hulk rồi bỏ đi."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Hawkeye, Quicksilver và Scarlet Witch từng được dự tính đưa vào phần 2 nhưng không xuất hiện.",
     "Mark Hamill lồng tiếng nhân vật Dr. Oiler.",
@@ -4328,7 +4334,7 @@
     "Li Mei tiết lộ chiếc vòng của cô là nhẫn cuối cùng. Cô là hậu duệ cuối của Mandarin và có thể làm thân xác cho hắn.",
     "Tony hạ tinh linh Đất và một con rồng khổng lồ. Mandarin chiếm thân Li Mei, nhưng Tony gọi được cô tỉnh lại và cô tháo nhẫn."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Trong phim, chữ \"Iron Man\" không hề được dùng; vài nhân vật gọi Tony là \"Hiệp sĩ Sắt\".",
     "Phim dựa trên Iron Man bản cổ điển của Stan Lee và Jack Kirby, không phải bản Ultimate.",
@@ -4408,7 +4414,7 @@
     "Cả nhóm cứu Tony rồi tìm tới Bruce Banner đang trốn trong sa mạc. Banner không chịu giúp, nên James dụ Ultron tới để ép Banner hóa Hulk.",
     "Hulk đánh bại các Iron Avengers nhưng bị Ultron hạ. Pym đánh thức lại Hulk và Hulk xé Ultron làm đôi."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim từng có tên tạm là Teen Avengers, rồi Avengers Reborn.",
     "Christopher Yost viết kịch bản.",
@@ -4506,7 +4512,7 @@
     "Ở Thượng Hải, Ezekiel làm Iron Man tê liệt bằng Technovore và kể kế hoạch dùng vệ tinh để chiếm mọi máy tính. Hawkeye và Black Widow bắt cả hai.",
     "Trên tàu sân bay bay, Technovore chiếm hệ thống rồi chiếm luôn Ezekiel. Tàu rơi xuống Thượng Hải. War Machine tỉnh lại và vào trận cùng Iron Man."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Matthew Mercer lồng tiếng Tony Stark, Norman Reedus lồng tiếng Punisher bản tiếng Anh.",
     "Đây là phim tiếp nối series anime Iron Man của Madhouse.",
@@ -4599,7 +4605,7 @@
     "Fury thừa nhận công nghệ đó vốn của S.H.I.E.L.D. và ra lệnh Widow đi một mình. Widow bất tuân, đưa Punisher sang Hồng Kông rồi tới buổi đấu giá ở Madripoor.",
     "Hulk và Amadeus vào trận. Elihas quay sang giúp Widow lấy công tắc tắt lính siêu cấp. Hawkeye, Iron Man, Thor, War Machine và Captain Marvel cũng đến."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là phim cuối cùng Marvel làm cùng Madhouse và Sony Pictures Entertainment Japan sau loạt Marvel Anime.",
     "Truyện gốc do Marjorie Liu viết.",
@@ -4690,7 +4696,7 @@
     "Iron Man tới điều tra. Thí nghiệm tạo ra Zzzax, một sinh vật năng lượng ngày càng lớn.",
     "Iron Man và Hulk vừa cãi nhau vừa phải đánh Zzzax. Trên đường, họ còn gặp Wendigo và một đội Mandroid."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là phim dài đầu tiên Marvel Animation làm bằng đồ họa 3D để phát hành thẳng.",
     "Studio dùng kỹ thuật tự đặt tên là \"2-D wrap\": vẽ tay rồi quét vào máy để bọc lên mô hình 3D.",
@@ -4751,7 +4757,7 @@
     "Cap bị tẩy não thành Captain Hydra, đánh Iron Man và mở đường cho Taskmaster điều khiển Mark VI. Iron Man gọi được Cap tỉnh lại. Taskmaster mặc Mark VI, tự xưng Iron Master.",
     "Ở Nam Cực, hai người thấy một tên lửa khổng lồ chứa đủ máu Cap để biến dân Mỹ thành quân của Red Skull. Lính siêu cấp vây họ thì Hulk tới giúp."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim ra trên Digital HD, On-Demand và Disney Movies Anywhere ngày 29/7/2014.",
     "Clancy Brown lồng tiếng Taskmaster, Liam O'Brien lồng tiếng Red Skull.",
@@ -4826,7 +4832,7 @@
     "Hulk và Banner cố ý để mở cổng về thế giới thực, nhờ đó giải thoát Benito Serrano và ba thiếu niên. Benito vẫn bị Nightmare biến thành Minotaur.",
     "Nightmare tràn ra New York gieo sợ hãi. Hulk, Strange và cả đội, giờ có thêm Serrano, đánh hắn về lại Cõi Mộng."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Tên phim lấy từ một bộ truyện tranh Marvel thập niên 1970.",
     "Phim thuộc cùng thế giới với Avengers Assemble và Ultimate Spider-Man.",
@@ -4918,7 +4924,7 @@
     "Ở Sanctum Sanctorum tại New York, Strange nhận ra gương mặt cháy là Dormammu. Anh đánh thức từng đứa trẻ để chặn đường hắn. Mordo bắt tay với Dormammu và giết Ancient One.",
     "Wong trao cho Strange Con mắt Agamotto. Dormammu nuốt Mordo và cướp Con mắt. Strange nhớ lại lần đỡ phép của Mordo, bèn hút trọn phép thuật của Dormammu."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Tên trên màn ảnh chỉ là Doctor Strange.",
     "Phim được đề cử giải Annie cho phim phát hành gia đình hay nhất năm 2007.",
@@ -4999,7 +5005,10 @@
     "Thor suýt chết. Loki đã giết Banner, nên Thor và Loki xuống cõi chết xin Hela. Hela kéo Hulk xuống cõi chết để hợp lại với Banner rồi trả cả hai về Trái Đất."
    ],
    "credits": [
-    "Sau Hulk Vs Wolverine: Deadpool sống sót khỏi vụ nổ, rồi bị Hulk nhảy đè trúng. Cảnh không báo trước phim nào."
+    {
+     "when": "post",
+     "text": "Sau Hulk Vs Wolverine: Deadpool sống sót khỏi vụ nổ, rồi bị Hulk nhảy đè trúng. Cảnh không báo trước phim nào."
+    }
    ],
    "facts": [
     "Studio Madhouse của Nhật làm phần hoạt họa.",
@@ -5110,7 +5119,7 @@
     "Trận cuối, Hulk đấu với Beta Ray Bill. Red King đòi Warbound xử tử Elloe, họ từ chối. Bill tỉnh lại, phá mọi đĩa phục tùng trong đấu trường, và cả nhóm trốn thoát.",
     "Caiera phát hiện lũ Spike là do Red King tạo ra. Hulk giả chết để được đưa tới trước Red King, rồi đánh gục hắn. Red King bị Spike nhiễm và bị chính lính gác giết."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim dựa trên truyện Planet Hulk (2006–2007) của Greg Pak và Carlo Pagulayan.",
     "Beta Ray Bill thay chỗ Silver Surfer làm đối thủ của Hulk ở đấu trường so với truyện gốc.",
@@ -5200,7 +5209,7 @@
     "Đi cùng anh có Loki, người em nuôi mới học phép, và Warriors Three gồm Fandral, Hogun, Volstagg, những người thích khoe khoang hơn là gặp nguy hiểm.",
     "Cuộc săn kho báu tưởng vô hại hóa ra chết chóc. Thor phải đứng ra cứu Asgard khỏi hậu quả của chính chuyến đi."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là phim thứ tám và cuối cùng của loạt Marvel Animated Features.",
     "Phim ra đĩa cùng tháng với phim người đóng Thor (2011) của Marvel Studios.",
@@ -5293,7 +5302,7 @@
     "Yinsen kể mình mất gia đình vì khủng bố rồi sa vào Zodiac. Hắn cướp giáp của Tony và chiếm Arc Station. Zodiac bỏ rơi Yinsen, và trước khi chết hắn khuyên Tony đừng lạm dụng sức mạnh.",
     "Sakurai phát hiện thủ lĩnh Zodiac là Bộ trưởng Kuroda thì bị giết. Kuroda đảo chính và ban thiết quân luật."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Warren Ellis viết câu chuyện. Madhouse làm hoạt họa.",
     "Đây là series đầu tiên trong bốn series Marvel Anime.",
@@ -5380,7 +5389,10 @@
     "Kikyo giữ danh dự, giúp Logan hạ Vadhaka. Min chết trong trận. Koh hy sinh để cứu Yukio, và Logan phá ngang đám cưới."
    ],
    "credits": [
-    "Sau tập cuối: Logan và Kikyo bắt đầu trận đấu mà hai người đã hoãn từ trước."
+    {
+     "when": "post",
+     "text": "Sau tập cuối: Logan và Kikyo bắt đầu trận đấu mà hai người đã hoãn từ trước."
+    }
    ],
    "facts": [
     "Bản tiếng Anh do Milo Ventimiglia lồng tiếng Logan.",
@@ -5475,7 +5487,10 @@
     "Yui đang giữ Takeo, con trai cô với Xavier, một nhà ngoại cảm bẻ cong được thực tại. Mastermind đánh thức Takeo để chinh phục loài người, nhưng bị chính Takeo giết."
    ],
    "credits": [
-    "Sau tập cuối: nhà tù nhựa giam Magneto bị phá và hắn đã trốn, nhưng không có phần nào kể tiếp."
+    {
+     "when": "post",
+     "text": "Sau tập cuối: nhà tù nhựa giam Magneto bị phá và hắn đã trốn, nhưng không có phần nào kể tiếp."
+    }
    ],
    "facts": [
     "Warren Ellis cùng Mitsutaka Hirota viết kịch bản.",
@@ -5582,7 +5597,10 @@
     "Frost cắn Makoto. Blade đành kết liễu cô trước khi cô hóa ma cà rồng. Trận cuối nổ ra ở thành phố ma cà rồng Armarot."
    ],
    "credits": [
-    "Sau tập cuối: Blade ở London cứu một phụ nữ khỏi nhóm ma cà rồng theo Darkhold. Cảnh không báo trước phần nào."
+    {
+     "when": "post",
+     "text": "Sau tập cuối: Blade ở London cứu một phụ nữ khỏi nhóm ma cà rồng theo Darkhold. Cảnh không báo trước phần nào."
+    }
    ],
    "facts": [
     "Kenta Fukasaku, con trai đạo diễn Kinji Fukasaku, viết câu chuyện.",
@@ -5663,7 +5681,7 @@
     "Avengers xuất hiện trong nhiều tập, từ đội đầu tiên tới đội có Hawkeye, Quicksilver và Scarlet Witch.",
     "X-Men đời đầu xuất hiện trong một tập Sub-Mariner. Tập đó vốn phỏng theo truyện Fantastic Four, nhưng nhà sản xuất không có bản quyền Fantastic Four nên thay bằng X-Men."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là loạt phim truyền hình đầu tiên dựa trên nhân vật Marvel.",
     "Grantray-Lawrence Animation làm phim, riêng phần Thor được giao cho Paramount Cartoon Studios.",
@@ -5735,7 +5753,7 @@
     "Tập The Way It All Began kể lại lần Reed gặp Victor, tai nạn làm Victor biến dạng và chuyến bay vũ trụ tạo ra Fantastic Four.",
     "Tập Galactus đưa Galactus và Silver Surfer lên màn ảnh, phỏng theo truyện tranh cùng thời."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Alex Toth thiết kế nhân vật.",
     "Phim được chiếu lại trên ABC ba năm sau khi hết tập mới.",
@@ -5807,7 +5825,7 @@
     "Đội gặp Medusa và Inhumans ở dãy Alps, đánh Mole Man, và bị Doctor Doom ép quay ngược thời gian tìm kho báu của Râu Đen.",
     "Doctor Doom tống tiền nước Mỹ để được làm lãnh đạo, và cả đội phải ngăn hắn."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "H.E.R.B.I.E. được tạo ra riêng cho loạt phim này, rồi mới vào truyện tranh.",
     "Stan Lee viết phần lớn kịch bản.",
@@ -5873,7 +5891,7 @@
     "Cô có những năng lực không có trong truyện: giác quan nhện thấy nguy hiểm từ xa, bắn tơ từ lòng bàn tay, và đổi trang phục chỉ bằng một vòng xoay.",
     "Gần cuối, một tộc người nhện ngoài hành tinh tẩy não cô vì tin cô là nữ hoàng thất lạc."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Jessica Drew là nữ anh hùng Marvel đầu tiên có loạt hoạt hình riêng.",
     "Paul Soles lồng tiếng Spider-Man, như trong loạt Spider-Man năm 1967.",
@@ -5940,7 +5958,7 @@
     "Surfer giúp bầy Troll nổi dậy chống người Kree, rồi cùng Pip, Mentor và Drax đi tìm Thư viện của các Watcher.",
     "Surfer tưởng đã về tới Zenn-La và gặp lại Shalla-Bal, nhưng đó là Ego the Living Planet giả dạng."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Phim trộn hoạt họa vẽ tay và máy tính, theo phong cách Jack Kirby.",
     "Vì tiêu chuẩn của Fox, Thanos phục vụ Lady Chaos thay vì Death như trong truyện.",
@@ -6007,7 +6025,7 @@
     "Mùa 2 kể chuyện Chiến tranh Giáp và Stane International. Rhodey thành War Machine. Gene ép Howard giúp tìm các nhẫn còn lại.",
     "Nửa sau mùa 2, Justin Hammer mua Stark International, và Iron Man phải ngăn hắn biến các dự án thành vũ khí."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Wikipedia ghi rõ loạt phim không liên quan tới phim The Invincible Iron Man năm 2007, dù dùng lại một phần nhạc phim đó.",
     "Phim là sản phẩm hợp tác Pháp, Luxembourg, Anh và Mỹ, làm bằng đồ họa 3D.",
@@ -6085,7 +6103,7 @@
     "Nhiều tập có khách mời như Hulk, Iron Man, She-Hulk, Ant-Man và Squirrel Girl.",
     "Gần cuối, Doom tạo một người máy Doombot. Ben kết bạn và đặt tên nó là Bruiser, nhưng Doom vẫn điều khiển được nó."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Christopher Yost là biên tập kịch bản, cùng Craig Kyle phát triển loạt phim.",
     "Phim do Marvel Studios và MoonScoop của Pháp sản xuất.",
@@ -8033,7 +8051,9 @@
    "name": "James Rogers",
    "universe": "earth-616",
    "bio": "Con trai của Steve Rogers và Peggy Carter.",
-   "variantOf": null
+   "variantOf": null,
+   "origin": "James sống cùng cha mẹ trên Earth-828. Trong Avengers: Doomsday, Doom bắt cậu và Peggy, rồi hiến tế cậu để hoàn tất nghi lễ.",
+   "family": "Cha là Steve Rogers, mẹ là Peggy Carter."
   },
   {
    "id": "toad",

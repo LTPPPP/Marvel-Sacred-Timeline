@@ -156,10 +156,22 @@
     "Wanda dùng cổ ngữ để vô hiệu hóa Agatha, rồi nhốt bà ta trong vai Agnes. Cô từ biệt Vision và hai con, gỡ bỏ Hex, trả tự do cho cư dân và đi ẩn náu."
    ],
    "credits": [
-    "Tập 7: Monica tìm thấy hang ổ dưới tầng hầm của Agatha và bị “Pietro” bắt gặp.",
-    "Tập 8: Hayward kích hoạt White Vision, cơ thể gốc của Vision được ráp lại và có màu trắng toát.",
-    "Tập 9 (mid-credit): một Skrull giả làm đặc vụ FBI báo cho Monica rằng có người bạn của mẹ cô muốn gặp cô ngoài không gian. Cảnh này mở đường cho The Marvels.",
-    "Tập 9 (post-credit): Wanda ở ẩn trên núi, hồn lìa xác nghiên cứu cuốn Darkhold thì nghe tiếng hai con kêu cứu. Chuyện này dẫn thẳng tới Doctor Strange in the Multiverse of Madness."
+    {
+     "when": "mid",
+     "text": "Tập 7: Monica tìm thấy hang ổ dưới tầng hầm của Agatha và bị “Pietro” bắt gặp."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 8: Hayward kích hoạt White Vision, cơ thể gốc của Vision được ráp lại và có màu trắng toát."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 9 (mid-credit): một Skrull giả làm đặc vụ FBI báo cho Monica rằng có người bạn của mẹ cô muốn gặp cô ngoài không gian. Cảnh này mở đường cho The Marvels."
+    },
+    {
+     "when": "post",
+     "text": "Tập 9 (post-credit): Wanda ở ẩn trên núi, hồn lìa xác nghiên cứu cuốn Darkhold thì nghe tiếng hai con kêu cứu. Chuyện này dẫn thẳng tới Doctor Strange in the Multiverse of Madness."
+    }
    ],
    "facts": [
     "Mỗi đoạn quảng cáo xen giữa nhắc tới một vết thương của Wanda: lò nướng Stark, đồng hồ Strücker, bột tắm Hydra, khăn giấy Lagos.",
@@ -336,8 +348,14 @@
     "Sharon, chính là Power Broker, bắn chết Batroc và Karli. Sam thuyết phục giới lãnh đạo hoãn việc trục xuất dân tị nạn và cho dựng đài tưởng niệm Isaiah trong bảo tàng. Walker trở thành U.S. Agent, còn Bucky thú nhận tội lỗi với những người mình từng làm hại."
    ],
    "credits": [
-    "Tập 5: John Walker tự hàn một tấm khiên mới từ sắt vụn và huân chương của mình.",
-    "Tập 6: Sharon Carter được ân xá, trở lại CIA rồi gọi điện cho một người giấu mặt, hứa bán bí mật và vũ khí của chính phủ."
+    {
+     "when": "mid",
+     "text": "Tập 5: John Walker tự hàn một tấm khiên mới từ sắt vụn và huân chương của mình."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 6: Sharon Carter được ân xá, trở lại CIA rồi gọi điện cho một người giấu mặt, hứa bán bí mật và vũ khí của chính phủ."
+    }
    ],
    "facts": [
     "Valentina Allegra de Fontaine ra mắt MCU ở tập 5. Theo Kevin Feige, ban đầu cảnh post-credit của Black Widow mới là màn ra mắt của bà, nhưng lịch chiếu đảo lộn vì đại dịch.",
@@ -497,8 +515,14 @@
     "Loki xin dừng lại, Sylvie hôn rồi đẩy hắn về TVA và giết He Who Remains. Dòng thời gian bung ra vô số nhánh. Ở TVA, Mobius không nhận ra Loki, và tượng Time-Keepers đã thành tượng một người duy nhất."
    ],
    "credits": [
-    "Tập 4: Loki tỉnh dậy sau khi bị “cắt” và thấy quanh mình toàn các Loki khác, trong đó có một con cá sấu.",
-    "Tập 6: hồ sơ của Loki bị đóng dấu “Loki sẽ trở lại trong mùa 2”."
+    {
+     "when": "mid",
+     "text": "Tập 4: Loki tỉnh dậy sau khi bị “cắt” và thấy quanh mình toàn các Loki khác, trong đó có một con cá sấu."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 6: hồ sơ của Loki bị đóng dấu “Loki sẽ trở lại trong mùa 2”."
+    }
    ],
    "facts": [
     "Câu “glorious purpose” là lời Loki tự khoe trong The Avengers (2012); loạt phim biến nó thành tên tập đầu và tên tập cuối của mùa 2.",
@@ -638,7 +662,10 @@
     "Căn cứ nổ và rơi, Yelena phá máy bay của Dreykov và giết hắn. Natasha giải độc cho Antonia, giao phần thuốc còn lại để Yelena cùng “cha mẹ” đi giải cứu những Widow khác, rồi lên đường cứu các Avenger đang bị giam."
    ],
    "credits": [
-    "Post-credit (sau Endgame): Yelena viếng mộ Natasha. Valentina Allegra de Fontaine tới giao mục tiêu mới là Clint Barton, người mà bà ta nói là có lỗi trong cái chết của Natasha. Cảnh này dẫn tới Hawkeye."
+    {
+     "when": "post",
+     "text": "Post-credit (sau Endgame): Yelena viếng mộ Natasha. Valentina Allegra de Fontaine tới giao mục tiêu mới là Clint Barton, người mà bà ta nói là có lỗi trong cái chết của Natasha. Cảnh này dẫn tới Hawkeye."
+    }
    ],
    "facts": [
     "Chiếc áo vest nhiều túi Natasha mặc trong Infinity War là quà của Yelena.",
@@ -822,7 +849,10 @@
     "Tập 9: The Watcher phá lời thề, tập hợp Guardians of the Multiverse từ các tập trước. Mũi tên chứa Zola hạ được Ultron, rồi Zola và Killmonger giành nhau các viên đá và bị khóa vĩnh viễn trong một không gian do Strange Supreme canh giữ."
    ],
    "credits": [
-    "Tập 9: Captain Carter và Natasha ở thế giới của Peggy tìm thấy bộ giáp Hydra Stomper, bên trong có người. Chuyện này được kể tiếp ở tập 5 của mùa 2."
+    {
+     "when": "mid",
+     "text": "Tập 9: Captain Carter và Natasha ở thế giới của Peggy tìm thấy bộ giáp Hydra Stomper, bên trong có người. Chuyện này được kể tiếp ở tập 5 của mùa 2."
+    }
    ],
    "facts": [
     "Đây là một trong những vai diễn cuối của Chadwick Boseman: ông thu tiếng T'Challa trước khi mất tháng 8/2020.",
@@ -1004,8 +1034,14 @@
     "Shang-Chi, Xialing, Katy và con rồng tiêu diệt Dweller-in-Darkness. Về San Francisco, hai người bạn đang kể chuyện thì Wong mở cổng mời họ đi theo."
    ],
    "credits": [
-    "Mid-credit: Wong, Bruce Banner và Carol Danvers xem xét mười chiếc vòng. Không ai biết nguồn gốc của chúng, nhưng chúng đang phát tín hiệu tới một nơi nào đó.",
-    "Post-credit: Xialing hứa giải tán Ten Rings nhưng lại ngồi lên ghế thủ lĩnh và cho cả phụ nữ tập luyện."
+    {
+     "when": "mid",
+     "text": "Wong, Bruce Banner và Carol Danvers xem xét mười chiếc vòng. Không ai biết nguồn gốc của chúng, nhưng chúng đang phát tín hiệu tới một nơi nào đó."
+    },
+    {
+     "when": "post",
+     "text": "Xialing hứa giải tán Ten Rings nhưng lại ngồi lên ghế thủ lĩnh và cho cả phụ nữ tập luyện."
+    }
    ],
    "facts": [
     "Trận đấu ngầm giữa Wong và Abomination được thêm vào để dọn đường cho She-Hulk: Attorney at Law.",
@@ -1176,8 +1212,14 @@
     "Dane sắp kể bí mật gia đình thì Arishem bắt Sersi, Phastos và Kingo đi, tuyên bố sẽ xem ký ức của họ để quyết định loài người có đáng sống."
    ],
    "credits": [
-    "Mid-credit: Eros, em trai Thanos, cùng Pip the Troll dịch chuyển lên tàu của Thena, Makkari và Druig, đề nghị giúp tìm các bạn bị bắt.",
-    "Post-credit: Dane Whitman mở hòm gia truyền, định cầm thanh kiếm Ebony Blade thì một giọng nói hỏi anh đã sẵn sàng chưa. Đó là giọng của Blade."
+    {
+     "when": "mid",
+     "text": "Eros, em trai Thanos, cùng Pip the Troll dịch chuyển lên tàu của Thena, Makkari và Druig, đề nghị giúp tìm các bạn bị bắt."
+    },
+    {
+     "when": "post",
+     "text": "Dane Whitman mở hòm gia truyền, định cầm thanh kiếm Ebony Blade thì một giọng nói hỏi anh đã sẵn sàng chưa. Đó là giọng của Blade."
+    }
    ],
    "facts": [
     "Giọng nói trong post-credit là của Mahershala Ali, màn ra mắt duy nhất của Blade bản MCU tới lúc đó; phim riêng về nhân vật này đã bị hủy.",
@@ -1330,7 +1372,10 @@
     "Eleanor bị bắt vì giết Armand và đổ tội cho Jack. Maya giết Kazi rồi chĩa súng vào Fisk; màn hình chuyển đi trước tiếng nổ. Clint đưa Kate về trang trại, trả đồng hồ cho Laura và đốt bộ đồ Ronin."
    ],
    "credits": [
-    "Tập 6: trọn vẹn tiết mục “Save the City” trong vở Rogers: The Musical, kể lại trận New York bằng ca múa."
+    {
+     "when": "mid",
+     "text": "Tập 6: trọn vẹn tiết mục “Save the City” trong vở Rogers: The Musical, kể lại trận New York bằng ca múa."
+    }
    ],
    "facts": [
     "Chiếc đồng hồ bị truy lùng là của Laura Barton, cựu đặc vụ S.H.I.E.L.D.; mặt sau có số 19, mật danh của Mockingbird trong truyện tranh.",
@@ -1567,8 +1612,14 @@
     "Mọi người về lại vũ trụ của mình. Peter tới gặp MJ nhưng không nỡ kéo cô trở lại nguy hiểm. Cậu thuê phòng trọ, tự may bộ đồ mới và tiếp tục làm Spider-Man một mình."
    ],
    "credits": [
-    "Mid-credit: Eddie Brock và Venom ngồi quán bar ở Mexico nghe kể về Thanos, rồi bị phép của Strange trả về vũ trụ cũ. Một mẩu symbiote còn sót lại trên quầy.",
-    "Post-credit: trailer Doctor Strange in the Multiverse of Madness."
+    {
+     "when": "mid",
+     "text": "Eddie Brock và Venom ngồi quán bar ở Mexico nghe kể về Thanos, rồi bị phép của Strange trả về vũ trụ cũ. Một mẩu symbiote còn sót lại trên quầy."
+    },
+    {
+     "when": "post",
+     "text": "Trailer Doctor Strange in the Multiverse of Madness."
+    }
    ],
    "facts": [
     "Để phân biệt, ba Spider-Man gọi nhau là Peter-One (Holland), Peter-Two (Maguire) và Peter-Three (Garfield).",
@@ -1679,7 +1730,10 @@
     "Ammit bị phong vào người Harrow. Marc từ chối giết hắn và đòi Khonshu trả tự do; anh và Steven tỉnh dậy ở căn hộ London."
    ],
    "credits": [
-    "Tập 6: Harrow được dìu khỏi bệnh viện tâm thần vào một chiếc limousine. Khonshu giới thiệu người tài xế là Jake Lockley, nhân cách thứ ba mà Marc và Steven không biết; Jake bắn chết Harrow."
+    {
+     "when": "mid",
+     "text": "Tập 6: Harrow được dìu khỏi bệnh viện tâm thần vào một chiếc limousine. Khonshu giới thiệu người tài xế là Jake Lockley, nhân cách thứ ba mà Marc và Steven không biết; Jake bắn chết Harrow."
+    }
    ],
    "facts": [
     "Jake Lockley được cài từ đầu: những lần Marc và Steven cùng mất ký ức, và cỗ quan tài thứ hai rung lên trong bệnh viện ở cõi chết.",
@@ -1911,8 +1965,14 @@
     "Strange từ biệt Christine, Kamar-Taj được dựng lại và America vào học. Đang đi trên phố, anh gục xuống vì một con mắt thứ ba mở ra trên trán."
    ],
    "credits": [
-    "Mid-credit: Clea chặn Strange trên phố, nói anh đã gây ra một incursion cần phải sửa, rồi cùng anh bước vào Dark Dimension.",
-    "Post-credit: người bán bánh Pizza Poppa, bị Strange phù phép tự đấm mình suốt ba tuần, cuối cùng cũng hết phép và reo lên rằng mọi chuyện đã xong."
+    {
+     "when": "mid",
+     "text": "Clea chặn Strange trên phố, nói anh đã gây ra một incursion cần phải sửa, rồi cùng anh bước vào Dark Dimension."
+    },
+    {
+     "when": "post",
+     "text": "Người bán bánh Pizza Poppa, bị Strange phù phép tự đấm mình suốt ba tuần, cuối cùng cũng hết phép và reo lên rằng mọi chuyện đã xong."
+    }
    ],
    "facts": [
     "Phim gọi vũ trụ chính của MCU là Earth-616, theo cách đánh số của Christine ở Earth-838.",
@@ -2071,8 +2131,14 @@
     "Kamala, gia đình và bạn bè chặn lính Damage Control ở trường học để Kamran trốn sang Pakistan. Cả khu phố đứng ra che cho cô. Bố nói tên cô có nghĩa là “kỳ diệu”, và cô thành Ms. Marvel. Bruno báo gen của cô có một “đột biến”."
    ],
    "credits": [
-    "Tập 1: đặc vụ Cleary và Deever của Damage Control xem đoạn phim ở AvengerCon và quyết định truy bắt cô gái trong đó.",
-    "Tập 6: chiếc vòng sáng lên, Kamala bị hất vào tủ và Carol Danvers bước ra thay chỗ, hoang mang nhìn căn phòng dán đầy hình mình. Cảnh này nối thẳng vào The Marvels."
+    {
+     "when": "mid",
+     "text": "Tập 1: đặc vụ Cleary và Deever của Damage Control xem đoạn phim ở AvengerCon và quyết định truy bắt cô gái trong đó."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 6: chiếc vòng sáng lên, Kamala bị hất vào tủ và Carol Danvers bước ra thay chỗ, hoang mang nhìn căn phòng dán đầy hình mình. Cảnh này nối thẳng vào The Marvels."
+    }
    ],
    "facts": [
     "Khi Bruno nói chữ “đột biến”, nhạc nền chơi vài nốt của X-Men: The Animated Series. Iman Vellani xác nhận Kamala là mutant đầu tiên được gọi tên trong MCU.",
@@ -2249,8 +2315,14 @@
     "Thor nuôi Love, hai cha con cùng đi cứu người; anh cầm Mjolnir, cô bé cầm Stormbreaker."
    ],
    "credits": [
-    "Mid-credit: Zeus vẫn sống, tức giận vì loài người quên các thần, và sai con trai Hercules đi giết Thor.",
-    "Post-credit: Jane tới Valhalla, được Heimdall chào đón và cảm ơn vì đã chăm sóc con trai mình."
+    {
+     "when": "mid",
+     "text": "Zeus vẫn sống, tức giận vì loài người quên các thần, và sai con trai Hercules đi giết Thor."
+    },
+    {
+     "when": "post",
+     "text": "Jane tới Valhalla, được Heimdall chào đón và cảm ơn vì đã chăm sóc con trai mình."
+    }
    ],
    "facts": [
     "Love do India Rose, con gái ruột của Chris Hemsworth, đóng.",
@@ -2336,7 +2408,7 @@
     "Mùa 2, tập 3–4: Groot đánh nhau với người tuyết nửa máy do mình dựng, rồi đuổi theo xe kem vũ trụ tới mức đâm hỏng cả hai tàu và bị Nova Corps vây.",
     "Mùa 2, tập 5: The Watcher trịnh trọng kể về lời tiên tri hạt giống thiêng. Groot làm rơi hạt giống vào dung nham, ngôi đền sập, và cậu chui ra với đầy lá mới."
    ],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Nhà sản xuất Brad Winderbaum xếp phim giữa cảnh cuối và cảnh mid-credit có Groot tuổi teen của Guardians Vol. 2. Đạo diễn James Gunn lại thấy khó khớp với mạch phim của ông.",
     "Vin Diesel và Bradley Cooper tiếp tục lồng tiếng Groot và Rocket.",
@@ -2517,11 +2589,26 @@
     "Todd bị bắt, Blonsky trở lại tù vì vi phạm điều kiện tạm tha, Matt tới ăn cùng gia đình Jen. Bruce trở về từ Sakaar và giới thiệu con trai Skaar."
    ],
    "credits": [
-    "Tập 1: Jen giả say để moi Bruce kể chuyện đời tư của Steve Rogers.",
-    "Tập 2: bố Jen tận dụng She-Hulk để khuân nước và treo TV.",
-    "Tập 3: She-Hulk nhảy cùng Megan Thee Stallion, vừa trở thành thân chủ của cô.",
-    "Tập 4: Wong và Madisynn ngồi xem TV, bàn về đồ uống.",
-    "Tập 9: Wong mở cổng đưa Blonsky khỏi nhà tù tới Kamar-Taj."
+    {
+     "when": "mid",
+     "text": "Tập 1: Jen giả say để moi Bruce kể chuyện đời tư của Steve Rogers."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 2: bố Jen tận dụng She-Hulk để khuân nước và treo TV."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 3: She-Hulk nhảy cùng Megan Thee Stallion, vừa trở thành thân chủ của cô."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 4: Wong và Madisynn ngồi xem TV, bàn về đồ uống."
+    },
+    {
+     "when": "mid",
+     "text": "Tập 9: Wong mở cổng đưa Blonsky khỏi nhà tù tới Kamar-Taj."
+    }
    ],
    "facts": [
     "K.E.V.I.N. là trò đùa về chủ tịch Marvel Studios Kevin Feige. Feige được mời lồng tiếng nhưng từ chối.",
@@ -2603,7 +2690,8 @@
    "links": [],
    "sources": [
     "https://en.wikipedia.org/wiki/Werewolf_by_Night_(TV_special)",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+    "https://www.slashfilm.com/1047271/heres-why-marvels-werewolf-by-night-has-no-post-credits-scene"
    ],
    "note": "Độc lập hoàn toàn, chưa xác định thời điểm; link để trống có chủ ý. Bản màu phát hành năm 2023 có cùng nội dung.",
    "director": "Michael Giacchino",
@@ -2787,7 +2875,10 @@
     "M'Baku ra thách đấu ngai vàng. Riri về MIT và phải để lại bộ giáp, Okoye giải thoát Ross. Shuri tới Haiti đốt áo tang, cuối cùng cho phép mình khóc anh trai."
    ],
    "credits": [
-    "Mid-credit: Nakia giới thiệu với Shuri cậu bé Toussaint, con trai bí mật của cô và T'Challa. Tên Wakanda của cậu cũng là T'Challa."
+    {
+     "when": "mid",
+     "text": "Nakia giới thiệu với Shuri cậu bé Toussaint, con trai bí mật của cô và T'Challa. Tên Wakanda của cậu cũng là T'Challa."
+    }
    ],
    "facts": [
     "Kịch bản được viết lại sau khi Chadwick Boseman qua đời tháng 8/2020; Marvel chọn không thay người đóng T'Challa.",
@@ -2921,7 +3012,10 @@
     "Sau bữa tiệc, Peter kể Yondu năm ấy thật ra đã nhận quà và tặng lại anh hai khẩu súng. Mantis thú nhận họ là anh em, và với Peter đó là món quà đẹp nhất."
    ],
    "credits": [
-    "Post-credit: Rocket và Cosmo treo đồ trang trí lên Groot như cây thông; Groot cử động làm rơi hết, Rocket than phải làm thêm một tập đặc biệt nữa."
+    {
+     "when": "post",
+     "text": "Rocket và Cosmo treo đồ trang trí lên Groot như cây thông; Groot cử động làm rơi hết, Rocket than phải làm thêm một tập đặc biệt nữa."
+    }
    ],
    "facts": [
     "Maria Bakalova lần đầu lồng tiếng Cosmo trong Holiday Special, trước khi nhân vật có vai lớn trong Vol. 3.",
@@ -3085,8 +3179,14 @@
     "Cả nhà qua cổng về trước, Kang giữ Scott lại và đánh anh gục. Hope quay lại, hai người đẩy Kang vào lõi năng lượng và nó nuốt chửng hắn. Scott về nhà nhưng không dứt được lo lắng: Kang nói nếu hắn chết, những kẻ đáng sợ hơn sẽ tới."
    ],
    "credits": [
-    "Mid-credit: Immortus, Rama-Tut và một biến thể Kang khác triệu tập vô số Kang từ khắp đa vũ trụ vì lo các Avenger bắt đầu chạm tới họ.",
-    "Post-credit: Loki và Mobius xem Victor Timely, một biến thể Kang, diễn thuyết. Cảnh này lấy từ tập “1893” của Loki mùa 2."
+    {
+     "when": "mid",
+     "text": "Immortus, Rama-Tut và một biến thể Kang khác triệu tập vô số Kang từ khắp đa vũ trụ vì lo các Avenger bắt đầu chạm tới họ."
+    },
+    {
+     "when": "post",
+     "text": "Loki và Mobius xem Victor Timely, một biến thể Kang, diễn thuyết. Cảnh này lấy từ tập “1893” của Loki mùa 2."
+    }
    ],
    "facts": [
     "Đây là diễn viên thứ ba đóng Cassie: Abby Ryder Fortson lúc nhỏ, Emma Fuhrmann trong Endgame, rồi Kathryn Newton. Newton từng thử vai Kate Bishop.",
@@ -3280,8 +3380,14 @@
     "Nhóm chia tay: Quill về Trái Đất thăm ông ngoại, Mantis đi tìm chính mình, Gamora trở lại với Ravagers, Nebula và Drax nuôi lũ trẻ ở Knowhere. Rocket làm đội trưởng mới."
    ],
    "credits": [
-    "Mid-credit: đội Guardians mới gồm Rocket, Groot, Cosmo, Kraglin, Adam Warlock, bé Phyla và thú cưng Blurp bàn về bài hát yêu thích trước khi vào trận.",
-    "Post-credit: Quill ăn sáng và cãi vặt với ông ngoại Jason về chuyện cắt cỏ cho hàng xóm. Dòng chữ cuối hứa Star-Lord huyền thoại sẽ trở lại."
+    {
+     "when": "mid",
+     "text": "Đội Guardians mới gồm Rocket, Groot, Cosmo, Kraglin, Adam Warlock, bé Phyla và thú cưng Blurp bàn về bài hát yêu thích trước khi vào trận."
+    },
+    {
+     "when": "post",
+     "text": "Quill ăn sáng và cãi vặt với ông ngoại Jason về chuyện cắt cỏ cho hàng xóm. Dòng chữ cuối hứa Star-Lord huyền thoại sẽ trở lại."
+    }
    ],
    "facts": [
     "Linda Cardellini lồng tiếng Lylla; trong MCU cô còn đóng Laura Barton, vợ của Hawkeye.",
@@ -3430,7 +3536,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+    "https://www.looper.com/1349500/does-secret-invasion-marvel-disney-plus-series-have-post-credits-scene"
    ],
    "note": "Rhodes bị thay thế từ khi nào không được nói trong phim. Bộ đồ bệnh nhân khiến nhiều người cho là từ sau Civil War; đạo diễn Ali Selim biết giả thuyết này nhưng không xác nhận.",
    "director": "Kyle Bradstreet (người sáng tạo), Ali Selim (đạo diễn)",
@@ -3597,7 +3704,10 @@
     "TVA chuyển sang theo dõi các biến thể của He Who Remains. Mobius rời đi để nhìn lại cuộc đời mình từng có, Sylvie được tự do, và Ravonna tỉnh dậy trong Void trước mắt Alioth."
    ],
    "credits": [
-    "Tập 1: Sylvie tới thị trấn Broxton năm 1982, bước vào tiệm McDonald's và muốn gọi thử mọi món."
+    {
+     "when": "mid",
+     "text": "Tập 1: Sylvie tới thị trấn Broxton năm 1982, bước vào tiệm McDonald's và muốn gọi thử mọi món."
+    }
    ],
    "facts": [
     "Tập đầu tiên của mùa 1 và tập cuối mùa 2 đều tên “Glorious Purpose”.",
@@ -3779,7 +3889,10 @@
     "Carol và Kamala truyền năng lượng cho Monica bay vào khâu vết rách. Cô làm được nhưng bị kẹt ở bên kia. Carol dùng sức mình thắp lại mặt trời cho Hala, rồi dọn về nhà cũ của Monica. Kamala tới gặp Kate Bishop, mở đầu một đội anh hùng trẻ."
    ],
    "credits": [
-    "Mid-credit: Monica tỉnh dậy trong một bệnh xá ở vũ trụ khác, thấy Binary, một Maria Rambeau không biết cô là ai. Hank McCoy, tức Beast của X-Men, giải thích cô đến từ thực tại song song."
+    {
+     "when": "mid",
+     "text": "Monica tỉnh dậy trong một bệnh xá ở vũ trụ khác, thấy Binary, một Maria Rambeau không biết cô là ai. Hank McCoy, tức Beast của X-Men, giải thích cô đến từ thực tại song song."
+    }
    ],
    "facts": [
     "Không có cảnh post-credit, chỉ có tiếng mèo Flerken ở cuối phần chữ chạy.",
@@ -3963,7 +4076,10 @@
     "Tập 9: Strange Supreme bắt người từ khắp đa vũ trụ ném vào lò Forge để hồi sinh thế giới của mình. Captain Carter và Kahhori chống lại. Strange cuối cùng tự hy sinh, vũ trụ cũ sống lại nhưng không còn anh."
    ],
    "credits": [
-    "Tập 4: Grandmaster, đã bị nung chảy thành vũng, van Topaz gom mình lại."
+    {
+     "when": "mid",
+     "text": "Tập 4: Grandmaster, đã bị nung chảy thành vũng, van Topaz gom mình lại."
+    }
    ],
    "facts": [
     "Kahhori là nhân vật Marvel Studios tự tạo chứ không lấy từ truyện tranh; phần lớn tập 6 nói tiếng Mohawk.",
@@ -4108,7 +4224,10 @@
     "Maya chia sức mạnh cho bà và em họ để cùng hạ quân của Fisk. Thay vì giết hắn, cô đưa hắn về ký ức người cha bạo hành để chữa lành. Fisk hoảng loạn, không chịu nổi và bỏ chạy. Maya làm hòa với gia đình."
    ],
    "credits": [
-    "Tập 5: trên máy bay riêng, Fisk nghe bản tin nói cuộc đua thị trưởng New York thiếu một ứng viên dám đánh dám chơi. Cảnh này dẫn tới Daredevil: Born Again."
+    {
+     "when": "mid",
+     "text": "Tập 5: trên máy bay riêng, Fisk nghe bản tin nói cuộc đua thị trưởng New York thiếu một ứng viên dám đánh dám chơi. Cảnh này dẫn tới Daredevil: Born Again."
+    }
    ],
    "facts": [
     "Loạt phim đầu tiên mang nhãn Marvel Spotlight, dành cho những chuyện ít phụ thuộc vào các phim khác.",
@@ -4346,8 +4465,14 @@
     "Wade và Logan cùng chịu dòng năng lượng để phá Time Ripper, nhờ chia đôi nên cả hai sống sót còn Cassandra chết. Hunter B-15 bắt Paradox và xác nhận Earth-10005 đã ngừng suy tàn. Logan và Laura ở lại, còn Wade tìm cách làm lành với Vanessa."
    ],
    "credits": [
-    "Trong lúc chạy chữ: các đoạn hậu trường từ những phim Marvel mà hãng Fox từng làm, như một lời tạm biệt. Không báo trước phim nào.",
-    "Post-credit: Wade mở băng ghi hình của TVA, cho thấy chính Johnny Storm đã nói những lời chửi Cassandra khiến anh bị giết. Cảnh chỉ để gây cười, không báo trước phim nào."
+    {
+     "when": "note",
+     "text": "Trong lúc chạy chữ: các đoạn hậu trường từ những phim Marvel mà hãng Fox từng làm, như một lời tạm biệt. Không báo trước phim nào."
+    },
+    {
+     "when": "post",
+     "text": "Wade mở băng ghi hình của TVA, cho thấy chính Johnny Storm đã nói những lời chửi Cassandra khiến anh bị giết. Cảnh chỉ để gây cười, không báo trước phim nào."
+    }
    ],
    "facts": [
     "Là phim MCU đầu tiên bị dán nhãn R, tức khán giả dưới 17 tuổi phải có người lớn đi kèm ở Mỹ.",
@@ -4467,7 +4592,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Agatha_All_Along_(miniseries)",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+    "https://www.gamesradar.com/entertainment/marvel-tv-shows/does-the-agatha-all-along-finale-have-a-post-credits-scene"
    ],
    "note": null,
    "director": "Jac Schaeffer (showrunner)",
@@ -4660,7 +4786,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/What_If...%3F_season_3",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+    "https://sportskeeda.com/us/shows/are-post-credits-scenes-what-if-season-3-explained"
    ],
    "note": null,
    "director": "Matthew Chauncey (head writer)",
@@ -4823,7 +4950,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Your_Friendly_Neighborhood_Spider-Man_season_1",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+    "https://www.thepopverse.com/tv-your-friendly-neighborhood-spider-man-finale-season-1-post-credits-ending-explained-spoilers/"
    ],
    "note": "Không thuộc Sacred Timeline; số hiệu vũ trụ không được công bố.",
    "director": "Jeff Trammell (head writer)",
@@ -4983,7 +5111,10 @@
     "Sam dụ Ross tới hàng anh đào, nhắc ông nhớ những lần dạo chơi với con gái Betty cho tới khi ông trở lại làm người. Ross từ chức và vào The Raft; Betty tới thăm. Isaiah được minh oan, hiệp ước được thông qua, Sam mời Joaquin vào Avengers."
    ],
    "credits": [
-    "Post-credit: trong tù, Sterns báo cho Sam rằng có những thế giới khác và chúng sắp tới. Câu này báo trước cuộc khủng hoảng đa vũ trụ trong Avengers: Doomsday."
+    {
+     "when": "post",
+     "text": "Trong tù, Sterns báo cho Sam rằng có những thế giới khác và chúng sắp tới. Câu này báo trước cuộc khủng hoảng đa vũ trụ trong Avengers: Doomsday."
+    }
    ],
    "facts": [
     "Harrison Ford thay William Hurt, người đóng Ross từ 2008 và mất năm 2022. Hurt từng biết và háo hức với kế hoạch biến Ross thành Red Hulk.",
@@ -5178,7 +5309,10 @@
     "Fisk bóp chết cảnh sát trưởng Gallo, ban thiết quân luật và nhốt những người chống đối. Matt tập hợp các cảnh sát tử tế và bạn bè ở quán Josie's để kháng cự."
    ],
    "credits": [
-    "Mid-credit: Frank Castle lừa một lính gác để thoát khỏi phòng giam ở Red Hook. Cảnh này dọn đường cho The Punisher: One Last Kill."
+    {
+     "when": "mid",
+     "text": "Frank Castle lừa một lính gác để thoát khỏi phòng giam ở Red Hook. Cảnh này dọn đường cho The Punisher: One Last Kill."
+    }
    ],
    "facts": [
     "Loạt phim được làm lại giữa chừng: ê-kíp cũ bị thay năm 2023, sáu tập đã quay được giữ gần như nguyên và thêm ba tập mới nối với bản Netflix.",
@@ -5342,8 +5476,14 @@
     "Họ định bắt Valentina, nhưng bà ta dẫn họ ra trước báo chí và giới thiệu đây là New Avengers. Yelena ghé tai nhắc rằng từ giờ bà ta nằm trong tay họ."
    ],
    "credits": [
-    "Mid-credit: Alexei cố dụ một khách trong siêu thị mua hộp ngũ cốc in hình New Avengers nhưng không thành. Cảnh gây cười, không báo trước phim nào.",
-    "Post-credit, 14 tháng sau: New Avengers bàn chuyện Sam Wilson kiện họ vì dùng tên Avengers, thì một phi thuyền mang số 4 từ vũ trụ khác bay tới. Cảnh này nối thẳng sang Avengers: Doomsday và giới thiệu Fantastic Four."
+    {
+     "when": "mid",
+     "text": "Alexei cố dụ một khách trong siêu thị mua hộp ngũ cốc in hình New Avengers nhưng không thành. Cảnh gây cười, không báo trước phim nào."
+    },
+    {
+     "when": "post",
+     "text": "14 tháng sau: New Avengers bàn chuyện Sam Wilson kiện họ vì dùng tên Avengers, thì một phi thuyền mang số 4 từ vũ trụ khác bay tới. Cảnh này nối thẳng sang Avengers: Doomsday và giới thiệu Fantastic Four."
+    }
    ],
    "facts": [
     "Dấu sao trong tên phim là lời gài trước cho cú đổi tên: phần chữ cuối phim đổi thành The New Avengers.",
@@ -5501,7 +5641,10 @@
     "Mephisto mời Riri một giao dịch. Cô nhận lời, Natalie sống lại bằng xương thịt, và những vệt đen lan trên tay Riri."
    ],
    "credits": [
-    "Mid-credit: Parker, đã mất áo choàng, tìm tới tiệm của Zelma Stanton xin giúp đỡ về phép thuật. Chưa có phim nào được công bố tiếp nối cảnh này."
+    {
+     "when": "mid",
+     "text": "Parker, đã mất áo choàng, tìm tới tiệm của Zelma Stanton xin giúp đỡ về phép thuật. Chưa có phim nào được công bố tiếp nối cảnh này."
+    }
    ],
    "facts": [
     "Đây là lần đầu Mephisto thật sự xuất hiện trong MCU, sau nhiều năm khán giả đoán già đoán non từ WandaVision.",
@@ -5635,8 +5778,14 @@
     "Sue kiệt sức mà chết. Franklin chạm vào mẹ và bà sống lại. Thế giới mừng năm thứ năm của bộ tứ."
    ],
    "credits": [
-    "Mid-credit, bốn năm sau: Sue đi lấy sách, quay lại thấy một người áo choàng xanh cầm mặt nạ kim loại ở bên Franklin. Đó là Doctor Doom, phản diện của Avengers: Doomsday.",
-    "Post-credit: đoạn mở đầu phim hoạt hình The Fantastic Four: Power Hour chiếu trong thế giới của họ. Chỉ để vui, không báo trước phim nào."
+    {
+     "when": "mid",
+     "text": "Bốn năm sau: Sue đi lấy sách, quay lại thấy một người áo choàng xanh cầm mặt nạ kim loại ở bên Franklin. Đó là Doctor Doom, phản diện của Avengers: Doomsday."
+    },
+    {
+     "when": "post",
+     "text": "Đoạn mở đầu phim hoạt hình The Fantastic Four: Power Hour chiếu trong thế giới của họ. Chỉ để vui, không báo trước phim nào."
+    }
    ],
    "facts": [
     "Số 828 lấy từ ngày sinh của họa sĩ Jack Kirby, đồng tác giả Fantastic Four: 28/8/1917.",
@@ -5755,7 +5904,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Eyes_of_Wakanda",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+    "https://thedirect.com/article/marvel-studios-post-credits-scene-2026"
    ],
    "note": null,
    "director": "Todd Harris (showrunner)",
@@ -5970,7 +6120,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+    "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-zombies-post-credits-scene/"
    ],
    "note": "Infinity Hulk không có lời thoại nên actor để null.",
    "director": "Bryan Andrews (showrunner)",
@@ -6114,7 +6265,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+    "https://comicbookmovie.com/birds-of-prey/wonder-man/does-wonder-man-have-a-post-credits-scene-heres-your-spoiler-free-answer-a226059"
    ],
    "note": null,
    "director": "Andrew Guest (showrunner)",
@@ -6312,7 +6464,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Daredevil:_Born_Again_season_2",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+    "https://www.comicbasics.com/no-post-credits-scene-for-the-daredevil-born-again-season-2-finale-but-season-3-is-already-building-something-bigger/"
    ],
    "note": null,
    "director": "Dario Scardapane (showrunner)",
@@ -6420,7 +6573,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/The_Punisher:_One_Last_Kill",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+    "https://www.gamesradar.com/entertainment/marvel-tv-shows/punisher-one-last-kill-post-credits-scene-explained/"
    ],
    "note": null,
    "director": "Reinaldo Marcus Green",
@@ -6620,9 +6774,18 @@
     "Apocalypse hồi sinh Gambit làm tay sai rồi chiếm lấy thân xác anh. Rogue xin sức mạnh của Celestial để cứu Gambit và nhốt Apocalypse vào pha lê. Nightcrawler âm thầm đổi mạng mình cho cô."
    ],
    "credits": [
-    "Mùa 1, mid-credit tập cuối: Apocalypse tìm thấy lá bài của Gambit ở Genosha, báo trước việc anh bị hồi sinh ở mùa 2.",
-    "Mùa 2, mid-credit tập 4: Wolverine nhận hồ sơ Weapon X từ Captain America và Black Widow, dẫn vào nhiệm vụ ở tập 5.",
-    "Mùa 2, mid-credit tập cuối: Mystique bắn Valerie Cooper rồi giả dạng bà, còn Graydon Creed đắc cử tổng thống Mỹ. Cảnh mở hướng cho mùa 3."
+    {
+     "when": "mid",
+     "text": "Mùa 1, mid-credit tập cuối: Apocalypse tìm thấy lá bài của Gambit ở Genosha, báo trước việc anh bị hồi sinh ở mùa 2."
+    },
+    {
+     "when": "mid",
+     "text": "Mùa 2, mid-credit tập 4: Wolverine nhận hồ sơ Weapon X từ Captain America và Black Widow, dẫn vào nhiệm vụ ở tập 5."
+    },
+    {
+     "when": "mid",
+     "text": "Mùa 2, mid-credit tập cuối: Mystique bắn Valerie Cooper rồi giả dạng bà, còn Graydon Creed đắc cử tổng thống Mỹ. Cảnh mở hướng cho mùa 3."
+    }
    ],
    "facts": [
     "Phim nối tiếp loạt hoạt hình X-Men 1992–1997 và mời lại nhiều giọng lồng tiếng gốc như Cal Dodd, Lenore Zann.",
@@ -6824,9 +6987,18 @@
     "Peter được cứu sống, Jean rời thành phố, Damage Control bị điều tra. Cậu hứa thôi gánh mọi thứ một mình và bắt tay làm quen lại với Ned."
    ],
    "credits": [
-    "Post-credit bản chiếu rạp: ứng dụng Spidey Tracker của Ned báo Spider-Man đang ở ngoài Trái Đất. Phim không nói rõ cảnh này dẫn tới đâu.",
-    "Mid-credit bản mở rộng (4/12/2026): Metzger trốn khỏi New York, mang theo con chip ức chế của Peter. Chưa rõ báo trước phim nào.",
-    "Post-credit bản mở rộng: Doctor Strange bước ra từ một tấm gương, báo đa vũ trụ đang sụp đổ và có kẻ đang săn những người đủ mạnh để cản hắn. Cảnh dẫn thẳng vào Avengers: Doomsday."
+    {
+     "when": "post",
+     "text": "Post-credit bản chiếu rạp: ứng dụng Spidey Tracker của Ned báo Spider-Man đang ở ngoài Trái Đất. Phim không nói rõ cảnh này dẫn tới đâu."
+    },
+    {
+     "when": "mid",
+     "text": "Mid-credit bản mở rộng (4/12/2026): Metzger trốn khỏi New York, mang theo con chip ức chế của Peter. Chưa rõ báo trước phim nào."
+    },
+    {
+     "when": "post",
+     "text": "Post-credit bản mở rộng: Doctor Strange bước ra từ một tấm gương, báo đa vũ trụ đang sụp đổ và có kẻ đang săn những người đủ mạnh để cản hắn. Cảnh dẫn thẳng vào Avengers: Doomsday."
+    }
    ],
    "facts": [
     "Sadie Sink giữ kín vai Jean Grey suốt nhiều tháng; đây là lần đầu Jean Grey xuất hiện trong dòng chính của MCU.",
@@ -7038,8 +7210,14 @@
     "Vision nhốt Ultron trong một sitcom và nói chuyện với hắn về nỗi đau mất người thân cho tới khi hắn dừng tay. Billy tới, hai anh em cứu Vision, và cả ba cha con cùng về Eastview."
    ],
    "credits": [
-    "Mid-credit 1: Ultron lén giữ ổ dữ liệu của Jocasta, để ngỏ khả năng cô trở lại. Chưa có phim nào được công bố tiếp nối.",
-    "Mid-credit 2: một kẻ trùm đầu đánh thức Wanda dưới núi Wundagore để lấy sức mạnh của cô. Ê-kíp xác nhận đó là Doctor Doom, báo trước Avengers: Doomsday."
+    {
+     "when": "mid",
+     "text": "Ultron lén giữ ổ dữ liệu của Jocasta, để ngỏ khả năng cô trở lại. Chưa có phim nào được công bố tiếp nối."
+    },
+    {
+     "when": "mid",
+     "text": "Một kẻ trùm đầu đánh thức Wanda dưới núi Wundagore để lấy sức mạnh của cô. Ê-kíp xác nhận đó là Doctor Doom, báo trước Avengers: Doomsday."
+    }
    ],
    "facts": [
     "Đây là phần cuối của bộ ba bắt đầu từ WandaVision và Agatha All Along.",
@@ -7053,7 +7231,7 @@
    "title": "Avengers: Doomsday",
    "type": "film",
    "release": "2026-12-18",
-   "status": "upcoming",
+   "status": "released",
    "saga": "Multiverse Saga",
    "phase": 6,
    "group": "MCU",
@@ -7061,49 +7239,49 @@
    "setIn": "2028 (14 tháng sau Thunderbolts*)",
    "order": 2028.7,
    "synopsis": "Đa vũ trụ đang sụp đổ và các thế giới lao vào nhau. Anh hùng từ ba vũ trụ buộc phải gặp nhau: Avengers, Wakanda và New Avengers của Earth-616, Fantastic Four của Earth-828, cùng X-Men của Earth-10005. Đối thủ chung của họ là Doctor Doom.",
-   "ending": null,
+   "ending": "Hai vũ trụ cuối cùng va vào nhau. Doom dùng World Heart và hiến tế James để hoàn tất nghi lễ, tạo ra một thế giới mới gồm những người bị hắn bắt, với cuộc đời và ký ức khác. Hắn cai trị với danh xưng God Emperor, có Fantastic Four phục vụ. Steve Rogers vẫn nhớ đời cũ và bị ép làm đấu sĩ. Một phi thuyền nhỏ rơi xuống, chở một Tony Stark của Earth-1438.",
    "cast": [
     {
      "c": "doctor-doom",
      "actor": "Robert Downey Jr.",
      "kind": "villain",
-     "role": "Người cai trị Latveria trên Earth-828, vừa là thiên tài khoa học vừa là phù thủy."
+     "role": "Giả vờ giúp Reed nhưng chính là kẻ phá sập đa vũ trụ, rồi thành God Emperor của thế giới mới."
     },
     {
      "c": "captain-america",
      "actor": "Chris Evans",
      "kind": "hero",
-     "role": "Steve Rogers trở lại sau cuộc sống bên Peggy."
+     "role": "Sống cùng Peggy trên Earth-828, đứng ra hòa giải các vũ trụ. Cuối phim bị Doom ép làm đấu sĩ."
     },
     {
      "c": "thor",
      "actor": "Chris Hemsworth",
      "kind": "hero",
-     "role": "Trở lại phong thái chiến binh, mang theo con gái nuôi Love."
+     "role": "Đi tìm Loki, nhận Odinforce và suýt thắng Doom trước khi bị giết."
     },
     {
      "c": "falcon",
      "actor": "Anthony Mackie",
      "kind": "hero",
-     "role": "Captain America của đội Avengers mới do anh lập."
+     "role": "Captain America, dẫn dắt đội Avengers của Earth-616."
     },
     {
      "c": "yelena-belova",
      "actor": "Florence Pugh",
      "kind": "hero",
-     "role": "Thành viên New Avengers, được Kevin Feige gọi là điểm tựa của phim."
+     "role": "Dẫn đầu New Avengers, đội đối thủ của nhóm Sam."
     },
     {
      "c": "mister-fantastic",
      "actor": "Pedro Pascal",
      "kind": "hero",
-     "role": "Từng là bạn thân của Doom thời đại học trên Earth-828."
+     "role": "Nghĩ ra kế hoạch pháo plasma và tin nhầm bạn cũ là Doom. Cuối phim phục vụ Doom."
     },
     {
      "c": "invisible-woman",
      "actor": "Vanessa Kirby",
      "kind": "hero",
-     "role": "Cảnh giác với Doom hơn chồng mình."
+     "role": "Cùng Namor phá khẩu pháo ở Earth-616. Cuối phim phục vụ Doom."
     },
     {
      "c": "shuri",
@@ -7121,19 +7299,19 @@
      "c": "loki-tva",
      "actor": "Tom Hiddleston",
      "kind": "ally",
-     "role": "Người canh giữ đa vũ trụ ở nơi tận cùng thời gian."
+     "role": "Người giữ đa vũ trụ ở nơi tận cùng thời gian; bị Doom rút World Heart và chết."
     },
     {
      "c": "professor-x",
      "actor": "Patrick Stewart",
      "kind": "hero",
-     "role": "Người sáng lập X-Men của Earth-10005."
+     "role": "Người sáng lập X-Men của Earth-10005. Vai diễn cuối cùng của Patrick Stewart."
     },
     {
      "c": "magneto",
      "actor": "Ian McKellen",
      "kind": "hero",
-     "role": "Đứng cùng X-Men của Earth-10005."
+     "role": "Kích nổ bom phản vật chất, hủy diệt Earth-1127."
     },
     {
      "c": "human-torch",
@@ -7149,13 +7327,13 @@
     },
     {
      "c": "franklin-richards",
-     "actor": null,
+     "actor": "Freddie Morrison",
      "kind": "ally",
-     "role": "Con trai của Reed và Sue, người từng được Doom tìm tới."
+     "role": "Con trai của Reed và Sue, có siêu năng lực."
     },
     {
      "c": "herbie",
-     "actor": null,
+     "actor": "Matthew Wood (giọng)",
      "kind": "ally",
      "role": "Robot giúp việc của nhà Fantastic Four."
     },
@@ -7163,7 +7341,7 @@
      "c": "ant-man",
      "actor": "Paul Rudd",
      "kind": "hero",
-     "role": "Scott Lang, một trong các Avengers trở lại."
+     "role": "Hy sinh để phá khẩu pháo ở Earth-828."
     },
     {
      "c": "cassie-lang",
@@ -7175,7 +7353,7 @@
      "c": "winter-soldier",
      "actor": "Sebastian Stan",
      "kind": "hero",
-     "role": "Bucky Barnes, thành viên New Avengers và bạn cũ của Sam."
+     "role": "Bucky Barnes, người dẫn dắt New Avengers trên thực tế."
     },
     {
      "c": "red-guardian",
@@ -7217,7 +7395,7 @@
      "c": "namor",
      "actor": "Tenoch Huerta Mejía",
      "kind": "ally",
-     "role": "Vua Talokan, đồng minh của Wakanda."
+     "role": "Cùng Sue Storm phá khẩu pháo ở Earth-616."
     },
     {
      "c": "namora",
@@ -7235,7 +7413,7 @@
      "c": "cyclops",
      "actor": "James Marsden",
      "kind": "hero",
-     "role": "Đội trưởng X-Men của Earth-10005."
+     "role": "Thủ lĩnh X-Men của Earth-10005; hy sinh để những người khác kịp thoát."
     },
     {
      "c": "beast",
@@ -7259,7 +7437,7 @@
      "c": "gambit",
      "actor": "Channing Tatum",
      "kind": "hero",
-     "role": "Mutant ném bài mang năng lượng, trở lại từ Void."
+     "role": "Mutant ném bài mang năng lượng, thành viên X-Men của Earth-10005."
     },
     {
      "c": "kate-bishop",
@@ -7277,13 +7455,13 @@
      "c": "peggy-carter",
      "actor": "Hayley Atwell",
      "kind": "ally",
-     "role": "Vợ của Steve Rogers ở dòng đời anh chọn."
+     "role": "Vợ của Steve, bị Doom bắt cùng con trai."
     },
     {
      "c": "james-rogers",
      "actor": "Wesley Holloway",
      "kind": "ally",
-     "role": "Con trai của Steve và Peggy."
+     "role": "Con trai của Steve và Peggy, bị Doom hiến tế trong nghi lễ."
     },
     {
      "c": "love",
@@ -7296,6 +7474,102 @@
      "actor": "Owen Wilson",
      "kind": "ally",
      "role": "Người của TVA và bạn của Loki."
+    },
+    {
+     "c": "wolverine-fox",
+     "actor": "Hugh Jackman",
+     "kind": "hero",
+     "role": "Thành viên X-Men của Earth-10005, được cử mang bom sang Earth-1127. Nguồn không nói rõ đây là Logan nào."
+    },
+    {
+     "c": "deadpool",
+     "actor": "Ryan Reynolds",
+     "kind": "hero",
+     "role": "Thành viên X-Men của Earth-10005, đi cùng Logan trong nhiệm vụ đặt bom."
+    },
+    {
+     "c": "spider-man-1127",
+     "actor": "Tobey Maguire",
+     "kind": "hero",
+     "role": "Người bảo vệ Earth-1127; chặn được Logan và Wade nhưng vẫn mất vũ trụ của mình."
+    },
+    {
+     "c": "scarlet-witch",
+     "actor": "Elizabeth Olsen",
+     "kind": "ally",
+     "role": "Bị Doom giam và chiếm phép thuật."
+    },
+    {
+     "c": "iron-man-1438",
+     "actor": "Robert Downey Jr.",
+     "kind": "ally",
+     "role": "Rơi xuống thế giới mới của Doom ở cảnh cuối phim."
+    },
+    {
+     "c": "haazareth",
+     "actor": "Josie Pocock, Katya Hazel Boirand, Kendal Olivia Barrett",
+     "kind": "villain",
+     "role": "Ba phù thủy của Doom, áp đảo nhóm anh hùng ở Earth-616."
+    },
+    {
+     "c": "valeria-von-doom",
+     "actor": "Sandra Hüller",
+     "kind": "cameo",
+     "role": "Vợ đã mất của Doom."
+    },
+    {
+     "c": "malachi-von-doom",
+     "actor": "Jax James",
+     "kind": "cameo",
+     "role": "Con trai đã mất của Doom."
+    },
+    {
+     "c": "odin",
+     "actor": "Anthony Hopkins (giọng)",
+     "kind": "cameo",
+     "role": "Đáp lời cầu xin của Thor và trao Odinforce."
+    },
+    {
+     "c": "congressman-gary",
+     "actor": "Wendell Pierce",
+     "kind": "cameo",
+     "role": "Nghị sĩ Mỹ trở lại."
+    },
+    {
+     "c": "hulk",
+     "actor": "Mark Ruffalo",
+     "kind": "cameo",
+     "role": "Xuất hiện trong bộ sưu tập của Doom, diễn viên không được ghi tên."
+    },
+    {
+     "c": "doctor-strange",
+     "actor": "Benedict Cumberbatch",
+     "kind": "cameo",
+     "role": "Xuất hiện trong bộ sưu tập của Doom, diễn viên không được ghi tên."
+    },
+    {
+     "c": "wong",
+     "actor": "Benedict Wong",
+     "kind": "cameo",
+     "role": "Xuất hiện trong bộ sưu tập của Doom, diễn viên không được ghi tên."
+    },
+    {
+     "c": "captain-marvel",
+     "actor": "Brie Larson",
+     "kind": "cameo",
+     "role": "Xuất hiện trong bộ sưu tập của Doom, diễn viên không được ghi tên."
+    },
+    {
+     "c": "monica-rambeau",
+     "actor": "Teyonah Parris",
+     "kind": "cameo",
+     "role": "Xuất hiện trong bộ sưu tập của Doom, diễn viên không được ghi tên."
+    },
+    {
+     "c": "spider-man",
+     "actor": "Tom Holland",
+     "kind": "cameo",
+     "role": "Xuất hiện trong bộ sưu tập của Doom, diễn viên không được ghi tên."
     }
    ],
    "links": [
@@ -7412,18 +7686,41 @@
     "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
     "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
     "https://www.marvel.com/movies/avengers-doomsday",
-    "https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore"
+    "https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore",
+    "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-post-credits-scenes-spoilers-surprise-comic-book-and-secret-wars-connection-explained-a231553",
+    "https://dexerto.com/uncategorized/avengers-doomsday-post-credit-scenes-explained-secret-wars-link-not-everyone-gets-to-see-3438009"
    ],
-   "note": "Chưa chiếu rộng rãi (ra rạp Mỹ 18/12/2026, công chiếu ra mắt 14/12). Chỉ dùng thông tin chính thức, không gồm nội dung rò rỉ. Robert Downey Jr. đóng Doom, và Kevin Feige nói Doom không phải biến thể của Tony Stark.",
+   "note": "Nội dung theo Wikipedia. Các nguồn tả bối cảnh cảnh credit khác nhau: có nơi ghi Greenland, có nơi chỉ tả một vùng đất kiểu Savage Land.",
    "director": "Anthony và Joe Russo",
    "runtime": "150 phút",
-   "plot": [],
-   "credits": [],
+   "plot": [
+    "Các vũ trụ lần lượt va vào nhau. Earth-10005 của X-Men và Earth-1127, nơi một Peter Parker bảo vệ, lao vào chiến tranh. Scott Summers cử Logan và Wade Wilson mang bom phản vật chất sang; Peter chặn được họ, nhưng Magneto kích nổ quả bom và xóa sổ Earth-1127.",
+    "Chỉ còn ba vũ trụ: 10005, 828 và 616. Trên Earth-828, Reed Richards nhờ Doctor Doom giúp đặt ở mỗi Trái Đất một khẩu pháo plasma để giữ chúng khỏi va nhau.",
+    "Họ phát hiện Steve Rogers và Peggy Carter đang sống trên Earth-828, được một Loki đưa tới để trốn TVA. Steve để vợ và con trai James ở lại, đi cùng Reed và Doom thuyết phục Avengers của Sam Wilson và New Avengers của Yelena.",
+    "Ba nhóm đi đặt pháo. X-Men còn sống trên Earth-10005 đồng ý giúp sau một trận ẩu đả. Trong lúc đó, Thor và Steve tới nơi tận cùng thời gian và thấy Loki đã chết, World Heart bị lấy mất, TVA tan hoang.",
+    "Hóa ra chính Doom gây ra sự sụp đổ. Vợ con ông chết trong một tai nạn dường như do Steve và Peggy tới Earth-828, và ông muốn làm nghi lễ viết lại thực tại.",
+    "Bị lộ, Doom chiếm hai khẩu pháo và chĩa vào Earth-10005. Sue Storm cùng Namor phá khẩu ở Earth-616; Scott Lang hy sinh để phá khẩu ở Earth-828. Doom thả Sentinel giết nhiều X-Men rồi hủy diệt Earth-10005. Scott Summers hy sinh để những người khác kịp thoát.",
+    "Doom bắt Peggy và James. Một nhóm anh hùng cố trì hoãn cú va cuối cùng ở Earth-616, nhóm kia đánh vào pháo đài của Doom để giành lại World Heart. Ở đó Doom giam nhiều người hắn thu thập, trong đó có Wanda, người bị hắn chiếm phép thuật.",
+    "Thor cầu xin cha và nhận được Odinforce. Anh suýt thắng, nhưng khựng lại khi gỡ mặt nạ Doom và thấy gương mặt giống Tony Stark, rồi bị giết. Steve không còn nhấc nổi Mjolnir. Ở Earth-616, các phù thủy Haazareth áp đảo nhóm còn lại."
+   ],
+   "credits": [
+    {
+     "when": "note",
+     "text": "Giữa phần chữ có ảnh và dòng tưởng niệm Patrick Stewart, không phải một cảnh phim."
+    },
+    {
+     "when": "post",
+     "text": "Các Red Hulk cưỡi khủng long trên Battleworld, báo trước Avengers: Secret Wars. Lúc đầu chỉ chiếu ở suất Infinity Vision, từ 21/12/2026 có ở mọi suất."
+    }
+   ],
    "facts": [
-    "Kevin Feige khẳng định Doctor Doom của Robert Downey Jr. không phải một biến thể của Tony Stark.",
+    "Kevin Feige khẳng định Doctor Doom của Robert Downey Jr. không phải một biến thể của Tony Stark. Downey còn đóng thêm một Stark của Earth-1438.",
     "Phim thay cho kế hoạch cũ mang tên Avengers: The Kang Dynasty.",
-    "Dàn diễn viên được công bố qua buổi phát trực tiếp dài hơn năm tiếng, lần lượt hiện tên trên từng chiếc ghế.",
-    "Phần tiếp theo trực tiếp là Avengers: Secret Wars, dự kiến ra rạp tháng 12/2027."
+    "Đây là lần cuối Patrick Stewart xuất hiện trên màn ảnh; ông mất tháng 10/2026.",
+    "Joseph Culp, người đóng Doctor Doom trong bản Fantastic Four 1994 không phát hành, đóng một trợ lý nghị viện.",
+    "Mark Ruffalo, Benedict Cumberbatch, Benedict Wong, Brie Larson, Teyonah Parris và Tom Holland xuất hiện trong bộ sưu tập của Doom mà không được ghi tên.",
+    "Cảnh sau credit lúc đầu chỉ có ở suất Infinity Vision. Khán giả phản đối, nên từ 21/12/2026 mọi suất chiếu đều có.",
+    "Phần tiếp theo trực tiếp là Avengers: Secret Wars, dự kiến ra rạp ngày 17/12/2027."
    ]
   },
   {
@@ -7435,23 +7732,23 @@
    "saga": "Multiverse Saga",
    "phase": 6,
    "group": "MCU",
-   "universe": null,
-   "setIn": "Chưa công bố",
+   "universe": "battleworld",
+   "setIn": "Battleworld, sau Avengers: Doomsday",
    "order": null,
-   "synopsis": "Phần tiếp theo trực tiếp của Avengers: Doomsday và là phim khép lại Multiverse Saga. Anh em Russo tiếp tục đạo diễn, Robert Downey Jr. trở lại vai Doctor Doom. Nội dung chưa được công bố; phim bắt đầu quay cuối năm 2026.",
+   "synopsis": "Sau khi đa vũ trụ sụp đổ, Doctor Doom cai trị Battleworld, một hành tinh chắp vá gồm những người hắn thu thập từ khắp nơi, với danh xưng God Emperor. Steve Rogers, một trong số ít người còn nhớ đời cũ, phải làm đấu sĩ tên Nomad. Phim nối thẳng Avengers: Doomsday và khép lại Multiverse Saga.",
    "ending": null,
    "cast": [
     {
      "c": "doctor-doom",
      "actor": "Robert Downey Jr.",
      "kind": "villain",
-     "role": "Trở lại sau Doomsday; chi tiết chưa công bố."
+     "role": "God Emperor Doom, kẻ tạo ra và cai trị Battleworld."
     },
     {
      "c": "captain-america",
      "actor": "Chris Evans",
      "kind": "hero",
-     "role": "Có trong danh sách diễn viên; chi tiết chưa công bố."
+     "role": "Đấu sĩ mang tên Nomad ở vùng Helios, còn giữ ký ức đời cũ."
     },
     {
      "c": "falcon",
@@ -7463,7 +7760,7 @@
      "c": "mister-fantastic",
      "actor": "Pedro Pascal",
      "kind": "hero",
-     "role": "Reed Richards có trong danh sách diễn viên."
+     "role": "Quan chức cấp cao trong triều đình của Doom trên Battleworld."
     },
     {
      "c": "yelena-belova",
@@ -7505,19 +7802,19 @@
      "c": "invisible-woman",
      "actor": "Vanessa Kirby",
      "kind": "hero",
-     "role": "Sue Storm của Earth-828; chi tiết vai chưa công bố."
+     "role": "Quan chức cấp cao trong triều đình của Doom trên Battleworld; mặc đồ đen gợi nhớ nhân cách Malice trong truyện tranh."
     },
     {
      "c": "the-thing",
      "actor": "Ebon Moss-Bachrach",
      "kind": "hero",
-     "role": "Ben Grimm của Earth-828; chi tiết vai chưa công bố."
+     "role": "Quan chức cấp cao trong triều đình của Doom trên Battleworld; lớp đá đã chuyển đen, phát sáng như dung nham."
     },
     {
      "c": "human-torch",
      "actor": "Joseph Quinn",
      "kind": "hero",
-     "role": "Johnny Storm của Earth-828; chi tiết vai chưa công bố."
+     "role": "Quan chức cấp cao trong triều đình của Doom trên Battleworld; thân thể phủ lửa đen."
     },
     {
      "c": "shang-chi",
@@ -7536,6 +7833,18 @@
      "actor": "Hayley Atwell",
      "kind": "ally",
      "role": "Có tên trong dàn diễn viên; chi tiết vai chưa công bố."
+    },
+    {
+     "c": "iron-man-1438",
+     "actor": "Robert Downey Jr.",
+     "kind": "ally",
+     "role": "Stark của Earth-1438, rơi xuống Battleworld ở cuối Doomsday; dự kiến trở lại."
+    },
+    {
+     "c": "spider-man",
+     "actor": "Tom Holland",
+     "kind": "hero",
+     "role": "Có trong danh sách diễn viên; chi tiết vai chưa công bố."
     }
    ],
    "links": [
@@ -7584,9 +7893,11 @@
    "director": "Anthony và Joe Russo",
    "runtime": null,
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
-    "Đây là phim khép lại Multiverse Saga, dự kiến ra rạp ngày 17/12/2027.",
+    "Đây là phim khép lại Multiverse Saga và là phim thứ 40 của MCU, dự kiến ra rạp ngày 17/12/2027.",
+    "Một phần cảnh đã quay cùng Doomsday; phần chính dự kiến quay từ tháng 1 đến tháng 4/2027 tại Pinewood (Anh) và Tây Ban Nha.",
+    "Kịch bản của Michael Waldron, Stephen McFeely, Chris McKenna và Erik Sommers.",
     "Kevin Feige nói câu chuyện sẽ thiết lập lại thế giới Marvel thành một dòng thời gian gọn hơn, mở đường cho đội X-Men mới.",
     "Tên phim và ý tưởng lấy từ truyện tranh Secret Wars (2015), trong đó các vũ trụ va nhau tới khi chỉ còn một thế giới chắp vá.",
     "Noah Jupe đã được công bố tham gia nhưng vai của anh chưa được tiết lộ."
@@ -7604,14 +7915,14 @@
    "universe": "yfnsm-universe",
    "setIn": "Dòng thời gian khác",
    "order": 2016.9,
-   "synopsis": "Peter Parker tiếp tục làm Spider-Man ở dòng thời gian mà Norman Osborn từng là người đỡ đầu cậu. Mùa hai gồm mười tập, xoay quanh thế đối đầu ngày càng căng giữa Peter với Norman và Harry. Symbiote, kẻ tạo ra Venom, cùng Gwen Stacy và nhiều phản diện mới bước vào cuộc.",
+   "synopsis": "Peter Parker vào năm hai trung học và gắn bó với symbiote Venom. Cùng lúc, Lonnie, Harry, Nico và Gwen mỗi người đều biến đổi theo cách riêng. Mùa hai gồm mười tập, ở dòng thời gian mà Norman Osborn từng là người đỡ đầu Peter.",
    "ending": null,
    "cast": [
     {
      "c": "spider-man-yfn",
      "actor": "Hudson Thames",
      "kind": "hero",
-     "role": "Tiếp tục làm Spider-Man sau khi rạn nứt với Norman."
+     "role": "Vào năm hai trung học và gắn bó với symbiote Venom."
     },
     {
      "c": "norman-osborn-yfn",
@@ -7657,7 +7968,7 @@
     },
     {
      "c": "gwen-stacy-yfn",
-     "actor": null,
+     "actor": "Dalila Bela",
      "kind": "hero",
      "role": "Ghost-Spider, anh hùng mới bước vào cuộc sống của Peter."
     },
@@ -7672,6 +7983,48 @@
      "actor": null,
      "kind": "villain",
      "role": "Một trong những phản diện trở lại từ mùa một."
+    },
+    {
+     "c": "pearl-pangan-yfn",
+     "actor": "Cathy Ang",
+     "kind": "ally",
+     "role": "Bạn học mà Peter từng thầm thích, người yêu cũ của Lonnie."
+    },
+    {
+     "c": "asha-yfn",
+     "actor": "Erica Luttrell",
+     "kind": "ally",
+     "role": "Cựu thực tập sinh Oscorp, nay ở W.E.B."
+    },
+    {
+     "c": "bulldozer-yfn",
+     "actor": "Ettore Ewen",
+     "kind": "villain",
+     "role": "Thành viên băng 110th Street."
+    },
+    {
+     "c": "lizard-yfn",
+     "actor": null,
+     "kind": "villain",
+     "role": "Phản diện mới của mùa hai; diễn viên lồng tiếng chưa công bố."
+    },
+    {
+     "c": "rhino-yfn",
+     "actor": null,
+     "kind": "villain",
+     "role": "Phản diện mới của mùa hai; diễn viên lồng tiếng chưa công bố."
+    },
+    {
+     "c": "shocker-yfn",
+     "actor": null,
+     "kind": "villain",
+     "role": "Phản diện mới của mùa hai; diễn viên lồng tiếng chưa công bố."
+    },
+    {
+     "c": "electro-yfn",
+     "actor": null,
+     "kind": "villain",
+     "role": "Phản diện mới của mùa hai; diễn viên lồng tiếng chưa công bố."
     }
    ],
    "links": [
@@ -7696,12 +8049,13 @@
    "director": "Jeff Trammell (head writer)",
    "runtime": "10 tập",
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
-    "Ra mắt ngày 13/1/2027; mùa ba cũng đã được xác nhận.",
+    "Ra mắt ngày 13/1/2027; mùa ba và mùa bốn đang được phát triển.",
     "Josh Keaton, người lồng tiếng cha của Peter ở mùa một, nay lồng thêm Eddie Brock.",
     "Daredevil sẽ đổi sang bộ đồ đỏ quen thuộc.",
-    "Các phản diện đã công bố gồm Venom, Lizard, Rhino, Shocker, Electro, Chameleon và Scorpion."
+    "Lizard, Rhino, Shocker và Electro lần đầu xuất hiện trong mùa này.",
+    "Christopher Daniel Barnes và Miki Yamashita cũng tham gia lồng tiếng; vai của họ chưa công bố."
    ]
   },
   {
@@ -7844,7 +8198,7 @@
    "director": "Dario Scardapane (showrunner)",
    "runtime": "8 tập",
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Đây là mùa cuối của Daredevil: Born Again, dự kiến tháng 3/2027.",
     "Showrunner Dario Scardapane rời dự án tháng 9/2026, khi phim đang làm hậu kỳ.",
@@ -7895,11 +8249,82 @@
    "director": "Bryan Andrews (biên kịch Jennifer Muro)",
    "runtime": "2 tập",
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Dự kiến lên Disney+ tháng 10/2027.",
     "Hai phần tiếp theo đã có tên: The Fist of Khonshu (2028) và The Last Guardian (2029).",
     "Dàn lồng tiếng chưa được công bố."
+   ]
+  },
+  {
+   "id": "marvel-zombies-the-fist-of-khonshu",
+   "title": "Marvel Zombies: The Fist of Khonshu",
+   "type": "special",
+   "release": null,
+   "status": "upcoming",
+   "saga": null,
+   "phase": 7,
+   "group": "MCU",
+   "universe": "zombie-universe",
+   "setIn": "Chưa công bố",
+   "order": null,
+   "synopsis": "Phần đặc biệt hai tập tiếp nối Marvel Zombies, dự kiến ra mắt quanh Halloween 2028 trên Disney+. Nội dung chưa được công bố.",
+   "ending": null,
+   "cast": [],
+   "links": [
+    {
+     "to": "marvel-zombies-the-winter-soldier",
+     "type": "sequel",
+     "strength": "must",
+     "why": "Marvel Zombies: The Winter Soldier là phần đặc biệt ra trước trong loạt ba phần kể tiếp Marvel Zombies. Marvel Zombies: The Fist of Khonshu là phần kế tiếp theo lịch đã công bố."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)"
+   ],
+   "note": "Mới công bố tháng 10/2026; chưa có ngày cụ thể và dàn lồng tiếng nên để trống.",
+   "director": "Jennifer Muro (biên kịch chính)",
+   "runtime": "2 tập",
+   "plot": [],
+   "credits": null,
+   "facts": [
+    "Dự kiến ra mắt quanh Halloween 2028, thuộc Phase Seven.",
+    "Trong Marvel Zombies, Fist of Khonshu là Eric Brooks (Blade Knight). Anh có phải nhân vật chính của phần này hay không: chưa xác minh được."
+   ]
+  },
+  {
+   "id": "marvel-zombies-the-last-guardian",
+   "title": "Marvel Zombies: The Last Guardian",
+   "type": "special",
+   "release": null,
+   "status": "upcoming",
+   "saga": null,
+   "phase": 7,
+   "group": "MCU",
+   "universe": "zombie-universe",
+   "setIn": "Chưa công bố",
+   "order": null,
+   "synopsis": "Phần đặc biệt hai tập tiếp nối Marvel Zombies, dự kiến ra mắt quanh Halloween 2029 trên Disney+. Nội dung chưa được công bố.",
+   "ending": null,
+   "cast": [],
+   "links": [
+    {
+     "to": "marvel-zombies-the-fist-of-khonshu",
+     "type": "sequel",
+     "strength": "must",
+     "why": "Marvel Zombies: The Fist of Khonshu là phần đặc biệt ra trước trong loạt ba phần kể tiếp Marvel Zombies. Marvel Zombies: The Last Guardian là phần kế tiếp theo lịch đã công bố."
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Marvel_Zombies_(TV_series)"
+   ],
+   "note": "Mới công bố tháng 10/2026; chưa có ngày cụ thể và dàn lồng tiếng nên để trống.",
+   "director": "Jennifer Muro (biên kịch chính)",
+   "runtime": "2 tập",
+   "plot": [],
+   "credits": null,
+   "facts": [
+    "Dự kiến ra mắt quanh Halloween 2029, thuộc Phase Seven."
    ]
   },
   {
@@ -7989,7 +8414,7 @@
    "director": "Jake Schreier",
    "runtime": null,
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Là phim mở màn “The Mutant Saga”, giai đoạn mới của MCU sau Multiverse Saga.",
     "Dàn diễn viên được công bố tại sự kiện D23 ngày 14/8/2026.",
@@ -8039,7 +8464,7 @@
    "director": "Shawn Levy (biên kịch Jonathan Tropper)",
    "runtime": null,
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Dự kiến ra rạp ngày 28/7/2028, quay ở New York trong năm 2027.",
     "Marvel lấy lại quyền làm phim Ghost Rider từ Sony vào năm 2013.",
@@ -8101,7 +8526,7 @@
    "director": "Ryan Coogler",
    "runtime": null,
    "plot": [],
-   "credits": [],
+   "credits": null,
    "facts": [
     "Dự kiến ra rạp ngày 15/12/2028.",
     "Ryan Coogler cho biết muốn quay bằng phim nhựa khổ lớn.",
@@ -9823,11 +10248,11 @@
    "id": "doctor-doom",
    "name": "Victor von Doom / Doctor Doom",
    "universe": "earth-828",
-   "bio": "Nhà cai trị Latveria, vừa là nhà khoa học vừa là phù thủy. Phản diện chính của Doomsday và Secret Wars.",
+   "bio": "Nhà cai trị Latveria, vừa là nhà khoa học vừa là phù thủy. Kẻ phá sập đa vũ trụ trong Doomsday rồi thành God Emperor của Battleworld.",
    "variantOf": null,
-   "origin": "Trên Earth-828, Victor von Doom là bạn cũ thời đại học của Reed Richards và nay cai trị đất nước Latveria. Ông xuất hiện lần đầu ở cảnh giữa credit của The Fantastic Four: First Steps, bên cạnh bé Franklin.",
+   "origin": "Trên Earth-828, Victor von Doom là bạn cũ thời đại học của Reed Richards và nay cai trị đất nước Latveria. Ông xuất hiện lần đầu ở cảnh giữa credit của The Fantastic Four: First Steps, bên cạnh bé Franklin. Sau khi mất vợ con, ông rút World Heart khỏi Loki để làm đa vũ trụ sụp đổ, rồi dựng lại thực tại theo ý mình trong Avengers: Doomsday.",
    "powers": "Ông kết hợp khoa học, công nghệ áo giáp và phép thuật.",
-   "family": "Ông từng là bạn thân của Reed Richards thời đại học.",
+   "family": "Vợ là Valeria, con trai là Malachi, cả hai chết trong một tai nạn. Ông từng là bạn thân của Reed Richards thời đại học.",
    "comics": "Ra mắt trong The Fantastic Four #5 (1962) của Stan Lee và Jack Kirby."
   },
   {
@@ -10332,6 +10757,92 @@
    "origin": "Bastion là sinh thể lai người máy do Nimrod tạo ra và là phản diện của mùa 1 X-Men '97. Anh dựng chương trình Prime Sentinel nhằm diệt mutant.",
    "powers": "Anh là sinh thể lai giữa người và máy.",
    "comics": "Ra mắt trong X-Men (vol. 2) #52 (1996) và xuất hiện đầy đủ trong The Uncanny X-Men #333 (1996) của Scott Lobdell và Pascual Ferry."
+  },
+  {
+   "id": "iron-man-1438",
+   "name": "Tony Stark (Earth-1438)",
+   "universe": "earth-1438",
+   "bio": "Biến thể của Tony Stark, người sống sót khi Earth-1438 bị hủy.",
+   "variantOf": "iron-man",
+   "origin": "Stark này thoát khỏi một incursion phá hủy Earth-1438 trên phi thuyền Stark Solutions. Ở cuối Avengers: Doomsday, tàu của ông rơi xuống thế giới mới của Doom."
+  },
+  {
+   "id": "spider-man-1127",
+   "name": "Peter Parker / Spider-Man (Earth-1127)",
+   "universe": "earth-1127",
+   "bio": "Người Nhện bảo vệ Earth-1127, do Tobey Maguire đóng.",
+   "variantOf": "spider-man",
+   "origin": "Peter Parker này có năng lực sau khi bị nhện phóng xạ cắn. Trong Avengers: Doomsday, anh chặn Logan và Wade Wilson đặt bom phản vật chất, nhưng Magneto kích nổ quả bom và hủy diệt vũ trụ của anh. Anh có phải chính Peter của ba phim Sam Raimi hay không: chưa xác minh được.",
+   "powers": "Năng lực giống loài nhện, có từ vết cắn của nhện phóng xạ."
+  },
+  {
+   "id": "valeria-von-doom",
+   "name": "Valeria",
+   "universe": "earth-828",
+   "bio": "Vợ của Victor von Doom.",
+   "variantOf": null,
+   "origin": "Valeria chết cùng con trai Malachi trong một tai nạn trên Earth-828. Doom quy tội cho việc Steve Rogers và Peggy Carter tới thế giới của ông.",
+   "family": "Chồng là Victor von Doom, con trai là Malachi."
+  },
+  {
+   "id": "malachi-von-doom",
+   "name": "Malachi",
+   "universe": "earth-828",
+   "bio": "Con trai của Victor von Doom và Valeria.",
+   "variantOf": null,
+   "origin": "Cái chết của Malachi và mẹ là lý do Doom muốn viết lại thực tại. Nhân vật được đặt tên theo con trai của rapper MF Doom.",
+   "family": "Cha là Victor von Doom, mẹ là Valeria."
+  },
+  {
+   "id": "haazareth",
+   "name": "Haazareth (Emerald, Amethyst, Heliodor)",
+   "universe": "earth-828",
+   "bio": "Ba phù thủy đeo mặt nạ trong hội phù thủy của Doctor Doom.",
+   "variantOf": null,
+   "origin": "Haazareth Emerald, Amethyst và Heliodor phục vụ Doom. Trong Avengers: Doomsday, phù thủy của Doom áp đảo nhóm anh hùng đang giữ cho hai thế giới cuối cùng khỏi va nhau. Vũ trụ gốc của họ chưa xác minh được, tạm xếp theo Doom.",
+   "powers": "Phép thuật."
+  },
+  {
+   "id": "asha-yfn",
+   "name": "Asha (YFNSM)",
+   "universe": "yfnsm-universe",
+   "bio": "Thực tập sinh Oscorp người Wakanda, sau gia nhập W.E.B. của Harry.",
+   "variantOf": null
+  },
+  {
+   "id": "bulldozer-yfn",
+   "name": "Bulldozer (YFNSM)",
+   "universe": "yfnsm-universe",
+   "bio": "Thành viên băng 110th Street.",
+   "variantOf": null
+  },
+  {
+   "id": "lizard-yfn",
+   "name": "Lizard (YFNSM)",
+   "universe": "yfnsm-universe",
+   "bio": "Lizard của dòng thời gian này, được công bố sẽ ra mắt ở mùa 2.",
+   "variantOf": "lizard"
+  },
+  {
+   "id": "rhino-yfn",
+   "name": "Rhino (YFNSM)",
+   "universe": "yfnsm-universe",
+   "bio": "Rhino của dòng thời gian này, được công bố sẽ ra mắt ở mùa 2.",
+   "variantOf": "rhino-webb"
+  },
+  {
+   "id": "shocker-yfn",
+   "name": "Shocker (YFNSM)",
+   "universe": "yfnsm-universe",
+   "bio": "Shocker của dòng thời gian này, được công bố sẽ ra mắt ở mùa 2.",
+   "variantOf": "shocker"
+  },
+  {
+   "id": "electro-yfn",
+   "name": "Electro (YFNSM)",
+   "universe": "yfnsm-universe",
+   "bio": "Electro của dòng thời gian này, được công bố sẽ ra mắt ở mùa 2.",
+   "variantOf": "electro"
   }
  ],
  "universes": [
@@ -10404,7 +10915,7 @@
    "name": "Vũ trụ của Fantastic Four",
    "designation": "Earth-828",
    "official": true,
-   "desc": "Trái Đất mang phong cách tương lai hoài cổ thập niên 1960, nơi Fantastic Four là siêu anh hùng duy nhất và cũng là quê của Doctor Doom. Con số lấy từ ngày sinh 28/8 của họa sĩ Jack Kirby.",
+   "desc": "Trái Đất mang phong cách tương lai hoài cổ thập niên 1960, nơi Fantastic Four là siêu anh hùng duy nhất và cũng là quê của Doctor Doom. Con số lấy từ ngày sinh 28/8 của họa sĩ Jack Kirby. Va vào Earth-616 và bị hủy ở cuối Avengers: Doomsday.",
    "source": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
   },
   {
@@ -10428,7 +10939,7 @@
    "name": "Earth-1127",
    "designation": "Earth-1127",
    "official": true,
-   "desc": "Vũ trụ mà TVA thấy đang va chạm với Earth-10005 trong cảnh mid-credit của Avengers Endgame: Encore. Hai bên bắn phá nhau để sống sót.",
+   "desc": "Vũ trụ mà TVA thấy đang va chạm với Earth-10005 trong cảnh mid-credit của Avengers Endgame: Encore. Hai bên bắn phá nhau để sống sót. Trong Avengers: Doomsday, nơi này có một Peter Parker bảo vệ và bị Magneto phá hủy bằng bom phản vật chất.",
    "source": "https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore"
   },
   {
@@ -10462,6 +10973,22 @@
    "official": false,
    "desc": "Thế giới của X-Men: The Animated Series (1992–1997) và X-Men ’97. Con số tới từ truyện tranh và sách tham khảo của Marvel, không được nói trên màn ảnh. Không thuộc Sacred Timeline.",
    "source": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five"
+  },
+  {
+   "id": "earth-1438",
+   "name": "Earth-1438",
+   "designation": "Earth-1438",
+   "official": true,
+   "desc": "Quê của một phiên bản Tony Stark khác. Vũ trụ này bị hủy trong một incursion; Stark thoát ra trên phi thuyền Stark Solutions và rơi xuống Battleworld ở cuối Avengers: Doomsday.",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
+  },
+  {
+   "id": "battleworld",
+   "name": "Battleworld",
+   "designation": null,
+   "official": true,
+   "desc": "Thế giới chắp vá Doctor Doom tạo ra sau khi các vũ trụ cuối cùng va nhau. Cư dân là những người hắn thu thập, được cấp cuộc đời và ký ức mới. Doom cai trị với danh xưng God Emperor.",
+   "source": "https://en.wikipedia.org/wiki/Avengers:_Doomsday"
   }
  ],
  "events": [
@@ -10713,6 +11240,18 @@
     "your-friendly-neighborhood-spider-man"
    ],
    "universe": "yfnsm-universe"
+  },
+  {
+   "id": "battleworld-created",
+   "name": "Đa vũ trụ sụp đổ, Battleworld ra đời",
+   "when": "2028",
+   "order": 2028.75,
+   "desc": "Earth-616 và Earth-828, hai vũ trụ cuối cùng, va vào nhau. Doom dùng World Heart của Loki dựng một thế giới mới từ những người hắn bắt và cai trị nó.",
+   "titles": [
+    "avengers-doomsday",
+    "avengers-secret-wars"
+   ],
+   "universe": "battleworld"
   }
  ]
 }

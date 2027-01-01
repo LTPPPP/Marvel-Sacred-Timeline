@@ -26,7 +26,7 @@ The site is fully static. It is a Next.js static export with no backend, databas
 | | |
 |---|---|
 | **Branching timeline** | The main line plus one branch per universe or franchise. Branches can be toggled, and titles can be sorted by story order or by release date with MCU Phase bands. A *Today* marker highlights the current Phase and the latest release. |
-| **Title pages** | Synopsis, cast and roles, required viewing order, and collapsible spoiler sections (plot, ending, post-credit scenes). An animated canvas links each title to related titles. |
+| **Title pages** | Synopsis, cast and roles, required viewing order, and collapsible spoiler sections (plot, ending). The number of mid- and post-credits scenes is shown up front, with a summary of each behind a spoiler fold. An animated canvas links each title to related titles. |
 | **Character pages** | Profile (origin, powers, family, comics debut), every appearance, and variants in other universes. |
 | **Multiverse explorer** | Every universe with its official or conventional designation and who crossed between universes. Includes search and filters. |
 | **Search** | Instant search across titles and characters. It tolerates typos and missing Vietnamese diacritics. |

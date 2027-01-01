@@ -1,9 +1,9 @@
 # HANDOFF
 
-Updated: 2026-12-15
+Updated: 2027-01-01
 
 ## What exists
-The site works. The data runs from 1967 to the titles announced for 2028: 202 films and series, 1,506 characters, 86 universes and 507 links. MCU titles are grouped by Phase (the Phase bands show when sorted by release date). The 341 characters who appear in two or more titles also have `origin`, `powers`, `family` and `comics` (where they come from, their powers and why they have them, family and past, the comics version).
+The site works. The data runs from 1967 to the titles announced for 2029: 204 films and series, 1,517 characters, 88 universes and 509 links. MCU titles are grouped by Phase (the Phase bands show when sorted by release date). The 341 characters who appear in two or more titles also have `origin`, `powers`, `family` and `comics` (where they come from, their powers and why they have them, family and past, the comics version).
 
 The site is Next.js 16 (App Router, `output: 'export'`) in TypeScript. Each title and character is its own static page under `/vi/...` and `/en/...` (3,426 pages; `out/` is about 190 MB, 45 MB of it images).
 
@@ -42,8 +42,14 @@ Clean build with TypeScript, 7/7 tests, translation check complete. In the brows
 - The Vercel build after the TypeScript move has not been watched yet.
 
 ## Next
-1. **After 2026-12-18:** update `avengers-doomsday` (set `status` to `released`, add `ending`, fix `cast` and `links`). The build warns once the date has passed.
-2. Add `source` to the `must` links.
+1. **After 2027-01-13:** update `your-friendly-neighborhood-spider-man-s2`. In March 2027: `daredevil-born-again-s3`. The build warns once a date has passed.
+2. Fill in `credits` for released titles that are still `null` (mostly older films and animation).
+3. Add `source` to the `must` links.
+
+## Credit scenes
+- `credits` is a list of `{when: mid|post|note, text}`. `note` is information that is not a scene and is not counted. `[]` means a source says there are none; `null` means not verified, and the page says so.
+- The film page shows the count without spoilers and keeps the summaries in a fold. The list shows the count under each poster.
+- The "none" verdicts come from mediastinger.com, aftercredits.com and news articles, added to each title's `sources`. Several rest on the site's label only.
 
 ## CI/CD
 - `.github/workflows/ci.yml` runs the tests, the translation check and the build on every push to `main` and every pull request.

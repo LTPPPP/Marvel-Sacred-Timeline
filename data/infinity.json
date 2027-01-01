@@ -107,7 +107,10 @@
     "S.H.I.E.L.D. soạn sẵn lời che giấu cho buổi họp báo. Tony bỏ kịch bản, nói thẳng trước ống kính rằng mình là Iron Man."
    ],
    "credits": [
-    "After-credit: Nick Fury chờ sẵn trong nhà Tony, nói anh không phải siêu anh hùng duy nhất và nhắc tới Sáng kiến Avengers. Cảnh này mở đường cho The Avengers (2012)."
+    {
+     "when": "post",
+     "text": "Nick Fury chờ sẵn trong nhà Tony, nói anh không phải siêu anh hùng duy nhất và nhắc tới Sáng kiến Avengers. Cảnh này mở đường cho The Avengers (2012)."
+    }
    ],
    "facts": [
     "Câu thoại cuối 'I am Iron Man' do Robert Downey Jr. ứng khẩu. Tony nói lại câu đó trong giây phút quyết định của Avengers: Endgame.",
@@ -191,7 +194,8 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(film)",
-    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline"
+    "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline",
+    "https://www.mediastinger.com/?s=Hulk"
    ],
    "note": "Sách An Official Timeline xếp phim vào mùa xuân 2010, cùng thời điểm Iron Man 2 và Thor, dù phim ra rạp năm 2008. Disney+ xếp sau Iron Man 2.",
    "director": "Louis Leterrier",
@@ -347,7 +351,10 @@
     "Tony và Pepper hôn nhau trên mái nhà. Fury thông báo S.H.I.E.L.D. chỉ muốn mời Tony làm cố vấn vì tính cách quá khó hợp tác."
    ],
    "credits": [
-    "After-credit: Coulson tới New Mexico và báo về rằng đã tìm thấy nó: một cây búa nằm giữa miệng hố. Đó là Mjolnir, mở sang Thor (2011)."
+    {
+     "when": "post",
+     "text": "Coulson tới New Mexico và báo về rằng đã tìm thấy nó: một cây búa nằm giữa miệng hố. Đó là Mjolnir, mở sang Thor (2011)."
+    }
    ],
    "facts": [
     "Năm 2017, đạo diễn Jon Watts gợi ý rằng cậu bé đeo mặt nạ Iron Man được Tony cứu ở Expo chính là Peter Parker hồi nhỏ. Kevin Feige và Tom Holland đều ủng hộ ý này, nhưng phim không nói ra.",
@@ -513,7 +520,10 @@
     "Treo mình bên vực thẳm, Loki cầu xin sự công nhận của Odin nhưng bị từ chối, và buông tay. Thor làm hòa với cha, còn Jane ở Trái Đất vẫn tìm cách mở lại cánh cổng."
    ],
    "credits": [
-    "After-credit: Nick Fury nhờ Erik Selvig nghiên cứu một khối lập phương bí ẩn, chính là Tesseract. Loki vô hình đứng cạnh, điều khiển Selvig nhận lời. Cảnh này dẫn thẳng tới The Avengers."
+    {
+     "when": "post",
+     "text": "Nick Fury nhờ Erik Selvig nghiên cứu một khối lập phương bí ẩn, chính là Tesseract. Loki vô hình đứng cạnh, điều khiển Selvig nhận lời. Cảnh này dẫn thẳng tới The Avengers."
+    }
    ],
    "facts": [
     "Trong kho báu của Odin có một chiếc găng Infinity Gauntlet. Nó vốn là chi tiết vui cho người hâm mộ; tới Thor: Ragnarok, Hela gạt đổ nó và nói đó là đồ giả.",
@@ -656,7 +666,10 @@
     "Howard vớt được Tesseract nhưng không tìm thấy Steve. Gần 70 năm sau, Steve tỉnh dậy trong căn phòng giả thập niên 1940, chạy ra Quảng trường Thời đại và gặp Nick Fury. Anh chỉ tiếc là mình đã lỡ một cuộc hẹn."
    ],
    "credits": [
-    "After-credit: Fury tìm Steve trong phòng tập và giao cho anh một nhiệm vụ cứu thế giới, tiếp theo là đoạn giới thiệu The Avengers."
+    {
+     "when": "post",
+     "text": "Fury tìm Steve trong phòng tập và giao cho anh một nhiệm vụ cứu thế giới, tiếp theo là đoạn giới thiệu The Avengers."
+    }
    ],
    "facts": [
     "Tesseract được giấu ở Tønsberg, Na Uy. Làng New Asgard của người Asgard tị nạn trong Avengers: Endgame cũng nằm ở Tønsberg.",
@@ -829,8 +842,14 @@
     "Thor đưa Loki và Tesseract về Asgard. Đội chia tay, còn Fury tin họ sẽ trở lại khi thế giới cần."
    ],
    "credits": [
-    "Mid-credit: The Other báo tin thất bại cho chủ nhân, kẻ quay lại mỉm cười. Đó là Thanos, phản diện của Infinity War và Endgame.",
-    "After-credit: cả đội mệt lử ngồi ăn shawarma trong im lặng. Cảnh này chỉ để vui."
+    {
+     "when": "mid",
+     "text": "The Other báo tin thất bại cho chủ nhân, kẻ quay lại mỉm cười. Đó là Thanos, phản diện của Infinity War và Endgame."
+    },
+    {
+     "when": "post",
+     "text": "Cả đội mệt lử ngồi ăn shawarma trong im lặng. Cảnh này chỉ để vui."
+    }
    ],
    "facts": [
     "Cảnh ăn shawarma được quay một ngày sau buổi công chiếu thế giới. Chris Evans phải đeo hàm giả để che bộ râu.",
@@ -977,7 +996,10 @@
     "Tony cho nổ hết các bộ giáp để hứa với Pepper, chữa cho cô khỏi Extremis, mổ lấy mảnh đạn khỏi ngực và ném lò phản ứng xuống biển. Anh khẳng định dù không có máy móc, mình vẫn là Iron Man."
    ],
    "credits": [
-    "After-credit: hóa ra Tony đang kể toàn bộ câu chuyện cho Bruce Banner, và Banner đã ngủ gật từ đầu. Cảnh này cho thấy hai người thành bạn sau The Avengers, không báo trước phim nào."
+    {
+     "when": "post",
+     "text": "Hóa ra Tony đang kể toàn bộ câu chuyện cho Bruce Banner, và Banner đã ngủ gật từ đầu. Cảnh này cho thấy hai người thành bạn sau The Avengers, không báo trước phim nào."
+    }
    ],
    "facts": [
     "Mandarin thật có tồn tại. Phim ngắn All Hail the King (2014) hé lộ điều đó, và Shang-Chi (2021) cho gặp ông: Wenwu, thủ lĩnh Ten Rings.",
@@ -1137,8 +1159,14 @@
     "Thor từ chối ngai vàng để sống ở Trái Đất. Anh vừa quay đi, 'Odin' trên ngai hiện nguyên hình là Loki, vẫn sống."
    ],
    "credits": [
-    "Mid-credit: Sif và Volstagg gửi Aether cho Collector, vì Tesseract đã ở Asgard và không nên để hai Infinity Stone gần nhau. Collector lẩm bẩm còn năm viên nữa. Cảnh này dẫn tới Guardians of the Galaxy và Infinity War.",
-    "After-credit: Thor trở lại Trái Đất và ôm hôn Jane, trong khi một con thú của Jotunheim vẫn chạy rông ở London."
+    {
+     "when": "mid",
+     "text": "Sif và Volstagg gửi Aether cho Collector, vì Tesseract đã ở Asgard và không nên để hai Infinity Stone gần nhau. Collector lẩm bẩm còn năm viên nữa. Cảnh này dẫn tới Guardians of the Galaxy và Infinity War."
+    },
+    {
+     "when": "post",
+     "text": "Thor trở lại Trái Đất và ôm hôn Jane, trong khi một con thú của Jotunheim vẫn chạy rông ở London."
+    }
    ],
    "facts": [
     "Cảnh mid-credit do James Gunn, đạo diễn Guardians of the Galaxy, trực tiếp quay.",
@@ -1311,8 +1339,14 @@
     "S.H.I.E.L.D. tan rã. Fury vờ như đã chết để đi săn Hydra ở châu Âu, Natasha ra điều trần, còn Steve cùng Sam bắt đầu tìm Bucky."
    ],
    "credits": [
-    "Mid-credit: Nam tước Strucker của Hydra giữ quyền trượng của Loki và hai người sống sót sau thí nghiệm, cặp song sinh Wanda và Pietro Maximoff. Cảnh này mở sang Avengers: Age of Ultron.",
-    "After-credit: Bucky đứng trước bảng tưởng niệm chính mình ở bảo tàng Smithsonian. Câu chuyện của anh tiếp tục trong Captain America: Civil War."
+    {
+     "when": "mid",
+     "text": "Nam tước Strucker của Hydra giữ quyền trượng của Loki và hai người sống sót sau thí nghiệm, cặp song sinh Wanda và Pietro Maximoff. Cảnh này mở sang Avengers: Age of Ultron."
+    },
+    {
+     "when": "post",
+     "text": "Bucky đứng trước bảng tưởng niệm chính mình ở bảo tàng Smithsonian. Câu chuyện của anh tiếp tục trong Captain America: Civil War."
+    }
    ],
    "facts": [
     "Sitwell nhắc tên Stephen Strange trong danh sách mục tiêu của Insight, hai năm trước khi Doctor Strange ra rạp.",
@@ -1485,7 +1519,10 @@
     "Quill đưa Yondu quả cầu giả, giao đá thật cho Nova Corps. Anh được biết mình chỉ nửa là người. Nhóm Vệ binh lên đường cùng một nhánh Groot vừa nảy mầm."
    ],
    "credits": [
-    "After-credit: Collector ngồi uống rượu giữa đống đổ nát, cạnh chú chó Cosmo và Howard the Duck. Cosmo về sau gia nhập Guardians."
+    {
+     "when": "post",
+     "text": "Collector ngồi uống rượu giữa đống đổ nát, cạnh chú chó Cosmo và Howard the Duck. Cosmo về sau gia nhập Guardians."
+    }
    ],
    "facts": [
     "Josh Brolin lần đầu đóng Thanos, thay Damion Poitier của The Avengers.",
@@ -1632,11 +1669,26 @@
     "Nebula rời đi để tìm giết Thanos. Các nhóm Ravager kéo tới bắn pháo hoa tiễn Yondu, công nhận ông là người của họ."
    ],
    "credits": [
-    "Kraglin tập dùng mũi tên điều khiển bằng huýt sáo của Yondu và lỡ bắn trúng Drax.",
-    "Stakar Ogord gặp lại các đội trưởng Ravager cũ, đội hình lấy từ nhóm Guardians nguyên bản của truyện tranh.",
-    "Ayesha tạo ra một sinh thể mới trong chiếc kén và gọi là Adam. Đây là Adam Warlock của Guardians of the Galaxy Vol. 3.",
-    "Groot giờ đã thành thiếu niên cáu kỉnh, đúng hình dáng trong Infinity War.",
-    "Cảnh cuối: nhân vật của Stan Lee kể chuyện cho các Watcher rồi bị họ bỏ lại."
+    {
+     "when": "mid",
+     "text": "Kraglin tập dùng mũi tên điều khiển bằng huýt sáo của Yondu và lỡ bắn trúng Drax."
+    },
+    {
+     "when": "mid",
+     "text": "Stakar Ogord gặp lại các đội trưởng Ravager cũ, đội hình lấy từ nhóm Guardians nguyên bản của truyện tranh."
+    },
+    {
+     "when": "mid",
+     "text": "Ayesha tạo ra một sinh thể mới trong chiếc kén và gọi là Adam. Đây là Adam Warlock của Guardians of the Galaxy Vol. 3."
+    },
+    {
+     "when": "mid",
+     "text": "Groot giờ đã thành thiếu niên cáu kỉnh, đúng hình dáng trong Infinity War."
+    },
+    {
+     "when": "post",
+     "text": "Cảnh cuối: nhân vật của Stan Lee kể chuyện cho các Watcher rồi bị họ bỏ lại."
+    }
    ],
    "facts": [
     "Cảnh Stan Lee ngồi với các Watcher xác nhận đùa một giả thuyết của người hâm mộ: ông là cùng một người trong mọi lần góp mặt. Ông nhắc chuyện làm người giao hàng FedEx ở Civil War, dù Vol. 2 xảy ra trước đó; James Gunn thừa nhận đây là lỗi thời gian.",
@@ -1862,7 +1914,10 @@
     "Tony và Thor làm nổ tung thành phố trước khi nó rơi. Hulk lên Quinjet bỏ đi. Vision diệt thân xác cuối cùng của Ultron. Steve và Natasha huấn luyện đội mới: Rhodes, Sam, Vision và Wanda."
    ],
    "credits": [
-    "Mid-credit: Thanos đeo Infinity Gauntlet và nói sẽ tự mình làm lấy. Đây là lời báo trước Infinity War. Phim không có cảnh after-credit."
+    {
+     "when": "mid",
+     "text": "Thanos đeo Infinity Gauntlet và nói sẽ tự mình làm lấy. Đây là lời báo trước Infinity War. Phim không có cảnh after-credit."
+    }
    ],
    "facts": [
     "Vision nhấc được Mjolnir, còn Steve chỉ làm cây búa nhúc nhích trong bữa tiệc. Tới Endgame, Steve cầm búa chiến đấu thật.",
@@ -2028,8 +2083,14 @@
     "Nghe tiếng con gọi, Scott tự thoát ra được. Cảnh sát Paxton, chồng sắp cưới của Maggie, xóa tội cho anh. Hank bắt đầu hy vọng Janet còn sống, và Luis báo rằng Falcon đang tìm Scott."
    ],
    "credits": [
-    "Mid-credit: Hank cho Hope xem bộ đồ Wasp mới mà ông và Janet từng làm dở. Cô sẽ mặc nó trong Ant-Man and the Wasp.",
-    "After-credit: Steve và Sam đã bắt được Bucky, không thể nhờ Tony vì 'hiệp ước'. Sam nói mình biết một người. Đây là cảnh cắt từ Captain America: Civil War."
+    {
+     "when": "mid",
+     "text": "Hank cho Hope xem bộ đồ Wasp mới mà ông và Janet từng làm dở. Cô sẽ mặc nó trong Ant-Man and the Wasp."
+    },
+    {
+     "when": "post",
+     "text": "Steve và Sam đã bắt được Bucky, không thể nhờ Tony vì 'hiệp ước'. Sam nói mình biết một người. Đây là cảnh cắt từ Captain America: Civil War."
+    }
    ],
    "facts": [
     "Trong số khách mua Yellowjacket có người của Ten Rings, cùng tổ chức đã bắt cóc Tony trong Iron Man.",
@@ -2255,8 +2316,14 @@
     "Steve viết thư xin lỗi Tony kèm một chiếc điện thoại, hứa sẽ tới khi được gọi, rồi giải cứu đồng đội khỏi Raft."
    ],
    "credits": [
-    "Mid-credit: Bucky chọn ngủ đông ở Wakanda cho tới khi gỡ được mật khẩu trong đầu. Cảnh này dẫn sang Black Panther.",
-    "After-credit: Peter Parker nghịch bộ bắn tơ mới của Tony và thấy tín hiệu Người Nhện chiếu lên trần nhà. Cảnh này dẫn sang Spider-Man: Homecoming."
+    {
+     "when": "mid",
+     "text": "Bucky chọn ngủ đông ở Wakanda cho tới khi gỡ được mật khẩu trong đầu. Cảnh này dẫn sang Black Panther."
+    },
+    {
+     "when": "post",
+     "text": "Peter Parker nghịch bộ bắn tơ mới của Tony và thấy tín hiệu Người Nhện chiếu lên trần nhà. Cảnh này dẫn sang Spider-Man: Homecoming."
+    }
    ],
    "facts": [
     "Công nghệ chiếu hồi ức Tony trình diễn ở MIT do Quentin Beck làm ra. Nỗi ấm ức vì chuyện đó biến Beck thành Mysterio trong Spider-Man: Far From Home.",
@@ -2381,8 +2448,14 @@
     "Mordo bỏ đi vì không chấp nhận việc phá luật. Wong cho biết Eye of Agamotto chứa một Infinity Stone. Strange về sống ở thánh đường New York."
    ],
    "credits": [
-    "Mid-credit: Strange rót bia cho Thor và hứa giúp tìm Odin để đưa cả Loki rời khỏi Trái Đất. Cảnh này thuộc về Thor: Ragnarok.",
-    "After-credit: Mordo tìm Pangborn, rút hết phép thuật khiến anh liệt trở lại, và nói thế giới có quá nhiều pháp sư. Mordo gặp lại Strange trong Multiverse of Madness là người của một vũ trụ khác, không phải Mordo của cảnh này."
+    {
+     "when": "mid",
+     "text": "Strange rót bia cho Thor và hứa giúp tìm Odin để đưa cả Loki rời khỏi Trái Đất. Cảnh này thuộc về Thor: Ragnarok."
+    },
+    {
+     "when": "post",
+     "text": "Mordo tìm Pangborn, rút hết phép thuật khiến anh liệt trở lại, và nói thế giới có quá nhiều pháp sư. Mordo gặp lại Strange trong Multiverse of Madness là người của một vũ trụ khác, không phải Mordo của cảnh này."
+    }
    ],
    "facts": [
     "Cảnh mid-credit do Taika Waititi viết và quay cho Thor: Ragnarok, rồi được đưa sang đây.",
@@ -2577,8 +2650,14 @@
     "Liz chuyển đi. Tony mời Peter làm Avenger, nhưng cậu chọn ở lại giúp khu phố. Tony trả bộ đồ, và dì May mở cửa phòng đúng lúc cậu đang mặc nó."
    ],
    "credits": [
-    "Mid-credit: trong tù, Mac Gargan hỏi Toomes có biết Spider-Man là ai không. Toomes chối. Gargan trở lại trong bộ giáp Scorpion ở Spider-Man: Brand New Day (2026).",
-    "After-credit: Captain America trong đoạn phim giáo dục nói về lòng kiên nhẫn, trêu những khán giả ngồi chờ hết credit."
+    {
+     "when": "mid",
+     "text": "Trong tù, Mac Gargan hỏi Toomes có biết Spider-Man là ai không. Toomes chối. Gargan trở lại trong bộ giáp Scorpion ở Spider-Man: Brand New Day (2026)."
+    },
+    {
+     "when": "post",
+     "text": "Captain America trong đoạn phim giáo dục nói về lòng kiên nhẫn, trêu những khán giả ngồi chờ hết credit."
+    }
    ],
    "facts": [
     "Dòng chữ '8 năm sau' ở đầu phim là lỗi. Sách An Official Timeline (2023) xác nhận phim diễn ra năm 2016, khoảng bốn năm sau trận New York.",
@@ -2763,8 +2842,14 @@
     "Vì chỉ Ragnarok mới hạ được Hela, Thor để Loki đặt vương miện vào lửa. Surtur hồi sinh, phá hủy Asgard cùng Hela. Thor lên làm vua trên con tàu tị nạn hướng về Trái Đất."
    ],
    "credits": [
-    "Mid-credit: tàu của người Asgard bị một chiến hạm khổng lồ chắn đường. Đó là tàu của Thanos, và Infinity War mở đầu ngay sau khoảnh khắc này.",
-    "After-credit: Grandmaster bị dân Sakaar nổi dậy vây quanh và tuyên bố trận cách mạng 'hòa'."
+    {
+     "when": "mid",
+     "text": "Tàu của người Asgard bị một chiến hạm khổng lồ chắn đường. Đó là tàu của Thanos, và Infinity War mở đầu ngay sau khoảnh khắc này."
+    },
+    {
+     "when": "post",
+     "text": "Grandmaster bị dân Sakaar nổi dậy vây quanh và tuyên bố trận cách mạng 'hòa'."
+    }
    ],
    "facts": [
     "Hela gạt đổ chiếc Infinity Gauntlet trong kho báu và gọi nó là đồ giả, giải thích vì sao chiếc găng có mặt từ Thor (2011).",
@@ -2918,8 +3003,14 @@
     "T'Challa mở trung tâm cộng đồng đầu tiên của Wakanda ở chính tòa nhà nơi N'Jobu chết."
    ],
    "credits": [
-    "Mid-credit: T'Challa phát biểu trước Liên Hợp Quốc, tuyên bố Wakanda sẽ chia sẻ tri thức với thế giới. Quyết định này là nguồn gốc xung đột trong Wakanda Forever.",
-    "After-credit: Bucky thức dậy ở Wakanda, đã được Shuri chữa tẩy não. Bọn trẻ gọi anh là Sói Trắng. Anh trở lại chiến đấu trong Infinity War."
+    {
+     "when": "mid",
+     "text": "T'Challa phát biểu trước Liên Hợp Quốc, tuyên bố Wakanda sẽ chia sẻ tri thức với thế giới. Quyết định này là nguồn gốc xung đột trong Wakanda Forever."
+    },
+    {
+     "when": "post",
+     "text": "Bucky thức dậy ở Wakanda, đã được Shuri chữa tẩy não. Bọn trẻ gọi anh là Sói Trắng. Anh trở lại chiến đấu trong Infinity War."
+    }
    ],
    "facts": [
     "Killmonger đốt hết cây thảo hình tim. Vì thế trong Wakanda Forever, Shuri không kịp cứu T'Challa và phải tự tạo lại cây thảo.",
@@ -3266,7 +3357,10 @@
     "Thor bổ rìu vào ngực Thanos. Hắn vẫn kịp búng tay. Nửa sự sống trong vũ trụ tan thành bụi, trong đó có Bucky, T'Challa, Wanda, Sam, Strange, Peter và hầu hết Guardians. Thanos ngồi ngắm mặt trời mọc."
    ],
    "credits": [
-    "After-credit: Nick Fury và Maria Hill thấy mọi người tan biến quanh mình. Trước khi thành bụi, Fury gửi tín hiệu qua máy nhắn tin; màn hình hiện biểu tượng của Captain Marvel, người mà phim riêng sẽ giới thiệu."
+    {
+     "when": "post",
+     "text": "Nick Fury và Maria Hill thấy mọi người tan biến quanh mình. Trước khi thành bụi, Fury gửi tín hiệu qua máy nhắn tin; màn hình hiện biểu tượng của Captain Marvel, người mà phim riêng sẽ giới thiệu."
+    }
    ],
    "facts": [
     "Red Skull biến mất từ năm 1945 hóa ra bị Tesseract ném tới Vormir canh Soul Stone.",
@@ -3426,8 +3520,14 @@
     "Janet trở về và tự nguyện chia năng lượng để giảm đau cho Ava. Ava cùng Foster bỏ trốn, Burch bị bắt. Scott kịp về nhà đúng lúc hết hạn quản thúc."
    ],
    "credits": [
-    "Mid-credit: Scott xuống Lượng tử giới lấy năng lượng giúp Ava. Trên mặt đất, Hank, Hope và Janet tan thành bụi vì cái búng tay của Thanos, bỏ Scott kẹt lại. Endgame bắt đầu kế hoạch du hành thời gian từ đây.",
-    "After-credit: nhà Scott vắng tanh, truyền hình phát cảnh báo khẩn cấp, còn con kiến khổng lồ vẫn ngồi chơi trống."
+    {
+     "when": "mid",
+     "text": "Scott xuống Lượng tử giới lấy năng lượng giúp Ava. Trên mặt đất, Hank, Hope và Janet tan thành bụi vì cái búng tay của Thanos, bỏ Scott kẹt lại. Endgame bắt đầu kế hoạch du hành thời gian từ đây."
+    },
+    {
+     "when": "post",
+     "text": "Nhà Scott vắng tanh, truyền hình phát cảnh báo khẩn cấp, còn con kiến khổng lồ vẫn ngồi chơi trống."
+    }
    ],
    "facts": [
     "Janet dặn Scott đừng rơi vào 'xoáy thời gian' trong Lượng tử giới. Đó là manh mối để Endgame nghĩ ra du hành thời gian.",
@@ -3617,8 +3717,14 @@
     "Carol đưa người Skrull đi tìm quê hương, để lại cho Fury một máy nhắn tin dùng khi khẩn cấp. Fury đổi tên dự án tập hợp anh hùng của mình thành 'Avengers', theo biệt danh phi công của cô."
    ],
    "credits": [
-    "Mid-credit: năm 2018, các Avenger còn sống đang tìm hiểu chiếc máy nhắn tin thì Carol xuất hiện và hỏi Fury đâu. Cảnh này nối Infinity War với Endgame.",
-    "After-credit: Goose nhảy lên bàn Fury và nhả Tesseract ra. Nhờ vậy khối lập phương về lại S.H.I.E.L.D. trước Thor và The Avengers."
+    {
+     "when": "mid",
+     "text": "Năm 2018, các Avenger còn sống đang tìm hiểu chiếc máy nhắn tin thì Carol xuất hiện và hỏi Fury đâu. Cảnh này nối Infinity War với Endgame."
+    },
+    {
+     "when": "post",
+     "text": "Goose nhảy lên bàn Fury và nhả Tesseract ra. Nhờ vậy khối lập phương về lại S.H.I.E.L.D. trước Thor và The Avengers."
+    }
    ],
    "facts": [
     "Mid-credit do anh em Russo, đạo diễn Endgame, quay.",
@@ -4005,11 +4111,26 @@
     "Sau đám tang, Thor giao New Asgard cho Valkyrie và đi theo Guardians. Steve trả các viên đá về đúng thời điểm, ở lại sống với Peggy, rồi xuất hiện khi đã già và trao khiên cho Sam Wilson."
    ],
    "credits": [
-    "Bản chiếu năm 2019 không có cảnh mid hay after-credit, chỉ có tiếng búa đập sắt khi credit kết thúc.",
-    "Bản chiếu lại Avengers Endgame: Encore (25/9/2026), cảnh kết nối dài: Steve đang sống với Peggy thì một Loki tới, nói hắn có thể giúp cả hai. Dẫn sang Avengers: Doomsday.",
-    "Bản Encore, mid-credit 1: Bruce Banner tự nhốt mình dưới hầm quân sự sau các sự kiện của Spider-Man: Brand New Day, rồi bị Doctor Doom tới đưa đi.",
-    "Bản Encore, mid-credit 2: O.B., Casey và Mobius ở TVA phát hiện Earth-10005 và Earth-1127 sắp va vào nhau, và đa vũ trụ đang sụp đổ.",
-    "Bản Encore, cuối credit: tiếng búa trong bản gốc hóa ra là tiếng Doom rèn mặt nạ của mình."
+    {
+     "when": "note",
+     "text": "Bản chiếu năm 2019 không có cảnh mid hay after-credit, chỉ có tiếng búa đập sắt khi credit kết thúc."
+    },
+    {
+     "when": "note",
+     "text": "Bản chiếu lại Avengers Endgame: Encore (25/9/2026), cảnh kết nối dài: Steve đang sống với Peggy thì một Loki tới, nói hắn có thể giúp cả hai. Dẫn sang Avengers: Doomsday."
+    },
+    {
+     "when": "mid",
+     "text": "Bản Encore, mid-credit 1: Bruce Banner tự nhốt mình dưới hầm quân sự sau các sự kiện của Spider-Man: Brand New Day, rồi bị Doctor Doom tới đưa đi."
+    },
+    {
+     "when": "mid",
+     "text": "Bản Encore, mid-credit 2: O.B., Casey và Mobius ở TVA phát hiện Earth-10005 và Earth-1127 sắp va vào nhau, và đa vũ trụ đang sụp đổ."
+    },
+    {
+     "when": "post",
+     "text": "Bản Encore, cuối credit: tiếng búa trong bản gốc hóa ra là tiếng Doom rèn mặt nạ của mình."
+    }
    ],
    "facts": [
     "Loki nhặt được Tesseract năm 2012 trở thành nhân vật chính của series Loki.",
@@ -4200,8 +4321,14 @@
     "Về New York, Peter và MJ thành đôi và đu tơ qua thành phố."
    ],
    "credits": [
-    "Mid-credit: J. Jonah Jameson của TheDailyBugle.net phát đoạn phim bị cắt ghép, đổ tội giết Mysterio cho Spider-Man và công bố tên Peter Parker. No Way Home bắt đầu ngay giây tiếp theo.",
-    "After-credit: Fury và Hill suốt phim là hai vợ chồng Skrull Talos và Soren giả dạng. Fury thật đang chỉ huy một con tàu Skrull ngoài không gian, mở đường cho Secret Invasion và The Marvels."
+    {
+     "when": "mid",
+     "text": "J. Jonah Jameson của TheDailyBugle.net phát đoạn phim bị cắt ghép, đổ tội giết Mysterio cho Spider-Man và công bố tên Peter Parker. No Way Home bắt đầu ngay giây tiếp theo."
+    },
+    {
+     "when": "post",
+     "text": "Fury và Hill suốt phim là hai vợ chồng Skrull Talos và Soren giả dạng. Fury thật đang chỉ huy một con tàu Skrull ngoài không gian, mở đường cho Secret Invasion và The Marvels."
+    }
    ],
    "facts": [
     "J. K. Simmons đóng Jameson lần nữa sau ba phim của Sam Raimi. Đây là lần đầu một diễn viên lặp lại vai ngoài MCU trong một phim MCU, nhưng là một Jameson khác, không phải người của vũ trụ Raimi.",

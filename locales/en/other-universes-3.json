@@ -368,7 +368,9 @@
     "The Surfer revives Sue, then flies into Galactus, causing an explosion that swallows both. Reed and Sue marry in Japan and decide to keep being heroes."
    ],
    "credits": [
-    "In the mid-credits scene, the Surfer drifts in space, opens his eyes, and his board flies toward him. The scene leaves the door open for a Surfer film of his own, but that film was never made."
+    {
+     "text": "In the mid-credits scene, the Surfer drifts in space, opens his eyes, and his board flies toward him. The scene leaves the door open for a Surfer film of his own, but that film was never made."
+    }
    ],
    "facts": [
     "Galactus here is a giant cloud. The humanoid version, truer to the comics, appears in The Fantastic Four: First Steps.",
@@ -644,7 +646,9 @@
     "Matt finds Elektra's Braille pendant on a rooftop, a sign that she may still be alive."
    ],
    "credits": [
-    "In the credits, Bullseye, bandaged all over, still throws a needle that hits a fly, showing his throwing skill is intact."
+    {
+     "text": "In the credits, Bullseye, bandaged all over, still throws a needle that hits a fly, showing his throwing skill is intact."
+    }
    ],
    "facts": [
     "The 2004 director's cut is about 30 minutes longer, adds a case for Matt, and is rated higher than the theatrical cut.",

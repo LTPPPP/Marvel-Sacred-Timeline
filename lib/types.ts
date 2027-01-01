@@ -5,13 +5,16 @@ export type Strength = 'must' | 'nice';
 
 export interface CastMember { c: string; actor: string | null; kind: Kind; role: string }
 export interface TitleLink { to: string; type: LinkType; strength: Strength; why: string; source?: string }
+// mid: during the credits; post: after them; note: worth knowing but not a scene, so not counted
+export interface Credit { when: 'mid' | 'post' | 'note'; text: string }
 export interface Title {
   id: string; title: string; type: 'film' | 'series' | 'special';
   release: string | null; status: 'released' | 'upcoming';
   saga?: string | null; phase?: number | null; group: string; universe: string | null;
   setIn?: string | null; order: number | null; synopsis: string;
   ending?: string | null; director?: string | null; runtime?: string | null; note?: string | null;
-  plot?: string[]; credits?: string[]; facts?: string[];
+  plot?: string[]; facts?: string[];
+  credits: Credit[] | null; // null: not verified; no mid or post entry: verified to have none
   cast: CastMember[]; links: TitleLink[]; sources: string[];
 }
 export interface Character {

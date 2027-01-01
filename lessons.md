@@ -38,3 +38,5 @@
 - A first-pass writer agent invents plausible details (relatives, debut issues, power origins). A second agent whose only job is to cut unsupported claims against fixed sources caught wrong comics debuts (Knull, Namor, Thor) and wrong plot facts.
 - Wikipedia title lookups can land on the wrong work (the 2003 Daredevil film resolved to the Netflix series); check which page a passage came from before trusting it.
 - Parallel agents sharing `/tmp` overwrite each other's scratch files; give each its own folder.
+- An empty list that can mean "none" or "not checked" will be shown as a fact. Use `null` for not checked and require a source for "none".
+- `gaps()` and overlay merging go by array index, and a later overlay file with a shorter `cast` array cuts the merged one. When appending to `cast`, move the `zz-fill.json` entry for that title into the main overlay file.

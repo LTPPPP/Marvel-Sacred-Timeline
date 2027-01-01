@@ -414,7 +414,9 @@
     "Connors turns human again and saves Peter from a fall. Captain Stacy dies of his wounds and asks Peter to stay away from Gwen. Peter promises but shows that he will not keep his word."
    ],
    "credits": [
-    "In the mid-credits scene, a man in the shadows asks Connors in the detention center whether he has told Peter the truth about his father. He is Gustav Fiers, who returns in The Amazing Spider-Man 2."
+    {
+     "text": "In the mid-credits scene, a man in the shadows asks Connors in the detention center whether he has told Peter the truth about his father. He is Gustav Fiers, who returns in The Amazing Spider-Man 2."
+    }
    ],
    "facts": [
     "Unlike Sam Raimi's version, Peter here builds his own web-shooters from Oscorp's fiber.",
@@ -483,7 +485,9 @@
     "Peter quits being Spider-Man for five months. Harry sends Gustav Fiers to equip Sytsevich with the Rhino armor. Rewatching Gwen's speech, Peter returns to face him."
    ],
    "credits": [
-    "The mid-credits scene is a clip from X-Men: Days of Future Past, made under a deal between director Marc Webb and Fox. This scene does not connect the two stories."
+    {
+     "text": "The mid-credits scene is a clip from X-Men: Days of Future Past, made under a deal between director Marc Webb and Fox. This scene does not connect the two stories."
+    }
    ],
    "facts": [
     "The film plants the Sinister Six, but both part 3 and the team's own film were cancelled.",
@@ -535,8 +539,12 @@
     "Venom slices open the ship, making Riot and Drake explode. Eddie hides from Anne that Venom is alive. The two agree to eat only bad people."
    ],
    "credits": [
-    "In the mid-credits scene, Eddie interviews the mass murderer Cletus Kasady in prison, and he promises there will be \"carnage\". He is the villain of Venom: Let There Be Carnage.",
-    "After the credits comes a clip from Into the Spider-Verse, which was about to hit theaters."
+    {
+     "text": "In the mid-credits scene, Eddie interviews the mass murderer Cletus Kasady in prison, and he promises there will be \"carnage\". He is the villain of Venom: Let There Be Carnage."
+    },
+    {
+     "text": "After the credits comes a clip from Into the Spider-Verse, which was about to hit theaters."
+    }
    ],
    "facts": [
     "This Venom has no spider emblem because it has never met Spider-Man, unlike the Venom in Spider-Man 3.",
@@ -597,7 +605,9 @@
     "Eddie and Venom hide at a beach."
    ],
    "credits": [
-    "In the mid-credits scene, Venom is about to show Eddie the symbiote's knowledge when a beam of light takes them to another room. The TV shows J. Jonah Jameson announcing that Peter Parker is Spider-Man. They have crossed into the MCU, leading into No Way Home."
+    {
+     "text": "In the mid-credits scene, Venom is about to show Eddie the symbiote's knowledge when a beam of light takes them to another room. The TV shows J. Jonah Jameson announcing that Peter Parker is Spider-Man. They have crossed into the MCU, leading into No Way Home."
+    }
    ],
    "facts": [
     "The mid-credits scene was directed by Jon Watts, director of No Way Home.",
@@ -652,8 +662,12 @@
     "Martine opens her eyes: a drop of Michael's blood had fallen into her mouth."
    ],
    "credits": [
-    "In the mid-credits scene, the MCU's Adrian Toomes suddenly appears in a cell in this universe, a consequence of the spell in No Way Home.",
-    "In the second mid-credits scene, Toomes, wearing the wings, goes to meet Morbius, believes Spider-Man is involved and invites him to form a team. No film has continued this story."
+    {
+     "text": "In the mid-credits scene, the MCU's Adrian Toomes suddenly appears in a cell in this universe, a consequence of the spell in No Way Home."
+    },
+    {
+     "text": "In the second mid-credits scene, Toomes, wearing the wings, goes to meet Morbius, believes Spider-Man is involved and invites him to form a team. No film has continued this story."
+    }
    ],
    "facts": [
     "The spell in No Way Home sends strangers back to their own universes. Why Toomes was pushed out of the MCU has not been explained by any film.",
@@ -772,8 +786,12 @@
     "Eddie is cleared on condition he stays silent. He goes alone to see the Statue of Liberty, where Venom always wanted to go."
    ],
    "credits": [
-    "In the mid-credits scene, Knull declares that the universe is no longer safe now that Venom is dead. He is planted as a future threat.",
-    "After the credits, the Mexican bartender walks out of the ruined Area 51, and nearby a cockroach crawls beside a broken vial of symbiote sample. This scene hints that Venom is not completely gone."
+    {
+     "text": "In the mid-credits scene, Knull declares that the universe is no longer safe now that Venom is dead. He is planted as a future threat."
+    },
+    {
+     "text": "After the credits, the Mexican bartender walks out of the ruined Area 51, and nearby a cockroach crawls beside a broken vial of symbiote sample. This scene hints that Venom is not completely gone."
+    }
    ],
    "facts": [
     "Cristo Fernández plays the bartender both here and in the post-credits scene of No Way Home.",
@@ -896,7 +914,9 @@
     "Miles sends each person home, defeats Kingpin and destroys the machine. Jefferson accepts the new Spider-Man, and Gwen calls Miles through a rift between universes."
    ],
    "credits": [
-    "After the credits, Miguel O'Hara tests a dimension-jumping device and arrives at Earth-67, the 1967 cartoon, then argues with the Spider-Man there. He returns as head of the Spider-Society in Across the Spider-Verse."
+    {
+     "text": "After the credits, Miguel O'Hara tests a dimension-jumping device and arrives at Earth-67, the 1967 cartoon, then argues with the Spider-Man there. He returns as head of the Spider-Society in Across the Spider-Verse."
+    }
    ],
    "facts": [
     "The number 42 appears throughout the film, including on the spider. Across the Spider-Verse explains that it comes from Earth-42.",

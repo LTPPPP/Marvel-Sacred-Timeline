@@ -169,7 +169,9 @@
     "Thor drives the axe into Thanos's chest. He still manages to snap his fingers. Half of all life in the universe turns to dust, including Bucky, T'Challa, Wanda, Sam, Strange, Peter and most of the Guardians. Thanos sits and watches the sunrise."
    ],
    "credits": [
-    "After-credit: Nick Fury and Maria Hill see everyone around them vanish. Before turning to dust, Fury sends a signal through a pager; the screen shows the Captain Marvel symbol, the character whose own film will introduce her."
+    {
+     "text": "Nick Fury and Maria Hill see everyone around them vanish. Before turning to dust, Fury sends a signal through a pager; the screen shows the Captain Marvel symbol, the character whose own film will introduce her."
+    }
    ],
    "facts": [
     "Red Skull, who disappeared in 1945, turns out to have been thrown by the Tesseract to Vormir to guard the Soul Stone.",
@@ -254,8 +256,12 @@
     "Janet returns and willingly shares her energy to ease Ava's pain. Ava escapes with Foster, and Burch is arrested. Scott gets home just as his house arrest ends."
    ],
    "credits": [
-    "Mid-credit: Scott goes down into the Quantum Realm to collect energy to help Ava. On the surface, Hank, Hope and Janet turn to dust from Thanos's snap, leaving Scott trapped. Endgame begins the time travel plan from here.",
-    "After-credit: Scott's house is empty, the TV plays an emergency warning, and the giant ant is still sitting playing the drums."
+    {
+     "text": "Scott goes down into the Quantum Realm to collect energy to help Ava. On the surface, Hank, Hope and Janet turn to dust from Thanos's snap, leaving Scott trapped. Endgame begins the time travel plan from here."
+    },
+    {
+     "text": "Scott's house is empty, the TV plays an emergency warning, and the giant ant is still sitting playing the drums."
+    }
    ],
    "facts": [
     "Janet warns Scott not to fall into the 'time vortex' in the Quantum Realm. That is the clue that leads Endgame to come up with time travel.",
@@ -355,8 +361,12 @@
     "Carol takes the Skrulls to look for a homeland, leaving Fury a pager for emergencies. Fury renames his project of gathering heroes to 'Avengers', after her pilot call sign."
    ],
    "credits": [
-    "Mid-credit: in 2018, the surviving Avengers are studying the pager when Carol appears and asks where Fury is. This scene links Infinity War to Endgame.",
-    "After-credit: Goose jumps onto Fury's desk and spits out the Tesseract. This is how the cube returns to S.H.I.E.L.D. before Thor and The Avengers."
+    {
+     "text": "In 2018, the surviving Avengers are studying the pager when Carol appears and asks where Fury is. This scene links Infinity War to Endgame."
+    },
+    {
+     "text": "Goose jumps onto Fury's desk and spits out the Tesseract. This is how the cube returns to S.H.I.E.L.D. before Thor and The Avengers."
+    }
    ],
    "facts": [
     "The mid-credit was shot by the Russo brothers, who directed Endgame.",
@@ -555,11 +565,21 @@
     "After the funeral, Thor gives New Asgard to Valkyrie and goes with the Guardians. Steve returns the Stones to their proper times, stays to live with Peggy, then appears as an old man and gives the shield to Sam Wilson."
    ],
    "credits": [
-    "The 2019 release has no mid or after-credit scene, only the sound of a hammer striking metal when the credits end.",
-    "The re-release Avengers Endgame: Encore (September 25, 2026), with a long linking scene: Steve is living with Peggy when a Loki arrives and says he can help them both. This leads into Avengers: Doomsday.",
-    "Encore version, mid-credit 1: Bruce Banner locks himself in a military bunker after the events of Spider-Man: Brand New Day, then is taken away by Doctor Doom.",
-    "Encore version, mid-credit 2: O.B., Casey and Mobius at the TVA discover that Earth-10005 and Earth-1127 are about to collide, and the multiverse is collapsing.",
-    "Encore version, end of credits: the hammer sound in the original turns out to be Doom forging his mask."
+    {
+     "text": "The 2019 release has no mid or after-credit scene, only the sound of a hammer striking metal when the credits end."
+    },
+    {
+     "text": "The re-release Avengers Endgame: Encore (September 25, 2026), with a long linking scene: Steve is living with Peggy when a Loki arrives and says he can help them both. This leads into Avengers: Doomsday."
+    },
+    {
+     "text": "Encore version, mid-credit 1: Bruce Banner locks himself in a military bunker after the events of Spider-Man: Brand New Day, then is taken away by Doctor Doom."
+    },
+    {
+     "text": "Encore version, mid-credit 2: O.B., Casey and Mobius at the TVA discover that Earth-10005 and Earth-1127 are about to collide, and the multiverse is collapsing."
+    },
+    {
+     "text": "Encore version, end of credits: the hammer sound in the original turns out to be Doom forging his mask."
+    }
    ],
    "facts": [
     "Loki, who picked up the Tesseract in 2012, becomes the lead of the Loki series.",
@@ -660,8 +680,12 @@
     "Back in New York, Peter and MJ become a couple and swing through the city."
    ],
    "credits": [
-    "Mid-credit: J. Jonah Jameson of TheDailyBugle.net airs edited footage, blaming Spider-Man for killing Mysterio and revealing the name Peter Parker. No Way Home begins the very next second.",
-    "After-credit: Fury and Hill throughout the film are the Skrull couple Talos and Soren in disguise. The real Fury is commanding a Skrull ship in space, paving the way for Secret Invasion and The Marvels."
+    {
+     "text": "J. Jonah Jameson of TheDailyBugle.net airs edited footage, blaming Spider-Man for killing Mysterio and revealing the name Peter Parker. No Way Home begins the very next second."
+    },
+    {
+     "text": "Fury and Hill throughout the film are the Skrull couple Talos and Soren in disguise. The real Fury is commanding a Skrull ship in space, paving the way for Secret Invasion and The Marvels."
+    }
    ],
    "facts": [
     "J. K. Simmons plays Jameson again after three Sam Raimi films. This is the first time an actor repeats a role from outside the MCU in an MCU film, but it is a different Jameson, not the one from the Raimi universe.",

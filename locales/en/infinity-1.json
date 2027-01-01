@@ -53,7 +53,9 @@
     "S.H.I.E.L.D. prepares a cover story for the press conference. Tony drops the script and tells the cameras directly that he is Iron Man."
    ],
    "credits": [
-    "After-credit: Nick Fury waits in Tony's house, tells him he is not the only superhero, and mentions the Avengers Initiative. This scene leads into The Avengers (2012)."
+    {
+     "text": "Nick Fury waits in Tony's house, tells him he is not the only superhero, and mentions the Avengers Initiative. This scene leads into The Avengers (2012)."
+    }
    ],
    "facts": [
     "The last line, 'I am Iron Man', was improvised by Robert Downey Jr. Tony says it again at the decisive moment of Avengers: Endgame.",
@@ -183,7 +185,9 @@
     "Tony and Pepper kiss on a rooftop. Fury announces that S.H.I.E.L.D. only wants to invite Tony as a consultant because his personality is too hard to work with."
    ],
    "credits": [
-    "After-credit: Coulson arrives in New Mexico and reports that he has found it: a hammer lying in the middle of a crater. It is Mjolnir, leading into Thor (2011)."
+    {
+     "text": "Coulson arrives in New Mexico and reports that he has found it: a hammer lying in the middle of a crater. It is Mjolnir, leading into Thor (2011)."
+    }
    ],
    "facts": [
     "In 2017, director Jon Watts suggested that the boy in the Iron Man mask whom Tony saves at the Expo is young Peter Parker. Kevin Feige and Tom Holland both supported this idea, but the film does not say it.",
@@ -271,7 +275,9 @@
     "Hanging over the abyss, Loki begs for Odin's approval but is refused, and lets go. Thor makes peace with his father, while Jane on Earth keeps looking for a way to reopen the gate."
    ],
    "credits": [
-    "After-credit: Nick Fury asks Erik Selvig to study a mysterious cube, which is the Tesseract. An invisible Loki stands beside them, controlling Selvig into accepting. This scene leads straight into The Avengers."
+    {
+     "text": "Nick Fury asks Erik Selvig to study a mysterious cube, which is the Tesseract. An invisible Loki stands beside them, controlling Selvig into accepting. This scene leads straight into The Avengers."
+    }
    ],
    "facts": [
     "Odin's vault holds an Infinity Gauntlet. It was originally a fun detail for fans. In Thor: Ragnarok, Hela knocks it over and says it is a fake.",
@@ -349,7 +355,9 @@
     "Howard recovers the Tesseract but cannot find Steve. Nearly 70 years later, Steve wakes up in a fake 1940s room, runs out into Times Square, and meets Nick Fury. His only regret is that he missed a date."
    ],
    "credits": [
-    "After-credit: Fury finds Steve in the gym and gives him a mission to save the world, followed by the trailer for The Avengers."
+    {
+     "text": "Fury finds Steve in the gym and gives him a mission to save the world, followed by the trailer for The Avengers."
+    }
    ],
    "facts": [
     "The Tesseract was hidden in Tønsberg, Norway. The village of New Asgard, home to Asgardian refugees in Avengers: Endgame, is also in Tønsberg.",
@@ -440,8 +448,12 @@
     "Thor takes Loki and the Tesseract back to Asgard. The team parts, and Fury believes they will return when the world needs them."
    ],
    "credits": [
-    "Mid-credit: The Other reports the failure to his master, who turns around and smiles. It is Thanos, the villain of Infinity War and Endgame.",
-    "After-credit: the exhausted team sits eating shawarma in silence. This scene is just for fun."
+    {
+     "text": "The Other reports the failure to his master, who turns around and smiles. It is Thanos, the villain of Infinity War and Endgame."
+    },
+    {
+     "text": "The exhausted team sits eating shawarma in silence. This scene is just for fun."
+    }
    ],
    "facts": [
     "The shawarma scene was filmed one day after the world premiere. Chris Evans had to wear a fake jaw to cover his beard.",
@@ -521,7 +533,9 @@
     "Tony blows up all the armors as a promise to Pepper, has her cured of Extremis, has the shrapnel removed from his chest, and throws the reactor into the sea. He affirms that even without the machines, he is still Iron Man."
    ],
    "credits": [
-    "After-credit: it turns out Tony has been telling the whole story to Bruce Banner, and Banner fell asleep from the start. This scene shows the two became friends after The Avengers, without any film announcing it."
+    {
+     "text": "It turns out Tony has been telling the whole story to Bruce Banner, and Banner fell asleep from the start. This scene shows the two became friends after The Avengers, without any film announcing it."
+    }
    ],
    "facts": [
     "The real Mandarin does exist. The short film All Hail the King (2014) hints at it, and Shang-Chi (2021) introduces him: Wenwu, leader of the Ten Rings.",
@@ -605,8 +619,12 @@
     "Thor refuses the throne to live on Earth. As soon as he turns away, 'Odin' on the throne reveals himself to be Loki, still alive."
    ],
    "credits": [
-    "Mid-credit: Sif and Volstagg send the Aether to the Collector, because the Tesseract is already in Asgard and two Infinity Stones should not be kept near each other. The Collector mutters that there are five more. This scene leads to Guardians of the Galaxy and Infinity War.",
-    "After-credit: Thor returns to Earth and kisses Jane, while a beast from Jotunheim is still running loose in London."
+    {
+     "text": "Sif and Volstagg send the Aether to the Collector, because the Tesseract is already in Asgard and two Infinity Stones should not be kept near each other. The Collector mutters that there are five more. This scene leads to Guardians of the Galaxy and Infinity War."
+    },
+    {
+     "text": "Thor returns to Earth and kisses Jane, while a beast from Jotunheim is still running loose in London."
+    }
    ],
    "facts": [
     "The mid-credit scene was shot directly by James Gunn, director of Guardians of the Galaxy.",
@@ -697,8 +715,12 @@
     "S.H.I.E.L.D. falls apart. Fury pretends to be dead so he can hunt Hydra in Europe, Natasha goes to testify, and Steve and Sam begin looking for Bucky."
    ],
    "credits": [
-    "Mid-credit: Baron Strucker of Hydra holds Loki's scepter and two survivors of his experiments, the twins Wanda and Pietro Maximoff. This scene leads into Avengers: Age of Ultron.",
-    "After-credit: Bucky stands in front of a memorial exhibit for himself at the Smithsonian museum. His story continues in Captain America: Civil War."
+    {
+     "text": "Baron Strucker of Hydra holds Loki's scepter and two survivors of his experiments, the twins Wanda and Pietro Maximoff. This scene leads into Avengers: Age of Ultron."
+    },
+    {
+     "text": "Bucky stands in front of a memorial exhibit for himself at the Smithsonian museum. His story continues in Captain America: Civil War."
+    }
    ],
    "facts": [
     "Sitwell mentions the name Stephen Strange in Insight's target list, two years before Doctor Strange reached theaters.",

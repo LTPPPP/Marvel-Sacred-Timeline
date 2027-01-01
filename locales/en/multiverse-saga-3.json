@@ -61,7 +61,9 @@
     "After the party, Peter says Yondu actually accepted the gift that year and gave him back two guns. Mantis confesses that they are siblings, and for Peter that is the best gift."
    ],
    "credits": [
-    "Post-credit: Rocket and Cosmo hang decorations on Groot like a Christmas tree; Groot moves and knocks them all off, and Rocket complains that he has to make another special."
+    {
+     "text": "Rocket and Cosmo hang decorations on Groot like a Christmas tree; Groot moves and knocks them all off, and Rocket complains that he has to make another special."
+    }
    ],
    "facts": [
     "Maria Bakalova first voiced Cosmo in the Holiday Special, before the character had a bigger role in Vol. 3.",
@@ -148,8 +150,12 @@
     "The family goes through the portal first. Kang keeps Scott back and beats him down. Hope comes back, and the two of them push Kang into the energy core, which swallows him. Scott goes home but cannot shake his worry: Kang said that if he dies, scarier ones will come."
    ],
    "credits": [
-    "Mid-credit: Immortus, Rama-Tut and another Kang variant summon countless Kangs from across the multiverse, worried that the Avengers are starting to reach them.",
-    "Post-credit: Loki and Mobius watch Victor Timely, a Kang variant, give a talk. This scene comes from the episode \"1893\" of Loki season 2."
+    {
+     "text": "Immortus, Rama-Tut and another Kang variant summon countless Kangs from across the multiverse, worried that the Avengers are starting to reach them."
+    },
+    {
+     "text": "Loki and Mobius watch Victor Timely, a Kang variant, give a talk. This scene comes from the episode \"1893\" of Loki season 2."
+    }
    ],
    "facts": [
     "This is the third actor to play Cassie: Abby Ryder Fortson as a child, Emma Fuhrmann in Endgame, then Kathryn Newton. Newton once auditioned for Kate Bishop.",
@@ -250,8 +256,12 @@
     "The team parts ways: Quill goes back to Earth to visit his grandfather, Mantis goes to find herself, Gamora returns to the Ravagers, and Nebula and Drax raise the children on Knowhere. Rocket becomes the new captain."
    ],
    "credits": [
-    "Mid-credit: the new Guardians, made up of Rocket, Groot, Cosmo, Kraglin, Adam Warlock, little Phyla and the pet Blurp, talk about their favorite song before going into battle.",
-    "Post-credit: Quill eats breakfast and bickers with his grandfather Jason about mowing the neighbor's lawn. The final text promises that Star-Lord will return."
+    {
+     "text": "The new Guardians, made up of Rocket, Groot, Cosmo, Kraglin, Adam Warlock, little Phyla and the pet Blurp, talk about their favorite song before going into battle."
+    },
+    {
+     "text": "Quill eats breakfast and bickers with his grandfather Jason about mowing the neighbor's lawn. The final text promises that Star-Lord will return."
+    }
    ],
    "facts": [
     "Linda Cardellini voices Lylla; in the MCU she also plays Laura Barton, Hawkeye's wife.",
@@ -423,7 +433,9 @@
     "The TVA switches to monitoring the He Who Remains variants. Mobius leaves to look back on the life he once had, Sylvie is free, and Ravonna wakes up in the Void before Alioth's eyes."
    ],
    "credits": [
-    "Episode 1: Sylvie arrives in the town of Broxton in 1982, walks into the McDonald's and wants to try ordering everything."
+    {
+     "text": "Episode 1: Sylvie arrives in the town of Broxton in 1982, walks into the McDonald's and wants to try ordering everything."
+    }
    ],
    "facts": [
     "The first episode of season 1 and the last episode of season 2 are both titled \"Glorious Purpose\".",
@@ -519,7 +531,9 @@
     "Carol and Kamala pass energy to Monica to fly in and stitch the tear. She succeeds but is stuck on the other side. Carol uses her own power to relight the sun for Hala, then moves into Monica's old home. Kamala goes to meet Kate Bishop, starting a team of young heroes."
    ],
    "credits": [
-    "Mid-credit: Monica wakes up in an infirmary in another universe and sees Binary, a Maria Rambeau who does not know who she is. Hank McCoy, the X-Men's Beast, explains that she comes from a parallel reality."
+    {
+     "text": "Monica wakes up in an infirmary in another universe and sees Binary, a Maria Rambeau who does not know who she is. Hank McCoy, the X-Men's Beast, explains that she comes from a parallel reality."
+    }
    ],
    "facts": [
     "There is no post-credit scene, only the sound of a Flerken cat at the end of the credits.",
@@ -619,7 +633,9 @@
     "Episode 9: Strange Supreme captures people from across the multiverse and throws them into the Forge to revive his world. Captain Carter and Kahhori resist. Strange finally sacrifices himself, the old universe lives again but without him."
    ],
    "credits": [
-    "Episode 4: The Grandmaster, already melted into a puddle, pulls himself together via Topaz."
+    {
+     "text": "Episode 4: The Grandmaster, already melted into a puddle, pulls himself together via Topaz."
+    }
    ],
    "facts": [
     "Kahhori is a character Marvel Studios created itself and not taken from the comics; most of episode 6 is in the Mohawk language.",
@@ -698,7 +714,9 @@
     "Maya shares her power with her grandmother and cousin so they can take down Fisk's men together. Instead of killing him, she takes him back to the memory of his abusive father to heal him. Fisk panics, cannot bear it and runs away. Maya makes peace with her family."
    ],
    "credits": [
-    "Episode 5: on a private plane, Fisk hears a news report saying the New York mayoral race lacks a candidate willing to fight dirty. This scene leads to Daredevil: Born Again."
+    {
+     "text": "Episode 5: on a private plane, Fisk hears a news report saying the New York mayoral race lacks a candidate willing to fight dirty. This scene leads to Daredevil: Born Again."
+    }
    ],
    "facts": [
     "The first series with the Marvel Spotlight label, meant for stories that depend less on other films.",
@@ -822,8 +840,12 @@
     "Wade and Logan together take the energy stream to destroy the Time Ripper; because they split it, both survive and Cassandra dies. Hunter B-15 arrests Paradox and confirms that Earth-10005 has stopped declining. Logan and Laura stay, while Wade tries to make up with Vanessa."
    ],
    "credits": [
-    "During the credits: behind-the-scenes clips from the Marvel films that Fox once made, as a farewell. It does not preview any film.",
-    "Post-credit: Wade plays a TVA recording, showing that Johnny Storm himself said the insults to Cassandra that got him killed. The scene is only for laughs, and does not preview any film."
+    {
+     "text": "During the credits: behind-the-scenes clips from the Marvel films that Fox once made, as a farewell. It does not preview any film."
+    },
+    {
+     "text": "Wade plays a TVA recording, showing that Johnny Storm himself said the insults to Cassandra that got him killed. The scene is only for laughs, and does not preview any film."
+    }
    ],
    "facts": [
     "The first MCU film rated R, meaning viewers under 17 must be accompanied by an adult in the US.",

@@ -212,7 +212,9 @@
     "Beast becomes the ambassador to the United Nations and Storm becomes the headmistress. In San Francisco, Magneto still makes a metal chess piece tremble slightly."
    ],
    "credits": [
-    "After the credits, Dr. Moira MacTaggert visits a comatose patient and hears him greet her in Xavier's voice. This scene reveals that Xavier's consciousness is still alive, setting up his appearance in The Wolverine."
+    {
+     "text": "After the credits, Dr. Moira MacTaggert visits a comatose patient and hears him greet her in Xavier's voice. This scene reveals that Xavier's consciousness is still alive, setting up his appearance in The Wolverine."
+    }
    ],
    "facts": [
     "Days of Future Past erases the events of The Last Stand from the new timeline. In 2023 after history changes, both Jean and Scott are alive.",
@@ -282,9 +284,15 @@
     "Stryker fires two adamantium bullets into Logan's head. He survives but forgets everything, and does not recognize Kayla's body."
    ],
    "credits": [
-    "In the middle of the credits, Stryker is held by military police for questioning about the death of General Munson, whom he killed.",
-    "After the credits in the theatrical cut, Logan drinks in Japan and says he drinks to remember. This scene hints at the Japan setting of The Wolverine.",
-    "After the credits in the disc version, Weapon XI's hand crawls out and touches the head, which is still alive."
+    {
+     "text": "In the middle of the credits, Stryker is held by military police for questioning about the death of General Munson, whom he killed."
+    },
+    {
+     "text": "After the credits in the theatrical cut, Logan drinks in Japan and says he drinks to remember. This scene hints at the Japan setting of The Wolverine."
+    },
+    {
+     "text": "After the credits in the disc version, Weapon XI's hand crawls out and touches the head, which is still alive."
+    }
    ],
    "facts": [
     "The sewn-mouth Deadpool was disliked by audiences. Deadpool (2016) mocks this version, and the mid-credits scene of Deadpool 2 lets Wade go back in time and shoot it dead.",
@@ -422,7 +430,9 @@
     "Mariko stabs her grandfather with a broken piece of claw, Logan regrows his bone claws and throws him off a cliff. He says goodbye to Jean in a dream, and Mariko takes over the corporation."
    ],
    "credits": [
-    "In the middle of the credits, two years later, Logan meets Magneto and Xavier at an airport. They warn him that humans are building a weapon to wipe out mutants, which is the Sentinel of Days of Future Past."
+    {
+     "text": "In the middle of the credits, two years later, Logan meets Magneto and Xavier at an airport. They warn him that humans are building a weapon to wipe out mutants, which is the Sentinel of Days of Future Past."
+    }
    ],
    "facts": [
     "The mid-credits scene was written by Simon Kinberg and shot by the Days of Future Past crew. James Mangold still directed that scene.",
@@ -525,7 +535,9 @@
     "Logan wakes in the new 2023, where the school is full of people and Jean, Scott and Rogue are all alive. In 1973, Mystique poses as Stryker and pulls him out of the river."
    ],
    "credits": [
-    "After the credits, a crowd in ancient Egypt cheers En Sabah Nur as he builds a pyramid with his mind, while the four Horsemen watch from a distance. He is the villain of X-Men: Apocalypse."
+    {
+     "text": "After the credits, a crowd in ancient Egypt cheers En Sabah Nur as he builds a pyramid with his mind, while the four Horsemen watch from a distance. He is the villain of X-Men: Apocalypse."
+    }
    ],
    "facts": [
     "Logan's trip splits the Fox series into two timelines: films set after 1973, like The Last Stand, are rewritten, while First Class stays.",
@@ -587,8 +599,9 @@
     "Vanessa is angry at him for leaving, then sees his real face and accepts him."
    ],
    "credits": [
-    "After the credits, Deadpool in a bathrobe parodies the final scene of Ferris Bueller's Day Off and tells the audience to go home.",
-    "He comes back to announce that Cable will appear in the next film, Deadpool 2, and jokes about casting."
+    {
+     "text": "After the credits, Deadpool in a bathrobe parodies the final scene of Ferris Bueller's Day Off and tells the audience to go home. He comes back to announce that Cable will appear in the next film, Deadpool 2, and jokes about casting."
+    }
    ],
    "facts": [
     "Ryan Reynolds previously played the sewn-mouth Wade Wilson in X-Men Origins: Wolverine. Deadpool mocks that version, and also Green Lantern, another role of his.",
@@ -675,7 +688,9 @@
     "Erik and Jean rebuild the school. Raven and Hank train the new X-Men team. Quicksilver has not yet dared to tell Erik that he is his son."
    ],
    "credits": [
-    "After the credits, people from the Essex Corporation come to Stryker's base and take Weapon X's blood. Writer Simon Kinberg said this scene is linked to Logan. The New Mutants also reuses the Essex Corporation."
+    {
+     "text": "After the credits, people from the Essex Corporation come to Stryker's base and take Weapon X's blood. Writer Simon Kinberg said this scene is linked to Logan. The New Mutants also reuses the Essex Corporation."
+    }
    ],
    "facts": [
     "Charles loses his hair when Apocalypse begins to take over his body, which explains Xavier's look in later films.",
@@ -830,8 +845,9 @@
     "Cable uses his last time jump to go back a few minutes and places Vanessa's coin on Wade's chest to stop the bullet. Dopinder drives a car into the headmaster and kills him."
    ],
    "credits": [
-    "In the mid-credits scene, Negasonic and Yukio fix Cable's time machine. Wade goes back to save Vanessa, then saves X-Force's Peter.",
-    "He goes on to shoot dead the sewn-mouth Wade from X-Men Origins: Wolverine, and shoots Ryan Reynolds just as he finishes reading the Green Lantern script."
+    {
+     "text": "In the mid-credits scene, Negasonic and Yukio fix Cable's time machine. Wade goes back to save Vanessa, then saves X-Force's Peter. He goes on to shoot dead the sewn-mouth Wade from X-Men Origins: Wolverine, and shoots Ryan Reynolds just as he finishes reading the Green Lantern script."
+    }
    ],
    "facts": [
     "Juggernaut is voiced by Ryan Reynolds himself, with the voice pitched lower.",
