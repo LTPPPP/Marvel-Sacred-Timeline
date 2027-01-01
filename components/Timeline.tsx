@@ -47,8 +47,8 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
     const size = (k: string) => items.filter((t) => keyOf(t) === k).length;
     const shown = keys.filter((k) => !hidden.has(k)).sort((a, b) => size(b) - size(a));
     const row = new Map(shown.map((k, i) => [k, i + 1]));
-    const PH = all ? 64 : 92, BAND = PH + 58;
-    const mainY = 62 + PH / 2, H = mainY + shown.length * BAND + PH / 2 + 78, width = list.length * STEP + 380;
+    const PH = all ? 64 : 92, BAND = PH + (all ? 74 : 90); // the gap holds the title, the date and the next row's branch label
+    const mainY = 86 + PH / 2, H = mainY + shown.length * BAND + PH / 2 + 78, width = list.length * STEP + 380;
     for (const g of segs) g.level = row.get(g.k)!;
     const main0: Seg = { k: MAIN, from: 0, to: width, level: 0 }, lines = [main0, ...segs];
     const yOf = (g: { level: number }) => mainY + g.level * BAND;
@@ -152,7 +152,7 @@ export default function Timeline({ lang, titles, uniNames, groups }: { lang: str
         <Link className="aslist" href={href(lang, 'list')}>{s.asList}</Link>
       </div>
       <div className={`stage ${v.all ? 'all' : ''}`} style={{ '--ph': `${v.PH}px` } as CSSProperties}>
-        {v.rows.map((g) => <div key={g.k} className="lane" style={{ '--c': v.tint(g.k), top: v.yOf(g) - 11 } as CSSProperties}>{v.nameOf(g.k)}{g.k === v.MAIN ? ` · ${s.mainLine}` : ''}</div>)}
+        {v.rows.map((g) => <div key={g.k} className="lane" style={{ '--c': v.tint(g.k), top: v.yOf(g) - v.PH / 2 - 34 } as CSSProperties}>{v.nameOf(g.k)}{g.k === v.MAIN ? ` · ${s.mainLine}` : ''}</div>)}
         <div className="scroller" tabIndex={0} role="region" aria-label={s.timelineRegion} ref={scroller}>
           <div className="track" style={{ width: v.width, height: v.H }}>
             {v.runs.map((r) => (
